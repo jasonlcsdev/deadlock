@@ -25,6 +25,11 @@ if (!process.argv.includes('--no-extract')) {
   if (!existsSync(CLI)) throw new Error(`Source2Viewer-CLI introuvable : ${CLI}`);
   if (!existsSync(VPK)) throw new Error(`VPK introuvable : ${VPK} (variable DEADLOCK_DIR ?)`);
   run('Extraction des donnees', CLI, ['-i', VPK, '-e', 'vdata_c', '-f', 'scripts/', '-o', join(root, 'extract'), '-d', '-q']);
+  if (process.argv.includes('--models')) {
+    // images referencees par les donnees (heros, capacites, objets) : decodees en PNG / SVG dans extract/images.
+    // Avant les donnees : leur champ `extracted` dit si l'image est presente.
+    run('Icones et portraits', CLI, ['-i', VPK, '-f', IMAGE_DIRS.map((d) => `panorama/images/${d}/`).join(','), '-o', join(root, 'extract/images'), '-d', '-q']);
+  }
 }
 run('JSON brut', process.execPath, ['scripts/dump-raw.mjs']);
 run('Heros', process.execPath, ['scripts/build-heroes.mjs']);
@@ -32,10 +37,6 @@ run('Objets et capacites', process.execPath, ['scripts/build-abilities.mjs']);
 run('Libelles interface', process.execPath, ['scripts/build-ui.mjs']);
 run('Version des donnees', process.execPath, ['scripts/build-meta.mjs']);
 if (process.argv.includes('--models')) {
-  if (!process.argv.includes('--no-extract')) {
-    // images referencees par les donnees (heros, capacites, objets) : decodees en PNG / SVG dans extract/images
-    run('Icones et portraits', CLI, ['-i', VPK, '-f', IMAGE_DIRS.map((d) => `panorama/images/${d}/`).join(','), '-o', join(root, 'extract/images'), '-d', '-q']);
-  }
   run('Modeles 3D', process.execPath, ['scripts/build-models.mjs']);
   run('Materiaux des modeles', process.execPath, ['scripts/fix-glb.mjs']);
   run('Medias pour le web', process.execPath, ['scripts/optimize-media.mjs']);
