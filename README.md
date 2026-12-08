@@ -112,7 +112,8 @@ y renvoie `deadlock.jlcs.dev`.
   rapport au site en ligne, un modèle et toutes les images pour chaque héros), `npm run build` ;
 - **nouveau commit sur `origin/main`** : même chaîne sans Steam (`build-all.mjs --no-extract`) ;
 - **publication** : `site/dist`, `site/data` (sans `raw/`) et `site/media` sont préparés à côté puis échangés par
-  renommage ; les données de chaque build sont archivées dans `deadlock-archive/<build>.tar.gz` ;
+  renommage ; les données de chaque build sont archivées dans `deadlock-archive/<build>.tar.gz` ; après un nouveau build,
+  `data/` est commitée et poussée sur `main` (« data: patch du jeu, build … ») : faire `git pull` avant de travailler ;
 - **notifications** Discord : début, mise en ligne, échec. Un échec ne touche pas au site en ligne.
 
 Tout passe par le dossier de travail `deadlock-build/` (clone de `origin/main`, `extract/`, `media/`). Commandes :

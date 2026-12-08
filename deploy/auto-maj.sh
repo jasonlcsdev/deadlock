@@ -102,7 +102,9 @@ main() {
     pipeline extract || { echo "$CURRENT" > "$STATE_DIR/failed-build"; fail "build $CURRENT : extraction ou construction en echec (voir $STATE_DIR/pipeline.log)"; }
     publish_work || { echo "$CURRENT" > "$STATE_DIR/failed-build"; fail "build $CURRENT : publication en echec"; }
     rm -f "$STATE_DIR/failed-build"
-    notify "Deadlock update live" "Build $CURRENT is live on https://${SITE_HOST:-deadlock.jlcs.dev} ($(gate_summary))."
+    local pushed=""
+    push_data "$CURRENT" && pushed=" Data pushed to GitHub ($(git -C "$WORK_DIR" rev-parse --short HEAD))."
+    notify "Deadlock update live" "Build $CURRENT is live on https://${SITE_HOST:-deadlock.jlcs.dev} ($(gate_summary)).$pushed"
     exit 0
   fi
 
@@ -165,7 +167,18 @@ prepare_work() { # code de origin/main ; extract/, media/, node_modules/ (hors g
   if [ ! -d "$WORK_DIR/.git" ]; then
     git clone -q "$REPO" "$WORK_DIR" || { log "clone impossible"; return 1; }
   fi
-  git -C "$WORK_DIR" fetch -q origin main && git -C "$WORK_DIR" reset -q --hard origin/main && git -C "$WORK_DIR" clean -qfd -- data \
+  git -C "$WORK_DIR" fetch -q origin main || { log "git fetch impossible dans $WORK_DIR"; return 1; }
+  # commit de donnees pas encore pousse (echec precedent) : nouvel essai avant de repartir de origin/main
+  if ! git -C "$WORK_DIR" merge-base --is-ancestor HEAD origin/main; then
+    if git -C "$WORK_DIR" rebase -q origin/main 2>> "$STATE_DIR/auto-maj.log" && git -C "$WORK_DIR" push -q origin HEAD:main 2>> "$STATE_DIR/auto-maj.log"; then
+      log "donnees en attente poussees ($(git -C "$WORK_DIR" rev-parse --short HEAD))"
+      git -C "$WORK_DIR" fetch -q origin main
+    else
+      git -C "$WORK_DIR" rebase --abort 2> /dev/null
+      log "donnees en attente toujours impossibles a pousser : abandonnees (le site garde les donnees du serveur)"
+    fi
+  fi
+  git -C "$WORK_DIR" reset -q --hard origin/main && git -C "$WORK_DIR" clean -qfd -- data \
     || { log "git fetch/reset impossible dans $WORK_DIR"; return 1; }
   # premiers medias : ceux deja en ligne (ils sont refaits a chaque extraction)
   if [ ! -f "$WORK_DIR/media/models/manifest.json" ] && [ -d "$LIVE_DIR/site/media" ]; then cp -a "$LIVE_DIR/site/media" "$WORK_DIR/media"; fi
@@ -193,6 +206,28 @@ gate_summary() { # « 44 heroes, 173 items »
   printf '%s heroes, %s items' "$(grep -oE '"heroes": *[0-9]+' "$m" | grep -oE '[0-9]+$')" "$(grep -oE '"items": *[0-9]+' "$m" | grep -oE '[0-9]+$')"
 }
 
+# --- donnees du patch dans git -------------------------------------------------------------------------------------------
+# Apres publication d'un nouveau build : commit de data/ sur main (historique des patchs dans git). Si main a bouge entre
+# temps, le commit est rejoue dessus ; en cas de conflit, rien n'est pousse et une notification le dit (le site, lui, est a jour).
+push_data() { # <build>
+  local w="$WORK_DIR"
+  [ -n "$(git -C "$w" status --porcelain -- data)" ] || { log "donnees inchangees : rien a pousser"; return 1; }
+  git -C "$w" config user.name "${GIT_NAME:-Jason Lcs}" && git -C "$w" config user.email "${GIT_EMAIL:-jasonlcsdev@pm.me}"
+  git -C "$w" add -A -- data && git -C "$w" commit -q -m "data: patch du jeu, build $1 ($(gate_summary))" || { log "commit des donnees impossible"; return 1; }
+  local try
+  for try in 1 2 3; do
+    if git -C "$w" push -q origin HEAD:main 2>> "$STATE_DIR/auto-maj.log"; then
+      git -C "$w" rev-parse HEAD > "$STATE_DIR/published-commit" # pas de reconstruction pour ce commit-la
+      log "donnees du build $1 poussees ($(git -C "$w" rev-parse --short HEAD))"
+      return 0
+    fi
+    git -C "$w" pull -q --rebase origin main 2>> "$STATE_DIR/auto-maj.log" || { git -C "$w" rebase --abort 2> /dev/null; break; }
+  done
+  log "envoi des donnees du build $1 impossible"
+  notify "Deadlock data not pushed" "Build $1 is live, but pushing data/ to GitHub failed (see $STATE_DIR/auto-maj.log). It is retried at the next run; the site keeps the server data either way (it is rebuilt from the server's extraction)."
+  return 1
+}
+
 # --- publication ---------------------------------------------------------------------------------------------------------
 # Le conteneur deadlock monte site/ : chaque dossier est prepare a cote puis echange par renommage (pas de site vide).
 publish_work() {
@@ -214,6 +249,9 @@ publish_work() {
   # donnees de chaque build, pour l'historique des patchs
   [ -n "$build" ] && [ ! -f "$ARCHIVE_DIR/$build.tar.gz" ] && tar -czf "$ARCHIVE_DIR/$build.tar.gz" -C "$WORK_DIR" data
   log "publie : build ${build:-?}, code $(git -C "$WORK_DIR" rev-parse --short HEAD)"
+  # ce depot (scripts du cron, deploy/) suit main ; un changement de deploy/Caddyfile ou compose.yml demande encore
+  # « docker compose up -d --force-recreate » a la main
+  git -C "$LIVE_DIR" pull -q --ff-only origin main 2>> "$STATE_DIR/auto-maj.log" || log "mise a jour de $LIVE_DIR impossible (git pull)"
 }
 
 main "$@"
