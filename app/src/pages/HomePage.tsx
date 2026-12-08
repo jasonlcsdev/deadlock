@@ -20,9 +20,6 @@ export default function HomePage() {
   const h = HOME[lang.game] ?? HOME.english;
   const res = useJsonAll<Data>([URLS.heroes, URLS.heroText(lang.game), '/data/meta.json']);
 
-  useEffect(() => {
-    document.title = `Deadlock Companion · ${s.unofficial}`;
-  }, [s.unofficial]);
 
   const view = useMemo(() => {
     if (res.state !== 'ok') return null;

@@ -13,3 +13,4 @@ test3d/*.glb
 test3d/*.png
 dist/
 .impeccable/review/
+dist-ssr/

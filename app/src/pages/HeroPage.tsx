@@ -199,9 +199,6 @@ export default function HeroPage() {
   }, [res, slug]);
 
   const name = ctx?.hero ? ctx.htext[ctx.hero.id]?.name ?? ctx.hero.id : '';
-  useEffect(() => {
-    if (name) document.title = `${name} · Deadlock Companion`;
-  }, [name, s.unofficial]);
   useEffect(() => setSel(0), [slug]);
 
   if (res.state === 'error') return <p className="fatal">{res.error}</p>;

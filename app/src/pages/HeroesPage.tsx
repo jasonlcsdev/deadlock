@@ -25,9 +25,6 @@ export default function HeroesPage() {
   const sort = (params.get('sort') ?? 'number') as SortKey;
   const res = useJsonAll<Data>([URLS.heroes, URLS.heroText(lang.game)]);
 
-  useEffect(() => {
-    document.title = `${g('citadel_voicelines_heroes')} · Deadlock Companion`;
-  }, [g, s.unofficial]);
 
   const set = (k: string, v: string) => {
     const p = new URLSearchParams(params);

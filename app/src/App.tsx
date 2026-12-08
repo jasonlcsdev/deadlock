@@ -40,6 +40,7 @@ export default function App() {
         <Route path="heroes" element={<HeroesPage />} />
         <Route path="heroes/:slug" element={<HeroPage />} />
         <Route path="items" element={<ShopPage />} />
+        <Route path="items/:id" element={<ShopPage />} />
         <Route path="*" element={<Navigate to="." replace />} />
       </Route>
     </Routes>

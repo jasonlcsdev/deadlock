@@ -67,15 +67,33 @@ tools/vrf/Source2Viewer-CLI.exe -i <jeu>/game/citadel/pak01_dir.vpk -f panorama/
 
 ## Site
 
-Application React + Vite dans `app/` (fiche et liste des héros pour l'instant). Les données (`data/`) et les médias
-(`media/`) ne sont pas copiés dans le site construit : le serveur de développement les sert depuis la racine du dépôt,
-et en production le serveur web doit servir `/data/` et `/media/` à côté de `dist/`.
+Application React + Vite dans `app/` : accueil, liste et fiche des héros, boutique (une adresse par objet). Les
+données (`data/`) et les médias (`media/`) ne sont pas copiés dans le site construit : le serveur de développement les
+sert depuis la racine du dépôt, et en production le serveur web doit servir `/data/` et `/media/` à côté de `dist/`.
 
 ```
-npm run dev        # http://localhost:5188/
+npm run dev                                     # http://localhost:5188/
 npm run typecheck
-npm run build      # dist/
+npm run build      # dist/ (pre-rendu complet)
 ```
+
+L'adresse publique (balises canonical, hreflang, Open Graph, sitemaps) est https://deadlock.jlcs.dev ; la variable
+`SITE_URL` la remplace si besoin. La construction fait trois passes : le client Vite, le rendu serveur
+(`app/src/entry-server.tsx` vers `dist-ssr/`), puis `scripts/prerender.mjs`, qui écrit une page HTML complète par adresse
+et par langue (17 langues × accueil, héros, objets, soit environ 3 700 pages), `sitemap.xml` (un sitemap par langue
+dans `sitemaps/`), `robots.txt` et `404.html` (non indexée). Une page vide ou en erreur arrête la construction.
+
+nginx, par exemple :
+
+```nginx
+root /chemin/vers/Deadlock/dist;
+location /data/  { root /chemin/vers/Deadlock; }
+location /media/ { root /chemin/vers/Deadlock; }
+location / { try_files $uri $uri/index.html =404; }
+error_page 404 /404.html;
+```
+
+`/` renvoie vers la langue du navigateur ; les anciennes adresses `?item=` renvoient vers `/items/<objet>`.
 
 Libellés : ceux du jeu viennent de `data/i18n/<langue>/ui.json` (`scripts/build-ui.mjs`, appelé par build-all) ;
-ceux écrits pour le site sont dans `app/src/i18n/site.ts`, pour les 17 langues. Système visuel : `DESIGN.md`.
+ceux écrits pour le site sont dans `app/src/i18n/{site,home,shop}.ts`, pour les 17 langues. Système visuel : `DESIGN.md`.

@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { LANGS } from '../lib/lang';
 import { useI18n } from '../lib/i18n';
+import HeadSync from './HeadSync';
 
 /** Bandeau outremer : nom du site, navigation, recherche, langue. */
 export default function Shell({ children }: { children: ReactNode }) {
@@ -23,6 +24,7 @@ export default function Shell({ children }: { children: ReactNode }) {
 
   return (
     <>
+      <HeadSync />
       <header className="bar">
         <div className="bar-in">
           <Link className="logo" to={base}>

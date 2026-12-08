@@ -67,6 +67,19 @@ export function mediaUrl(img: ImageRef | undefined): string | undefined {
 }
 
 const cache = new Map<string, Promise<unknown>>();
+/** Fichiers deja charges, lisibles sans attendre : la page s'affiche des le premier rendu (et cote serveur). */
+const ready = new Map<string, unknown>();
+
+/** Fournit un fichier deja lu (pre-rendu des pages, ou prechargement avant le premier rendu). */
+export function seedJson(url: string, data: unknown) {
+  ready.set(url, data);
+  cache.set(url, Promise.resolve(data));
+}
+
+/** Fichier deja charge, ou undefined. */
+export function cachedJson<T>(url: string): T | undefined {
+  return ready.get(url) as T | undefined;
+}
 
 export function loadJson<T>(url: string): Promise<T> {
   let p = cache.get(url);
@@ -74,6 +87,9 @@ export function loadJson<T>(url: string): Promise<T> {
     p = fetch(url).then((r) => {
       if (!r.ok) throw new Error(`${url} : ${r.status}`);
       return r.json();
+    }).then((data) => {
+      ready.set(url, data);
+      return data;
     });
     p.catch(() => cache.delete(url));
     cache.set(url, p);
@@ -83,22 +99,28 @@ export function loadJson<T>(url: string): Promise<T> {
 
 export type Loaded<T> = { state: 'loading' } | { state: 'error'; error: string } | { state: 'ok'; data: T };
 
-/** Charge plusieurs fichiers JSON ; renvoie l'etat de l'ensemble. */
+function fromCache<T extends unknown[]>(urls: string[]): Loaded<T> | null {
+  if (!urls.every((u) => ready.has(u))) return null;
+  return { state: 'ok', data: urls.map((u) => ready.get(u)) as T };
+}
+
+/** Charge plusieurs fichiers JSON ; renvoie l'etat de l'ensemble (immediatement si tout est deja charge). */
 export function useJsonAll<T extends unknown[]>(urls: string[]): Loaded<T> {
   const key = urls.join('|');
-  const [res, setRes] = useState<Loaded<T>>({ state: 'loading' });
+  const [res, setRes] = useState<{ key: string; value: Loaded<T> }>(() => ({ key, value: fromCache<T>(urls) ?? { state: 'loading' } }));
+  const cached = fromCache<T>(urls);
   useEffect(() => {
+    if (fromCache(urls)) return;
     let live = true;
-    setRes({ state: 'loading' });
     Promise.all(urls.map((u) => loadJson(u)))
-      .then((data) => live && setRes({ state: 'ok', data: data as T }))
-      .catch((e) => live && setRes({ state: 'error', error: String(e) }));
+      .then((data) => live && setRes({ key, value: { state: 'ok', data: data as T } }))
+      .catch((e) => live && setRes({ key, value: { state: 'error', error: String(e) } }));
     return () => { live = false; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key]);
-  return res;
+  if (cached) return cached;
+  return res.key === key ? res.value : { state: 'loading' };
 }
-
 export const URLS = {
   heroes: '/data/heroes.json',
   abilities: '/data/abilities.json',
@@ -106,9 +128,16 @@ export const URLS = {
   heroText: (game: string) => `/data/i18n/${game}/heroes.json`,
   abilityText: (game: string) => `/data/i18n/${game}/abilities.json`,
   ui: (game: string) => `/data/i18n/${game}/ui.json`,
+  items: '/data/items.json',
+  itemText: (game: string) => `/data/i18n/${game}/items.json`,
+  meta: '/data/meta.json',
 };
 
 export const playableHeroes = (all: Hero[]) => all.filter((h) => h.playable);
 
 /** Identifiant d'URL : hero_inferno -> inferno. */
 export const heroSlug = (h: Hero) => h.id.replace(/^hero_/, '');
+
+/** Identifiant d'URL d'un objet : upgrade_magic_burst -> magic_burst. */
+export const itemSlug = (id: string) => id.replace(/^upgrade_/, '');
+export const itemIdFromSlug = (slug: string) => (slug.startsWith('upgrade_') ? slug : `upgrade_${slug}`);

@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "dev": "vite --config app/vite.config.ts",
-    "build": "vite build --config app/vite.config.ts",
+    "build": "vite build --config app/vite.config.ts && vite build --config app/vite.config.ts --ssr src/entry-server.tsx --outDir ../dist-ssr --emptyOutDir && node scripts/prerender.mjs",
     "typecheck": "tsc -p app/tsconfig.json"
   },
   "keywords": [],

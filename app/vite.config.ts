@@ -38,6 +38,8 @@ function gameFiles(): Plugin {
 export default defineConfig({
   root: __dirname,
   plugins: [react(), gameFiles()],
+  // Adresse publique du site (canonical, hreflang) ; la meme valeur sert au pre-rendu (scripts/prerender.mjs).
+  define: { 'import.meta.env.VITE_SITE_URL': JSON.stringify(process.env.SITE_URL || 'https://deadlock.jlcs.dev') },
   server: { port: 5188, fs: { allow: [ROOT] } },
   build: { outDir: path.join(ROOT, 'dist'), emptyOutDir: true },
 });

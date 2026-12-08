@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, type ReactNode } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { renderDescription } from '../../../scripts/render-desc.mjs';
-import { mediaUrl, useJsonAll, type ImageRef, type PropLabel } from '../lib/data';
+import { URLS, itemIdFromSlug, itemSlug, mediaUrl, useJsonAll, type ImageRef, type PropLabel } from '../lib/data';
 import { useI18n, type I18n } from '../lib/i18n';
 import { gameHtml } from '../lib/format';
 import { fill } from '../i18n/site';
@@ -49,8 +49,6 @@ interface ItemText {
 
 type Data = [{ items: Record<string, Item> }, Record<string, ItemText>];
 
-const URL_ITEMS = '/data/items.json';
-const urlItemText = (game: string) => `/data/i18n/${game}/items.json`;
 
 const SLOTS: { id: Slot; tab: string }[] = [
   { id: 'weapon', tab: 'Citadel_Shop_NavTab_WeaponItems' },
@@ -140,7 +138,7 @@ function ItemPanel({ item, text, all, allText, linkTo, onClose }: {
       <header className="ip-head">
         <img src={mediaUrl(item.icon)} alt="" width={72} height={72} />
         <div className="ip-id">
-          <h2 id="ip-name" className="disp">{text.name ?? <Missing />}</h2>
+          <h1 id="ip-name" className="disp ip-name">{text.name ?? <Missing />}</h1>
           <p className="ip-meta">
             <span className="ip-tier"><TierLabel tier={item.tier} /></span>
             <span className="ip-cost">{i.n(item.cost)} <GameLabel k="Citadel_Hero_Stats_Souls" fallback="" /></span>
@@ -225,8 +223,24 @@ export default function ShopPage() {
   const sh = SHOP[lang.game] ?? SHOP.english;
   const [params, setParams] = useSearchParams();
   const q = params.get('q') ?? '';
-  const itemId = params.get('item') ?? '';
-  const res = useJsonAll<Data>([URL_ITEMS, urlItemText(lang.game)]);
+  const { id: slug } = useParams();
+  const nav = useNavigate();
+  const base = `/${lang.url}/items`;
+  const legacy = params.get('item');
+  const itemId = slug ? itemIdFromSlug(slug) : legacy ?? '';
+  const res = useJsonAll<Data>([URLS.items, URLS.itemText(lang.game)]);
+  const qs = (extra = '') => {
+    const p = new URLSearchParams(extra);
+    if (q) p.set('q', q);
+    const t = p.toString();
+    return t ? `?${t}` : '';
+  };
+
+  // Ancienne adresse ?item=<id> : redirigee vers la page de l'objet.
+  useEffect(() => {
+    if (!slug && legacy) nav(`${base}/${itemSlug(legacy)}${qs()}`, { replace: true });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [slug, legacy]);
   const panelRef = useRef<HTMLDivElement>(null);
 
   const ctx = useMemo(() => {
@@ -239,32 +253,22 @@ export default function ShopPage() {
   const catParam = params.get('cat') as Slot | null;
   const cat: Slot = SLOTS.some((x) => x.id === catParam) ? catParam! : item?.slot ?? 'weapon';
 
-  const itemName = item ? ctx?.text[item.id]?.name : undefined;
-  useEffect(() => {
-    document.title = `${itemName ?? g('Citadel_Scoreboard_Items')} · Deadlock Companion`;
-  }, [itemName, g, s.unofficial]);
-
   // Telephone : le panneau est au-dessus de la grille ; on l'amene a l'ecran quand un objet est choisi.
   useEffect(() => {
     if (!itemId || !panelRef.current) return;
     if (window.matchMedia('(max-width: 900px)').matches) panelRef.current.scrollIntoView({ block: 'start' });
   }, [itemId]);
 
-  const linkTo = (id: string) => {
-    const p = new URLSearchParams(params);
-    p.set('item', id);
-    p.delete('cat');
-    return `?${p}`;
-  };
+  const linkTo = (id: string) => `${base}/${itemSlug(id)}${qs()}`;
   const update = (f: (p: URLSearchParams) => void) => {
     const p = new URLSearchParams(params);
     f(p);
     setParams(p, { replace: true });
   };
-  const setCat = (c: Slot) => update((p) => {
-    p.set('cat', c);
-    if (item && item.slot !== c) p.delete('item');
-  });
+  const setCat = (c: Slot) => {
+    if (item && item.slot !== c) nav(`${base}${qs(`cat=${c}`)}`);
+    else update((p) => p.set('cat', c));
+  };
 
   const view = useMemo(() => {
     if (!ctx) return null;
@@ -289,13 +293,15 @@ export default function ShopPage() {
 
   const souls = i.ui.Citadel_Hero_Stats_Souls;
 
+  // Page d'un objet : son nom est le titre principal (h1), la boutique passe en h2.
+  const ListTitle = item ? 'h2' : 'h1';
   return (
     <main className="shop">
       <header className="shop-head">
-        <h1 className="disp">
+        <ListTitle className="disp shop-title">
           {g('Citadel_Scoreboard_Items')}{' '}
           <span className="count">{n(view.shown)}{view.shown !== view.totals[cat] ? ` / ${n(view.totals[cat])}` : ''}</span>
-        </h1>
+        </ListTitle>
         <div className="shop-tools">
           <div className="seg shop-cats" role="group" aria-label={g('Citadel_Scoreboard_Items')}>
             {SLOTS.map((x) => (
@@ -327,7 +333,7 @@ export default function ShopPage() {
               all={ctx.items}
               allText={ctx.text}
               linkTo={linkTo}
-              onClose={() => update((p) => { p.delete('item'); p.set('cat', cat); })}
+              onClose={() => nav(`${base}${qs(`cat=${cat}`)}`)}
             />
           ) : (
             <p className="ip-empty">{sh.pick}</p>
