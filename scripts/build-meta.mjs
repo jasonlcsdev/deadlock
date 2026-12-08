@@ -6,7 +6,9 @@ import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1')), '..');
 const GAME = process.argv[2] ?? process.env.DEADLOCK_DIR ?? 'F:/SteamLibrary/steamapps/common/Deadlock';
-const acf = path.resolve(GAME, '..', '..', 'appmanifest_1422450.acf');
+// Installation Steam normale (steamapps/common/Deadlock) ou SteamCMD avec force_install_dir (<dossier>/steamapps).
+const acf = [path.resolve(GAME, '..', '..', 'appmanifest_1422450.acf'), path.join(GAME, 'steamapps', 'appmanifest_1422450.acf')]
+  .find((f) => fs.existsSync(f)) ?? path.resolve(GAME, '..', '..', 'appmanifest_1422450.acf');
 
 let buildId = null, gameUpdated = null;
 if (fs.existsSync(acf)) {

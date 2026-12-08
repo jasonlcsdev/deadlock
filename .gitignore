@@ -14,3 +14,5 @@ test3d/*.png
 dist/
 .impeccable/review/
 dist-ssr/
+site/
+deploy/auto-maj.env

@@ -3,7 +3,8 @@ import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseKV1 } from './kv.mjs';
 
-export const DEFAULT_LOC = 'F:/SteamLibrary/steamapps/common/Deadlock/game/citadel/resource/localization';
+// Dossier du jeu : DEADLOCK_DIR (serveur), sinon l'installation Steam du PC.
+export const DEFAULT_LOC = join(process.env.DEADLOCK_DIR ?? 'F:/SteamLibrary/steamapps/common/Deadlock', 'game/citadel/resource/localization');
 
 // Fichiers ignores : voix generees (65 000 lignes, inutiles au wiki).
 const SKIP = new Set(['citadel_generated_vo']);

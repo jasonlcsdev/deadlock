@@ -7,9 +7,8 @@ services:
     restart: unless-stopped
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
-      - ../dist:/srv/dist:ro
-      - ../data:/srv/data:ro
-      - ../media:/srv/media:ro
+      # site/{dist,data,media} : ecrit par deploy/auto-maj.sh (publication par renommage, jamais de site vide)
+      - ../site:/srv:ro
     expose:
       - "80"
     networks:

@@ -15,7 +15,7 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const GAME = process.env.DEADLOCK_DIR ?? 'F:/SteamLibrary/steamapps/common/Deadlock';
 const VPK = join(GAME, 'game/citadel/pak01_dir.vpk');
-const CLI = join(root, 'tools/vrf/Source2Viewer-CLI.exe');
+const CLI = process.env.VRF_CLI ?? join(root, 'tools/vrf/Source2Viewer-CLI.exe'); // VRF_CLI : version Linux (serveur)
 const OUT = join(root, 'extract/models');
 // attente arme en main (primary_stand_idle ; weapon_stand_idle chez les heros recents), pose de la fiche heros,
 // ecran de selection. Ordre = preference de la visionneuse pour la pose par defaut.
