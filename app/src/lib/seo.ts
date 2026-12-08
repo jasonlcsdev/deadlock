@@ -11,12 +11,14 @@ import { num, plain } from './format';
 import { SITE, fill } from '../i18n/site';
 import { HOME } from '../i18n/home';
 import { SHOP } from '../i18n/shop';
+import { MORE } from '../i18n/more';
 
 export const SITE_NAME = 'Deadlock Companion';
 
 export type Route =
   | { kind: 'home'; lang: Lang }
   | { kind: 'heroes'; lang: Lang }
+  | { kind: 'compare'; lang: Lang }
   | { kind: 'hero'; lang: Lang; slug: string }
   | { kind: 'items'; lang: Lang }
   | { kind: 'item'; lang: Lang; slug: string };
@@ -29,6 +31,7 @@ export function parseRoute(pathname: string): Route | null {
   const [, section, slug, extra] = parts;
   if (extra !== undefined) return null;
   if (!section) return { kind: 'home', lang };
+  if (section === 'compare') return slug ? null : { kind: 'compare', lang };
   if (section === 'heroes') return slug ? { kind: 'hero', lang, slug } : { kind: 'heroes', lang };
   if (section === 'items') return slug ? { kind: 'item', lang, slug } : { kind: 'items', lang };
   return null;
@@ -40,6 +43,7 @@ export function routePath(r: Route, lang: Lang = r.lang): string {
   switch (r.kind) {
     case 'home': return base;
     case 'heroes': return `${base}/heroes`;
+    case 'compare': return `${base}/compare`;
     case 'hero': return `${base}/heroes/${r.slug}`;
     case 'items': return `${base}/items`;
     case 'item': return `${base}/items/${r.slug}`;
@@ -52,7 +56,8 @@ export function routeData(r: Route): string[] {
   const ui = URLS.ui(g);
   switch (r.kind) {
     case 'home': return [ui, URLS.heroes, URLS.heroText(g), URLS.meta];
-    case 'heroes': return [ui, URLS.heroes, URLS.heroText(g)];
+    case 'heroes':
+    case 'compare': return [ui, URLS.heroes, URLS.heroText(g)];
     case 'hero': return [ui, URLS.heroes, URLS.abilities, URLS.models, URLS.heroText(g), URLS.abilityText(g)];
     case 'items':
     case 'item': return [ui, URLS.items, URLS.itemText(g)];
@@ -153,13 +158,25 @@ export function headFor(r: Route, get: Get, siteUrl: string): Head | null {
     };
   }
 
-  if (r.kind === 'heroes' || r.kind === 'hero') {
+  if (r.kind === 'heroes' || r.kind === 'hero' || r.kind === 'compare') {
     const heroes = get<Hero[]>(URLS.heroes);
     const text = get<Record<string, HeroText>>(URLS.heroText(lang.game));
     if (!heroes || !text) return null;
     const pool = playableHeroes(heroes).sort((a, b) => a.heroId - b.heroId);
     const name = (h: Hero) => text[h.id]?.name ?? h.id;
     const listPath = routePath({ kind: 'heroes', lang });
+    if (r.kind === 'compare') {
+      const m = MORE[lang.game] ?? MORE.english;
+      const cols = ['StatDesc_MaxHealth', 'StatDesc_DPS', 'StatDesc_BulletDamage', 'StatDesc_ClipSizeBonus', 'StatDesc_RunSpeed', 'StatDesc_BulletSpeed']
+        .map(g).filter(Boolean).join(', ');
+      return {
+        ...base,
+        title: `${m.compareTitle} · ${SITE_NAME}`,
+        description: clip(`${m.compareLead} ${sentence(cols)}`),
+        image: pool[0] ? mediaUrl(pool[0].images.card) ?? null : null,
+        jsonLd: [crumbs([home, { name: heroesWord, path: listPath }, { name: m.compareTitle, path: base.path }])],
+      };
+    }
     if (r.kind === 'heroes') {
       return {
         ...base,

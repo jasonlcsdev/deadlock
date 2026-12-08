@@ -38,7 +38,13 @@ interface Item {
   descKey: string | null;
   sections: ItemSection[];
   properties: Record<string, ItemProp>;
+  /** Variante « Amelioree » (Street Brawl), par palier. */
+  upgrades?: { tier: number; changes: Change[] }[];
+  /** Variante « Corrompue ». */
+  corrupted?: { changes: Change[] };
 }
+
+interface Change { property: string; bonus: number }
 
 interface ItemText {
   name?: string;
@@ -101,6 +107,33 @@ function ItemChip({ item, text, to }: { item: Item; text: ItemText | undefined; 
       <img src={mediaUrl(item.icon)} alt="" width={32} height={32} loading="lazy" decoding="async" />
       <span>{text?.name ?? <Missing />}</span>
     </Link>
+  );
+}
+
+/** Variante d'un objet (Amelioree, Corrompue) : ce qu'elle ajoute, palier par palier s'il y en a plusieurs. */
+function Variant({ title, kind, tiers, text }: { title?: string; kind: string; tiers: { tier: number; changes: Change[] }[]; text: ItemText }) {
+  const i = useI18n();
+  if (!tiers.length || !title) return null;
+  return (
+    <section className={`ip-sec ip-var ip-${kind}`}>
+      <h3>{title}</h3>
+      {tiers.map((u) => (
+        <div className="ip-var-tier" key={u.tier}>
+          {tiers.length > 1 && <span className="inl">{['I', 'II', 'III', 'IV', 'V'][u.tier - 1] ?? u.tier}</span>}
+          <ul>
+            {u.changes.map((ch) => {
+              const lab = text.labels?.[ch.property];
+              return (
+                <li key={ch.property}>
+                  <b>{propText(ch.bonus, { ...lab, prefix: lab?.prefix ?? (ch.bonus < 0 ? '' : '+') }, i)}</b>{' '}
+                  {lab?.label ? <span dangerouslySetInnerHTML={{ __html: gameHtml(lab.label) }} /> : <Missing>{ch.property}</Missing>}
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      ))}
+    </section>
   );
 }
 
@@ -196,6 +229,9 @@ function ItemPanel({ item, text, all, allText, linkTo, onClose }: {
           </section>
         );
       })}
+
+      <Variant title={ui.Citadel_ItemDraft_Enhanced} kind="enh" tiers={(item.upgrades ?? []).filter((u) => u.changes.length)} text={text} />
+      <Variant title={ui.Citadel_Item_Corrupted} kind="cor" tiers={item.corrupted?.changes.length ? [{ tier: 1, changes: item.corrupted.changes }] : []} text={text} />
 
       {(comps.length > 0 || usedIn.length > 0) && (
         <div className="ip-tree">

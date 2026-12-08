@@ -1,0 +1,48 @@
+/* Comparatif des heros : un tableau de lecture, dense, triable par colonne. */
+.compare { max-width: 1520px; margin: 0 auto; padding: 28px 40px 64px; }
+.cmp-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 24px; margin-bottom: 18px; }
+.cmp-head h1 { font-size: clamp(40px, 4.4vw, 64px); line-height: .85; }
+.cmp-head p { max-width: 62ch; color: var(--mute); }
+
+.cmp-scroll { overflow-x: auto; border: 2px solid var(--ink); background: var(--paper); }
+.cmp-scroll:focus-visible { outline: 3px solid var(--ve); outline-offset: 2px; }
+.cmp { border-collapse: separate; border-spacing: 0; width: 100%; font-variant-numeric: tabular-nums; }
+.cmp th, .cmp td { padding: 6px 10px; border-bottom: 1px solid var(--rule); white-space: nowrap; text-align: left; }
+.cmp tbody tr:last-child > * { border-bottom: 0; }
+.cmp tbody tr:hover > * { background: var(--gr); }
+.cmp .num { text-align: right; }
+
+.cmp-groups th { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; text-align: center; border-bottom: 2px solid var(--ink); }
+.cmp-groups .grp-base { background: var(--oc); }
+.cmp-groups .grp-weapon { background: var(--ul); color: var(--gr); }
+.cmp-groups .grp-boon { background: var(--ink); color: var(--gr); }
+.cmp-groups td { border-bottom: 2px solid var(--ink); }
+
+.cmp thead tr:last-child th { vertical-align: bottom; border-bottom: 2px solid var(--ink); background: var(--paper); }
+.cmp thead button {
+  font: 600 13px/1.2 var(--f-ui); color: var(--ink); background: none; border: 0; padding: 2px 0; cursor: pointer;
+  white-space: normal; max-width: 11em; text-align: inherit;
+}
+.cmp thead .num button { text-align: right; }
+.cmp thead button small { font-weight: 500; color: var(--mute); }
+.cmp thead button:hover { color: var(--ve); }
+.cmp thead button:focus-visible { outline: 3px solid var(--ve); outline-offset: 2px; }
+.cmp th[aria-sort] button { color: var(--ve); }
+.cmp th[aria-sort='descending'] button::after { content: ' ↓'; }
+.cmp th[aria-sort='ascending'] button::after { content: ' ↑'; }
+
+.cmp-sticky { position: sticky; left: 0; z-index: 1; background: var(--paper); border-right: 2px solid var(--ink); }
+.cmp tbody .cmp-sticky { white-space: normal; min-width: 190px; }
+.cmp tbody .cmp-sticky a { display: flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; font-weight: 700; }
+.cmp tbody .cmp-sticky a:hover { color: var(--ve); }
+.cmp tbody .cmp-sticky img { width: 32px; height: 32px; object-fit: cover; border: 1.5px solid var(--ink); background: var(--ul); }
+.cmp td.best { font-weight: 800; box-shadow: inset 0 -3px 0 var(--oc); }
+
+@media (max-width: 900px) {
+  .compare { padding: 16px 0 48px; }
+  .cmp-head { padding: 0 16px; }
+  .cmp-scroll { border-left: 0; border-right: 0; }
+  .cmp tbody .cmp-sticky { min-width: 132px; }
+  .cmp thead th.num { min-width: 4.5em; }
+  .cmp tbody .cmp-sticky img { width: 26px; height: 26px; }
+}

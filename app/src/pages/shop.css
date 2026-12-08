@@ -132,3 +132,10 @@
   .ip-head img { width: 56px; height: 56px; }
   .ip-id .ip-name { font-size: 26px; }
 }
+
+/* variantes Amelioree / Corrompue */
+.ip-var ul { display: grid; gap: 2px; font-size: 14px; }
+.ip-var-tier { display: flex; gap: 10px; align-items: baseline; }
+.ip-var-tier + .ip-var-tier { margin-top: 6px; }
+.ip-var-tier .inl { font-size: 18px; min-width: 1.4em; }
+.ip-cor h3 { color: var(--ve); }

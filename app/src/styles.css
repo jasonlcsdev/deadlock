@@ -266,6 +266,22 @@ table.stats { width: 100%; border-collapse: collapse; }
 .tier-n { display: block; font-size: 30px; line-height: 1; margin-bottom: 6px; }
 .tier p { font-size: 15px; font-weight: 500; line-height: 1.35; }
 .changes { font-size: 15px; margin-bottom: 4px; }
+/* montee en puissance d'une valeur de capacite (+0,97 x Pouvoir spirituel) */
+.ab-scale { display: block; font-size: 11px; font-weight: 600; color: var(--ul); white-space: normal; }
+.tier p.tier-scale { margin-top: 4px; font-size: 13px; }
+.tier-scale .ab-scale { display: inline; font-size: 13px; }
+
+/* progression par niveau */
+.prog { margin-top: 20px; }
+.prog thead th { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--mute); height: 28px; }
+.prog thead td { border-bottom: 1px solid var(--rule); }
+.prog .stats td.v + td.v { width: 120px; }
+.levels { border-top: 2px solid var(--ink); }
+.levels summary { cursor: pointer; padding: 10px 12px; font-weight: 700; }
+.levels summary:focus-visible { outline: 3px solid var(--ve); outline-offset: -3px; }
+.levels table { margin: 0 12px 10px; width: calc(100% - 24px); }
+.levels .stats.compact td.v { width: 90px; }
+.lv-marks { color: var(--mute); font-size: 13px; }
 
 /* histoire */
 .lore { max-width: 70ch; font-size: 16px; line-height: 1.65; padding-bottom: 24px; }
@@ -361,3 +377,5 @@ table.stats { width: 100%; border-collapse: collapse; }
   *, *::before, *::after { transition-duration: 0s !important; }
   .mini:hover { transform: none; }
 }
+
+.cmp-link { margin-left: auto; text-decoration: none; }

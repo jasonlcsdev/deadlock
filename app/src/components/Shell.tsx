@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { LANGS } from '../lib/lang';
 import { useI18n } from '../lib/i18n';
+import { MORE } from '../i18n/more';
 import HeadSync from './HeadSync';
 
 /** Bandeau outremer : nom du site, navigation, recherche, langue. */
@@ -34,6 +35,7 @@ export default function Shell({ children }: { children: ReactNode }) {
           </Link>
           <nav className="nav" aria-label="Wiki">
             <NavLink to={`${base}/heroes`}>{g('citadel_voicelines_heroes')}</NavLink>
+            <NavLink to={`${base}/compare`}>{(MORE[lang.game] ?? MORE.english).compare}</NavLink>
             <NavLink to={`${base}/items`}>{g('Citadel_Scoreboard_Items')}</NavLink>
           </nav>
           <form className="search" role="search" onSubmit={onSearch}>

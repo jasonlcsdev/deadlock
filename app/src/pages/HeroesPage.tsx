@@ -1,8 +1,9 @@
 import { useEffect, useMemo } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { URLS, playableHeroes, useJsonAll, type Hero, type HeroText } from '../lib/data';
 import { useI18n } from '../lib/i18n';
 import MiniArcanum from '../components/MiniArcanum';
+import { MORE } from '../i18n/more';
 
 type Data = [Hero[], Record<string, HeroText>];
 
@@ -83,6 +84,7 @@ export default function HeroesPage() {
               <option value="dps">{g('StatDesc_DPS')}</option>
             </select>
           </label>
+          <Link className="btn cmp-link" to={`/${lang.url}/compare`}>{(MORE[lang.game] ?? MORE.english).compareTitle}</Link>
         </div>
         {q && (
           <p className="query">

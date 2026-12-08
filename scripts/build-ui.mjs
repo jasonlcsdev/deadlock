@@ -24,6 +24,12 @@ const KEYS = [
   'Citadel_ComponentRequired', 'Citadel_IsComponentOf', 'CitadelShopSearch', 'Citadel_Hero_Stats_Souls',
   'Citadel_Mod_Tooltip_Innate', 'Citadel_Mod_Tooltip_Active', 'Citadel_Mod_Tooltip_Passive',
   'Citadel_Shop_ConditionalAttribute', 'Citadel_ShopStats_SpiritScaling',
+  // stats secondaires, progression par niveau, variantes d'objets
+  'StatDesc_BulletSpeed', 'StatDesc_CritDamageBonusScale', 'DashDistance_label', 'StaminaRegenPercent_label',
+  'WeaponRange_label', 'StatDesc_TechPower', 'StatDesc_MeleeDamage', 'StatDesc_WeaponPower',
+  'Citadel_ShopStats_Boons', 'Citadel_HUD_LevelUpAbilityPointAnnouncement', 'Citadel_HUD_LevelUpAbilityUnlocksAnnouncement',
+  'Citadel_ItemDraft_Enhanced', 'Citadel_Item_Corrupted',
+  'CitadelHeroDetails_Stats',
 ];
 
 const SUFFIXES = ['', '_postfix', '_prefix'];

@@ -67,7 +67,7 @@ tools/vrf/Source2Viewer-CLI.exe -i <jeu>/game/citadel/pak01_dir.vpk -f panorama/
 
 ## Site
 
-Application React + Vite dans `app/` : accueil, liste et fiche des héros, boutique (une adresse par objet). Les
+Application React + Vite dans `app/` : accueil, liste et fiche des héros (stats, progression par niveau, capacités), comparatif des héros, boutique (une adresse par objet, variantes Améliorée et Corrompue). Les
 données (`data/`) et les médias (`media/`) ne sont pas copiés dans le site construit : le serveur de développement les
 sert depuis la racine du dépôt, et en production le serveur web doit servir `/data/` et `/media/` à côté de `dist/`.
 
@@ -96,4 +96,4 @@ error_page 404 /404.html;
 `/` renvoie vers la langue du navigateur ; les anciennes adresses `?item=` renvoient vers `/items/<objet>`.
 
 Libellés : ceux du jeu viennent de `data/i18n/<langue>/ui.json` (`scripts/build-ui.mjs`, appelé par build-all) ;
-ceux écrits pour le site sont dans `app/src/i18n/{site,home,shop}.ts`, pour les 17 langues. Système visuel : `DESIGN.md`.
+ceux écrits pour le site sont dans `app/src/i18n/{site,home,shop,more}.ts`, pour les 17 langues. Système visuel : `DESIGN.md`.

@@ -11,6 +11,10 @@ export interface Hero {
   heroType: string;
   complexity: number;
   startingStats: Record<string, number>;
+  levelUpBonuses: Record<string, number>;
+  levels: { level: number; requiredSouls: number; standardUpgrade: boolean; abilityUnlocks: number; abilityPoints: number }[];
+  maxLevel: number;
+  standardUpgradeCount: number;
   abilities: { weapon: string; melee: string; signature: string[] };
   weapon: {
     bulletDamage: number;
@@ -19,6 +23,10 @@ export interface Hero {
     dps: number;
     clipSize: number;
     reloadDuration: number;
+    bulletSpeed?: { metersPerSecond: number } | null;
+    range?: { meters: number } | null;
+    critBonus?: { start: number; end: number } | null;
+    flags?: { canCrit?: boolean };
     falloff: { startRange: { meters: number }; endRange: { meters: number } } | null;
   } | null;
   images: Record<string, ImageRef>;
@@ -34,7 +42,7 @@ export interface HeroText {
   tags?: string[];
 }
 
-export interface AbilityProp { value?: number | string; css?: string; scale?: unknown }
+export interface AbilityProp { value?: number | string; css?: string; scale?: { fn?: string; stat?: string; factor?: number } | null }
 
 export interface Ability {
   id: string;
@@ -44,7 +52,7 @@ export interface Ability {
   image?: ImageRef;
   sections?: { locKey?: string; blocks?: { headerKey?: string; properties?: Record<string, string> }[]; basic?: string[] }[];
   properties: Record<string, AbilityProp>;
-  upgrades?: { tier: number; changes: { property: string; bonus: number }[] }[];
+  upgrades?: { tier: number; changes: { property: string; bonus: number; type?: string; scaleStat?: string }[] }[];
 }
 
 export interface PropLabel { label?: string; prefix?: string; postfix?: string }

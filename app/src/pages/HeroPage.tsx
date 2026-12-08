@@ -3,44 +3,49 @@ import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { renderDescription } from '../../../scripts/render-desc.mjs';
 import {
   URLS, heroSlug, mediaUrl, playableHeroes, useJsonAll,
-  type Ability, type AbilityText, type Hero, type HeroText, type PropLabel,
+  type Ability, type AbilityProp, type AbilityText, type Hero, type HeroText, type PropLabel,
 } from '../lib/data';
 import { useI18n, type I18n } from '../lib/i18n';
 import { fill } from '../i18n/site';
 import { gameHtml, plain, rankOf, type Rank } from '../lib/format';
+import { BASE, WEAPON, PER_BOON, PER_BOON_BASE, boonsToMax, type StatDef } from '../lib/stats';
+import { MORE } from '../i18n/more';
 import ArcanumCard from '../components/ArcanumCard';
 
 type Manifest = Record<string, { file: string; idle?: string }>;
 type Data = [Hero[], { abilities: Record<string, Ability> }, Manifest, Record<string, HeroText>, Record<string, AbilityText>];
 
-interface StatDef {
-  id: string;
-  label: string; // cle du jeu
-  get: (h: Hero) => number | undefined;
-  unit?: string;
-  sign?: boolean;
-  lowerIsBetter?: boolean;
+const SLOTS = ['I', 'II', 'III', 'IV'];
+
+// Stat dont depend une valeur de capacite (scale.stat), en libelle du jeu. Les fonctions de degats et de
+// soin spirituels sans stat explicite dependent du Pouvoir spirituel. Les autres ne sont pas affichees.
+const SCALE_LABEL: Record<string, string> = {
+  ETechPower: 'StatDesc_TechPower',
+  EWeaponPower: 'StatDesc_WeaponPower',
+  ELevelUpBoons: 'Citadel_ShopStats_Boons',
+  ELightMeleeDamage: 'StatDesc_LightMeleeDamage',
+  EHeavyMeleeDamage: 'StatDesc_HeavyMeleeDamage',
+};
+const SPIRIT_FNS = new Set(['scale_function_tech_damage', 'scale_function_healing_spirit_scale']);
+function scaleStat(sc: AbilityProp['scale']): string | undefined {
+  if (!sc || sc.factor == null || sc.factor === 0) return undefined;
+  if (sc.stat) return SCALE_LABEL[sc.stat];
+  return sc.fn && SPIRIT_FNS.has(sc.fn) ? SCALE_LABEL.ETechPower : undefined;
 }
 
-const BASE: StatDef[] = [
-  { id: 'hp', label: 'StatDesc_MaxHealth', get: (h) => h.startingStats.maxHealth },
-  { id: 'regen', label: 'StatDesc_BaseHealthRegen', get: (h) => h.startingStats.baseHealthRegen, unit: '/s' },
-  { id: 'move', label: 'StatDesc_RunSpeed', get: (h) => h.startingStats.maxMoveSpeed, unit: 'm/s' },
-  { id: 'sprint', label: 'StatDesc_SprintSpeed', get: (h) => h.startingStats.sprintSpeed, unit: 'm/s', sign: true },
-  { id: 'light', label: 'StatDesc_LightMeleeDamage', get: (h) => h.startingStats.lightMeleeDamage },
-  { id: 'heavy', label: 'StatDesc_HeavyMeleeDamage', get: (h) => h.startingStats.heavyMeleeDamage },
-  { id: 'stamina', label: 'StatDesc_Stamina', get: (h) => h.startingStats.stamina },
-];
+/** "+0,97 × Pouvoir spirituel" */
+function ScaleNote({ factor, stat }: { factor: number; stat: string }) {
+  const i = useI18n();
+  return <small className="ab-scale">{factor > 0 ? '+' : ''}{i.n(factor)} × {i.g(stat)}</small>;
+}
 
-const WEAPON: StatDef[] = [
-  { id: 'bullet', label: 'StatDesc_BulletDamage', get: (h) => h.weapon?.bulletDamage },
-  { id: 'dps', label: 'StatDesc_DPS', get: (h) => h.weapon?.dps },
-  { id: 'rps', label: 'StatDesc_RoundsPerSecond', get: (h) => h.weapon?.shotsPerSecond },
-  { id: 'clip', label: 'StatDesc_ClipSizeBonus', get: (h) => h.weapon?.clipSize },
-  { id: 'reload', label: 'StatDesc_ReloadTime', get: (h) => h.weapon?.reloadDuration, unit: 's', lowerIsBetter: true },
-];
-
-const SLOTS = ['I', 'II', 'III', 'IV'];
+function statValue(d: StatDef, v: number, i: I18n) {
+  return (
+    <>
+      {d.times ? '×' : d.sign && v > 0 ? '+' : ''}{i.n(v)}{d.unit && <span className="u">{' '}{d.unit}</span>}
+    </>
+  );
+}
 
 /** Touche de capacite du joueur ({g:citadel_binding:'Ability1'} rendu [Ability1]) : numero de l'emplacement. */
 const slotKeys = (html: string) =>
@@ -84,7 +89,7 @@ function StatTable({ rows, hero, pool }: { rows: StatDef[]; hero: Hero; pool: He
             <tr key={d.id}>
               <th scope="row">{i.g(d.label)}</th>
               <td className="v">
-                {d.sign && v > 0 ? '+' : ''}{i.n(v)}{d.unit && <span className="u">{' '}{d.unit}</span>}
+                {statValue(d, v, i)}
               </td>
               <td className="r"><Ramp r={r} /></td>
             </tr>
@@ -92,6 +97,83 @@ function StatTable({ rows, hero, pool }: { rows: StatDef[]; hero: Hero; pool: He
         })}
       </tbody>
     </table>
+  );
+}
+
+/** Gains par Boon, total au niveau maximal, puis ames et deblocages par niveau (replies). */
+function Progression({ hero, pool }: { hero: Hero; pool: Hero[] }) {
+  const i = useI18n();
+  const m = MORE[i.lang.game] ?? MORE.english;
+  const boons = boonsToMax(hero);
+  const rows = PER_BOON.filter((d) => (d.get(hero) ?? 0) !== 0);
+  const levels = hero.levels ?? [];
+  if (!rows.length && !levels.length) return null;
+  return (
+    <section className="pane prog">
+      <h2>
+        <span className="disp">{m.progression}</span>
+        <small>{fill(m.progressionNote, { n: i.n(boons) })}</small>
+      </h2>
+      {rows.length > 0 && (
+        <table className="stats">
+          <thead>
+            <tr>
+              <td />
+              <th scope="col" className="v">{m.perBoon}</th>
+              <th scope="col" className="v">{fill(m.atMax, { n: i.n(hero.maxLevel || levels.length) })}</th>
+              <td className="r" />
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((d) => {
+              const v = d.get(hero)!;
+              const base = d.id === 'b-spirit' ? 0 : PER_BOON_BASE[d.id]?.(hero);
+              const r = rankOf(v, pool.map((h) => d.get(h) ?? NaN), true);
+              return (
+                <tr key={d.id}>
+                  <th scope="row">{i.g(d.label)}</th>
+                  <td className="v">+{i.n(v)}</td>
+                  <td className="v">{base != null ? i.n(Math.round((base + v * boons) * 100) / 100) : '–'}</td>
+                  <td className="r"><Ramp r={r} /></td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      )}
+      {levels.length > 0 && (
+        <details className="levels">
+          <summary>{m.levels}</summary>
+          <table className="stats compact">
+            <thead>
+              <tr>
+                <th scope="col">{m.level}</th>
+                <th scope="col" className="v">{i.g('Citadel_Hero_Stats_Souls')}</th>
+                <th scope="col">{i.g('Citadel_ShopStats_Boons')}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {levels.map((l) => {
+                const marks: string[] = [];
+                if (l.abilityUnlocks > 0) {
+                  marks.push(i.g('Citadel_HUD_LevelUpAbilityUnlocksAnnouncement') + (l.abilityUnlocks > 1 ? ` ×${i.n(l.abilityUnlocks)}` : ''));
+                }
+                if (l.abilityPoints > 0) {
+                  marks.push(i.g('Citadel_HUD_LevelUpAbilityPointAnnouncement') + (l.abilityPoints > 1 ? ` ×${i.n(l.abilityPoints)}` : ''));
+                }
+                return (
+                  <tr key={l.level}>
+                    <th scope="row">{i.n(l.level)}</th>
+                    <td className="v">{i.n(l.requiredSouls)}</td>
+                    <td>{l.standardUpgrade ? '+1' : '–'}{marks.length > 0 && <span className="lv-marks"> · {marks.join(' · ')}</span>}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </details>
+      )}
+    </section>
   );
 }
 
@@ -125,12 +207,19 @@ function AbilityDetail({ ab, text, heroName }: { ab: Ability; text: AbilityText;
             {b.header && <h4 dangerouslySetInnerHTML={{ __html: gameHtml(b.header) }} />}
             <table className="stats compact">
               <tbody>
-                {b.keys.map((k) => (
-                  <tr key={k}>
-                    <th scope="row">{text.labels?.[k]?.label ?? <Missing />}</th>
-                    <td className="v">{propText(ab.properties[k].value as number, text.labels?.[k], i)}</td>
-                  </tr>
-                ))}
+                {b.keys.map((k) => {
+                  const sc = ab.properties[k].scale;
+                  const st = scaleStat(sc);
+                  return (
+                    <tr key={k}>
+                      <th scope="row">{text.labels?.[k]?.label ?? <Missing />}</th>
+                      <td className="v">
+                        {propText(ab.properties[k].value as number, text.labels?.[k], i)}
+                        {st && <ScaleNote factor={sc!.factor!} stat={st} />}
+                      </td>
+                    </tr>
+                  );
+                })}
               </tbody>
             </table>
           </div>
@@ -152,22 +241,42 @@ function Tiers({ ab, text, props, heroName }: { ab: Ability; text: AbilityText; 
       </div>
       {ups.map((u, idx) => {
         const raw = text.upgrades?.[idx];
-        const bonus: Record<string, { value: string | number }> = { ...props };
-        for (const c of u.changes) bonus[c.property] = { value: i.n(c.bonus) };
+        const bonus: Record<string, { value: string | number; scale?: { factor: string } }> = { ...props };
+        const scaled = u.changes.filter((c) => c.type === 'EAddToScale');
+        for (const c of u.changes) {
+          if (c.type === 'EAddToScale') bonus[c.property] = { ...bonus[c.property], scale: { factor: i.n(c.bonus) } };
+          else if (!c.type || c.type === 'EAddToBase') bonus[c.property] = { value: i.n(c.bonus) };
+        }
+        const scaleNotes = scaled.flatMap((c) => {
+          const st = c.scaleStat ? SCALE_LABEL[c.scaleStat] : scaleStat(ab.properties[c.property]?.scale ?? { fn: 'scale_function_tech_damage', factor: 1 });
+          return st ? [{ c, st }] : [];
+        });
         return (
           <div className="tier" key={u.tier}>
             <span className="tier-n inl">T{u.tier}</span>
             {raw ? (
-              <p dangerouslySetInnerHTML={{ __html: slotKeys(gameHtml(renderDescription(raw, bonus, { tokens: i.ui, heroName }))) }} />
+              <div>
+                <p dangerouslySetInnerHTML={{ __html: slotKeys(gameHtml(renderDescription(raw, bonus, { tokens: i.ui, heroName }))) }} />
+                {scaleNotes.map(({ c, st }) => (
+                  <p className="tier-scale" key={c.property}>
+                    {text.labels?.[c.property]?.label ?? c.property} <ScaleNote factor={c.bonus} stat={st} />
+                  </p>
+                ))}
+              </div>
             ) : (
               <>
                 <ul className="changes">
-                  {u.changes.map((c) => (
-                    <li key={c.property}>
-                      <b>{propText(c.bonus, { ...text.labels?.[c.property], prefix: c.bonus < 0 ? '' : '+' }, i)}</b>{' '}
-                      {text.labels?.[c.property]?.label ?? c.property}
-                    </li>
-                  ))}
+                  {u.changes.map((c) => {
+                    const note = scaleNotes.find((x) => x.c === c);
+                    return (
+                      <li key={c.property}>
+                        {note ? <ScaleNote factor={c.bonus} stat={note.st} /> : (
+                          <b>{propText(c.bonus, { ...text.labels?.[c.property], prefix: c.bonus < 0 ? '' : '+' }, i)}</b>
+                        )}{' '}
+                        {text.labels?.[c.property]?.label ?? c.property}
+                      </li>
+                    );
+                  })}
                 </ul>
                 <Missing />
               </>
@@ -223,7 +332,7 @@ export default function HeroPage() {
   const copy = () => {
     const lines = [name, ...[...BASE, ...WEAPON].flatMap((d) => {
       const v = d.get(hero);
-      return v == null ? [] : [`${g(d.label)}\t${d.sign && v > 0 ? '+' : ''}${i.n(v)}${d.unit ? ' ' + d.unit : ''}`];
+      return v == null ? [] : [`${g(d.label)}\t${d.times ? '×' : d.sign && v > 0 ? '+' : ''}${i.n(v)}${d.unit ? ' ' + d.unit : ''}`];
     })];
     if (w?.falloff) lines.push(`${s.falloff}\t${i.n(w.falloff.startRange.meters)}–${i.n(w.falloff.endRange.meters)} m`);
     navigator.clipboard?.writeText(lines.join('\n')).then(() => {
@@ -312,6 +421,7 @@ export default function HeroPage() {
                   </section>
                 )}
               </div>
+              <Progression hero={hero} pool={pool} />
 
               <section className="abilities" aria-label={g('Citadel_BuildTagPicker_Abilities')}>
                 <div className="ab-row" role="tablist">
