@@ -1,0 +1,20 @@
+# Site statique sur le serveur : un Caddy de fichiers, joint par le Caddy principal via deadlock:80 (reseau starr).
+#   cd deploy && docker compose up -d
+services:
+  site:
+    image: caddy:latest
+    container_name: deadlock
+    restart: unless-stopped
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ../dist:/srv/dist:ro
+      - ../data:/srv/data:ro
+      - ../media:/srv/media:ro
+    expose:
+      - "80"
+    networks:
+      - starr
+
+networks:
+  starr:
+    external: true
