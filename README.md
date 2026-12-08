@@ -93,6 +93,12 @@ location / { try_files $uri $uri/index.html =404; }
 error_page 404 /404.html;
 ```
 
+En production (https://deadlock.jlcs.dev), le dépôt est cloné dans `/opt/docker/appdata/deadlock` sur le serveur ;
+le conteneur `deadlock` (`deploy/compose.yml`, `deploy/Caddyfile`) sert `dist/`, `data/` et `media/`, et le Caddy
+principal du serveur y renvoie `deadlock.jlcs.dev`. Mise à jour : `git pull`, copier `media/` si elle a changé
+(`tar -cf - media | ssh Server 'cd /opt/docker/appdata/deadlock && tar -xf -'`), puis `deploy/build.sh` ; les pages
+construites sont servies tout de suite, sans redémarrage.
+
 `/` renvoie vers la langue du navigateur ; les anciennes adresses `?item=` renvoient vers `/items/<objet>`.
 
 Libellés : ceux du jeu viennent de `data/i18n/<langue>/ui.json` (`scripts/build-ui.mjs`, appelé par build-all) ;
