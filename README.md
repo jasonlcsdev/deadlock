@@ -93,11 +93,32 @@ location / { try_files $uri $uri/index.html =404; }
 error_page 404 /404.html;
 ```
 
-En production (https://deadlock.jlcs.dev), le dépôt est cloné dans `/opt/docker/appdata/deadlock` sur le serveur ;
-le conteneur `deadlock` (`deploy/compose.yml`, `deploy/Caddyfile`) sert `dist/`, `data/` et `media/`, et le Caddy
-principal du serveur y renvoie `deadlock.jlcs.dev`. Mise à jour : `git pull`, copier `media/` si elle a changé
-(`tar -cf - media | ssh Server 'cd /opt/docker/appdata/deadlock && tar -xf -'`), puis `deploy/build.sh` ; les pages
-construites sont servies tout de suite, sans redémarrage.
+### En production
+
+https://deadlock.jlcs.dev. Sur le serveur, le dépôt est cloné dans `/opt/docker/appdata/deadlock` ; le conteneur
+`deadlock` (`deploy/compose.yml`, `deploy/Caddyfile`) sert `site/{dist,data,media}`, et le Caddy principal du serveur
+y renvoie `deadlock.jlcs.dev`.
+
+### Mise à jour automatique
+
+`deploy/auto-maj.sh`, lancé par cron (`15,45 * * * *`), réglages dans `deploy/auto-maj.env` (modèle :
+`deploy/auto-maj.env.example`) :
+
+- **nouveau build du jeu** : le numéro de changement Steam est lu anonymement ; s'il a bougé, le numéro de build est lu
+  avec la session Steam (l'appli est en *prerelease*, invisible sans compte). Même compte et même volume de session
+  que le wiki D&D, avec un verrou commun (`/opt/docker/appdata/.steam.lock`). SteamCMD met le jeu à jour dans
+  `deadlock-game/`, puis, dans l'image `deploy/updater` (Node + Source2Viewer-CLI Linux 21.2) :
+  `build-all.mjs --models` (données, images, modèles, `media/`), garde-fou `deploy/gate.mjs` (rien de perdu par
+  rapport au site en ligne, un modèle et toutes les images pour chaque héros), `npm run build` ;
+- **nouveau commit sur `origin/main`** : même chaîne sans Steam (`build-all.mjs --no-extract`) ;
+- **publication** : `site/dist`, `site/data` (sans `raw/`) et `site/media` sont préparés à côté puis échangés par
+  renommage ; les données de chaque build sont archivées dans `deadlock-archive/<build>.tar.gz` ;
+- **notifications** Discord : début, mise en ligne, échec. Un échec ne touche pas au site en ligne.
+
+Tout passe par le dossier de travail `deadlock-build/` (clone de `origin/main`, `extract/`, `media/`). Commandes :
+`--check` (état), `--rebuild` ou `deploy/build.sh` (republier le code), `--init` (extraction complète comparée à
+`data/` du dépôt, sans publier), `--publish`, `--force`. Si la session Steam expire, se reconnecter comme pour le
+wiki D&D (même volume `steam-cfg`).
 
 `/` renvoie vers la langue du navigateur ; les anciennes adresses `?item=` renvoient vers `/items/<objet>`.
 
