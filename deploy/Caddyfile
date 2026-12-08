@@ -10,7 +10,9 @@
 
 	# donnees brutes du jeu : utiles a la construction seulement
 	@raw path /data/raw/*
-	respond @raw 404
+	handle @raw {
+		error 404
+	}
 
 	@files path /data/* /media/*
 	handle @files {
