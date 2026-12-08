@@ -1,0 +1,985 @@
+{
+ "hero_base": {
+  "weaponName": "Olok-Olok"
+ },
+ "hero_inferno": {
+  "name": "Infernus",
+  "searchName": "Infernus",
+  "sortName": "Infernus",
+  "role": "Membakar musuh dan menontonnya terbakar hidup-hidup",
+  "playstyle": "Infernus memiliki banyak cara untuk memberikan damage dari waktu ke waktu, seperti membakar musuh sebelum membunuh mereka. Karena kecepatan Infernus yang luar biasa, musuh tidak dapat kabur dari kobaran apinya.",
+  "lore": "Seperti kebanyakan remaja lainnya, Infernus berjiwa liar, pemberontak, dan impulsif. Namun, tidak seperti kebanyakan remaja lainnya, Infernus adalah makhluk dari dunia lain yang memiliki kekuatan supernatural untuk mengendalikan api. Singkatnya, masa mudanya dipenuhi pembakaran, pembunuhan, dan penyingkiran barang bukti yang tidak sedikit. Namun, itu cerita masa lalu. Sekarang, setelah beranjak dewasa, Infernus mulai banyak melunak. Dia menikmati pekerjaannya di bar sambil mendengarkan musik live dan mengobrol dengan orang-orang yang menarik. Meskipun begitu, dia tidak akan segan menggunakan kemampuannya jika ada pengunjung bar yang sembrono dan kasar.",
+  "tags": [
+   "Arsonis",
+   "Mudah Meledak",
+   "Pembakar Karet"
+  ],
+  "gunTag": "Tembakan Beruntun",
+  "heroType": "Mystic",
+  "weaponName": "Olok-Olok",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_gigawatt": {
+  "name": "Seven",
+  "searchName": "Seven",
+  "role": "Menyetrum kerumunan musuh",
+  "playstyle": "Seven adalah spesialis penyergapan. Di saat yang tepat, dia terjun ke dalam pertempuran seperti badai dan menghantam musuh-musuhnya dengan hujan petir.",
+  "lore": "Ketika energi mistik terbangun di Bumi, dunia pun berubah... Apa pun mungkin terjadi. Tapi hanya karena apa pun mungkin terjadi, tidak berarti bahwa apa pun HARUS terjadi. Jadi, pemerintah membuat aturan. Hukum. Sarana bagi warga AS untuk menikmati kelebihan dunia supernatural dengan aman. Namun, aturan dan hukum hanyalah untuk orang-orang awam. Orang-orang dengan keterbatasan. Orang-orang selain Seven.  <br><br>Banyak rumor beredar tentang hal yang mungkin dilakukan Seven yang membuatnya terjebak di Lost Whisper, sebuah penjara bawah tanah untuk okultis yang paling berbahaya. Tapi, suatu hal terjadi pada malam eksekusinya. <br><br>Tujuh cenayang paling kuat dari tujuh negara yang berbeda berjaga malam itu… Penjagaan yang dirancang untuk tidak hanya mencegah gangguan mistis pada eksekusinya, tapi juga secara bersamaan melenyapkan jiwa Seven agar dia tidak pernah bisa dihubungi, dibangkitkan, atau digunakan oleh pihak mana pun yang ingin mengikuti jejaknya... Sayangnya, usaha itu gagal.<br><br>Orang-orang melihat dengan ngeri ketika kepala mentalis terkuat yang dipekerjakan oleh Angkatan Darat AS pecah seperti buah anggur. Mereka berteriak ketakutan ketika penyelidik utama okultisme Scotland Yard, orang yang diduga menangkap Seven, hancur menjadi abu. Tubuh Seven menekuk dan menggeliat melawan benda yang mengikatnya. Kulitnya terbakar karena sengatan listrik eldritch yang menyala-nyala... Namun, dia tidak juga mati. Dia tertawa sepuasnya.<br><br>Dia tertawa sambil melepaskan dirinya.<br><br>Dia tertawa ketika para penyekapnya meringkuk ketakutan.<br><br>Dia tertawa sambil membantai para penyiksanya.<br><br>Dia tertawa sambil merasakan udara segar yang tidak dia hirup selama bertahun-tahun.<br><br>Dan dia tertawa ketika dia memikirkan apa yang akan dia lakukan begitu sampai di kota New York.",
+  "tags": [
+   "Tegangan Tinggi",
+   "Tanpa Ampun",
+   "Zona Bebas Skill"
+  ],
+  "gunTag": "Tembakan Beruntun",
+  "heroType": "Mystic",
+  "weaponName": "Serangan Tanpa Ampun",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_hornet": {
+  "name": "Vindicta",
+  "searchName": "Vindicta",
+  "sortName": "Vindicta",
+  "role": "Menembak target tanpa diketahui",
+  "playstyle": "Vindicta memiliki mobilitas untuk menyerang sesuka hati, memilih targetnya dan membuat mereka berdarah hingga mati perlahan. Musuh yang terluka pada jarak berapa pun akan berdiri bulu kuduknya saat Vindicta berada di map yang sama.",
+  "lore": "Sebagai korban John Hathorne dalam Pengadilan Penyihir Salem, Vindicta mendapat kesempatan hidup kedua saat rohnya dibawa kembali ke dunia manusia pada peristiwa Maelstrom pertama (peristiwa yang memperkenalkan masyarakat umum pada kekuatan supernatural).<br><br>Mengobarkan perang spiritual melawan “Teman Umat Manusia”, sebuah organisasi Inkuisisi baru yang dibentuk oleh keturunan Hathorne; Vindicta berusaha menjaga dunia supernatural dari kelompok Hathorne, dan dia tidak takut untuk mengorbankan berapa pun nyawa yang diperlukan.",
+  "tags": [
+   "Penembak Jitu",
+   "Mengangkasa",
+   "One Shot Kill"
+  ],
+  "gunTag": "Jarak Jauh",
+  "heroType": "Penembak Jitu",
+  "weaponName": "Balas Dendam Si Pemalu",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Jauh"
+  ]
+ },
+ "hero_ghost": {
+  "name": "Lady Geist",
+  "searchName": "Lady Geist",
+  "role": "Mengorbankan sebagian health dan menguras health lawan untuk diri sendiri",
+  "playstyle": "Menghabiskan health untuk memberikan efek yang menghancurkan adalah sumber kekuatan Lady Geist. Saat kehabisan tenaga, dia dapat mengisap nyawa musuhnya.",
+  "lore": "Dahulu, Lady Jeanne Geist adalah perempuan yang paling populer di kota. Namun, seiring berjalannya waktu dan kecantikannya memudar, dirinya kini semakin jauh dari masa kejayaannya di Kalangan Atas. Kini, dia hanyalah seorang wanita lemah di panti jompo yang senang menceritakan kisah-kisah masa lalunya. Pada saat itulah Oathkeeper menampakkan dirinya. Roh kuat dari dunia lain itu menawarkannya jalan untuk merebut kembali kejayaan masa lalunya… dengan menjadikannya muda kembali. Geist hanya perlu menguras jiwa orang lain untuk menjadikannya dirinya awet muda.<br><br>Geist merasa gundah. Membunuh adalah perbuatan yang mengerikan dan Oathkeeper bukanlah entitas yang bisa dipercaya… Tapi tetap saja, kesempatan untuk kembali ke masa mudanya itu terlalu bagus untuk dilewatkan. Jadi, Geist pun menyusun rencana: Setelah membuat perjanjian dengan Oathkeeper, dia akan mengikat dan mengurungnya, membatasi pengaruh atas dirinya. Oathkeeper akan tetap diberi persembahan, tapi sesuai aturan Geist.<br><br>Namun, setelah beberapa dekade berlalu, kekuatan Kurungan Geist melemah dan Oathkeeper menginginkan lebih dari yang pernah diberikan kepadanya sebelumnya…",
+  "tags": [
+   "Curi HP",
+   "Damage Diri",
+   "Fatal"
+  ],
+  "gunTag": "Pistol",
+  "heroType": "Mystic",
+  "weaponName": "Hadiah Johann",
+  "weaponAttributes": [
+   "Jarak Menengah",
+   "Si Palu Godam"
+  ]
+ },
+ "hero_atlas": {
+  "name": "Abrams",
+  "searchName": "Abrams",
+  "role": "Maju ke pertempuran jarak dekat",
+  "playstyle": "Abrams memiliki kekuatan dan kemampuan untuk memimpin dari garis depan, serta dapat menyerbu ke tengah-tengah musuh dan membuat mereka terpecah belah. Saat musuh menyia-nyiakan peluru mereka untuk menyerangnya, rekan satu tim di belakangnya dapat menyerang dengan bebas.",
+  "lore": "Lugas, keras kepala, dan suka minum; Detektif Abrams telah menjadi bagian tak terpisahkan dari tim investigasi New York selama bertahun-tahun. Dari pencurian karya seni, orang hilang, hingga pembunuhan ritual; Abrams tidak hanya menangani segala kasus yang diberikan kepadanya... dia memecahkannya.<br><br>Hari-hari biasa yang diisi dengan membuntuti pasangan yang selingkuh berakhir saat dia membuka pintu kantornya dan menemukan Kitab di atas mejanya.<br><br>Tidak ada petunjuk selain catatan singkat yang ditulis dengan darah yang berbunyi \"Jangan biarkan mereka memilikinya\". Abrams belum tahu dari mana benda itu berasal. Namun, dengan rumahnya yang dibobol, kantornya yang diobrak-abrik tiga kali, dan mobilnya yang diledakkan—kini Abrams bertekad untuk mencari tahu apa yang sebenarnya terjadi.",
+  "tags": [
+   "Tank",
+   "Petarung",
+   "Serudukan"
+  ],
+  "gunTag": "Shotgun",
+  "heroType": "Petarung",
+  "weaponName": "Kasus Selesai",
+  "weaponAttributes": [
+   "Tembakan Tersebar",
+   "Jarak Dekat"
+  ]
+ },
+ "hero_wraith": {
+  "name": "Wraith",
+  "searchName": "Wraith",
+  "role": "Melelehkan target yang terisolasi",
+  "playstyle": "Unggul dalam pertempuran satu lawan satu. Wraith mengisolasi target dan menghabisi mereka dengan efisiensi tanpa ampun. Dia kemudian berteleportasi sebelum ada yang bisa membalasnya.",
+  "lore": "Sebagai fondasi dunia perjudian di New York, organisasi milik Wraith merupakan rahasia umum. Namun, berkat jumlah suap, ancaman, dan pemerasan yang tidak sedikit, Wraith tahu bahwa dia tak terjamah oleh hukum.",
+  "tags": [
+   "Duelist",
+   "Isolator",
+   "Telekinesis"
+  ],
+  "gunTag": "Tembakan Beruntun",
+  "heroType": "Penembak Jitu",
+  "weaponName": "Uang Bandar",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_forge": {
+  "name": "McGinnis",
+  "searchName": "McGinnis",
+  "role": "Mengontrol pertempuran dengan tank tempur",
+  "playstyle": "Penempatan yang tepat sangatlah penting bagi McGinnis, baik dalam menciptakan zona mematikan dalam pertempuran atau memecah tim musuh. Dia mampu membantu timnya untuk terus maju serentak.",
+  "lore": "Maggie McGinnis sangat mahir menciptakan berbagai hal. Saat berusia 4 tahun, dia menggunakan balok mainan untuk menciptakan bagunan arsitektur yang luar biasa. Di umur 10 tahun, dia membuat dan menyambungkan ulang kabel lampu hias sendiri untuk hadiah hari pernikahan orang tuanya. Menginjak usia 15 tahun, dia mendesain sebuah mesin yang dapat memurnikan jiwa orang mati. Mesin ini mendapatkan perhatian yang lebih besar dibandingkan dengan bangunan balok mainannya.<br><br>Sekarang, sebagai kepala departemen Litbang Industri Militer Fairfax, McGinnis menghabiskan waktunya di bengkel, bukan di lab. McGinnis tidak tertarik dengan teori, karena bagi dirinya, sains adalah keajaiban yang dapat disentuh.",
+  "tags": [
+   "Penemu",
+   "Pendukung",
+   "Pengganggu"
+  ],
+  "gunTag": "Artileri Berat",
+  "heroType": "Mystic",
+  "weaponName": "Layanan Selesai",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_chrono": {
+  "name": "Paradox",
+  "searchName": "Paradox",
+  "role": "Mengendalikan Ruang dan Waktu",
+  "playstyle": "Kemampuan memanipulasi waktu yang dimiliki Paradox memungkinkannya untuk mengalahkan musuh dalam pertarungan satu lawan satu. Dia unggul dengan cara memindahkan musuh ke dalam jangkauan ledakan granat denyut, ke dinding waktunya, atau ke tengah-tengah rekan timnya.",
+  "lore": "Paradox. Sebuah artefak waktu dan nama sindikat pencuri terkenal... yang bangga telah dapat melakukan pencurian besar terhadap individu dan institusi yang paling sulit disentuh. Apa yang dilakukan Paradox dengan artefak yang tak terhitung jumlahnya, rahasia negara, dan tes DNA milik selebriti yang mereka curi? Mereka memajang semuanya di museum pop-up, sehingga mereka dapat menunjukkan kepada dunia bahwa tidak ada yang luput dari jangkauan Paradox.<br><br>Diselimuti misteri, setiap anggota Paradox mengenakan topeng dan memakai nama organisasinya. Mereka berada di antara ada dan tiada. Dan saat mereka menginginkan sesuatu, tak ada seorang pun yang dapat menghentikan mereka.",
+  "tags": [
+   "Diperhitungkan",
+   "Pengganggu",
+   "Ahli Taktik"
+  ],
+  "gunTag": "Tembakan Beruntun",
+  "heroType": "Penembak Jitu",
+  "weaponName": "Rahasia Dagang",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_dynamo": {
+  "name": "Dynamo",
+  "searchName": "Dynamo",
+  "role": "Mengunci tim musuh",
+  "playstyle": "Dynamo menjaga health dirinya dan rekan timnya sambil menunggu waktu untuk beraksi. Tidak banyak yang dapat mengubah jalannya pertarungan selain pengguna Singularitas dengan koordinasi luar biasa.",
+  "lore": "Sebagai seorang Ilmuwan, Profesor Dynamo memiliki rasa ingin tahu yang tinggi. Jadi, ketika celah ruang dan waktu terbuka di taman kota, dia menjadi yang pertama berada di tempat kejadian untuk menyelidikinya. Dia tentu berharap penemuan seperti itu akan mengubah hidupnya, tapi secara metaforis, bukan benar-benar mengubah tubuhnya menjadi bintang kecil yang sekarat seperti yang terjadi.<br><br>Meskipun tubuhnya hilang, semangat dan hasratnya akan pengetahuan tetap hidup. Bekerja sebagai profesor tetap di Columbia College, Dynamo terus mempelajari tentang kondisinya sambil mempertahankan jumlah SKS. Bagaimanapun juga, dia ingin menginspirasi generasi mendatang.",
+  "tags": [
+   "Kerja Tim",
+   "Inisiator",
+   "Penuh Tekanan"
+  ],
+  "gunTag": "Pistol",
+  "weaponName": "Vonnegun",
+  "weaponAttributes": [
+   "Jarak Menengah",
+   "Si Palu Godam",
+   "Proyektil"
+  ]
+ },
+ "hero_kelvin": {
+  "name": "Kelvin",
+  "searchName": "Kelvin",
+  "role": "Membekukan musuh di jalur esnya",
+  "playstyle": "Kelvin menyembuhkan dan menghentikan tim pada saat yang tepat, sehingga mengubah jalannya pertempuran. Dengan meluncur di sekitar musuh, dia juga memperlambat mereka sekaligus memberikan timnya keunggulan dalam bermanuver untuk mewujudkan kemenangan.",
+  "lore": "Kelvin, seorang ilmuwan petualang terkenal, memiliki misi hidup untuk menjelajahi dan memahami hal-hal yang tidak dapat diketahui. Jadi, saat rumor tentang gerbang astral ke-8 yang tersembunyi di kutub utara beredar, Kelvin berusaha membentuk tim ekspedisi secepat mungkin. Bersama para pemikir paling cemerlang di generasinya, Kelvin berangkat dengan penuh semangat.<br><br>Namun, mereka tidak pernah kembali.<br><br>Satu setengah tahun kemudian, tubuh Kelvin yang membeku ditemukan oleh kapal pukat nelayan. Mayatnya mencengkeram sebuah batu yang terukir dengan aksara rune yang bersinar. Awak nelayan mengikis es, berusaha untuk melihat lebih dekat tubuh tersebut dan terkejut ketika Kelvin membuka matanya. Mereka memeriksa tanda-tanda vitalnya... dan tidak menemukan denyut nadi. Mereka berusaha membalut lukanya... tapi tidak ada setetes darah pun yang mengalir. Meski mustahil untuk dipercaya, Kelvin \"hidup\".<br><br>Kelvin tidak mengingat apa pun yang terjadi selama ekspedisi itu dan kini dia bertekad untuk mencari jawabannya.",
+  "tags": [
+   "Pelindung",
+   "Penjelajah",
+   "Dingin"
+  ],
+  "gunTag": "Si Palu Godam",
+  "weaponName": "Akhir Ekspedisi",
+  "weaponAttributes": [
+   "Jarak Menengah",
+   "Si Palu Godam",
+   "Proyektil"
+  ]
+ },
+ "hero_haze": {
+  "name": "Haze",
+  "searchName": "Haze",
+  "sortName": "Haze",
+  "role": "Menyelinap masuk dan menghujani tembakan",
+  "playstyle": "Haze mengunci target dan menguasai setiap baku tembak. Dia lebih suka melakukan serangan sepihak, menghindari damage, dan menarget musuh yang tidak menyadari kehadirannya.",
+  "lore": "Komisi Keamanan dan Investigasi Gaib (Occult Security and Investigation Commission, OSIC) adalah organisasi milik pemerintah yang lebih rahasia daripada CIA. Adalah tugas para pria, wanita, dan entitas OSIC untuk menjaga keamanan negara dari kekuatan jahat yang berada di luar kemampuan penegak hukum setempat.<br><br>Sebagai anggota Divisi Sandman yang terkenal, Haze secara rutin ditugaskan untuk menyusup ke dalam mimpi orang-orang yang dicurigai untuk menilai tingkat ancaman yang mungkin ditimbulkan, dan jika perlu... untuk membuat mereka tertidur selamanya.",
+  "tags": [
+   "Assassin",
+   "Tak Terdeteksi",
+   "Mematikan"
+  ],
+  "gunTag": "Tembakan Beruntun",
+  "heroType": "Assassin",
+  "weaponName": "Ancaman & Tobat",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Dekat"
+  ]
+ },
+ "hero_astro": {
+  "name": "Holliday",
+  "searchName": "Holliday",
+  "role": "Memantul untuk mengeluarkan tembakan",
+  "playstyle": "Holliday bergantung pada keahliannya sebagai penembak jitu, menembak semua yang dia pantulkan ke udara. Dengan bidikan yang tepat, dia bisa memberikan damage yang berat. Keterampilannya membuatnya dapat mengisolasi musuh atau bergerak mundur dengan cepat.",
+  "lore": "Banyak orang yang seumur hidupnya selalu bermimpi ingin pindah ke New York. Holliday bukanlah salah satu dari mereka. Puas menjadi Sheriff di kota kecil, Holliday menikmati karier di mana satu-satunya kesempatan untuk menggunakan senjatanya adalah di pekan raya... tapi kemudian terjadi pembunuhan.<br><br>Mengerikan dan tidak manusiawi; mayat-mayat ditemukan dengan tulang rusuk terkoyak... seperti dicabik-cabik oleh burung. Holliday melacak si pembunuh, seorang musisi folk keliling yang dijuluki “Si Pengacau”. Namun, ketika Hollliday berhadapan langsung dengannya, \"Si Pengacau\" berubah menjadi sekumpulan burung gagak dan terbang entah ke mana.<br><br>Itu terjadi enam bulan yang lalu. Pembunuhan di Illinois tengah telah berhenti, tapi tidak halnya dengan penyelidikan Holliday. Dia percaya bahwa Si Pengacau pergi ke New York, dan ketika dia menemukannya, dia akan membunuh bajingan jahat itu.",
+  "tags": [
+   "Peluru Jitu",
+   "Mudah Meledak",
+   "Penangkap"
+  ],
+  "gunTag": "Pistol",
+  "heroType": "Penembak Jitu",
+  "weaponName": "Perintah Dokter",
+  "weaponAttributes": [
+   "Jarak Menengah",
+   "Si Palu Godam"
+  ]
+ },
+ "hero_bebop": {
+  "name": "Bebop",
+  "searchName": "Bebop",
+  "sortName": "Bebop",
+  "role": "Menangkap musuh dan menyerangnya dengan kombo mematikan",
+  "playstyle": "Bebop dapat mengombinasikan skill-nya dengan berbagai cara. Melemahkan posisi musuh, menyelamatkan rekan tim, atau memberikan damage ledakan. Saat situasi memungkinkan untuk menyerang dengan berani, laser raksasanya tidak terkalahkan.",
+  "lore": "Ditempa oleh seorang petugas tempat pembuangan sampah yang sudah menjanda; Bebop lebih dari sekadar golem rongsok baginya... dia adalah putra yang tidak pernah dimilikinya. Bersama-sama, mereka bekerja di tempat pembuangan besi pada siang hari dan mendengarkan jazz di malam hari. Itu adalah rutinitas mereka yang biasa nan damai. Namun sekarang, pencipta Bebop jatuh sakit. Nyonya Shelly tidak akan suka dengan apa yang dilakukan Bebop di malam hari untuk membayar pengobatannya, tapi dia tidak perlu mengetahuinya.",
+  "tags": [
+   "Kait",
+   "Bom",
+   "Penghantam"
+  ],
+  "gunTag": "Senjata Laser",
+  "heroType": "Petarung",
+  "weaponName": "Bersahaja",
+  "weaponAttributes": [
+   "Senjata Laser",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_nano": {
+  "name": "Calico",
+  "searchName": "Calico",
+  "role": "Membawa malapetaka dari tepian medan pertempuran",
+  "playstyle": "Calico menggunakan bayangan untuk keuntungannya, masuk dan keluar pertempuran untuk memburu musuhnya satu per satu.",
+  "lore": "Pernah menjadi anggota terhormat Perhimpunan Baxter, Calico meninggalkan perintah Agung saat dia menyadari bahwa membunuh monster secara gratis kurang begitu menguntungkan dibanding dengan membunuh orang dengan bayaran.<br><br>Sekarang, dikenal sebagai pembunuh bayaran yang diminati, Calico menjalani kehidupan terbaiknya mengakhiri kehidupan orang lain.",
+  "tags": [
+   "Penuh Trik",
+   "Licin",
+   "Damage Beruntun"
+  ],
+  "gunTag": "Tembakan Tersebar",
+  "heroType": "Assassin",
+  "weaponName": "Kebohongan Termanis",
+  "weaponAttributes": [
+   "Tembakan Tersebar",
+   "Jarak Dekat"
+  ]
+ },
+ "hero_orion": {
+  "name": "Grey Talon",
+  "searchName": "Grey Talon",
+  "role": "Menembakkan tembakan jarak jauh",
+  "playstyle": "Sebagai pemburu yang terampil, Grey Talon menggunakan kombinasi akurasi yang mematikan, perangkap, dan posisi strategis untuk mengalahkan lawan yang paling tangguh.",
+  "lore": "Wesley Grey Talon, seorang anggota pendiri \"Perhimpunan Baxter”, menghabiskan hampir 40 tahun berburu monster yang memangsa manusia sebelum akhirnya memutuskan untuk mencari pengganti dan meletakkan busurnya. Tugas Grey Talon membuatnya tidak pernah menghabiskan waktu dengan istri dan anaknya. Melihat putranya telah memulai keluarga sendiri, dia menyadari bahwa ini adalah kesempatan terakhirnya untuk mencoba menjalin hubungannya kembali dengan orang-orang yang dia cintai.<br><br>Pensiun adalah pilihan tepat untuk Wesley. Dia menebus waktu yang hilang dengan istrinya. Dia memanjakan cucu-cucunya. Dia memasak makan malam untuk seluruh keluarga setiap hari Rabu. Dia bahagia.<br><br>Namun, suatu hari dia menerima panggilan telepon.<br><br>Pihak berwenang berkata bahwa itu adalah semata kecelakaan aneh... bahwa api membakar rumah putranya dan tak seorang pun dapat menyelamatkan diri. Tapi Wesley tidak percaya karena dia tahu istri putranya adalah seorang Ixian yang dapat memadamkan api dengan pikiran. Jika mayat mereka ditemukan terbakar, artinya mereka sudah meninggal jauh sebelum kebakaran terjadi.<br><br>Kini, Grey Talon kembali mengambil busurnya lagi. Pertumpahan darah akan terjadi saat dia menemukan siapa yang bertanggung jawab atas petaka tersebut.",
+  "tags": [
+   "Presisi",
+   "Pemburu",
+   "Zona Bebas Skill"
+  ],
+  "gunTag": "Busur",
+  "heroType": "Mystic",
+  "weaponName": "Pagi Berkabung",
+  "weaponAttributes": [
+   "Jarak Menengah",
+   "Si Palu Godam",
+   "Proyektil"
+  ]
+ },
+ "hero_krill": {
+  "name": "Mo & Krill",
+  "searchName": "Mo & Krill",
+  "role": "Menggali di bawah musuh",
+  "playstyle": "Dengan menggali di bawah tanah, Mo dan Krill dapat mendekati siapa pun. Begitu mereka sudah mendekat, situasinya bisa jadi sangat buruk bagi musuh.",
+  "lore": "Mo dan Krill adalah anggota Tikus Terowongan, sebuah kelompok yang menggunakan sistem terowongan bawah tanah untuk memfasilitasi perdagangan ilegal antardistrik kota. Meskipun sebagian besar penghuni dunia bawah tanah di New York menghormati pekerjaan para Tikus tersebut, terkadang ada juga geng-geng yang mencoba mengeksploitasi jaringan terowongan untuk melakukan balas dendam pribadi... Di saat seperti itulah Mo dan Krill turun tangan dan mengingatkan seluruh kota tentang apa yang bisa terjadi kepada siapa pun yang tidak menghargai kebaikan mereka.",
+  "tags": [
+   "Tag-Tim",
+   "Inisiator",
+   "Penggali"
+  ],
+  "gunTag": "Tembakan Tersebar",
+  "heroType": "Petarung",
+  "weaponName": "Burung Kenari Kuning",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Tembakan Tersebar"
+  ]
+ },
+ "hero_shiv": {
+  "name": "Shiv",
+  "searchName": "Shiv",
+  "sortName": "Shiv",
+  "role": "Melukai musuh, lalu menyerang masuk untuk membunuh mereka",
+  "playstyle": "Shiv tidak suka bermain adil. Itulah sebabnya, dia mengandalkan taktik serang dan kabur untuk melemahkan musuhnya sebelum dia kembali untuk membunuh mereka.",
+  "lore": "Shiv, seorang anggota setia \"Perhimpunan Baxter\" (organisasi pemburu monster internasional), berkelana di daratan Amerika Utara untuk membasmi makhluk yang memangsa manusia.<br><br>Meskipun sifatnya kurang sopan dan jejak kriminal pada masa lalunya membuat beberapa anggota Komunitas yang lebih tradisional waspada, tidak seorang pun meragukan kemampuannya.",
+  "tags": [
+   "Amukan",
+   "Pendarahan",
+   "Pengulangan"
+  ],
+  "gunTag": "Tembakan Tersebar",
+  "heroType": "Petarung",
+  "weaponName": "Si Omdo",
+  "weaponAttributes": [
+   "Tembakan Tersebar",
+   "Jarak Dekat"
+  ]
+ },
+ "hero_tengu": {
+  "name": "Ivy",
+  "searchName": "Ivy",
+  "role": "Membentuk duo yang tangguh dengan rekan timnya",
+  "playstyle": "Ivy memiliki trik dahsyat yang dapat memperlambat dan membuat musuh terkena stun. Dia paling efektif saat terhubung dengan rekan timnya, memperkuat senjatanya dan rekan timnya, serta saling menyembuhkan.",
+  "lore": "Gargoyle ini tidak tahu apa-apa saat dia menjadi hidup... selain melihat ada manusia kecil dan manusia besar yang sedang diserang. Saat itu, dia segera turun tangan dan membuat para penyerang lari ketakutan. Sang manusia kecil mengucapkan terima kasih dan menanyakan nama Gargoyle tersebut, tapi dia tidak memiliki nama. Maka manusia kecil berkata, “Aku akan memanggilmu Ivy.” Sang Gargoyle, yang pada saat itu dipenuhi oleh tanaman ivy pun setuju dengan nama itu.<br><br>Kemudian, dua manusia itu mengajak Ivy untuk pulang bersama mereka agar mereka dapat berterima kasih dengan layak. Ivy mengiyakannya. Malam itu, dia belajar tentang banyak hal. Nama keluarga mereka adalah Arroyo. Si kecil bernama Sophia. Mofongo adalah apa yang mereka sebut sebagai hidangan lezat. Tapi yang paling penting, dia jadi tahu bahwa orang-orang yang menyerang mereka disebut sebagai “Sindikat Mendoza”. Sindikat itu menyakiti orang-orang... Orang-orang baik seperti Keluarga Arroyo.<br><br>18 tahun berlalu sejak hari keluarga Arroyo mengundang Ivy ke rumah mereka... Ivy bertekad untuk membongkar Sindikat Mendoza dan membebaskan Spanish Harlem dari genggaman mereka. Namun, biasanya seseorang akan kehilangan arah saat mereka berhasil mencapai tujuan mereka, apalagi setelah mendedikasikan hampir dua dekade untuk itu. Dari situlah, untuk pertama kali dalam hidupnya, Ivy siap untuk menjelajah ke luar Spanish Harlem dan melihat apa yang ada di luar sana.",
+  "tags": [
+   "Pemain Tim",
+   "Pengganggu",
+   "Setangguh Batu"
+  ],
+  "gunTag": "Tembakan Beruntun",
+  "weaponName": "Tangan Pelindung",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_kali": {
+  "name": "Kali",
+  "searchName": "Kali"
+ },
+ "hero_warden": {
+  "name": "Warden",
+  "searchName": "Warden",
+  "role": "Melemahkan musuh dan mengejar mereka",
+  "playstyle": "Warden memimpin pertempuran dari garis depan, terjun ke medan pertempuran dan menghalangi lawannya dari bertarung secara efektif. Namun, apa yang dianggap sebagai keberanian oleh Warden, dipandang sebagai kesembronoan oleh orang lain. Jika dia tidak berhati-hati, dia bisa dengan mudah menemukan dirinya terperangkap dalam kesulitan.",
+  "lore": "Kebanyakan orang berpikir bahwa hal supernatural mulai dikenal sejak 50 tahun yang lalu. Itu salah. Kehadirannya telah membentuk cerita rakyat selama beberapa generasi… dan selama masih ada yang takut pada bayangan, maka akan ada juga yang mengabdikan hidup mereka untuk melawannya.<br><br>Berasal dari garis keturunan alkemis militan, keluarga Warden selalu berlatih untuk hari ketika mereka harus mencegah kiamat mistik… Namun, seiring berjalannya waktu, pengetahuan turun-temurun itu semakin tidak diminati. Hal yang dulunya dianggap sebagai peringatan yang tulus perlahan berubah menjadi lelucon dari kakek-nenek yang percaya takhayul.<br><br>Ketika portal terbuka di Taman Kota, orang tua Warden menyadari bahwa semua yang diberitahukan kepada mereka benar adanya, dan bahwa mereka tidak siap menghadapinya. Menolak untuk membiarkan generasi berikutnya menganggap remeh tugas ini, Warden dilatih sejak lahir untuk menjadi mesin pembunuh supernatural dengan satu tujuan: mencegah Patron menerobos ke dunia manusia.",
+  "tags": [
+   "Inisiator",
+   "Pemberani",
+   "Petarung Tunggal"
+  ],
+  "gunTag": "Si Palu Godam",
+  "heroType": "Petarung",
+  "weaponName": "Harga Kebebasan",
+  "weaponAttributes": [
+   "Jarak Menengah",
+   "Proyektil"
+  ]
+ },
+ "hero_yamato": {
+  "name": "Yamato",
+  "searchName": "Yamato",
+  "role": "Melancarkan serangan bertenaga penuh dengan mahir",
+  "playstyle": "Yamato menghancurkan lawan-lawannya dengan serangan presisi mematikannya. Namun, serangan seperti itu sering kali membuatnya terekspos, sehingga dia harus memperhitungkan setiap serangannya.",
+  "lore": "犯罪組織のボスの家に生まれた花桜梨とその兄の大和にとって、<br>父の死後に「セブンスムーン」の跡目を継ぐのは自明のことでもあった。<br>そして何年もの間、かれらは対等の立場で組織を率いて利益と成功を<br>もたらし、やがてはアメリカへの進出をも目論むようになった。<br><br>思い描いていた計画は単純で、 大和がアメリカに渡って花桜梨の<br>国際的な存在感を高め、その間花桜梨は日本に残って国内を統制する、<br>といったものだった。 兄妹にとって不運だったのは、花桜梨が日本で<br>指揮をとるという計画を快く思わない部下たちがいたことだった。<br><br>そして迅速かつ暴力的な形で、反乱は発生した。大和は花桜梨を<br>守るために命を落とし、花桜梨と数人の忠実な部下たちは、<br>その大和の犠牲のおかげもあって、日本からアメリカへと<br>逃げ延びることに成功した。<br><br>アメリカに着いた花桜梨たちを出迎えたのは、本来であれば大和が<br>会う予定となっていた男であった。彼は日本人の名前になじみが<br>なかったため性別の区別がついておらず、花桜梨のことを<br>「ヤマト」と呼んだ。花桜梨は男の間違いを正そうと思ったが、<br>結局そのままにした。兄の記憶を残し続けるためにも、その名を名乗り、<br>その夢を受け継ぐことが最善の道であろうと考えたからだ。",
+  "tags": [
+   "Tak Kenal Lelah",
+   "Akrobatik",
+   "Pengejar"
+  ],
+  "gunTag": "Tembakan Tersebar",
+  "heroType": "Assassin",
+  "weaponName": "Ratapan Menyedihkan",
+  "weaponAttributes": [
+   "Tembakan Tersebar",
+   "Jarak Dekat"
+  ]
+ },
+ "hero_lash": {
+  "name": "Lash",
+  "searchName": "Lash",
+  "role": "Terjun dan mengentakkan musuh",
+  "playstyle": "Lash tidak memberikan musuhnya ruang untuk bernapas, baik dengan menyerang tiba-tiba dari jarak jauh atau mengejar musuh saat mereka mencoba melarikan diri.",
+  "lore": "Jacob Lash adalah seorang bajingan.",
+  "tags": [
+   "Inisiator",
+   "Terbang Tinggi",
+   "Sombong"
+  ],
+  "gunTag": "Tembakan Beruntun",
+  "heroType": "Assassin",
+  "weaponName": "Kisah Pita Kaset",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_viscous": {
+  "name": "Viscous",
+  "searchName": "Viscous",
+  "role": "Berguling-guling menangkis peluru",
+  "playstyle": "Viscous membuat kesal lawan-lawannya dengan teknik penghindaran yang lihai dan penggunaan penyembuhan yang strategis, sehingga memungkinkannya menahan serangan musuh yang paling brutal.",
+  "lore": "Segitiga Bermuda bukanlah mitos belaka, itu adalah garis bayangan penghubung yang terletak jauh di bawah Samudra Atlantik. Sebagian besar makhluk yang lolos dari gerbang astral ini tidak berbahaya (seperti Nessie), tapi kini sesuatu yang gelap dan ganas dan dikenal sebagai Musuh Besar menghantui lautan... dan membuat penghuni lautan ketakutan setengah mati.<br><br>Salah satu penghuni itu, anemon laut cenayang, ingin melakukan sesuatu untuk mengatasinya. Memanggil tubuh lendir ektoplasma untuk melintasi permukaan, Viscous berusaha keras untuk memanggil Patron agar kehidupan bawah laut aman dari kengerian yang mengintai.",
+  "tags": [
+   "Penghindaran",
+   "Pengganggu",
+   "Lendir"
+  ],
+  "gunTag": "Proyektil",
+  "heroType": "Petarung",
+  "weaponName": "Penerjemah Laut Dalam",
+  "weaponAttributes": [
+   "Jarak Menengah",
+   "Proyektil"
+  ]
+ },
+ "hero_gunslinger": {
+  "name": "Gunslinger",
+  "searchName": "Gunslinger"
+ },
+ "hero_yakuza": {
+  "name": "The Boss",
+  "searchName": "The Boss"
+ },
+ "hero_genericperson": {
+  "name": "Generic Person"
+ },
+ "hero_wrecker": {
+  "name": "Wrecker",
+  "searchName": "Wrecker",
+  "role": "Rongsokan besi sebagai bahan senjata",
+  "playstyle": "Dengan kemampuannya memilah rongsokan besi, Wrecker dapat membongkar pasukan, menghancurkan musuh dengan Bola Penghancurnya, dan menangkap semua musuh di Perangkap Stasisnya.",
+  "lore": "Ketika Maelstrom pertama kali melanda New York, tidak hanya mengantarkan era baru mistis ke dunia... tapi juga mengubah geopolitik. Dari peramal yang dipekerjakan CIA untuk mengidentifikasi ancaman beberapa dekade sebelum mereka meraih kekuasaan sampai pakta okultisme yang dibuat di ruang tersembunyi; perang dan kekejaman yang tak terhitung jumlahnya dan seharusnya terukir dalam sejarah, berhasil dicegah. Namun, bukan berarti tak ada perang… perang terjadi dalam bentuk lain.<br><br>Perusahaan Militer Paranormal kini menjadi terkenal. Kelompok-kelompok ini, menggunakan kombinasi makhluk gaib dan berbagai sihir gelap, telah menemukan cara untuk menghindari pagar pembatas yang didirikan oleh peramal pengawas negara. Hal ini memungkinkan mereka berfungsi sebagai perantara bagi negara-negara yang ingin berperang.<br><br>Wrecker adalah salah satu prajurit seperti itu.<br><br>Dipekerjakan oleh Solusi Taktis Eldritch (anak perusahaan Industri Fairfax), Wrecker adalah prajurit elit bayaran dengan reputasi dapat melakukan pekerjaan kotor yang tidak disukai oleh PMC lain.",
+  "weaponName": "Tukang Jagal",
+  "weaponAttributes": [
+   "Jarak Menengah"
+  ]
+ },
+ "hero_rutger": {
+  "name": "Rutger",
+  "searchName": "Rutger"
+ },
+ "hero_synth": {
+  "name": "Pocket",
+  "searchName": "Pocket",
+  "role": "Menyusup dan menyerang barisan belakang",
+  "playstyle": "Dengan senapan yang kuat dan tubuh yang ramping, Pocket mengandalkan kemampuannya untuk kabur dengan cepat ke dalam koper mistis dan berteleportasi menggunakan jubah terbang untuk bertahan dari pertarungan jarak dekat.",
+  "lore": "Arin Fairfax adalah pewaris tertua Fairfax Industries yang sudah hidup dalam persembunyian selama 5 tahun terakhir semenjak ditembak dan dibiarkan mati pada ulang tahunnya yang ke-18. Arin tidak tahu siapa yang berusaha mencegahnya menduduki jabatan tertinggi di perusahaan induk mereka... Tapi, Fairfax Industries adalah sarang ular berbisa penuh keserakahan sehingga siapa pun bisa jadi dalangnya.<br><br>Menggunakan nama samaran “Pocket”, Arin sangat ingin merahasiakan identitas aslinya… bukan hanya untuk melindungi dirinya, tapi karena dia ingin memisahkan identitasnya dari orang tuanya.",
+  "tags": [
+   "Penipu",
+   "Damage Beruntun",
+   "Katak"
+  ],
+  "gunTag": "Tembakan Tersebar",
+  "heroType": "Assassin",
+  "weaponName": "Kambing Hitam",
+  "weaponAttributes": [
+   "Tembakan Tersebar",
+   "Jarak Dekat"
+  ]
+ },
+ "hero_thumper": {
+  "name": "Thumper",
+  "searchName": "Thumper"
+ },
+ "hero_mirage": {
+  "name": "Mirage",
+  "searchName": "Mirage",
+  "sortName": "Mirage",
+  "role": "Mengatur waktu tembakan dan menarget musuh yang mencoba melarikan diri",
+  "playstyle": "Mirage dapat menyelimuti dirinya dalam tornado dahsyat untuk mengejar musuh dan mengangkat mereka ke udara. Kumbangnya membantunya bertahan melawan banyak musuh. Dia selalu siap membantu rekan tim atau menyerang musuh di mana saja.",
+  "lore": "Jin adalah salah satu bangsa yang paling aneh di dunia modern. Meskipun mereka memiliki kekuatan besar yang terkontrol, mereka tidak dapat mempertahankan bentuk fisiknya lebih dari 48 menit tanpa perlu istirahat di dalam bejana. Karena itulah, sebagian besar bangsa Jin mengandalkan pengawal manusia untuk membawa, melindungi, dan menemani mereka.<br><br>Mirage adalah salah satu dari pengawal itu. Dia dipekerjakan oleh duta besar Jin bernama Nashala Dion dan kini menjalankan misi diplomatik ke New York. Para Jin berharap bisa bernegosiasi dengan pemerintah AS untuk membeli sebagian dari wilayah Wyoming sehingga mereka bisa mendirikan negara yang merdeka untuk rakyatnya.",
+  "tags": [
+   "Pengawal",
+   "Penjelajah",
+   "Fokus"
+  ],
+  "gunTag": "Pistol",
+  "heroType": "Assassin",
+  "weaponName": "Janji yang Ditepati",
+  "weaponAttributes": [
+   "Jarak Menengah",
+   "Si Palu Godam"
+  ]
+ },
+ "hero_slork": {
+  "name": "Fathom",
+  "searchName": "Fathom",
+  "role": "Menyusup ke pertempuran dan bersembunyi untuk memulihkan diri",
+  "playstyle": "Sebagai pembunuh jarak dekat, Fathom dapat menyusup masuk dan keluar dari pertempuran dan memenangkan pertempuran yang panjang.",
+  "lore": "Sebagai monster tersohor dari Perairan Dalam, Fathom suka menumbuhkan aura misterius dan teror di sekelilingnya. Dia senang memangsa pelaut yang hilang arah dan meminta persembahan dari Selkie. Namun, Musuh Besar datang dan menghancurkan semuanya. Lagi pula, kalau soal menimbulkan teror, bagaimana mungkin dia bisa melawan kekuatan alam yang luar biasa? Tentu tidak adil. Dia harus melakukan sesuatu untuk menyelamatkan dirinya dari hal itu... dan dari situlah, dia mencari cara untuk memanggil Patron untuk memastikan bahwa dia akan tetap menjadi predator tertinggi di Perairan Dalam.",
+  "weaponName": "Arus Deras",
+  "weaponAttributes": [
+   "Tembakan Tersebar",
+   "Jarak Dekat"
+  ]
+ },
+ "hero_cadence": {
+  "name": "Cadence",
+  "searchName": "Cadence"
+ },
+ "hero_targetdummy": {
+  "name": "Dummy",
+  "weaponName": "Senjata Dummy"
+ },
+ "hero_bomber": {
+  "name": "Bomber",
+  "searchName": "Bomber"
+ },
+ "hero_shieldguy": {
+  "name": "Shield Guy",
+  "searchName": "Shield Guy"
+ },
+ "hero_viper": {
+  "name": "Vyper",
+  "searchName": "Vyper",
+  "role": "Merayap maju dan membunuh musuh",
+  "playstyle": "Dengan senjata kuat (dan dibarengi dengan racun yang mematikan), Vyper dapat melata ke belakang tim musuh dan membunuh target dengan prioritas tinggi saat hujan peluru.",
+  "lore": "Saat melanggar hukum, penting halnya untuk tidak tertangkap. Namun, Vyper tidak pernah memedulikannya. Untungnya, dia lebih pintar melarikan diri dari penjara daripada lolos dari tangkapan.<br><br>Karena pernah ditahan di penjara-penjara besar di kawasan metropolitan New York, Vyper telah membangun jaringan bandit-bandit jalanan yang berutang budi padanya... dan juga yang menginginkannya mati. Tapi, dia tetap berusaha untuk fokus pada yang positifnya saja.",
+  "tags": [
+   "Penembak",
+   "Licin",
+   "Rat-a-Tat"
+  ],
+  "gunTag": "Tembakan Beruntun",
+  "heroType": "Assassin",
+  "weaponName": "Ular Derik",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Dekat"
+  ]
+ },
+ "hero_vandal": {
+  "name": "Vandal",
+  "searchName": "Vandal",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_magician": {
+  "name": "Sinclair",
+  "searchName": "Sinclair",
+  "sortName": "Sinclair",
+  "role": "Mengelabui dan memberi kutukan pada musuh",
+  "playstyle": "Dengan bantuan dari asisten yang terpaksa, <i>The Magnificent Sinclair</i> dapat membuat bingung musuh dengan melontarkan kutukan dan blitz cepat.",
+  "lore": "Orang tua Henry memberitahunya bahwa dia masih terlalu muda dan impulsif untuk melakukan sihir sungguhan, jadi mereka memberinya setumpuk kartu untuk dimainkan. Dia pun menjadi terbiasa melakukan trik sulap dan segera dapat menghibur teman-teman sekelasnya dengan hiburan menyenangkan tanpa bantuan artefak atau mantra mistis.<br><br>Saat SMA, dia bertemu dengan Savannah, dan kecintaan mereka terhadap sulap melahirkan kisah cinta yang luar biasa. Mereka saling jatuh cinta dan membuat pertunjukan bersama. Jelas sekali bahwa mereka memang ditakdirkan untuk bersama. Maka, saat pesta prom, Henry melamar Savannah, dan mereka pun langsung menikah setelah lulus.<br><br>Kedua orang tua mereka tidak senang dengan keputusan mereka, tapi Henry dan Savannah tahu bahwa mereka adalah belahan jiwa satu sama lain. Karena itulah, mereka mengabadikan cinta mereka dengan mengikat jiwa mereka menggunakan darah mistis untuk selamanya.<br><br>Saat kecelakaan di panggung merenggut nyawa mereka berdua, tidak ada yang tahu siapa yang harus disalahkan. Henry berkata bahwa Savannah tidak berada di posisi yang tepat. Savannah berkata bahwa Henry tidak menunggu isyarat darinya. Namun, ada satu hal yang pasti: Karena jiwa mereka terikat satu sama lain, mereka jadi tidak dapat melupakan kejadian itu. Kini, Henry dan Savannah menjadi sepasang hantu yang suka bertengkar, dan mereka harus bekerja sama untuk mendapatkan peluang membatalkan penyatuan abadi mereka.",
+  "tags": [
+   "Penipu",
+   "Peniru",
+   "Serbaguna"
+  ],
+  "gunTag": "Tembakan Beruntun",
+  "heroType": "Mystic",
+  "weaponName": "Martabat",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Jauh",
+   "Proyektil"
+  ]
+ },
+ "hero_trapper": {
+  "name": "Trapper",
+  "searchName": "Trapper",
+  "role": "Menjebak musuh dan mengendalikan ruang",
+  "playstyle": "Trapper dapat menyerbu medan pertempuran dengan laba-laba berhantunya dan meninggalkan kutukan tak terlihat di area-area krusial. Jika kamu membiarkan Trapper bergerak bebas, kamu tidak akan bisa berjalan di map tanpa terkena jebakan.",
+  "lore": "Sebagai seorang pegawai New York Municipal Coven, Trapper menghabiskan hari-harinya menciptakan Guci Jiwa, memancing tikus raksasa, dan menangkap berbagai spesies penggangu dari Dunia Lain. Itu bukanlah pekerjaan yang glamor dan dia sangat membenci laba-laba, tapi dia harus melakukannya demi membeli tiket musim Knickerbocker.",
+  "weaponName": "Pegawai Negeri",
+  "weaponAttributes": [
+   "Jarak Menengah",
+   "Proyektil"
+  ]
+ },
+ "hero_operative": {
+  "name": "Raven",
+  "searchName": "Raven",
+  "role": "Gunakan keahlian untuk memaksimalkan damage",
+  "playstyle": "Dengan menghambat gerakan musuh dan menghukum mereka yang menatapnya, Raven mendapatkan kesempatan untuk menusuk musuh dari belakang.",
+  "lore": "Dipimpin oleh roh Catherine yang Agung, Kekaisaran Soviet telah tumbuh menjadi dunia mistis baru yang perkasa. Namun, meskipun motivasi Catherine yang sebenarnya sering kali tersembunyi dari perhatian dunia, satu hal yang pasti: dia benci menjadi hantu. Oleh karena itu, dia menugasi mata-mata senior Kekaisaran dengan satu tujuan, yaitu menemukan cara agar rohnya bersatu dengan tubuhnya lagi.<br><br>Mata-mata yang hanya dikenal dengan nama \"Raven\" memburu tanpa kenal lelah ke seluruh penjuru dunia mencari artefak antik, tulisan apokrif, kearifan hidup, dan semua ilmu yang bisa ditemukannya. Sekarang berada di New York, Raven mencari cara untuk menyatukan roh Catherine dengan tubuhnya.",
+  "weaponName": "Senapan Payung",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_vampirebat": {
+  "name": "Mina",
+  "searchName": "Mina",
+  "sortName": "Mina",
+  "lore": "Mina Ha memiliki semuanya... orang tua kaya, pendidikan elit, dan perjodohan yang akan mengubah hidupnya dari sekadar orang kaya menjadi bangsawan Amerika. Dia bahagia.<br><br>Lalu tunangannya dibunuh.<br><br>Mina menangis, bukan karena kematian tunangannya, tapi karena masa depannya yang cemerlang dirampas. Kenapa pembunuhnya tidak menunggu sampai pernikahannya selesai? Maka dia bisa menyematkan nama belakang yang selalu diimpikannya dan tanpa harus berpura-pura saling mencintai. Seharusnya semua berakhir sempurna, tapi hidup memang tidak adil... maka Mina melakukan hal yang anak manja biasa lakukan saat keinginannya tidak terpenuhi yaitu meminta orang tuanya untuk \"memperbaikinya\".<br><br>Tuan dan Nyonya Ha tahu bahwa satu-satunya cara untuk memuaskan Mina adalah mengganti kehilangannya dengan hal yang jauh lebih baik. Namun, sulit bagi mereka menemukan hal yang lebih baik dari menikahi keluarga tertenar sedunia. Mereka harus berpikir keras. Mereka harus menemukan sesuatu yang luar biasa. Dan menawarkan keabadian adalah jawabannya.<br><br>Tidaklah murah untuk mewujudkannya, tapi akhirnya mereka menemukan vampir yang mau menggigit Mina dan mengubahnya menjadi vampir. Tidak mengherankan jika Mina pikir ide hidup awet muda dan memiliki dana masa depan adalah rencana cadangan yang masuk akal dan menyetujuinya. Setelah menjadi vampir sepenuhnya, Mina dengan cepat menyadari semua keistimewaan yang dia miliki di dunia manusia tidak ada artinya di dunia kelas atas vampir... Meskipun pada awalnya hal tersebut membuatnya kesal, tapi dia ahlinya memanfaatkan aturan untuk keuntungannya sendiri. Dia akan menjadi Viscount di New York, vampir-vampir ini hanya belum tahu saja.",
+  "tags": [
+   "Pengusik",
+   "Gesit",
+   "Menjengkelkan"
+  ],
+  "gunTag": "Pistol",
+  "heroType": "Mystic",
+  "weaponName": "Orang Kaya Baru",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_drifter": {
+  "name": "Drifter",
+  "searchName": "Drifter",
+  "sortName": "Drifter",
+  "lore": "Seorang vampir kuno yang berkeliaran di daratan Amerika, monster tanpa nama yang dikenal sebagai The Drifter, telah memangsa banyak makhluk hidup selama beberapa generasi.\n\nTidak seperti kebanyakan vampir, Drifter tidak menyukai perhiasan, atau gelar, dan sangat benci terhadap hukum dan tradisi vampir. Penolakan untuk mengikuti aturan yang ada ini telah membuatnya menjadi sosok yang mencolok di antara para Bangsawan Amerika Utara. Namun, walaupun Viscount dan Elders sangat menginginkannya untuk dieksekusi, Drifter tetap melakukan apa pun yang dia suka...",
+  "tags": [
+   "Penguntit",
+   "Haus Darah",
+   "Kejam"
+  ],
+  "gunTag": "Tembakan Tersebar",
+  "heroType": "Assassin",
+  "weaponName": "Cengkraman Maut",
+  "weaponAttributes": [
+   "Tembakan Tersebar",
+   "Jarak Dekat"
+  ]
+ },
+ "hero_priest": {
+  "name": "Venator",
+  "searchName": "Venator",
+  "sortName": "Venator",
+  "lore": "Para Venator Santo Benediktus adalah ordo yang disetujui Vatikan yang anggotanya dikirim ke wilayah-wilayah dengan konsentrasi predator supernatural yang tinggi.   Jumlah mereka sedikit, dan modus operandi mereka adalah mengamati, mengidentifikasi, dan membasmi. Mereka metodis, tepat, dan begitu mereka mengidentifikasi ancaman terhadap kawanan mereka tak kenal ampun.<br><br>Bahkan di antara mereka yang disebut Pedang Santo Benediktus, ada satu anggota yang menonjol dari yang lain.  Seorang pria berhati dingin yang mampu melakukan apa pun hingga hal yang terkeji untuk kebaikan bersama... dan dia sekali lagi telah dikirim ke New York.",
+  "tags": [
+   "Sang Saleh",
+   "Ahli Senjata",
+   "Penuh Taktik"
+  ],
+  "gunTag": "Busur Panah",
+  "heroType": "Penembak Jitu",
+  "weaponName": "51:20",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_frank": {
+  "name": "Victor",
+  "searchName": "Victor",
+  "sortName": "Victor",
+  "lore": "Kebanyakan orang bertanya-tanya siapakah mereka sebenarnya. Bagi Victor, pertanyaan eksistensial ini sangatlah rumit karena dia tidak tahu siapa yang membuatnya saat dia terbangun di meja kamar mayat dan tanpa pengetahuan apa pun tentang pembuatnya.\n\nSekarang dia menjelajahi lima distrik ini untuk mencari jawaban, berharap ada yang mengenali bagian mana pun dari dirinya.",
+  "tags": [
+   "Kamu",
+   "Tidak Bisa",
+   "Membunuhku"
+  ],
+  "gunTag": "Pistol",
+  "heroType": "Petarung",
+  "weaponName": "Memento Mori",
+  "weaponAttributes": [
+   "Jarak Menengah",
+   "Proyektil"
+  ]
+ },
+ "hero_bookworm": {
+  "name": "Paige",
+  "searchName": "Paige",
+  "lore": "Paige adalah putri seorang pedagang buku langka; dia tumbuh di keluarga penyayang yang memprioritaskan kebaikan, sihir, dan penceritaan. Paige mengikuti nilai yang diajarkan orang tuanya, tapi adik laki-lakinya, Bryce, justru malah sebaliknya.\n\nSebagai remaja pemberontak, Bryce tidak hanya membenci sikap keluarganya yang dia pikir sok suci, tapi juga penolakan mereka untuk membiarkannya mencoba sihir yang mereka anggap terlalu berbahaya. Paige melakukan segalanya untuk menjauhkan Bryce dari masalah, tapi seperti kebanyakan remaja, semakin diberi tahu yang terbaik oleh kakak perempuannya, Bryce malah semakin membangkang. \n\nPaige tidak tahu apa yang Bryce lakukan hingga dia diusir dari rumah... Bryce sudah pergi dan orang tuanya menangis sepulangnya dia dari perpustakaan.\n\nHari berganti bulan, dan berubah menjadi tahun. Paige tumbuh menjadi penafsir yang mahir, mencari uang dengan membacakan cerita di perpustakaan di kelima wilayah New York. Meskipun orang tuanya tidak pernah bercerita tentang apa yang terjadi pada Bryce, rasa penasaran Paige kian tinggi untuk mencari tahu. Dia akan menemukan adik laki-lakinya dan tak seorang atau bahkan dewa pun akan bisa menghentikannya.",
+  "tags": [
+   "Membantu",
+   "Pelindung",
+   "Kutu buku"
+  ],
+  "gunTag": "Proyektil",
+  "weaponName": "Penutup Bab",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Jauh"
+  ]
+ },
+ "hero_boho": {
+  "name": "Boho",
+  "searchName": "Boho",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Jauh"
+  ]
+ },
+ "hero_doorman": {
+  "name": "The Doorman",
+  "searchName": "The Doorman",
+  "sortName": "Doorman",
+  "lore": "Dia sopan dan juga santun. Walau tidak terlihat seperti itu, penjaga pintu Hotel Baroness ini lebih dari sekedar yang terlihat.<br><br>Meskipun awalnya dia hanya berencana merasakan kehidupan di sini untuk beberapa minggu saja, The Doorman dengan cepet menyadari bahwa industri pelayanan di New York adalah tempat untuk memperhatikan keinginan-keinginan aneh yang menyenangkan para manusia.",
+  "tags": [
+   "Membingungkan",
+   "Kontrol Map",
+   "Permainan Pikiran"
+  ],
+  "gunTag": "Pistol",
+  "heroType": "Mystic",
+  "weaponName": "Layanan Ramah",
+  "weaponAttributes": [
+   "Si Palu Godam",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_skyrunner": {
+  "name": "Skyrunner",
+  "searchName": "Skyrunner",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_swan": {
+  "name": "Swan",
+  "searchName": "Swan",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_punkgoat": {
+  "name": "Billy",
+  "searchName": "Billy",
+  "sortName": "Billy",
+  "lore": "Billy adalah bola putih yang penuh amarah dan mudah marah terhadap... apa pun. Mungkin karena para polisi. Mungkin karena regulasi sihir. Mungkin karena layanan buruk di warung gyro di pusat kota (Bukan, bukan yang warung yang enak. Yang satunya lagi.)<br><br>Jangan tanya ke Billy tentang kepala kambing.",
+  "tags": [
+   "Punk",
+   "Kacau",
+   "GOA.T."
+  ],
+  "gunTag": "Jarak Dekat",
+  "heroType": "Petarung",
+  "weaponName": "Anak Kambing",
+  "weaponAttributes": [
+   "Jarak Dekat"
+  ]
+ },
+ "hero_druid": {
+  "name": "Druid",
+  "searchName": "Druid"
+ },
+ "hero_graf": {
+  "name": "Graf",
+  "searchName": "Graf",
+  "tags": [
+   "Pengusik",
+   "Gesit",
+   "Menjengkelkan"
+  ],
+  "gunTag": "Pistol",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_fortuna": {
+  "name": "Fortuna",
+  "searchName": "Fortuna",
+  "tags": [
+   "Duelist",
+   "Isolator",
+   "Telekinesis"
+  ],
+  "gunTag": "Pistol",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_necro": {
+  "name": "Graves",
+  "searchName": "Graves",
+  "sortName": "Graves",
+  "lore": "Darcy Graves adalah seorang putri pengacara berpengaruh yang tumbuh besar di rumah yang penuh dengan debat, argumen, atau negosiasi. Sungguh lelah dirasakan oleh Graves. Ketika orang tuanya terlalu sibuk bertemu dengan klien atau mengerjakan kasus untuk menghabiskan waktu berkualitas dengannya, orang mati selalu ada untuk mendengarkannya.<br><br>Graves menikmati waktunya di kuburan. Baginya, kuburan adalah tempat yang menenangkan pikirannya dan dia bisa membicarakan masalahnya... Namun, suatu hari, percakapan sepihak yang biasanya terjadi mulai berubah.<br><br>Awalnya hanyalah bisikan. Suara seorang wanita yang seolah menanggapi keluhan Graves. Merasa penasaran, Graves mendengarkan bisikan tersebut... dan mengikuti arahan suara yang membimbingnya ke sebuah kotak berlapis timah yang terkubur di Taman Van Cortlandt. Berbeda dengan sebagian besar siswa sekolah menengah yang akan panik jika mereka menemukan tangan lich yang terputus, Graves jelas bukan seperti kebanyakan remaja. Tangan itu sekarang bebas dari penjaranya, suara lich itu menjadi semakin kuat... Dia telah bertahun-tahun mencari siswa untuk mewariskan pengetahuannya, dan Darcy haus akan pengetahuan.<br><br>Kini, sebagai seorang ahli sihir Dukun pemula, Graves tidak hanya harus mengerjakan PR dari Akademi Blackmore... tapi juga tuntutan dari penghuni kuburan, yang masing-masingnya memiliki urusan yang belum selesai dan mereka meminta bantuannya untuk menyelesaikannya.",
+  "tags": [
+   "Mengerikan",
+   "Zona Bebas Skill",
+   "Ahli Ilmu Hitam"
+  ],
+  "gunTag": "Pistol",
+  "heroType": "Mystic",
+  "weaponName": "Sang Guru",
+  "weaponAttributes": [
+   "Senjata Laser",
+   "Jarak Dekat"
+  ]
+ },
+ "hero_fencer": {
+  "name": "Apollo",
+  "searchName": "Apollo",
+  "lore": "Tanah yang indah, penuh tradisi, dan konflik. Ixia Utara bukanlah tempat yang tak mengenal kekerasan politik yang brutal. Saat Apollo diberi tahu bahwa demi keselamatannya, dia harus dikirim ke New York untuk bersekolah, dia paham situasinya serius.<br><br>Menyesuaikan diri dengan kehidupan di Akademi Blackmore tidak mudah bagi Apollo. Sekolahnya seharusnya dipenuhi oleh siswa-siswa terbaik dan tercerdas Kota Cursed Apple, tapi yang ia lihat, dengan beberapa pengecualian, hanyalah lautan orang-orang biasa yang agresif.  Ia tidak membuang waktunya dengan hal-hal sepele seperti pesta dan dansa, dan memilih untuk mencurahkan energinya di arena anggar, tempat ia berlatih keras sebagai kapten tim anggar Blackmore.<br><br>Namun, pada akhirnya, Apollo tidak terlalu khawatir dengan kebosanan kehidupan di New York. Dia tahu bahwa pada akhirnya akan tiba saat di mana ayahnya akan memanggilnya pulang dan dia akan dapat menunjukkan bahwa dia layak menggunakan pedang leluhur keluarganya.",
+  "tags": [
+   "Keahlian",
+   "Mobilitas",
+   "Unggulan"
+  ],
+  "gunTag": "Tembakan Tersebar",
+  "heroType": "Assassin",
+  "weaponName": "Pedang Ixia",
+  "weaponAttributes": [
+   "Jarak Menengah",
+   "Proyektil"
+  ]
+ },
+ "hero_deadpack": {
+  "name": "Deadman Danny",
+  "searchName": "Deadman Danny",
+  "lore": "\"Hadirin sekalian, aku akan membagikan rahasia yang mencengangkan: Di Fairfax Industries kami tidak mengerti apa itu keselamatan. Dengarkan baik-baik rahasia selanjutnya yang lebih mencengangkan... tidak mengerti keselamatan adalah hal yang baik! Selama masa pengabdianku di sini, aku sudah pernah ditembak, ditikam, ditusuk, dilempar keluar jendela, diledakkan, dihancurkan ke serpihan terkecil, dan dipenggal kepalanya, tidak hanya sekali. Bukan hanya dua kali, juga tidak hanya tiga kali, tapi berkali-kali. Benar sekali, kepalaku dipenggal berkali-kali jadi sudah tidak terhitung lagi jumlahnya.<br><br>Namun, terkadang aku menempatkan diriku di situasi sulit, secara figuratif maupun secara nyata, karena tidaklah mudah untuk BERPIKIR tentang bagaimana sesuatu berakhir buruk, kita harus tahu TAHU bagaimana sesuatu berakhir buruk.<br><br>Sekarang, soal demo yang akan kamu lihat, ini cukup berbahaya. Mundur sedikit. Pakai kaca mata pelindungmu. Dan saksikan keajaiban penerbangan ini, berkat penemuan Fairfax Industries, dan Chimera Mark 1.\"<br><br><span class=\"italics\">Transkrip pidato kata sambutan dari Danny di Pameran Teknologi Militer telah disiapkan oleh Fairfax Industries.</span>",
+  "tags": [
+   "Nekat",
+   "Terbang Tinggi",
+   "Mudah Meledak"
+  ],
+  "heroType": "Penembak Jitu",
+  "weaponName": "Pembawa Perdamaian Chimera",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_familiar": {
+  "name": "Rem",
+  "searchName": "Rem",
+  "lore": "Rem yang tanpa sengaja menjadi penumpang gelap dari dunia mimpi, mendapati dirinya terdampar di kota yang tak pernah tidur. Dipicu oleh keingintahuannya yang besar, Rem dan teman-temannya kini terlihat berkelana di kelima distrik untuk mencari jalan pulang.<br><br>Jika kamu pernah tidak sengaja tertidur saat naik kereta Jalur Biru saat pulang kerja, mungkin kamu baru saja bertemu dengan salah satu penghuni terbaru Cursed Apple.",
+  "tags": [
+   "Membantu",
+   "Kecil",
+   "zZzzZ"
+  ],
+  "weaponName": "Damage Senjata",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_werewolf": {
+  "name": "Silver",
+  "searchName": "Silver",
+  "sortName": "Silver",
+  "lore": "Lilah Silver memiliki kehidupan yang berantakan. Dia terlalu banyak minum, terlalu banyak merokok, dan semakin sedikit yang dibicarakan tentang kehidupan pribadinya semakin baik. Namun, terlepas dari kekurangan Silver, dia berhasil membangun karier sebagai Pemburu Bayaran yang sukses. Meskipun dia ingin berpikir bahwa kesuksesannya semata-mata karena intuisinya yang luar biasa, tapi sisi manusia serigalanya juga turut membantu.",
+  "tags": [
+   "Liar",
+   "Berantakan",
+   "Transformasi"
+  ],
+  "gunTag": "Jarak Jauh",
+  "heroType": "Petarung",
+  "weaponName": "Pistol Berbahaya",
+  "weaponAttributes": [
+   "Tembakan Tersebar",
+   "Jarak Menengah"
+  ]
+ },
+ "hero_unicorn": {
+  "name": "Celeste",
+  "searchName": "Celeste",
+  "lore": "Bahkan di dunia sihir, beberapa hal masih langka dan tidak biasa. Jadi, apa yang sebenarnya bisa dilakukan unikorn?  Muncul ke dunia dengan megahnya agar para pemburu bisa mengambil tanduknya? Atau bersembunyi sebagai bagian Sirkus Pulau Coney di mana kebanyakan orang akan menganggap tanduknya hanya bagian dari atraksi?<br><br>Selama bertahun-tahun “Celeste yang Mempesona” berkembang menjadi salah satu atraksi yang lebih populer di Pulau Coney. Selain tepuk tangan dari penonton yang bersorak, keluarga yang dia temukan di tempat kerjanyalah yang membuat siap menyambut hari setiap harinya.<br><br>Keruba si Putri Duyung.<br><br>Si Bodoh Lenny.<br><br>Sayap ayam.<br><br>Ted.<br><br>Mereka adalah keluarganya. Jadi ketika dia menemukan bahwa salah satu anggota keluarganya menjual sebagian jiwa mereka untuk membayar hutang perjudian, Celeste tahu sudah waktunya untuk melangkah keluar dari bayang-bayang dan melakukan apa pun untuk mendapatkannya kembali. Apakah mengungkapkan kekuatannya kepada Patron merupakan risiko? Ya. Tapi, baginya itu adalah urusan besok... keluarganya butuh bantuan hari ini.",
+  "tags": [
+   "Penghibur",
+   "Pengganggu",
+   "Mempesona"
+  ],
+  "gunTag": "Tembakan Beruntun",
+  "heroType": "Mystic",
+  "weaponName": "Anak Panah Biru",
+  "weaponAttributes": [
+   "Jarak Menengah",
+   "Proyektil",
+   "Memantul"
+  ]
+ },
+ "hero_opera": {
+  "name": "Opera",
+  "searchName": "Opera",
+  "weaponName": "Senjata Opera"
+ },
+ "hero_testhero": {
+  "searchName": "Calico",
+  "tags": [
+   "Penuh Trik",
+   "Licin",
+   "Damage Beruntun"
+  ],
+  "gunTag": "Tembakan Tersebar",
+  "heroType": "Assassin",
+  "weaponAttributes": [
+   "Tembakan Tersebar",
+   "Jarak Dekat"
+  ]
+ },
+ "hero_ratking": {
+  "name": "Rat King",
+  "searchName": "Rat King",
+  "lore": "Penguasa makhluk gaib New York Warrens, Raja Tikus menjulang di atas rakyatnya dalam ukuran, kekuatan, dan ambisi.  Tidak lagi puas dengan bersembunyi di bawah tanah, sang raja telah mengungkapkan visinya yang berani untuk masa depan di mana dia dan rakyatnya dapat berjalan di permukaan tanpa takut akan truk-truk pengendali hama yang berkeliaran di jalan-jalan New York (atau sebagaimana para tikus menyebutnya: regu kematian manusia)<br><br>Langkah 1: Mengambil alih Long Island<br>Langkah 2: Mendeklarasikan Long Island sebagai negara berdaulat baru Ratannia<br>Langkah 3: Mengeksekusi setiap manusia yang menolak untuk meninggalkan utopia tikus baru ini<br><br>Namun, seberapa matang pun rencananya, Rat King tidak mau mengambil risiko: Jadi dia memutuskan untuk memanggil Pelindung untuk membantu peluang keberhasilannya.",
+  "tags": [
+   "Pekerja Keras",
+   "Megah",
+   "Ulet"
+  ],
+  "gunTag": "Tembakan Tersebar",
+  "heroType": "Petarung",
+  "weaponName": "Aturan Penguasa",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Tembakan Tersebar"
+  ]
+ },
+ "hero_chessmaster": {
+  "name": "Solomon",
+  "searchName": "Solomon",
+  "lore": "Di dunia yang bergerak terlalu cepat, Solomon lebih suka diam dan mendengarkan. Menjadi pendengar yang baik dan memberikan nasihat yang bijak, Solomon mendapati dirinya bermain catur dengan turis, kriminal, dan pemilik perusahaan besar. Namun, siapa pun lawannya, Solomon tetap tenang... karena baginya, catur bukan hanya permainan. Ini adalah penyetara. Cara baginya terhubung dengan orang lain dari berbagai latar belakang dengan aturan catur yang sama.",
+  "tags": [
+   "Penyiasat",
+   "Fokus",
+   "Skakmat"
+  ],
+  "gunTag": "Proyektil",
+  "heroType": "Mystic",
+  "weaponName": "Senjata Alekhine",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Jauh"
+  ]
+ },
+ "hero_artist": {
+  "name": "Violet",
+  "searchName": "Violet",
+  "lore": "Violet berimigrasi ke Cursed Apple saat ia berusia 12 tahun. Meski sempat mengalami gegar budaya, ia dengan cepat jatuh cinta pada energi kota New York.   Berbekal hasrat yang mendalam terhadap seni, Violet meraih kesuksesan luar biasa, bahkan melampaui rekan-rekannya.<br><br>Awalnya, ia berhasil mendapatkan beasiswa penuh di sebuah sekolah seni.<br><br>Kemudian, di tahun ketiganya, ia terpilih untuk berpartisipasi dalam pameran seni mahasiswa bergengsi di Museum of Modern Art, yang bertajuk \"The Upstart Gallery.\"<br><br>Walaupun meraih kesuksesan fenomenal di usia yang begitu muda, Violet tidak pernah bisa lepas dari ketakutan eksistensialnya, yaitu meninggal sebagai orang gagal. Ia sadar bahwa memiliki bakat yang luar biasa sekalipun tidak menjamin kesuksesan komersial. Hal yang paling menentukan adalah mendapatkan perhatian dari orang yang tepat pada saat yang tepat pula.  Itulah sebabnya ia beralih pada ritual... bukan untuk meningkatkan bakatnya, melainkan semata-mata demi mendapatkan kesempatan untuk menunjukkan kepada dunia apa yang mampu dia buat.",
+  "tags": [
+   "Ambisius",
+   "Gesit",
+   "Kreatif"
+  ],
+  "gunTag": "Proyektil",
+  "heroType": "Mystic",
+  "weaponName": "Solusi Kreatif",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Jauh"
+  ]
+ },
+ "hero_nurse": {
+  "name": "Nurse Harrow",
+  "searchName": "Nurse Harrow",
+  "lore": "Sebagai tokoh penting di Bangsal Kerasukan Marble Hill, Nurse Harrow telah mendedikasikan hidupnya untuk memerangi entitas supranatural yang merasuki manusia. Dengan perpaduan antara welas asih dan ketegasan, serta sikap realistis yang objektif, Harrow dipandang sebagai orang suci oleh sebagian pasien, sementara yang lain menganggapnya sebagai sosok yang kejam. Mungkin, kedua anggapan itu sama-sama benar.<br><br>Siapa pun yang masih berpikiran waras pasti akan bertanya-tanya: bagaimana dan mengapa ia mengumpulkan rasa sakit para pasien ke dalam tas medis miliknya?  Namun, tidak ada seorang pun yang bisa menyanggah hasil dari program pengobatannya... betapa pun kejamnya metode yang digunakan.",
+  "tags": [
+   "Tegas",
+   "Menyeramkan",
+   "Penyelamat"
+  ],
+  "gunTag": "Proyektil",
+  "weaponName": "Kode Biru",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Jauh"
+  ]
+ },
+ "hero_baba": {
+  "name": "Baba",
+  "searchName": "Baba",
+  "lore": "Ada beberapa hal yang paling ingin dialami oleh penduduk Kota Cursed Apple selama hidupnya.<br><br>Menonton pertunjukan Broadway.<br>Berseluncur es di Rockefeller Center selama musim liburan Natal.<br>Diteriaki oleh nenek-nenek yang sedang memberi makan kawanan merpati di taman.<br><br>Karena Baba bukanlah seorang nenek-nenek biasa yang memberi makan merpati, dia adalah institusi.  Kekuatan alam yang tersulam di sejarah Kota New York.  Apakah benar dia selalu duduk di bangku yang sama setiap hari, tak peduli hari hujan atau cerah, selama 50 tahun terakhir?  Mungkin.  Atau, dia sebenarnya adalah pemimpin dari Perkumpulan Penyihir SoHo?  Tak ada yang tahu.  Namun, satu hal yang pasti... dia orang asli New York. Dan dia tidak akan tinggal diam saat turis-turis menghancurkan Manhattan untuk meraih kekuatan.",
+  "tags": [
+   "Mengekeh",
+   "Manik-manik",
+   "Mengutuk"
+  ],
+  "gunTag": "Artileri Berat",
+  "heroType": "Mystic",
+  "weaponName": "Spesial Malam Bunko",
+  "weaponAttributes": [
+   "Tembakan Beruntun",
+   "Jarak Jauh"
+  ]
+ }
+}

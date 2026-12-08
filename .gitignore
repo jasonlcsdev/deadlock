@@ -1,0 +1,13 @@
+# Outil tiers (Source2Viewer-CLI) : se telecharge, voir README
+tools/
+
+# Sorties regenerables depuis les fichiers du jeu (node scripts/build-all.mjs --models)
+extract/
+media/
+
+node_modules/
+
+# test3d : copies de three.js, du modele et des textures d'Infernus, captures
+test3d/three/
+test3d/*.glb
+test3d/*.png

@@ -1,0 +1,6413 @@
+{
+ "upgrade_clip_size": {
+  "name": "Erweitertes Magazin",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Max. Munition",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "max. Munition"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   }
+  }
+ },
+ "upgrade_non_player_bonus": {
+  "name": "Monster-Kugeln",
+  "labels": {
+   "NonPlayerBonusWeaponPower": {
+    "label": "Waffenschaden gegen NSC",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden gegen NSC"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   },
+   "NonPlayerBulletResist": {
+    "label": "Kugelresistenz gegen NSC",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz gegen NSC"
+   }
+  }
+ },
+ "upgrade_non_player_bonus_sacrifice": {
+  "name": "Kultopfer",
+  "desc": "Kann auf einen gegnerischen Infanteristen oder eine neutrale Einheit angewendet werden. Verschlingt das Ziel und gewährt <span class=\"highlight\">{s:BonusSoulsPct} % der normalen Seelen</span> sowie einen lang anhaltenden Stärkungseffekt.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "Waffenschaden gegen NSC",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden gegen NSC"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   },
+   "NonPlayerBulletResist": {
+    "label": "Kugelresistenz gegen NSC",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz gegen NSC"
+   },
+   "BonusSoulsPct": {
+    "label": "Bonusseelen",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Bonusseelen"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "BonusAbilityCharges": {
+    "label": "Bonusaufladung(en) für Fähigkeit",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonusaufladung(en) für Fähigkeit"
+   },
+   "TechRangeMultiplier": {
+    "label": "Fähigkeitsreichweite",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsreichweite"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_chain_lightning": {
+  "name": "Tesla-Kugeln",
+  "desc": "Deine Kugeln haben eine Chance, Dein Ziel zu <span class=\"highlight\">schocken</span>. Der <span class=\"highlight\">Schock</span> springt auf einen Gegner in der Nähe über.",
+  "labels": {
+   "ProcCooldown": {
+    "label": "max. Zufügungshäufigkeit",
+    "postfix": " s",
+    "postvalue": "max. Zufügungshäufigkeit"
+   },
+   "DamagePerChain": {
+    "label": "Schockschaden",
+    "postvalue": "Schockschaden"
+   },
+   "BonusPerChain": {
+    "label": "Schaden bei Sprung",
+    "postvalue": "Schaden bei Sprung"
+   },
+   "ChainRadius": {
+    "label": "Sprungradius",
+    "postfix": " m",
+    "postvalue": "Sprungradius"
+   },
+   "ProcChance": {
+    "label": "Auslösechance",
+    "postfix": " %",
+    "postvalue": "Auslösechance"
+   },
+   "ChainCount": {
+    "label": "max. Sprünge",
+    "postvalue": "max. Sprünge"
+   }
+  }
+ },
+ "upgrade_capacitor": {
+  "name": "Kondensator",
+  "desc": "Feuert ein Projektil ab, das {g:citadel_inline_attribute:'SpiritDamage'} zufügt, stark verlangsamt (die Verlangsamung nimmt allmählich wieder ab), den <span class=\"highlight\">Ausdauereinsatz verhindert</span> sowie <span class=\"highlight\">Fähigkeiten und Gegenstände mit Bewegungskomponente</span> <span class=\"highlight\">verstummen</span> lässt.",
+  "sections": {
+   "upgrade_chain_lightning_desc": "Deine Kugeln haben eine Chance, Dein Ziel zu <span class=\"highlight\">schocken</span>. Der <span class=\"highlight\">Schock</span> springt auf einen Gegner in der Nähe über.",
+   "upgrade_capacitor_desc": "Feuert ein Projektil ab, das {g:citadel_inline_attribute:'SpiritDamage'} zufügt, stark verlangsamt (die Verlangsamung nimmt allmählich wieder ab), den <span class=\"highlight\">Ausdauereinsatz verhindert</span> sowie <span class=\"highlight\">Fähigkeiten und Gegenstände mit Bewegungskomponente</span> <span class=\"highlight\">verstummen</span> lässt."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "ProcCooldown": {
+    "label": "max. Zufügungshäufigkeit",
+    "postfix": " s",
+    "postvalue": "max. Zufügungshäufigkeit"
+   },
+   "DamagePerChain": {
+    "label": "Schockschaden",
+    "postvalue": "Schockschaden"
+   },
+   "BonusPerChain": {
+    "label": "Schaden bei Sprung",
+    "postvalue": "Schaden bei Sprung"
+   },
+   "ChainRadius": {
+    "label": "Sprungradius",
+    "postfix": " m",
+    "postvalue": "Sprungradius"
+   },
+   "ProcChance": {
+    "label": "Auslösechance",
+    "postfix": " %",
+    "postvalue": "Auslösechance"
+   },
+   "ChainCount": {
+    "label": "max. Sprünge",
+    "postvalue": "max. Sprünge"
+   },
+   "Damage": {
+    "label": "Schaden",
+    "postvalue": "Schaden"
+   },
+   "MaxSlowPercent": {
+    "label": "Max. Bewegungstempo",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "max. Bewegungstempo"
+   },
+   "SlowDuration": {
+    "label": "Verlangsamungsdauer",
+    "postfix": " s",
+    "postvalue": "Verlangsamungs­dauer"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   }
+  }
+ },
+ "upgrade_hollow_point_rounds": {
+  "name": "Hohlspitz-Kugeln",
+  "desc": "Du fügst zusätzlichen <span class=\"highlight\">Waffenschaden</span> zu und Deine Kugeln reduzieren die <span class=\"highlight\">Kugelresistenz</span> von Gegnern, wenn Du über <span class=\"highlight\">mehr als {s:LifeThreshold} % der Lebenspunkte verfügst</span>.",
+  "labels": {
+   "LifeThreshold": {
+    "postfix": " %"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "BulletArmorReduction": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "DebuffDuration": {
+    "label": "Schwächungs­dauer",
+    "postfix": " s",
+    "postvalue": "Schwächungs­dauer"
+   }
+  }
+ },
+ "upgrade_pristine_emblem": {
+  "name": "Durchdringende Kugeln",
+  "desc": "Deine Angriffe fügen zusätzlichen <span class=\"highlight\">Waffenschaden</span> gegen <span class=\"highlight\">Gegner</span> zu, wenn diese über <span class=\"highlight\">mehr als {s:EnemyLifeThreshold} % ihrer Lebenspunkte</span> verfügen.",
+  "labels": {
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "EnemyLifeThreshold": {
+    "postfix": " %"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Kugeltempo",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugeltempo"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "BaseAttackDamagePercentBonus": {
+    "label": "Waffenschaden",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   }
+  }
+ },
+ "upgrade_high_velocity_mag": {
+  "name": "Rasante Kugeln",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Kugeltempo",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugeltempo"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   }
+  }
+ },
+ "upgrade_lifestrike_gauntlets": {
+  "name": "Nahkampf­lebensraub",
+  "desc": "Dein nächster <span class=\"highlight\">Nahkampfangriff</span> <span class=\"highlight\">heilt Dich</span>.<br><br><span class=\"diminish\">Nicht-Helden gewähren nur {s:NonHeroHealPct} % der Heilung.<br>Bei leichten Nahkampfangriffen erhöht sich die Abklingzeit um das {s:LightMeleeCooldownMult}-fache </span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Nahkampfschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Nahkampfschaden"
+   },
+   "LifestrikeHeal": {
+    "label": "Heilung bei Nahkampftreffer",
+    "postvalue": "Heilung bei Nahkampftreffer"
+   }
+  }
+ },
+ "upgrade_melee_rebuttal": {
+  "name": "Widerstand",
+  "desc": "Wenn Du einen Nahkampfangriff eines gegnerischen Helden erfolgreich <span class=\"highlight\">parierst</span>, wirst Du um den parierten Schaden <span class=\"highlight\">geheilt</span> und fügst dem Ziel Schaden in derselben Höhe zu. Außerdem erhältst Du temporär <span class=\"highlight\">erhöhten Schaden</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "ParryCooldownReduction": {
+    "label": "Abklingzeit für Parieren",
+    "prefix": "−",
+    "postfix": " s",
+    "postvalue": "Abklingzeit für Parieren"
+   },
+   "BuffDuration": {
+    "label": "Stärkungsdauer",
+    "postfix": " s",
+    "postvalue": "Stärkungsdauer"
+   },
+   "BonusDamagePercent": {
+    "label": "Bonusschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Bonusschaden"
+   },
+   "ParrySuccessHealPercentage": {
+    "label": "parierter Schaden als Heilung",
+    "postfix": " %",
+    "postvalue": "parierter Schaden als Heilung"
+   },
+   "MeleeResistPercent": {
+    "label": "Nahkampfresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Nahkampfresistenz"
+   }
+  }
+ },
+ "upgrade_counterspell": {
+  "name": "Gegenzauber",
+  "desc": "Deine nächste Parade <span class=\"highlight\">negiert den Schaden und die Effekte von gegnerischen Fähigkeiten und Gegenständen</span>. Wenn ein Zauber erfolgreich pariert wird, erhältst Du {g:citadel_inline_attribute:'MoveSpeed'}, {g:citadel_inline_attribute:'Spirit'} und wirst {g:citadel_inline_attribute:'Heal'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "SpiritPower": {
+    "label": "Magiekraft",
+    "prefix": "+",
+    "postvalue": "Magiekraft"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "BuffDuration": {
+    "label": "Stärkungsdauer",
+    "postfix": " s",
+    "postvalue": "Stärkungsdauer"
+   },
+   "SpellParryDuration": {
+    "label": "Abwehrdauer für Zauber",
+    "postfix": " s",
+    "postvalue": "Abwehrdauer für Zauber"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "SpiritPowerInnate": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postvalue": "Magiekraft"
+   },
+   "HealOnSuccess": {
+    "label": "Heilung",
+    "postvalue": "Heilung"
+   }
+  }
+ },
+ "upgrade_weighted_shots": {
+  "name": "Bleikugeln",
+  "desc": "Wenn Du Gegnern die benötigte Anzahl aufeinanderfolgender Treffer mit Deinen Kugeln zufügst, werden diese mit einem Schwächungseffekt belegt, der deren <span class=\"highlight\">Bewegungstempo</span> verlangsamt.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "StatusResistancePercent": {
+    "label": "Schwächungsresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Schwächungsresistenz"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Ausdauer­regeneration",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Ausdauer­regeneration"
+   },
+   "SlowPercent": {
+    "label": "Bewegungstempo",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Bewegungstempo"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Spurtdistanz",
+    "postfix": " %",
+    "postvalue": "Spurtdistanz"
+   },
+   "SlowDuration": {
+    "label": "Verlangsamungsdauer",
+    "postfix": " s",
+    "postvalue": "Verlangsamungs­dauer"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   }
+  }
+ },
+ "upgrade_close_range": {
+  "name": "Nahbereich",
+  "desc": "Du fügst zusätzlichen <span class=\"highlight\">Waffenschaden</span> zu, wenn Du Dich in <span class=\"highlight\">unmittelbarer Nähe</span> Deines Ziels befindest.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Nahbereich",
+    "postfix": " m",
+    "postvalue": "Nahbereich"
+   },
+   "MeleeResistPercent": {
+    "label": "Nahkampfresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Nahkampfresistenz"
+   }
+  }
+ },
+ "upgrade_long_range": {
+  "name": "Zielfernrohr",
+  "desc": "Du fügst zusätzlichen <span class=\"highlight\">Waffenschaden</span> zu, wenn Du Dich <span class=\"highlight\">jenseits der erforderlichen Mindestdistanz</span> Deines Ziels befindest.",
+  "labels": {
+   "LongRangeBonusWeaponPower": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "min. Distanz",
+    "postfix": " m",
+    "postvalue": "min. Distanz"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   },
+   "BonusAttackRangePercent": {
+    "label": "Reichweite bis Schadensreduzierung",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Reichweite bis Schadensreduzierung"
+   }
+  }
+ },
+ "upgrade_slowing_bullets": {
+  "name": "Hemmende Kugeln",
+  "desc": "Wenn Du Gegnern die benötigte Anzahl aufeinanderfolgender Treffer mit Deinen Kugeln zufügst, werden diese mit einem Schwächungseffekt belegt, der deren <span class=\"highlight\">Bewegungstempo</span> verlangsamt.",
+  "labels": {
+   "SlowPercent": {
+    "label": "Bewegungstempo",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Bewegungstempo"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Spurtdistanz",
+    "postfix": " %",
+    "postvalue": "Spurtdistanz"
+   },
+   "SlowDuration": {
+    "label": "Verlangsamungsdauer",
+    "postfix": " s",
+    "postvalue": "Verlangsamungs­dauer"
+   }
+  }
+ },
+ "upgrade_inhibitor": {
+  "name": "Inhibitor",
+  "desc": "Wenn Du Gegnern die benötigte Anzahl aufeinanderfolgender Treffer mit Deinen Kugeln zufügst, werden diese mit einem Schwächungseffekt belegt, der den <span class=\"highlight\">ausgehenden Schaden</span> sowie die <span class=\"highlight\">Heilung</span> des Ziels reduziert.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "DebuffDuration": {
+    "label": "Schwächungs­dauer",
+    "postfix": " s",
+    "postvalue": "Schwächungs­dauer"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Schadensmalus",
+    "postfix": " %",
+    "postvalue": "Schadensmalus"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Eingehende Heilung",
+    "prefix": "",
+    "postfix": " %",
+    "postvalue": "eingehende Heilung"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Eingehende Heilung",
+    "postfix": " %",
+    "postvalue": "eingehende Heilung"
+   }
+  }
+ },
+ "upgrade_tech_defense_shredders": {
+  "name": "Antimagische Kugeln",
+  "desc": "Deine Kugeln fügen einen Schwächungseffekt zu, der die <span class=\"highlight\">Magieresistenz</span> des Ziels reduziert und Dir und Deinen Verbündeten <span class=\"highlight\">Magielebensraub</span> gegen dieses Ziel gewährt.",
+  "labels": {
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "DebuffDuration": {
+    "label": "Schwächungs­dauer",
+    "postfix": " s",
+    "postvalue": "Schwächungs­dauer"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Magielebensraub",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magielebensraub"
+   }
+  }
+ },
+ "upgrade_dps_aura": {
+  "name": "Heroische Aura",
+  "desc": "Gewährt verbündeten Einheiten in der Nähe <span class=\"highlight\">Kugelresistenz</span>.",
+  "sections": {
+   "upgrade_dps_aura_desc": "Gewährt verbündeten Einheiten in der Nähe <span class=\"highlight\">Kugelresistenz</span>.",
+   "upgrade_dps_aura_active_desc": "Gewährt Dir und Deinen Verbündeten <span class=\"highlight\">{g:citadel_inline_attribute:'MoveSpeed'}</span> und <span class=\"highlight\">{g:citadel_inline_attribute:'FireRate'}</span>. <span class=\"highlight\">Infanteristen</span> erhalten den doppelten Wert."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "ActiveRadius": {
+    "label": "Radius (aktiv)",
+    "postfix": " m",
+    "postvalue": "Radius (aktiv)"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   }
+  }
+ },
+ "upgrade_targeted_silence": {
+  "name": "Welle der Verstummung",
+  "desc": "Feuert ein sich ausbreitendes Projektil ab, das Gegner für eine kurze Zeit <span class=\"highlight\">verstummen</span> lässt und beim Aufprall Schaden zufügt.<br><br><span class=\"diminish\">Die Verstummung bricht kanalisierende Fähigkeiten nicht ab.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "Damage": {
+    "label": "Schaden",
+    "postvalue": "Schaden"
+   }
+  }
+ },
+ "upgrade_proc_silence": {
+  "name": "Verstummer",
+  "desc": "Wenn Du Gegnern die benötigte Anzahl aufeinanderfolgender Treffer mit Deinen Kugeln zufügst, werden diese mit einem Schwächungseffekt belegt, der sie <span class=\"highlight\">verstummen</span> lässt. Betroffene Gegner sind für <span class=\"highlight\">{s:ImmunityDuration} s</span> nach dem Ablauf des Effekts dagegen immun.",
+  "sections": {
+   "upgrade_proc_silence_debuff_desc": "Deine Kugeln reduzieren den <span class=\"highlight\">ausgehenden Magieschaden</span> des Ziels.",
+   "upgrade_proc_silence_desc": "Wenn Du Gegnern die benötigte Anzahl aufeinanderfolgender Treffer mit Deinen Kugeln zufügst, werden diese mit einem Schwächungseffekt belegt, der sie <span class=\"highlight\">verstummen</span> lässt. Betroffene Gegner sind für <span class=\"highlight\">{s:ImmunityDuration} s</span> nach dem Ablauf des Effekts dagegen immun."
+  },
+  "labels": {
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "TechDamageReduction": {
+    "label": "Magieschadens­reduzierung",
+    "postfix": " %",
+    "postvalue": "Magieschadens­reduzierung"
+   },
+   "SilenceDuration": {
+    "label": "Verstummungsdauer",
+    "postfix": " s",
+    "postvalue": "Verstummungsdauer"
+   },
+   "DebuffDuration": {
+    "label": "Schwächungs­dauer",
+    "postfix": " s",
+    "postvalue": "Schwächungs­dauer"
+   },
+   "ImmunityDuration": {
+    "label": "Immunitätsdauer",
+    "postfix": " s",
+    "postvalue": "Immunitätsdauer"
+   }
+  }
+ },
+ "upgrade_berserker": {
+  "name": "Berserker",
+  "desc": "Dein <span class=\"highlight\">Waffenschaden</span> erhöht sich, wenn Du wiederholt Schaden erleidest.",
+  "labels": {
+   "DamageDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "DamageToStack": {
+    "label": "Erlittener Schaden zu Instanz",
+    "postvalue": "erlittener Schaden zu Instanz"
+   },
+   "WeaponPowerPerStack": {
+    "label": "Waffenschaden pro Instanz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden pro Instanz"
+   },
+   "MaxStacks": {
+    "label": "max. Instanzen",
+    "postvalue": "max. Instanzen"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   }
+  }
+ },
+ "upgrade_fervor": {
+  "name": "Raserei",
+  "desc": "Wenn Du über <span class=\"highlight\">weniger als {s:LowHealthThreshold} % Deiner LP verfügst</span>, erhältst Du für eine bestimmte Zeit Boni auf Deine Attribute und aktuell auf Dich wirkende Schwächungseffekte werden reduziert.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "LowHealthThreshold": {
+    "label": "Lebenspunkteschwelle",
+    "postfix": " %",
+    "postvalue": "Lebenspunkteschwelle"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "BulletLifestealPercent": {
+    "label": "Kugellebensraub",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugellebensraub"
+   },
+   "FervorMovespeed": {
+    "label": "Bewegungstempo",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "FervorFireRate": {
+    "label": "Feuerrate",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "FervorStatusResistancePercent": {
+    "label": "Schwächungsresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Schwächungsresistenz"
+   }
+  }
+ },
+ "upgrade_siphon_bullets": {
+  "name": "Schröpfende Kugeln",
+  "desc": "Deine Kugeln stehlen Gegnern temporär einen <span class=\"highlight\">Prozentsatz ihrer max. Lebenspunkte</span>. Gegner erhalten ihre gestohlenen Lebenspunkte zurück, wenn der Schwächungseffekt abläuft.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "MaxStacks": {
+    "label": "max. Instanzen",
+    "postvalue": "max. Instanzen"
+   },
+   "StealDuration": {
+    "label": "Stehldauer",
+    "postfix": " s",
+    "postvalue": "Stehldauer"
+   },
+   "ProcCooldown": {
+    "label": "max. Zufügungshäufigkeit",
+    "postfix": " s",
+    "postvalue": "max. Zufügungshäufigkeit"
+   },
+   "HealthStealPctHero": {
+    "label": "Max. gestohlene LP",
+    "postfix": " %",
+    "postvalue": "max. gestohlene LP"
+   }
+  }
+ },
+ "upgrade_headshot_booster": {
+  "name": "Kopfschuss-Verstärker",
+  "desc": "Dein nächster <span class=\"highlight\">Kopfschuss</span> gegen einen gegnerischen Helden fügt {g:citadel_inline_attribute:'BonusWeaponDamage'} zu.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Bonusschaden bei Kopfschuss",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonusschaden bei Kopfschuss"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "ProcChance": {
+    "label": "Auslösechance",
+    "postfix": " %",
+    "postvalue": "Auslösechance"
+   }
+  }
+ },
+ "upgrade_headshot_booster2": {
+  "name": "Schwächender Kopfschuss",
+  "desc": "<span class=\"highlight\">Kopfschüsse</span> reduzieren die <span class=\"highlight\">Kugelresistenz</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "BulletResistReduction": {
+    "label": "Kugelresistenz",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "DebuffDuration": {
+    "label": "Schwächungs­dauer",
+    "postfix": " s",
+    "postvalue": "Schwächungs­dauer"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_sharpshooter": {
+  "name": "Scharf­schütze",
+  "desc": "Du fügst zusätzlichen <span class=\"highlight\">Waffenschaden</span> zu, wenn Du Dich <span class=\"highlight\">jenseits der erforderlichen Mindestdistanz</span> Deines Ziels befindest.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "LongRangeBonusWeaponPower": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "min. Distanz",
+    "postfix": " m",
+    "postvalue": "min. Distanz"
+   },
+   "BonusAttackRangePercent": {
+    "label": "Reichweite bis Schadensreduzierung",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Reichweite bis Schadensreduzierung"
+   },
+   "BonusZoomPercent": {
+    "label": "Reichweite für Waffenzoom",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Reichweite für Waffenzoom"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Kugeltempo",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugeltempo"
+   }
+  }
+ },
+ "upgrade_headhunter": {
+  "name": "Kopfjäger",
+  "desc": "Dein nächster <span class=\"highlight\">Kopfschuss</span> gegen einen gegnerischen Helden fügt {g:citadel_inline_attribute:'BonusWeaponDamage'} zu, {g:citadel_inline_attribute:'Heals'} Dich und gewährt Dir für kurze Zeit {g:citadel_inline_attribute:'BonusMoveSpeed'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Bonusschaden bei Kopfschuss",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonusschaden bei Kopfschuss"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "HealPercentPerHeadshot": {
+    "label": "Heilung pro Kopfschuss",
+    "postfix": " %",
+    "postvalue": "Heilung pro Kopfschuss"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Bewegungstempobonus (Dauer)",
+    "postfix": " s",
+    "postvalue": "Bewegungstempobonus (Dauer)"
+   },
+   "ProcChance": {
+    "label": "Auslösechance",
+    "postfix": " %",
+    "postvalue": "Auslösechance"
+   }
+  }
+ },
+ "upgrade_spellslinger_headshots": {
+  "name": "Magieriss",
+  "desc": "Deine Kugeln fügen einen Schwächungseffekt zu, der die <span class=\"highlight\">Magieresistenz</span> des Ziels reduziert und Dir und Deinen Verbündeten <span class=\"highlight\">Magielebensraub</span> gegen dieses Ziel gewährt.",
+  "sections": {
+   "upgrade_spellslinger_headshots_part1_desc": "Deine Kugeln fügen einen Schwächungseffekt zu, der die <span class=\"highlight\">Magieresistenz</span> des Ziels reduziert und Dir und Deinen Verbündeten <span class=\"highlight\">Magielebensraub</span> gegen dieses Ziel gewährt.",
+   "upgrade_spellslinger_headshots_part2_desc": "<span class=\"highlight\">Kopfschüsse</span> reduzieren zunehmend die <span class=\"highlight\">Magieresistenz</span> des Ziels."
+  },
+  "labels": {
+   "ProcCooldown": {
+    "label": "max. Zufügungshäufigkeit",
+    "postfix": " s",
+    "postvalue": "max. Zufügungshäufigkeit"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "MaxStacks": {
+    "label": "max. Instanzen",
+    "postvalue": "max. Instanzen"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Magielebensraub",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magielebensraub"
+   },
+   "MagicResistReduction": {
+    "label": "Magieresistenz bei Kopfschuss",
+    "postfix": " %",
+    "postvalue": "Magieresistenz bei Kopfschuss"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "DebuffDuration": {
+    "label": "Schwächungs­dauer",
+    "postfix": " s",
+    "postvalue": "Schwächungs­dauer"
+   }
+  }
+ },
+ "upgrade_banshee_slugs": {
+  "name": "Verkrüppelnder Kopfschuss",
+  "desc": "<span class=\"highlight\">Kopfschüsse</span> reduzieren die <span class=\"highlight\">Kugel- und Magieresistenz sowie die eingehende Heilung</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "BulletResistReduction": {
+    "label": "Kugelresistenz",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "MagicResistReduction": {
+    "label": "Magieresistenz",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Eingehende Heilung",
+    "prefix": "",
+    "postfix": " %",
+    "postvalue": "eingehende Heilung"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Eingehende Heilung",
+    "postfix": " %",
+    "postvalue": "eingehende Heilung"
+   },
+   "DebuffDuration": {
+    "label": "Schwächungs­dauer",
+    "postfix": " s",
+    "postvalue": "Schwächungs­dauer"
+   }
+  }
+ },
+ "upgrade_crackshot": {
+  "name": "Mystische Kugel",
+  "desc": "Deine nächste Kugel fügt zusätzlich {g:citadel_inline_attribute:'SpiritDamage'} zu.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "ProcChance": {
+    "label": "Auslösechance",
+    "postfix": " %",
+    "postvalue": "Auslösechance"
+   },
+   "ProcCooldown": {
+    "label": "max. Zufügungshäufigkeit",
+    "postfix": " s",
+    "postvalue": "max. Zufügungshäufigkeit"
+   },
+   "ProcBonusMagicDamage": {
+    "label": "Magieschaden",
+    "prefix": "{s:sign}",
+    "postvalue": "Magieschaden"
+   },
+   "SpiritPower": {
+    "label": "Magiekraft",
+    "prefix": "+",
+    "postvalue": "Magiekraft"
+   }
+  }
+ },
+ "upgrade_critshot": {
+  "name": "Glückstreffer",
+  "desc": "Deine Kugeln haben eine Chance, verstärkt zu werden, wodurch sie bei einem Treffer zusätzlichen <span class=\"highlight\">Waffenschaden</span> zufügen.<br><span class=\"diminish\">Der zusätzliche Schaden wirkt nicht als kritischer Schaden.</span>",
+  "labels": {
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "ProcChance": {
+    "label": "Auslösechance",
+    "postfix": " %",
+    "postvalue": "Auslösechance"
+   },
+   "CritDamagePercent": {
+    "label": "Bonuswaffenschaden",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Bonuswaffenschaden"
+   },
+   "BonusClipSizePercent": {
+    "label": "Max. Munition",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "max. Munition"
+   }
+  }
+ },
+ "upgrade_close_quarter_combat": {
+  "name": "Geschärftes Bajonett",
+  "desc": "Du fügst zusätzlichen <span class=\"highlight\">Waffenschaden</span> zu und Deine Kugeln <span class=\"highlight\">verlangsamen das Bewegungstempo</span> Deines Gegners, wenn Du Dich in <span class=\"highlight\">unmittelbarer Nähe</span> Deines Ziels befindest.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "SlowPercent": {
+    "label": "Bewegungstempo",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Bewegungstempo"
+   },
+   "SlowDuration": {
+    "label": "Verlangsamungsdauer",
+    "postfix": " s",
+    "postvalue": "Verlangsamungs­dauer"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Nahbereich",
+    "postfix": " m",
+    "postvalue": "Nahbereich"
+   },
+   "MeleeResistPercent": {
+    "label": "Nahkampfresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Nahkampfresistenz"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_toxic_bullets": {
+  "name": "Giftige Kugeln",
+  "desc": "Wenn Du Gegnern die benötigte Anzahl aufeinanderfolgender Treffer mit Deinen Kugeln zufügst, <span class=\"highlight\">bluten diese aus</span> und erleiden kontinuierlich <span class=\"highlight\">einen Prozentsatz</span> ihrer <span class=\"highlight\">max. Lebenspunkte</span> als Schaden. Reduziert auch die <span class=\"highlight\">eingehende Heilung</span> des ausblutenden Ziels.",
+  "labels": {
+   "DotHealthPercent": {
+    "label": "Ausblutungsschaden",
+    "postfix": " % Schaden pro Sek.",
+    "postvalue": "Ausblutungsschaden"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Eingehende Heilung",
+    "prefix": "",
+    "postfix": " %",
+    "postvalue": "eingehende Heilung"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Eingehende Heilung",
+    "postfix": " %",
+    "postvalue": "eingehende Heilung"
+   }
+  }
+ },
+ "upgrade_ricochet": {
+  "name": "Querschläger-Kugeln",
+  "desc": "Deine Kugeln <span class=\"highlight\">prallen ab</span> und treffen Gegner in der Nähe Deines Ziels, die ggf. die <span class=\"highlight\">Treffereffekte der Kugeln</span> sowie einen <span class=\"highlight\">Prozentsatz des ursprünglichen Schadens </span> zufügen.",
+  "labels": {
+   "RicochetDamagePercent": {
+    "label": "Querschläger-Schaden",
+    "postfix": " %",
+    "postvalue": "Querschläger-Schaden"
+   },
+   "RicochetRadius": {
+    "label": "Querschläger-Reichweite",
+    "postfix": " m",
+    "postvalue": "Querschläger-Reichweite"
+   },
+   "RicochetTargets": {
+    "label": "Querschläger-Ziele",
+    "postvalue": "Querschläger-Ziele"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   }
+  }
+ },
+ "upgrade_health": {
+  "name": "Zusätzliche Lebenspunkte",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_vampire": {
+  "name": "Kugellebensraub",
+  "labels": {
+   "BulletLifestealPercent": {
+    "label": "Kugellebensraub",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugellebensraub"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   }
+  }
+ },
+ "upgrade_debuff_reducer": {
+  "name": "Schwächungs­reduzierer",
+  "desc": "Reduziert die <span class=\"highlight\">Dauer</span> aller Schwächungseffekte, die auf Dich wirken.",
+  "labels": {
+   "StatusResistancePercent": {
+    "label": "Schwächungsresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Schwächungsresistenz"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_reduce_debuff_duration": {
+  "name": "Magie der Entzauberung",
+  "desc": "<span class=\"highlight\">Entfernt alle Schwächungseffekte von nicht-ultimativen Fähigkeiten</span>, die aktuell auf Dich wirken. Falls ein Schwächungseffekt entfernt wurde, <span class=\"highlight\">heilst Du Dich</span> und erhältst zusätzliches <span class=\"highlight\">Bewegungstempo</span>.<br><span class=\"diminish\">Kann nicht eingesetzt werden, wenn Du betäubt oder in Schlaf versetzt wurdest.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "BuffDuration": {
+    "label": "Stärkungsdauer",
+    "postfix": " s",
+    "postvalue": "Stärkungsdauer"
+   },
+   "HealOnActivate": {
+    "label": "Heilung",
+    "postvalue": "Heilung"
+   }
+  }
+ },
+ "upgrade_tech_purge": {
+  "name": "Verstärkte Magierüstung",
+  "desc": "Du erhältst zusätzliche <span class=\"highlight\">Magieresistenz</span>, wenn Du über <span class=\"highlight\">weniger als {s:HealthThreshold} % der Lebenspunkte</span> verfügst.",
+  "labels": {
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   }
+  }
+ },
+ "upgrade_improved_bullet_armor": {
+  "name": "Verstärkte Kugelrüstung",
+  "desc": "Du erhältst zusätzliche <span class=\"highlight\">Kugelresistenz</span>, wenn Du über <span class=\"highlight\">weniger als {s:HealthThreshold} % der Lebenspunkte</span> verfügst.",
+  "labels": {
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   }
+  }
+ },
+ "upgrade_metal_skin": {
+  "name": "Metallhaut",
+  "desc": "Du wirst immun gegen <span class=\"highlight\">Kugelschaden</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "ActiveMoveSpeedPenalty": {
+    "label": "Bewegungstempomalus (aktiv)",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempomalus (aktiv)"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Spurtdistanz",
+    "postfix": " %",
+    "postvalue": "Spurtdistanz"
+   },
+   "GravityScale": {
+    "label": "Schwerkraftmodifikator",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Schwerkraftmodifikator"
+   }
+  }
+ },
+ "upgrade_healing_booster": {
+  "name": "Heilungsverstärker",
+  "desc": "Erhöht die Effektivität Deiner <span class=\"highlight\">Heilung</span>.",
+  "labels": {
+   "HealAmpCastPercent": {
+    "label": "Ausgehende Heilung",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "ausgehende Heilung"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": " %"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   }
+  }
+ },
+ "upgrade_chonky": {
+  "name": "Seelenkraft",
+  "desc": "Wenn Du eine bestimmte Zeit lang keinen Schaden erlitten hast, erhältst Du Lebensregeneration.",
+  "sections": {
+   "upgrade_chonky_desc": "Wenn Du eine bestimmte Zeit lang keinen Schaden erlitten hast, erhältst Du Lebensregeneration.",
+   "upgrade_chonky_high_health_passive_desc": "Du erhältst zusätzliches <span class=\"highlight\">Bewegungstempo</span>, wenn Du über <span class=\"highlight\">mehr als {s:HealthThreshold} % der Lebenspunkte verfügst</span>."
+  },
+  "labels": {
+   "RestoreDelay": {
+    "label": "Wiederherstellungsverzögerung",
+    "prefix": "{s:sign}",
+    "postfix": " s",
+    "postvalue": "Wiederherstellungsverzögerung"
+   },
+   "HealLifePercentOutOfCombat": {
+    "label": "Lebensregeneration (max. LP)",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Lebensregeneration (max. LP)"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_damage_recycler": {
+  "name": "Aderlasser",
+  "desc": "Reduziert die Effektivität von durch Gegner zugefügte <span class=\"highlight\">Heilungsreduzierung</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Magielebensraub",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magielebensraub"
+   },
+   "BulletLifestealPercent": {
+    "label": "Kugellebensraub",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugellebensraub"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_sprint_booster": {
+  "name": "Stiefel des Sprinters",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   }
+  }
+ },
+ "upgrade_trophy_collector": {
+  "name": "Trophäen-Sammler",
+  "desc": "Immer wenn Du einen <span class=\"highlight\">Assist oder Kill</span> erzielst, erhältst Du <span class=\"highlight\">Sprinttempo</span>, <span class=\"highlight\">Fähigkeitsreichweite</span> und <span class=\"highlight\">passive Seelen</span>. Dieser Effekt summiert sich auf und bleibt über den Tod hinaus bestehen.",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   },
+   "StackingBonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   },
+   "StackingTechRangeMultiplier": {
+    "label": "Fähigkeitsreichweite",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsreichweite"
+   },
+   "StackingGoldPerMinute": {
+    "label": "Seelen pro Minute",
+    "postvalue": "Seelen pro Minute"
+   },
+   "MaxStacks": {
+    "label": "max. Instanzen",
+    "postvalue": "max. Instanzen"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "Waffenschaden gegen NSC",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden gegen NSC"
+   }
+  }
+ },
+ "upgrade_cardio_calibrator": {
+  "name": "Stiefel des Dauerläufers",
+  "desc": "Reduziert gegnerische Schwächungseffekte, die Dein <span class=\"highlight\">Bewegungstempo</span> beeinflussen.",
+  "labels": {
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "SlowResistancePercent": {
+    "label": "Verlangsamungsresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Verlangsamungsresistenz"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   }
+  }
+ },
+ "upgrade_superior_stamina": {
+  "name": "Meisterhafte Ausdauer",
+  "desc": "Du kannst einen zusätzlichen <span class=\"highlight\">Luftsprung</span> oder <span class=\"highlight\">Luftspurt</span> vor der Landung ausführen.",
+  "labels": {
+   "Stamina": {
+    "label": "Ausdauer",
+    "prefix": "{s:sign}",
+    "postvalue": "Ausdauer"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Ausdauer­regeneration",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Ausdauer­regeneration"
+   },
+   "AirMoveIncreasePercent": {
+    "label": "Sprung-/Spurtdistanz in der Luft",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Sprung-/Spurtdistanz in der Luft"
+   }
+  }
+ },
+ "upgrade_rapid_rounds": {
+  "name": "Schnellfeuer-Magazin",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   }
+  }
+ },
+ "upgrade_improved_stamina": {
+  "name": "Zusätzliche Ausdauer",
+  "labels": {
+   "Stamina": {
+    "label": "Ausdauer",
+    "prefix": "{s:sign}",
+    "postvalue": "Ausdauer"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Ausdauer­regeneration",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Ausdauer­regeneration"
+   }
+  }
+ },
+ "upgrade_bullet_armor_reduction_aura": {
+  "name": "Aura des Jägers",
+  "desc": "Reduziert die <span class=\"highlight\">Kugelresistenz</span> und <span class=\"highlight\">Feuerrate</span> von Gegnern in der Nähe. Falls sich nur ein gegnerischer Held in der Nähe befindet, wird dieser <span class=\"highlight\">Effekt verdoppelt</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "BulletArmorReduction": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "FireRateSlow": {
+    "label": "Feuerrate",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   }
+  }
+ },
+ "upgrade_grit": {
+  "name": "Gottvertrauen",
+  "desc": "Gewährt für eine kurze Zeit eine <span class=\"highlight\">Barriere</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "CombatBarrier": {
+    "label": "Barrierepunkte",
+    "postvalue": "Barrierepunkte"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   },
+   "BarrierDuration": {
+    "label": "Barrieredauer",
+    "postfix": " s",
+    "postvalue": "Barrieredauer"
+   }
+  }
+ },
+ "upgrade_weapon_shielding": {
+  "name": "Waffenschild",
+  "desc": "Immer wenn Du erheblichen {g:citadel_inline_attribute:'WeaponDamage'} von gegnerischen Helden in einem kurzen Zeitraum erleidest, erhältst Du eine <span class=\"highlight\">Barriere</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "DamageWindow": {
+    "label": "Zeitraum",
+    "postfix": " s",
+    "postvalue": "Zeitraum"
+   },
+   "DamageThreshold": {
+    "label": "Schadensschwelle",
+    "postvalue": "Schadensschwelle"
+   },
+   "CombatBarrier": {
+    "label": "Barrierepunkte",
+    "postvalue": "Barrierepunkte"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   },
+   "BarrierDuration": {
+    "label": "Barrieredauer",
+    "postfix": " s",
+    "postvalue": "Barrieredauer"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   }
+  }
+ },
+ "upgrade_spirit_bubble": {
+  "name": "Magieschild",
+  "desc": "Immer wenn Du erheblichen {g:citadel_inline_attribute:'SpiritDamage'} von gegnerischen Helden in einem kurzen Zeitraum erleidest, erhältst Du eine <span class=\"highlight\">Barriere</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "DamageWindow": {
+    "label": "Zeitraum",
+    "postfix": " s",
+    "postvalue": "Zeitraum"
+   },
+   "DamageThreshold": {
+    "label": "Schadensschwelle",
+    "postvalue": "Schadensschwelle"
+   },
+   "CombatBarrier": {
+    "label": "Barrierepunkte",
+    "postvalue": "Barrierepunkte"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   },
+   "BarrierDuration": {
+    "label": "Barrieredauer",
+    "postfix": " s",
+    "postvalue": "Barrieredauer"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   }
+  }
+ },
+ "upgrade_regenerating_bullet_shield": {
+  "name": "Kampfweste",
+  "desc": "Du erhältst <span class=\"highlight\">{g:citadel_inline_attribute:'WeaponDamage'}</span> und <span class=\"highlight\">{g:citadel_inline_attribute:'BonusFireRate'}</span>, wenn Du über <span class=\"highlight\">mehr als {s:LifeThreshold} % der Lebenspunkte verfügst</span>.",
+  "labels": {
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   },
+   "LifeThreshold": {
+    "postfix": " %"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   }
+  }
+ },
+ "upgrade_magic_shield": {
+  "name": "Wappen des Zauberers",
+  "desc": "Du erhältst <span class=\"highlight\">{g:citadel_inline_attribute:'Spirit'}</span> und <span class=\"highlight\">Abklingzeitreduzierung</span>, wenn Du über <span class=\"highlight\">mehr als {s:LifeThreshold} % der Lebenspunkte verfügst</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   },
+   "LifeThreshold": {
+    "postfix": " %"
+   },
+   "CooldownReduction": {
+    "label": "Abklingzeitred. für Fähigkeit",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Abklingzeitred. für Fähigkeit"
+   }
+  }
+ },
+ "upgrade_improved_spirit": {
+  "name": "Zusätzliche Magiekraft",
+  "labels": {
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   }
+  }
+ },
+ "upgrade_mystic_regeneration": {
+  "name": "Mystische Regeneration",
+  "desc": "Wenn Du gegnerischen Helden {g:citadel_inline_attribute:'SpiritDamage'} zufügst, erhältst Du zusätzliche {g:citadel_inline_attribute:'Regen'}. Der Effekt summiert sich auf, wenn unterschiedlichen Helden Schaden zugefügt wird.",
+  "labels": {
+   "Regeneration": {
+    "label": "Regeneration",
+    "postfix": " LP/Sek.",
+    "postvalue": "Regeneration"
+   },
+   "RegenerationDuration": {
+    "label": "Regenerationsdauer",
+    "postfix": " s",
+    "postvalue": "Regenerationsdauer"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_soaring_spirit": {
+  "name": "Verbesserte Magiekraft",
+  "labels": {
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   }
+  }
+ },
+ "upgrade_tech_overflow": {
+  "name": "Magische Sättigung",
+  "desc": "Du erhältst einen Bonus auf <span class=\"highlight\">Feuerrate</span>, <span class=\"highlight\">Magiekraft</span> und <span class=\"highlight\">Magielebensraub</span>, wenn Du Helden mit Deinen Kugeln <span class=\"highlight\">die benötigte Anzahl aufeinanderfolgender Treffer</span> zufügst.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Magielebensraub",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magielebensraub"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": " %"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "BonusSpirit": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postvalue": "Magiekraft"
+   },
+   "BonusSpiritLifesteal": {
+    "label": "Magielebensraub",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magielebensraub"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Fähigkeitsdauer",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsdauer"
+   }
+  }
+ },
+ "upgrade_return_fire": {
+  "name": "Feuererwiderung",
+  "desc": "Du <span class=\"highlight\">feuerst automatisch eine Kugel</span> auf einen beliebigen Angreifer, der Dir mit seinen Fähigkeiten oder seiner Waffe Schaden zufügt.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "BulletDamageReflectedPct": {
+    "label": "reflektierter Kugelschaden",
+    "postfix": " %",
+    "postvalue": "reflektierter Kugelschaden"
+   },
+   "SpiritDamageReflectedPct": {
+    "label": "reflektierter Magieschaden",
+    "postfix": " %",
+    "postvalue": "reflektierter Magieschaden"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   }
+  }
+ },
+ "upgrade_tech_range": {
+  "name": "Größere Erweiterung",
+  "desc": "Erhöht die <span class=\"highlight\">Reichweite</span> und den <span class=\"highlight\">Effektradius</span> Deiner Fähigkeiten und Gegenstände.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Fähigkeitsreichweite",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsreichweite"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Radius"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   }
+  }
+ },
+ "upgrade_magic_reach": {
+  "name": "Mystische Erweiterung",
+  "desc": "Veredle eine Fähigkeit, um deren <span class=\"highlight\">Reichweite</span> und <span class=\"highlight\">Effektradius</span> zu erhöhen.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Fähigkeitsreichweite",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsreichweite"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_extra_charge": {
+  "name": "Zusätzliche Aufladung",
+  "labels": {
+   "BonusAbilityCharges": {
+    "label": "Bonusaufladung(en) für Fähigkeit",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonusaufladung(en) für Fähigkeit"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Bonusmagiekraft für Fähigkeiten mit Aufladungen",
+    "prefix": "+",
+    "postvalue": "Bonusmagiekraft für Fähigkeiten mit Aufladungen"
+   }
+  }
+ },
+ "upgrade_health_stealing_magic": {
+  "name": "Magielebensraub",
+  "labels": {
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Magielebensraub",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magielebensraub"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": " %"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_bullet_resist_shredder": {
+  "name": "Reduzierte Kugelresistenz",
+  "desc": "Wenn Du einem Ziel {g:citadel_inline_attribute:'SpiritDamage'} zufügst, reduziert sich dessen <span class=\"highlight\">Kugelresistenz</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "BulletArmorReduction": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   }
+  }
+ },
+ "upgrade_mystic_reverb": {
+  "name": "Mystischer Hall",
+  "desc": "Veredelt eine Fähigkeit mit <span class=\"highlight\">Lebensraub</span>. Wenn die Fähigkeit ein Ziel trifft, wird dieses <span class=\"highlight\">verlangsamt</span> und Gegner im Umkreis des Ziels erleiden nach einer kurzen Verzögerung <span class=\"highlight\">zusätzlich einen Prozentsatz des zugefügten Schadens</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "TechDamagePercent": {
+    "postvalue": "Schaden"
+   },
+   "DelayDuration": {
+    "postvalue": "Verzögerung"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Magielebensraub",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magielebensraub"
+   },
+   "ImbueAbilityLifesteal": {
+    "label": "Lebensraub für veredelte Fähigkeit",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Lebensraub für veredelte Fähigkeit"
+   },
+   "MovementSpeedSlow": {
+    "label": "Bewegungstempo",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Bewegungstempo"
+   },
+   "MaxHealthDamage": {
+    "label": "Aktuelle LP als Bonusschaden",
+    "postfix": " %",
+    "postvalue": "aktuelle LP als Bonusschaden"
+   }
+  }
+ },
+ "upgrade_magic_burst": {
+  "name": "Mystische Explosion",
+  "desc": "Fähigkeiten, die mehr als <span class=\"highlight\">{s:MinimumDamage}</span> Schaden zufügen, fügen auch zusätzlich {g:citadel_inline_attribute:'BonusSpiritDamage'} zu. Der max. Bonusschaden wird erreicht, wenn die Wartezeit verstrichen ist.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "Damage": {
+    "label": "Bonusschaden",
+    "postvalue": "Bonusschaden"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Wartezeit",
+    "postfix": " s",
+    "postvalue": "Wartezeit"
+   }
+  }
+ },
+ "upgrade_magic_shock": {
+  "name": "Panzerschreck",
+  "desc": "Fähigkeiten, die mehr als <span class=\"highlight\">{s:MinimumDamage}</span> Schaden zufügen, fügen auch zusätzlich {g:citadel_inline_attribute:'BonusSpiritDamage'} zu. Der max. Bonusschaden wird erreicht, wenn die Wartezeit verstrichen ist. <span class=\"highlight\">Ignoriert die Magieresistenz.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "CurrentHealthDamage": {
+    "label": "Aktuelle LP als Bonusschaden",
+    "postfix": " %",
+    "postvalue": "aktuelle LP als Bonusschaden"
+   },
+   "Damage": {
+    "label": "Schaden",
+    "postvalue": "Schaden"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Wartezeit",
+    "postfix": " s",
+    "postvalue": "Wartezeit"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_magic_vulnerability": {
+  "name": "Mystische Schwachstelle",
+  "desc": "Wenn ein Gegner {g:citadel_inline_attribute:'SpiritDamage'} erleidet, wird dessen {g:citadel_inline_attribute:'SpiritResist'} reduziert.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   }
+  }
+ },
+ "upgrade_healbane": {
+  "name": "Heilungsfluch",
+  "desc": "Dein {g:citadel_inline_attribute:'SpiritDamage'} reduziert die <span class=\"highlight\">eingehende Heilung</span> des Gegners. Falls ein gegnerischer Held unter dem Einfluss dieses Effekts stirbt, wirst Du sofort um eine große Menge geheilt.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Eingehende Heilung",
+    "prefix": "",
+    "postfix": " %",
+    "postvalue": "eingehende Heilung"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Eingehende Heilung",
+    "postfix": " %",
+    "postvalue": "eingehende Heilung"
+   },
+   "HealOnKill": {
+    "label": "Heilung bei Heldenkill",
+    "postvalue": "Heilung bei Heldenkill"
+   }
+  }
+ },
+ "upgrade_magic_slow": {
+  "name": "Mystische Verlangsamung",
+  "desc": "Wenn Du einem Ziel {g:citadel_inline_attribute:'SpiritDamage'} zufügst, reduziert sich dessen <span class=\"highlight\">Bewegungstempo</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "MovementSpeedSlow": {
+    "label": "Bewegungstempo",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Bewegungstempo"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Spurtdistanz",
+    "postfix": " %",
+    "postvalue": "Spurtdistanz"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_escalating_exposure": {
+  "name": "Eskalierende Bloßstellung",
+  "desc": "Wenn Du einem Ziel {g:citadel_inline_attribute:'SpiritDamage'} zufügst, wird auch eine sich aufsummierende <span class=\"highlight\">Verstärkung</span> angewendet, die den {g:citadel_inline_attribute:'SpiritDamage'} gegen das Ziel erhöht.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "ProcCooldown": {
+    "label": "Max. Häufigkeit pro Ziel",
+    "postfix": " s",
+    "postvalue": "max. Häufigkeit pro Ziel"
+   },
+   "MagicIncreasePerStack": {
+    "label": "Magieschadens­verstärkung pro Instanz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieschadens­verstärkung pro Instanz"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "MaxStacks": {
+    "label": "max. Instanzen",
+    "postvalue": "max. Instanzen"
+   },
+   "TechArmorDamageReduction": {
+    "label": "Magieresistenz nach erl. Magieschaden",
+    "postfix": " %",
+    "postvalue": "Magieresistenz nach erl. Magieschaden"
+   }
+  }
+ },
+ "upgrade_rapid_recharge": {
+  "name": "Schnelle Aufladung",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Verzögerungsred. zw. Aufladungen",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Verzögerungsred. zw. Aufladungen"
+   },
+   "BonusAbilityCharges": {
+    "label": "Bonusaufladung(en) für Fähigkeit",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonusaufladung(en) für Fähigkeit"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Abklingzeitred. für Fähigkeiten mit Aufladungen",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Abklingzeitred. für Fähigkeiten mit Aufladungen"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Bonusmagiekraft für Fähigkeiten mit Aufladungen",
+    "prefix": "+",
+    "postvalue": "Bonusmagiekraft für Fähigkeiten mit Aufladungen"
+   }
+  }
+ },
+ "upgrade_omnicharge_pendant": {
+  "name": "Siegel der Aufladung",
+  "desc": "Veredelt eine aktive, nicht-ultimative Fähigkeit mit <span class=\"highlight\">Bonusfähigkeitsaufladungen</span>. Fähigkeiten, die bereits über Aufladungen verfügen, erhalten zusätzliche Aufladungen.",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Verzögerungsred. zw. Aufladungen",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Verzögerungsred. zw. Aufladungen"
+   },
+   "BonusAbilityCharges": {
+    "label": "Fähigkeit mit gewährten Aufladungen",
+    "prefix": "{s:sign}",
+    "postvalue": "Fähigkeit mit gewährten Aufladungen"
+   },
+   "BonusAbilityChargesNonCharge": {
+    "label": "Fähigkeit ohne gewährte Aufladungen",
+    "prefix": "{s:sign}",
+    "postvalue": "Fähigkeit ohne gewährte Aufladungen"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Abklingzeitred. für Fähigkeiten mit Aufladungen",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Abklingzeitred. für Fähigkeiten mit Aufladungen"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Bonusmagiekraft für Fähigkeiten mit Aufladungen",
+    "prefix": "+",
+    "postvalue": "Bonusmagiekraft für Fähigkeiten mit Aufladungen"
+   }
+  }
+ },
+ "upgrade_magic_tempo": {
+  "name": "Abklingzeitraffer",
+  "desc": "Veredle eine Fähigkeit, um deren <span class=\"highlight\">Abklingzeit</span> zu reduzieren.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Abklingzeitred. für Fähigkeit",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Abklingzeitred. für Fähigkeit"
+   }
+  }
+ },
+ "upgrade_cooldown_reduction": {
+  "name": "Überlegene Abklingzeit",
+  "desc": "Reduziert die <span class=\"highlight\">Abklingzeit</span> Deiner Fähigkeiten.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Abklingzeitred. für Fähigkeit",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Abklingzeitred. für Fähigkeit"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   }
+  }
+ },
+ "upgrade_transcendent_cooldown": {
+  "name": "Transzendente Abklingzeit",
+  "desc": "Reduziert die <span class=\"highlight\">Abklingzeit</span> Deiner Fähigkeiten und Gegenstände.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Abklingzeitred. für Fähigkeit",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Abklingzeitred. für Fähigkeit"
+   },
+   "ItemCooldownReduction": {
+    "label": "Abklingzeitred. für Gegenstand",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Abklingzeitred. für Gegenstand"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   }
+  }
+ },
+ "upgrade_containment": {
+  "name": "Fluch der Langsamkeit",
+  "desc": "<span class=\"highlight\">Verlangsamt das Bewegungstempo</span> eines gegnerischen Ziels. Lässt auch dessen <span class=\"highlight\">Fähigkeiten und Gegenstände mit Bewegungskomponente verstummen</span>.<br><span class=\"diminish\">Erhöht die Schwerkraft für das Ziel.<br>Hat keinen Effekt auf den Ausdauereinsatz des Ziels.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "SlowPercent": {
+    "label": "Bewegungstempo",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Bewegungstempo"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Spurtdistanz",
+    "postfix": " %",
+    "postvalue": "Spurtdistanz"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   }
+  }
+ },
+ "upgrade_spirit_sap": {
+  "name": "Magieverlust",
+  "desc": "Kann auf einen ausgewählten Gegner angewendet werden, um dessen <span class=\"highlight\">Magieresistenz</span> und <span class=\"highlight\">Magiekraft</span> zu reduzieren.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "MagicResistReduction": {
+    "label": "Magieresistenz",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "TechPowerReduction": {
+    "label": "Magiekraft",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   }
+  }
+ },
+ "upgrade_focus_lens": {
+  "name": "Fokuslinse",
+  "desc": "Kann auf einen ausgewählten Gegner angewendet werden, um diesen <span class=\"highlight\">verstummen</span> zu lassen. Das Ziel erleidet einen Prozentsatz des <span class=\"highlight\">gesamten während der Verstummung zugefügten Schadens</span>, wenn der Effekt abläuft.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "PercentDamage": {
+    "label": "Schaden bei Effektablauf",
+    "postfix": " %",
+    "postvalue": "Schaden bei Effektablauf"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "MagicResistReduction": {
+    "label": "Magieresistenz",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "TechPowerReduction": {
+    "label": "Magiekraft",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "ResistReductionDuration": {
+    "label": "Dauer der Resistenzreduzierung",
+    "postfix": " s",
+    "postvalue": "Dauer der Resistenzreduzierung"
+   }
+  }
+ },
+ "upgrade_withering_whip": {
+  "name": "Rostiger Lauf",
+  "desc": "Kann auf einen Gegner angewendet werden, um dessen <span class=\"highlight\">Feuerrate</span> und <span class=\"highlight\">Kugelresistenz</span> zu reduzieren.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "Damage": {
+    "label": "Schaden",
+    "postvalue": "Schaden"
+   },
+   "FireRateSlow": {
+    "label": "Feuerrate",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   },
+   "BulletArmorReduction": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   }
+  }
+ },
+ "upgrade_greater_withering_whip": {
+  "name": "Fluch der Entwaffnung",
+  "desc": "<span class=\"highlight\">Entwaffnet</span> ein gegnerisches Ziel und reduziert dessen <span class=\"highlight\">Kugelresistenz</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "BulletArmorReduction": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   }
+  }
+ },
+ "upgrade_rescue_beam": {
+  "name": "Rettungs­strahl",
+  "desc": "<span class=\"highlight\">Heilt</span> Dich und einen ausgewählten verbündeten Helden um einen <span class=\"highlight\">Prozentsatz der max. Lebenspunkte</span>. Einmal während der Heilung kannst Du das Ziel zu Dir <span class=\"highlight\">heranziehen</span>. Kann auf sich selbst angewendet werden.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityChannelTime": {
+    "label": "Kanalisierungs­dauer",
+    "postfix": " s",
+    "postvalue": "Kanalisierungs­dauer"
+   },
+   "HealPercentAmount": {
+    "label": "Heilung",
+    "postfix": " %",
+    "postvalue": "Heilung"
+   },
+   "HealInterval": {
+    "label": "Heilungsintervall",
+    "postfix": " s",
+    "postvalue": "Heilungsintervall"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   },
+   "SelfModifier": {
+    "postfix": " %"
+   },
+   "TechRangeMultiplier": {
+    "label": "Fähigkeitsreichweite",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsreichweite"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_rupture": {
+  "name": "Verfall",
+  "desc": "Fügt einem Ziel <span class=\"highlight\">kontinuierlich Schaden</span> zu, der auf den aktuellen Lebenspunkten des Ziels basiert.<br>Der Schaden von Verfall ist nicht tödlich und löst keine Gegenstandseffekte aus.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Eingehende Heilung",
+    "prefix": "",
+    "postfix": " %",
+    "postvalue": "eingehende Heilung"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Eingehende Heilung",
+    "postfix": " %",
+    "postvalue": "eingehende Heilung"
+   },
+   "DotHealthPercent": {
+    "label": "Ausblutungsschaden",
+    "postfix": " % Schaden pro Sek.",
+    "postvalue": "Ausblutungsschaden"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_discord": {
+  "name": "Geißel",
+  "desc": "Kann auf ein ausgewähltes verbündetes Ziel angewendet werden. Gewährt <span class=\"highlight\">Magie- und Schwächungsresistenz</span> sowie eine Aura, die Gegnern <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'} Magieschaden</span> basierend auf deren max. Lebenspunkten zufügt. Vorhandene Schwächungseffekte auf dem Ziel werden reduziert.<br>Kann auf sich selbst angewendet werden.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "MaxHealthPercentAsDPS": {
+    "label": "Max. LP pro Sek.",
+    "postfix": " %",
+    "postvalue": "max. LP pro Sek."
+   },
+   "AuraRadius": {
+    "label": "Auraradius",
+    "postfix": " m",
+    "postvalue": "Auraradius"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "CombatBarrier": {
+    "label": "Barrierepunkte",
+    "postvalue": "Barrierepunkte"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "StatusResistancePercent": {
+    "label": "Schwächungsresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Schwächungsresistenz"
+   }
+  }
+ },
+ "upgrade_target_stun": {
+  "name": "Niederschlag",
+  "desc": "<span class=\"highlight\">Betäubt</span> einen Gegner nach einer Verzögerung von <span class=\"highlight\">{s:StunDelay} s</span>. <span class=\"highlight\">Ziele in der Luft</span> werden länger betäubt.<br><br><span class=\"diminish\">Erhöht während der Betäubungsdauer die Schwerkraft für das Ziel.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "StunDelay": {
+    "label": "Betäubungs­verzögerung",
+    "postfix": " s",
+    "postvalue": "Betäubungs­verzögerung"
+   },
+   "StunDuration": {
+    "label": "Betäubungs­dauer",
+    "postfix": " s",
+    "postvalue": "Betäubungs­dauer"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "TechRangeMultiplier": {
+    "label": "Fähigkeitsreichweite",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsreichweite"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_phantom_strike": {
+  "name": "Phantomschlag",
+  "desc": "<span class=\"highlight\">Teleportiert</span> Dich zu einem gegnerischen Ziel und zieht es auf den Boden herab. Das Ziel erleidet <span class=\"highlight\">Schaden</span>, wird <span class=\"highlight\">entwaffnet</span> und dessen <span class=\"highlight\">Bewegungstempo</span> wird reduziert.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "SlowPercent": {
+    "label": "Bewegungstempo",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Bewegungstempo"
+   },
+   "SlowDuration": {
+    "label": "Schwächungs­dauer",
+    "postfix": " s",
+    "postvalue": "Schwächungs­dauer"
+   },
+   "ImpactDamage": {
+    "label": "Aufprallschaden",
+    "postvalue": "Aufprallschaden"
+   }
+  }
+ },
+ "upgrade_warp_stone": {
+  "name": "Teleport-Stein",
+  "desc": "<span class=\"highlight\">Teleportiert</span> Dich in Blickrichtung und gewährt Dir <span class=\"highlight\">Kugelresistenz</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityCastRange": {
+    "label": "Teleportationsreichweite",
+    "postfix": " m",
+    "postvalue": "Teleportationsreichweite"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "CasterBuffDuration": {
+    "label": "Stärkungsdauer",
+    "postfix": " s",
+    "postvalue": "Stärkungsdauer"
+   }
+  }
+ },
+ "upgrade_aoe_root": {
+  "name": "Wirbelnetz",
+  "desc": "Wirft eine <span class=\"highlight\">Vakuum-Granate</span>, die alle Gegner in die Mitte des Wirkungsbereichs zieht und mit dem Effekt von <span class=\"highlight\">Fluch der Langsamkeit</span> belegt.<br><br><span class=\"diminish\">Der alternative Fähigkeitseinsatz kann aktiviert werden, um ein Ziel direkt anzuvisieren.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "CaptureRadius": {
+    "label": "Einfangradius",
+    "postfix": " m",
+    "postvalue": "Einfangradius"
+   },
+   "TetherDuration": {
+    "label": "Verbindungsdauer",
+    "postfix": " s",
+    "postvalue": "Verbindungsdauer"
+   },
+   "TetherRadius": {
+    "postfix": " m"
+   },
+   "SlowPercent": {
+    "label": "Bewegungstempo",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Bewegungstempo"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Spurtdistanz",
+    "postfix": " %",
+    "postvalue": "Spurtdistanz"
+   },
+   "TechRangeMultiplier": {
+    "label": "Fähigkeitsreichweite",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsreichweite"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Radius"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   }
+  }
+ },
+ "upgrade_ability_refresher": {
+  "name": "Auffrischer",
+  "desc": "<span class=\"highlight\">Setzt die Abklingzeit</span> all Deiner Fähigkeiten zurück und <span class=\"highlight\">stellt alle Deine Aufladungen wieder her</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   }
+  }
+ },
+ "upgrade_ability_power_shard": {
+  "name": "Echo-Splitter",
+  "desc": "<span class=\"highlight\">Setzt die Abklingzeit</span> der veredelten nicht-ultimativen Fähigkeit <span class=\"highlight\">zurück</span>.<br><br>Die Abklingzeit dieses Gegenstands wird um die <span class=\"highlight\">Abklingzeit der veredelten Fähigkeit</span> erhöht.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "ImbuedCooldownMultiplier": {
+    "label": "Abklingzeit für veredelte Fähigkeit",
+    "postfix": " %",
+    "postvalue": "Abklingzeit für veredelte Fähigkeit"
+   }
+  }
+ },
+ "upgrade_tech_damage_pulse": {
+  "name": "Pulsierende Pein",
+  "desc": "Fügt den beiden nächstbefindlichen Gegnern regelmäßig {g:citadel_inline_attribute:'SpiritDamage'} zu.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "DamagePulseAmount": {
+    "label": "Impulsschaden",
+    "postvalue": "Impulsschaden"
+   },
+   "DamagePulseRadius": {
+    "label": "Impulsradius",
+    "postfix": " m",
+    "postvalue": "Impulsradius"
+   },
+   "MeleeResistPercent": {
+    "label": "Nahkampfresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Nahkampfresistenz"
+   }
+  }
+ },
+ "upgrade_cheat_death": {
+  "name": "Überlistung des Todes",
+  "desc": "Wenn Du tödlichen Schaden erleiden würdest, wirst Du stattdessen <span class=\"highlight\">temporär unsterblich</span> und <span class=\"highlight\">alle Schwächungseffekte, die keine Betäubungen sind, werden entfernt</span>.<br><br>Während der Unsterblichkeit sind Dein ausgehender <span class=\"highlight\">Schaden</span> und Deine <span class=\"highlight\">Heilungseffekte reduziert</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "DeathImmunityDuration": {
+    "label": "Unsterblichkeitsdauer",
+    "postfix": " s",
+    "postvalue": "Unsterblichkeitsdauer"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "DeathImmunityDamageReduction": {
+    "label": "Schadensreduzierung",
+    "postfix": " %",
+    "postvalue": "Schadensreduzierung"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Eingehende Heilung",
+    "prefix": "",
+    "postfix": " %",
+    "postvalue": "eingehende Heilung"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Eingehende Heilung",
+    "postfix": " %",
+    "postvalue": "eingehende Heilung"
+   }
+  }
+ },
+ "upgrade_cloaking_device_active": {
+  "name": "Schattenwandel",
+  "desc": "Du wirst <span class=\"highlight\">getarnt</span>. Immer wenn Du im getarnten Zustand Schaden erleidest, wirst Du für kurze Zeit enttarnt.",
+  "sections": {
+   "upgrade_cloaking_device_active_desc": "Du wirst <span class=\"highlight\">getarnt</span>. Immer wenn Du im getarnten Zustand Schaden erleidest, wirst Du für kurze Zeit enttarnt.",
+   "upgrade_cloaking_device_active_ambush_desc": "<br>Wenn Du angreifst oder eine Fähigkeit einsetzt, wirst Du enttarnt und gehst in den <span class=\"highlight\">Hinterhalt</span> über, wodurch Du für kurze Zeit zusätzlichen <span class=\"highlight\">Waffenschaden</span> und <span class=\"highlight\">Magiekraft</span> erhältst."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Tarnungsdauer",
+    "postfix": " s",
+    "postvalue": "Tarnungsdauer"
+   },
+   "InvisFadeToDuration": {
+    "label": "Übergangsdauer",
+    "postfix": " s",
+    "postvalue": "Übergangsdauer"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Sprinttempo (unsichtbar)",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo (unsichtbar)"
+   },
+   "SpottedRadius": {
+    "label": "Enttarnungsradius",
+    "postfix": " m",
+    "postvalue": "Enttarnungsradius"
+   },
+   "AmbushDuration": {
+    "label": "Dauer für Hinterhalt",
+    "postfix": " s",
+    "postvalue": "Dauer für Hinterhalt"
+   },
+   "AmbushBuildUpDuration": {
+    "label": "Zeit bis max. Effekt (Hinterhalt)",
+    "postfix": " s",
+    "postvalue": "Zeit bis max. Effekt (Hinterhalt)"
+   },
+   "AmbushBonusWeaponDamage": {
+    "label": "Waffenschaden (Hinterhalt)",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Waffenschaden (Hinterhalt)"
+   },
+   "AmbushBonusTechPower": {
+    "label": "Magiekraft während Hinterhalt",
+    "prefix": "+",
+    "postvalue": "Magiekraft während Hinterhalt"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   }
+  }
+ },
+ "upgrade_rocket_booster": {
+  "name": "Raketenstiefel",
+  "desc": "<span class=\"highlight\">Schießt Dich hoch in die Luft</span> und gewährt Dir eine <span class=\"highlight\">Barriere</span>. Während Du in der Luft bist, kannst Du die Fähigkeit erneut aktivieren, um schnell nach unten zu fallen.<br><br><span class=\"diminish\">Kann für {s:InterruptCooldown} s nicht aktiviert werden, nachdem Du Schaden von einem gegnerischen Helden erlitten hast.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "InterruptCooldown": {
+    "label": "Abklingzeit nach Unterbrechung",
+    "postfix": " s",
+    "postvalue": "Abklingzeit nach Unterbrechung"
+   },
+   "AirControlPercent": {
+    "label": "Kontrolle in der Luft",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kontrolle in der Luft"
+   },
+   "AirControlPercentBarrier": {
+    "label": "Kontrolle in der Luft",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kontrolle in der Luft"
+   },
+   "SlamDownRadius": {
+    "postfix": " m"
+   },
+   "SlowPercent": {
+    "label": "Bewegungstempo",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Bewegungstempo"
+   },
+   "SlowDuration": {
+    "label": "Verlangsamungsdauer",
+    "postfix": " s",
+    "postvalue": "Verlangsamungs­dauer"
+   },
+   "CombatBarrier": {
+    "label": "Barrierepunkte",
+    "postvalue": "Barrierepunkte"
+   },
+   "BarrierDuration": {
+    "label": "Barrieredauer",
+    "postfix": " s",
+    "postvalue": "Barrieredauer"
+   }
+  }
+ },
+ "upgrade_health_nova": {
+  "name": "Heilungswelle",
+  "desc": "<span class=\"highlight\">Heilt</span> Dich und Verbündete in der Nähe.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "TotalHealthRegen": {
+    "label": "Insg. regenerierte LP",
+    "postvalue": "insg. regenerierte LP"
+   },
+   "RegenDuration": {
+    "label": "Regenerationsdauer",
+    "postfix": " s",
+    "postvalue": "Regenerationsdauer"
+   },
+   "AuraRadius": {
+    "label": "Auraradius",
+    "postfix": " m",
+    "postvalue": "Auraradius"
+   },
+   "SpiritPower": {
+    "label": "Magiekraft",
+    "prefix": "+",
+    "postvalue": "Magiekraft"
+   },
+   "TechRangeMultiplier": {
+    "label": "Fähigkeitsreichweite",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsreichweite"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_restorative_locket": {
+  "name": "Heilendes Amulett",
+  "desc": "Wenn ein Gegner innerhalb einer Reichweite von {s:Radius} m eine Fähigkeit einsetzt, erhältst Du eine <span class=\"highlight\">Aufladung zur Lebenswiederherstellung</span>.<br><br>Beim Einsatz werden alle Aufladungen verbraucht, um <span class=\"highlight\">Dich zu heilen</span> und bis zu <span class=\"highlight\">{s:MaxStaminaRestore} Ausdauer</span> (abhängig von der Anzahl der Aufladungen) wiederherzustellen.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "HealPerStack": {
+    "label": "Heilung pro Aufladung",
+    "postvalue": "Heilung pro Aufladung"
+   },
+   "MaxStacks": {
+    "label": "max. Instanzen",
+    "postvalue": "max. Instanzen"
+   },
+   "MinStaminaRestore": {
+    "label": "Min. Ausdauerwiederherstellung",
+    "postvalue": "min. Ausdauerwiederherstellung"
+   },
+   "MaxStaminaRestore": {
+    "label": "Max. Ausdauerwiederherstellung",
+    "postvalue": "max. Ausdauerwiederherstellung"
+   }
+  }
+ },
+ "upgrade_health_stimpak": {
+  "name": "Heilungsritus",
+  "desc": "Gewährt dem Ziel <span class=\"highlight\">Regeneration</span> und <span class=\"highlight\">Sprinttempo</span>. Wird entzaubert, wenn das Ziel Schaden von Gegnern oder Angriffszielen erleidet. Kann auf sich selbst angewendet werden.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "TotalHealthRegen": {
+    "label": "Insg. regenerierte LP",
+    "postvalue": "insg. regenerierte LP"
+   },
+   "RegenDuration": {
+    "label": "Regenerationsdauer",
+    "postfix": " s",
+    "postvalue": "Regenerationsdauer"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   }
+  }
+ },
+ "upgrade_shrink_ray": {
+  "name": "Schrumpfstrahl",
+  "desc": "Reduziert die <span class=\"highlight\">Heldenmodellgröße</span> und gewährt dem Ziel <span class=\"highlight\">Bewegungstempo</span>. Ermöglicht die <span class=\"highlight\">Nutzung von Tunneln</span> in diesem Zustand. Kann auf sich selbst angewendet werden.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "ShrinkDuration": {
+    "label": "Schrumpfdauer",
+    "postfix": " s",
+    "postvalue": "Schrumpfdauer"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Modellgröße",
+    "postfix": " %",
+    "postvalue": "Modellgröße"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   }
+  }
+ },
+ "upgrade_infuser": {
+  "name": "Magische Infusion",
+  "desc": "Du erhältst <span class=\"highlight\">Magielebensraub</span> und <span class=\"highlight\">Magiekraft</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "BonusSpirit": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postvalue": "Magiekraft"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Magielebensraub",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magielebensraub"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "AbilityLifestealPercentHeroPassive": {
+    "label": "Magielebensraub",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magielebensraub"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": " %"
+   }
+  }
+ },
+ "upgrade_guardian_ward": {
+  "name": "Schützende Barriere",
+  "desc": "Gewährt dem Ziel eine <span class=\"highlight\">Barriere</span> und temporäres <span class=\"highlight\">Bewegungstempo</span>.<br><span class=\"diminish\">Kann auf sich selbst angewendet werden. Die Abklingzeit wird um die Hälfte reduziert, wenn der Effekt auf einen Verbündeten angewendet wird.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   },
+   "BuffDuration": {
+    "label": "Stärkungsdauer",
+    "postfix": " s",
+    "postvalue": "Stärkungsdauer"
+   },
+   "GuardianWardCombatBarrier": {
+    "label": "Barrierepunkte",
+    "postvalue": "Barrierepunkte"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "TechRangeMultiplier": {
+    "label": "Fähigkeitsreichweite",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsreichweite"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_divine_barrier": {
+  "name": "Göttliche Barriere",
+  "desc": "<span class=\"highlight\">Entfernt alle Schwächungseffekte mit Ausnahme von Betäubungen</span> vom Ziel und gewährt diesem eine <span class=\"highlight\">Barriere</span> sowie temporäres <span class=\"highlight\">Bewegungstempo</span>.<br><span class=\"diminish\">Kann auf sich selbst angewendet werden. Die Abklingzeit wird um die Hälfte reduziert, wenn der Effekt auf einen Verbündeten angewendet wird.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   },
+   "BuffDuration": {
+    "label": "Stärkungsdauer",
+    "postfix": " s",
+    "postvalue": "Stärkungsdauer"
+   },
+   "CombatBarrier": {
+    "label": "Barrierepunkte",
+    "postvalue": "Barrierepunkte"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "TechRangeMultiplier": {
+    "label": "Fähigkeitsreichweite",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsreichweite"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_thermal_detonator": {
+  "name": "Alchemie-Feuer",
+  "desc": "Wirft einen Trank, der bei Aufprall explodiert und im Wirkungsbereich zunehmenden {g:citadel_inline_attribute:'SpiritDamage'} <span class=\"highlight\">pro Sekunde</span> zufügt sowie die <span class=\"highlight\">Kugelresistenz</span> von Gegnern reduziert.<br><br>{s:NonHeroReductionPercent} % weniger effektiv gegen Nicht-Helden.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "DPS": {
+    "label": "Schaden pro Sek.",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Schaden pro Sek."
+   },
+   "DPSMax": {
+    "label": "Max. Schaden pro Sek.",
+    "postvalue": "max. Schaden pro Sek."
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "BulletArmorReduction": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "SpiritPower": {
+    "label": "Magiekraft",
+    "prefix": "+",
+    "postvalue": "Magiekraft"
+   }
+  }
+ },
+ "upgrade_blood_tribute": {
+  "name": "Bluttribut",
+  "desc": "Umschalten: Du opferst kontinuierlich Lebenspunkte und erhältst {g:citadel_inline_attribute:'FireRate'}, <span class=\"highlight\">Schwächungsresistenz</span> und <span class=\"highlight\">Bewegungstempo</span>.",
+  "labels": {
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "HealthDrainedPerSecond": {
+    "label": "Lebensentzug",
+    "postfix": "/Sek.",
+    "postvalue": "Lebensentzug"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "StatusResistancePercent": {
+    "label": "Schwächungsresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Schwächungsresistenz"
+   },
+   "InnateStatusResistancePercent": {
+    "label": "Schwächungsresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Schwächungsresistenz"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   }
+  }
+ },
+ "upgrade_fleetfoot_boots": {
+  "name": "Schnelle Stiefel",
+  "desc": "Entfernt den <span class=\"highlight\">Bewegungstempomalus</span> beim Schießen.",
+  "sections": {
+   "upgrade_fleetfoot_boots_passive_desc": "Entfernt den <span class=\"highlight\">Bewegungstempomalus</span> beim Schießen.",
+   "upgrade_fleetfoot_boots_active_desc": "Gewährt Dir zusätzliches <span class=\"highlight\">Bewegungstempo</span> und zusätzliche <span class=\"highlight\">Verlangsamungsresistenz</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "SlideScale": {
+    "label": "Rutschdistanz",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Rutschdistanz"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "SlowResistancePercent": {
+    "label": "Verlangsamungsresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Verlangsamungsresistenz"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   }
+  }
+ },
+ "upgrade_kinetic_sash": {
+  "name": "Kinetischer Spurt",
+  "desc": "Wenn Du einen <span class=\"highlight\">Spurtsprung</span> ausführst, erhältst Du zusätzliche <span class=\"highlight\">Feuerrate</span> und zusätzliche <span class=\"highlight\">Munition</span>, bis Du das nächste Mal nachlädst. Hält für bis zu {s:AbilityDuration} s an.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "BonusClipSize": {
+    "label": "temp. Munition",
+    "prefix": "{s:sign}",
+    "postvalue": "temp. Munition"
+   },
+   "Stamina": {
+    "label": "Ausdauer",
+    "prefix": "{s:sign}",
+    "postvalue": "Ausdauer"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Ausdauer­regeneration",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Ausdauer­regeneration"
+   }
+  }
+ },
+ "upgrade_arcane_surge": {
+  "name": "Arkane Verstärkung",
+  "desc": "Wenn Du einen <span class=\"highlight\">Spurtsprung</span> ausführst, erhält Deine <span class=\"highlight\">nächste eingesetzte Fähigkeit</span> innerhalb von {s:ArcaneSurgeWindow} s einen Bonus auf <span class=\"highlight\">Reichweite</span>, <span class=\"highlight\">Dauer</span> und <span class=\"highlight\">Magiekraft</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Zeitfenster für Einsatz",
+    "postfix": " s",
+    "postvalue": "Zeitfenster für Einsatz"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Fähigkeitsdauer",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsdauer"
+   },
+   "SpiritPower": {
+    "label": "Magiekraft",
+    "prefix": "+",
+    "postvalue": "Magiekraft"
+   },
+   "TechRadiusMultiplierBuff": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Radius"
+   },
+   "TechRangeMultiplierBuff": {
+    "label": "Fähigkeitsreichweite",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsreichweite"
+   },
+   "Stamina": {
+    "label": "Ausdauer",
+    "prefix": "{s:sign}",
+    "postvalue": "Ausdauer"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Ausdauer­regeneration",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Ausdauer­regeneration"
+   }
+  }
+ },
+ "upgrade_unstoppable": {
+  "name": "Unaufhaltsam",
+  "desc": "Unterdrückt temporär <span class=\"highlight\">Schwächungseffekte</span>. Du kannst <span class=\"highlight\">nicht</span> <span class=\"highlight\">betäubt, verstummt, in Schlaf versetzt, festgesetzt und entwaffnet</span> werden.<br>Kann nicht aktiviert werden, wenn <span class=\"highlight\">betäubt</span> oder <span class=\"highlight\">in Schlaf versetzt</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "StatusResistancePercent": {
+    "label": "Schwächungsresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Schwächungsresistenz"
+   }
+  }
+ },
+ "upgrade_colossus": {
+  "name": "Koloss",
+  "desc": "Dein Heldenmodell <span class=\"highlight\">vergrößert</span> sich und Du erhältst {g:citadel_inline_attribute:'BulletResist'}, {g:citadel_inline_attribute:'SpiritResist'} und {g:citadel_inline_attribute:'MeleeDamage'}.<br><br>Gegner in der Nähe werden {g:citadel_inline_attribute:'Slow'} und ihr <span class=\"highlight\">Spurttempo</span> wird reduziert.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "BonusBaseHealth": {
+    "label": "Grundlebenspunkte",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Grundlebenspunkte"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "BuffBulletResist": {
+    "label": "Kugelresistenz",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "BuffTechResist": {
+    "label": "Magieresistenz",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "SlowPercent": {
+    "label": "Bewegungstempo",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Bewegungstempo"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Spurtdistanz",
+    "postfix": " %",
+    "postvalue": "Spurtdistanz"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Modellgröße",
+    "postfix": " %",
+    "postvalue": "Modellgröße"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Nahkampfschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Nahkampfschaden"
+   }
+  }
+ },
+ "upgrade_cold_front": {
+  "name": "Kältefront",
+  "desc": "Stößt eine sich ausbreitende Eisexplosion aus, die {g:citadel_inline_attribute:'SpiritDamage'} zufügt und getroffene Ziele <span class=\"highlight\">verlangsamt</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "SpreadDuration": {
+    "postfix": " s"
+   },
+   "EndRadius": {
+    "label": "Endradius",
+    "postfix": " m",
+    "postvalue": "Endradius"
+   },
+   "MovementSpeedSlow": {
+    "label": "Bewegungstempo",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Bewegungstempo"
+   },
+   "Damage": {
+    "label": "Schaden",
+    "postvalue": "Schaden"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   }
+  }
+ },
+ "upgrade_arctic_blast": {
+  "name": "Arktische Explosion",
+  "desc": "Löst eine sich ausbreitende Eisexplosion aus, die {g:citadel_inline_attribute:'SpiritDamage'} zufügt, getroffene Gegner <span class=\"highlight\">einfriert</span> und dann <span class=\"highlight\">verlangsamt</span>.<br><br>Die <span class=\"highlight\">Ausdauerregeneration</span> verlangsamter Ziele wird ebenfalls eingefroren.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "SpreadDuration": {
+    "postfix": " s"
+   },
+   "EndRadius": {
+    "label": "Endradius",
+    "postfix": " m",
+    "postvalue": "Endradius"
+   },
+   "SlowPercent": {
+    "label": "Bewegungstempo",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Bewegungstempo"
+   },
+   "SlowDuration": {
+    "label": "Verlangsamungs­dauer",
+    "postfix": " s",
+    "postvalue": "Verlangsamungs­dauer"
+   },
+   "Damage": {
+    "label": "Schaden",
+    "postvalue": "Schaden"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "FreezeDuration": {
+    "label": "Einfrierungsdauer",
+    "postfix": " s",
+    "postvalue": "Einfrierungsdauer"
+   }
+  }
+ },
+ "upgrade_self_bubble": {
+  "name": "Ätherischer Schleier",
+  "desc": "Du betrittst eine Dimension der Leere, wodurch Du für kurze Zeit unverwundbar wirst.",
+  "sections": {
+   "upgrade_self_bubble_desc": "Du betrittst eine Dimension der Leere, wodurch Du für kurze Zeit unverwundbar wirst.",
+   "upgrade_self_bubble_desc2": "Anschließend erhältst Du verschiedene temporäre Stärkungen:"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "BuffDuration": {
+    "label": "Stärkungsdauer",
+    "postfix": " s",
+    "postvalue": "Stärkungsdauer"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "BonusSpirit": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postvalue": "Magiekraft"
+   },
+   "FloatMoveSpeed": {
+    "label": "Schwebetempo",
+    "prefix": "",
+    "postfix": " m/s",
+    "postvalue": "Schwebetempo"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   }
+  }
+ },
+ "upgrade_glitch": {
+  "name": "Verfluchtes Relikt",
+  "desc": "Verflucht einen Gegner, wodurch dieser <span class=\"highlight\">unterbrochen, verstummt und entwaffnet</span> wird und auch <span class=\"highlight\">keine Gegenstände mehr einsetzen kann</span>. <span class=\"highlight\">Entfernt alle nicht-ultimativen Stärkungseffekte.</span><br><br>Der eigene <span class=\"highlight\">ausgehende Schaden</span> wird für die Effektdauer reduziert.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "AbilityCastRange": {
+    "label": "Einsatzreichweite",
+    "postfix": " m",
+    "postvalue": "Einsatzreichweite"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Schadensmalus",
+    "postfix": " %",
+    "postvalue": "Schadensmalus"
+   }
+  }
+ },
+ "upgrade_arcane_extension": {
+  "name": "Verlängerte Dauer",
+  "desc": "Veredle eine Fähigkeit, um deren <span class=\"highlight\">Dauer</span> zu erhöhen.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Fähigkeitsdauer",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsdauer"
+   }
+  }
+ },
+ "upgrade_imbued_duration_extender": {
+  "name": "Überlegene Dauer",
+  "desc": "Erhöht die <span class=\"highlight\">Dauer</span> Deiner Fähigkeiten und Gegenstände.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Fähigkeitsdauer",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsdauer"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   }
+  }
+ },
+ "upgrade_glass_cannon": {
+  "name": "Glaskanone",
+  "desc": "Jeder Heldenkill gewährt Dir <span class=\"highlight\">dauerhafte Feuerrate</span> (summiert sich max. {s:MaxStacks}-mal auf). Beim Tod geht 1 Instanz verloren.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "MaxHealthLossPercent": {
+    "label": "max. Lebenspunkte",
+    "postfix": " %",
+    "postvalue": "max. LP"
+   },
+   "BonusClipPerKill": {
+    "label": "Bonusmunition pro Kill",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonusmunition pro Kill"
+   },
+   "FireRatePerKill": {
+    "label": "Feuerrate pro Kill",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Feuerrate pro Kill"
+   },
+   "MaxStacks": {
+    "label": "max. Instanzen",
+    "postvalue": "max. Instanzen"
+   },
+   "SlowPercent": {
+    "label": "Bewegungsverlangsamung bei Treffer",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Bewegungsverlangsamung bei Treffer"
+   },
+   "SlowDuration": {
+    "label": "Verlangsamungsdauer",
+    "postfix": " s",
+    "postvalue": "Verlangsamungs­dauer"
+   }
+  }
+ },
+ "upgrade_fury_trance": {
+  "name": "Trance der Raserei",
+  "desc": "Du erhältst <span class=\"highlight\">Feuerrate</span>, <span class=\"highlight\">Magieresistenz</span>, <span class=\"highlight\">Bewegungstempo</span> und der <span class=\"highlight\">Bewegungstempomalus beim Schießen</span> wird entfernt, jedoch wirst Du <span class=\"highlight\">verstummt</span> und der <span class=\"highlight\">Einsatz von Ausdauer und Regeneration ist deaktiviert</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "BulletLifestealPercent": {
+    "label": "Kugellebensraub",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugellebensraub"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Feuerrate",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   }
+  }
+ },
+ "upgrade_surging_power": {
+  "name": "Vampirischer Kraftstoß",
+  "desc": "Du erhältst <span class=\"highlight\">Lebensraub</span>, <span class=\"highlight\">Feuerrate</span> und <span class=\"highlight\">Munition</span>. Diese zusätzliche Munition wird nicht durch Deine max. Magazinkapazität beschränkt.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Feuerrate",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "ActiveBonusLifesteal": {
+    "label": "Kugel­lebensraub",
+    "postfix": " %",
+    "postvalue": "Kugellebensraub"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "ActiveReloadPercent": {
+    "label": "Munition",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Munition"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "BulletLifestealPercent": {
+    "label": "Kugellebensraub",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugellebensraub"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   }
+  }
+ },
+ "upgrade_boxing_glove": {
+  "name": "Heilender Nahkampf",
+  "desc": "Deine <span class=\"highlight\">Nahkampfangriffe</span> <span class=\"highlight\">verlangsamen das Bewegungstempo</span> Deines Gegners und <span class=\"highlight\">heilen</span> Dich um einen Prozentsatz des zugefügten <span class=\"highlight\">Nahkampfschadens</span> sowie um eine bestimmte Anzahl Lebenspunkte.<br><br><span class=\"diminish\">Nicht-Helden gewähren nur {s:NonHeroHealPct} % der Heilung.<br>Bei leichten Nahkampfangriffen erhöht sich die Abklingzeit um das {s:LightMeleeCooldownMult}-fache.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "SlowPercent": {
+    "label": "Bewegungstempo",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Bewegungstempo"
+   },
+   "SlowDuration": {
+    "label": "Verlangsamungsdauer",
+    "postfix": " s",
+    "postvalue": "Verlangsamungs­dauer"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Nahkampfschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Nahkampfschaden"
+   },
+   "LifestealHeal": {
+    "label": "Heilung bei Nahkampftreffer",
+    "postvalue": "Heilung bei Nahkampftreffer"
+   },
+   "LifestealHealPercent": {
+    "label": "Heilung bei Nahkampftreffer",
+    "postfix": " %",
+    "postvalue": "Heilung bei Nahkampftreffer"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_acolytes_glove": {
+  "name": "Magieschlag",
+  "desc": "Wenn Du einen <span class=\"highlight\">leichten oder schweren Nahkampfangriff</span> gegen einen Helden ausführst, fügst Du zusätzlichen {g:citadel_inline_attribute:'SpiritDamage'} mit dem Angriff zu und reduzierst die <span class=\"highlight\">Magieresistenz</span> des Ziels.<br><br><span class=\"diminish\">Bei leichten Nahkampfangriffen erhöht sich die Abklingzeit um das {s:LightMeleeCooldownMult}-fache.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "SpiritDamage": {
+    "label": "Magieschaden",
+    "postvalue": "Magieschaden"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   }
+  }
+ },
+ "upgrade_spirit_snatch": {
+  "name": "Magische Einverleibung",
+  "desc": "Wenn Du einen <span class=\"highlight\">leichten oder schweren Nahkampfangriff</span> gegen einen Helden ausführst, fügst Du zusätzlich {g:citadel_inline_attribute:'SpiritDamage'} bei einem Treffer zu und stiehlst die <span class=\"highlight\">Magieresistenz</span> sowie die <span class=\"highlight\">Magiekraft</span> des Ziels.<span class=\"diminish\"><br><br>Leichte Nahkampfangriffseffekte sind um {s:LightMeleeReduction} % reduziert.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "SpiritDamage": {
+    "label": "Magieschaden",
+    "postvalue": "Magieschaden"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "TechArmorGain": {
+    "label": "gestohlene Magieresistenz",
+    "postfix": " %",
+    "postvalue": "gestohlene Magieresistenz"
+   },
+   "TechPowerReduction": {
+    "label": "Magiekraft",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "TechPowerGain": {
+    "label": "gestohlene Magiekraft",
+    "postvalue": "gestohlene Magiekraft"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Nahkampfschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Nahkampfschaden"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_melee_charge": {
+  "name": "Nahkampf­ansturm",
+  "desc": "Dein nächster <span class=\"highlight\">schwerer Nahkampfangriff</span> gegen einen Gegner <span class=\"highlight\">fügt erhöhten Schaden zu</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Nahkampfschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Nahkampfschaden"
+   },
+   "MeleeDistanceScale": {
+    "label": "Reichweite für schweren Nahkampfangriff",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Reichweite (schwerer Nahkampfangriff)"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Bonusschaden mit schwerem Nahkampfangriff",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Bonusschaden (schwerer Nahkampfangriff)"
+   }
+  }
+ },
+ "upgrade_crushing_fists": {
+  "name": "Zermalmende Fäuste",
+  "desc": "Dein <span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span> <span class=\"highlight\">stellt Munition wieder her</span> und fügt Gegnern einen <span class=\"highlight\">sich aufsummierenden Schwächungseffekt</span> zu, der die <span class=\"highlight\">Kugelresistenz reduziert</span>. Ein schwerer Nahkampfangriff fügt 2 Instanzen zu.<br><br>Falls dem Ziel die max. Instanzen zugefügt wurden, wird es <span class=\"highlight\">betäubt</span>.",
+  "sections": {
+   "upgrade_melee_charge_desc": "Dein nächster <span class=\"highlight\">schwerer Nahkampfangriff</span> gegen einen Gegner <span class=\"highlight\">fügt erhöhten Schaden zu</span>.",
+   "upgrade_crushing_fists_desc": "Dein <span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span> <span class=\"highlight\">stellt Munition wieder her</span> und fügt Gegnern einen <span class=\"highlight\">sich aufsummierenden Schwächungseffekt</span> zu, der die <span class=\"highlight\">Kugelresistenz reduziert</span>. Ein schwerer Nahkampfangriff fügt 2 Instanzen zu.<br><br>Falls dem Ziel die max. Instanzen zugefügt wurden, wird es <span class=\"highlight\">betäubt</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Nahkampfschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Nahkampfschaden"
+   },
+   "MeleeDistanceScale": {
+    "label": "Reichweite für schweren Nahkampfangriff",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Reichweite (schwerer Nahkampfangriff)"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Bonusschaden mit schwerem Nahkampfangriff",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Bonusschaden (schwerer Nahkampfangriff)"
+   },
+   "MaxStacks": {
+    "label": "max. Instanzen",
+    "postvalue": "max. Instanzen"
+   },
+   "DebuffDuration": {
+    "label": "Schwächungs­dauer",
+    "postfix": " s",
+    "postvalue": "Schwächungs­dauer"
+   },
+   "StunDuration": {
+    "label": "Betäubungs­dauer",
+    "postfix": " s",
+    "postvalue": "Betäubungs­dauer"
+   },
+   "LightMeleeAmmo": {
+    "label": "Munition",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Munition"
+   },
+   "HeavyMeleeMultiplier": {
+    "label": "Bonus für Nahkampfschaden (schwer)",
+    "postfix": "×",
+    "postvalue": "Bonus für Nahkampfschaden (schwer)"
+   },
+   "BulletResistReduction": {
+    "label": "Kugelresistenz",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   }
+  }
+ },
+ "upgrade_diviners_kevlar": {
+  "name": "Rüstung des Weissagers",
+  "desc": "Wenn Du eine <span class=\"highlight\">ultimative Fähigkeit</span> einsetzt, erhältst Du eine <span class=\"highlight\">Barriere</span> sowie temporäre <span class=\"highlight\">Magiekraft</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "CombatBarrier": {
+    "label": "Barrierepunkte",
+    "postvalue": "Barrierepunkte"
+   },
+   "BuffDuration": {
+    "label": "Stärkungsdauer",
+    "postfix": " s",
+    "postvalue": "Stärkungsdauer"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Fähigkeitsdauer",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsdauer"
+   },
+   "UltimateCooldownReduction": {
+    "label": "Abklingzeitred. für ult. Fähigkeit",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Abklingzeitred. für ult. Fähigkeit"
+   }
+  }
+ },
+ "upgrade_resonant_healing": {
+  "name": "Impuls-Regeneration",
+  "desc": "Wenn Du während eines Kampfes eine Fähigkeit einsetzt, wirst Du <span class=\"highlight\">geheilt</span> und erhältst für kurze Zeit zusätzliches <span class=\"highlight\">Bewegungstempo</span>.",
+  "sections": {
+   "upgrade_mystic_regeneration_desc": "Wenn Du gegnerischen Helden {g:citadel_inline_attribute:'SpiritDamage'} zufügst, erhältst Du zusätzliche {g:citadel_inline_attribute:'Regen'}. Der Effekt summiert sich auf, wenn unterschiedlichen Helden Schaden zugefügt wird.",
+   "upgrade_resonant_healing_desc": "Wenn Du während eines Kampfes eine Fähigkeit einsetzt, wirst Du <span class=\"highlight\">geheilt</span> und erhältst für kurze Zeit zusätzliches <span class=\"highlight\">Bewegungstempo</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "HealingPerCast": {
+    "postvalue": "Heilung bei Fähigkeitseinsatz"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "Regeneration": {
+    "label": "Regeneration",
+    "postfix": " LP/Sek.",
+    "postvalue": "Regeneration"
+   },
+   "RegenerationDuration": {
+    "label": "Regenerationsdauer",
+    "postfix": " s",
+    "postvalue": "Regenerationsdauer"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_boundless_spirit": {
+  "name": "Grenzenlose Magiekraft",
+  "labels": {
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   },
+   "TechPowerPercent": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magiekraft"
+   }
+  }
+ },
+ "upgrade_burst_fire": {
+  "name": "Feuerstoß",
+  "desc": "Du erhältst für kurze Zeit zusätzliche <span class=\"highlight\">Feuerrate</span> und zusätzliches <span class=\"highlight\">Bewegungstempo</span>, wenn eine Deiner Kugeln einen gegnerischen Helden trifft.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "ActivatedFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "SlideScale": {
+    "label": "Rutschdistanz",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Rutschdistanz"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   }
+  }
+ },
+ "upgrade_endurance": {
+  "name": "Zusätzliche Regeneration",
+  "labels": {
+   "BonusHealthRegen": {
+    "label": "Lebensregeneration",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Lebensregeneration"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   }
+  }
+ },
+ "upgrade_magic_storm": {
+  "name": "Ansteigende Magiekraft",
+  "desc": "Veredelt eine Fähigkeit, wodurch diese <span class=\"highlight\">dauerhaft Magiekraft</span> erhält. Wenn die Fähigkeit eingesetzt wird, erhältst Du zusätzliches <span class=\"highlight\">Bewegungstempo</span> und behältst das volle Tempo während des Angriffs bei.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "ImbuedTechPower": {
+    "label": "Magiekraft für veredelte Fähigkeit",
+    "prefix": "{s:sign}",
+    "postvalue": "Magiekraft für veredelte Fähigkeit"
+   },
+   "FireRateBonus": {
+    "label": "Bonusfeuerrate",
+    "postfix": " %",
+    "postvalue": "Bonusfeuerrate"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Bewegungstempobonus (Dauer)",
+    "postfix": " s",
+    "postvalue": "Bewegungstempobonus (Dauer)"
+   }
+  }
+ },
+ "upgrade_suppressor": {
+  "name": "Unterdrückung",
+  "desc": "Wenn Du Gegnern {g:citadel_inline_attribute:'SpiritDamage'} zufügst, wird auch deren <span class=\"highlight\">Feuerrate reduziert</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "FireRateSlow": {
+    "label": "Feuerrate",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   }
+  }
+ },
+ "upgrade_quick_silver": {
+  "name": "Quecksilber-Nachlader",
+  "desc": "Deine veredelte Fähigkeit erhält {g:citadel_inline_attribute:'BonusSpiritDamage'}, {g:citadel_inline_attribute:'BonusFireRate'} und <span class=\"highlight\">lädt beim Einsatz Kugeln nach</span>. Die max. Boni werden erreicht, wenn die Wartezeit verstrichen ist.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "BuffDuration": {
+    "label": "Stärkungsdauer",
+    "postfix": " s",
+    "postvalue": "Stärkungsdauer"
+   },
+   "Damage": {
+    "label": "Schaden",
+    "postvalue": "Schaden"
+   },
+   "AmmoReloadPercent": {
+    "label": "nachgeladene Kugeln",
+    "postfix": " %",
+    "postvalue": "nachgeladene Kugeln"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Wartezeit",
+    "postfix": " s",
+    "postvalue": "Wartezeit"
+   }
+  }
+ },
+ "upgrade_ethereal_bullets": {
+  "name": "Wilde Magnum",
+  "desc": "Deine veredelte Fähigkeit erhält {g:citadel_inline_attribute:'BonusSpiritDamage'}, {g:citadel_inline_attribute:'BonusFireRate'} und <span class=\"highlight\">lädt beim Einsatz Kugeln nach</span>. Die max. Boni werden erreicht, wenn die Wartezeit verstrichen ist. Deine <span class=\"highlight\">Kugeln fügen {g:citadel_inline_attribute:'BonusSpiritDamage'} basierend auf Deiner Magiekraft zu</span>, bis Du das nächste Mal nachlädst.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "BuffDuration": {
+    "label": "Stärkungsdauer",
+    "postfix": " s",
+    "postvalue": "Stärkungsdauer"
+   },
+   "Damage": {
+    "label": "Schaden",
+    "postvalue": "Schaden"
+   },
+   "AmmoReloadPercent": {
+    "label": "nachgeladene Kugeln",
+    "postfix": " %",
+    "postvalue": "nachgeladene Kugeln"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Wartezeit",
+    "postfix": " s",
+    "postvalue": "Wartezeit"
+   },
+   "BulletsBonusMagicDamage": {
+    "label": "Grundkugel­schaden",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Grundkugel­schaden"
+   },
+   "BonusClipSizePercent": {
+    "label": "Max. Munition",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "max. Munition"
+   }
+  }
+ },
+ "upgrade_intensifying_clip": {
+  "name": "Experimentelles Magazin",
+  "desc": "Dein <span class=\"highlight\">Waffenschaden</span> erhöht sich, wenn Du Deine Waffe kontinuierlich abfeuerst.",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Max. Munition",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "max. Munition"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "ShootDurationForMax": {
+    "label": "Dauer bis max. Schaden",
+    "postfix": " s",
+    "postvalue": "Dauer bis max. Schaden"
+   },
+   "BaseAttackDamagePercentAtMaxDuration": {
+    "label": "Max. Waffenschaden",
+    "postfix": " %",
+    "postvalue": "max. Waffenschaden"
+   }
+  }
+ },
+ "upgrade_reinforcing_casings": {
+  "name": "Steigende Resilienz",
+  "desc": "Du erhältst <span class=\"highlight\">Kugelresistenz</span>, wenn eine Deiner Kugeln einen Helden trifft. <span class=\"highlight\">Jeder Treffer gewährt nur eine Instanz.</span>",
+  "labels": {
+   "WeaponPower": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "MaxArmorStacks": {
+    "label": "Max. Kugelresistenz",
+    "postfix": " %",
+    "postvalue": "max. Kugelresistenz"
+   },
+   "BulletResistPerStack": {
+    "label": "Kugelresistenz pro Instanz",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz pro Instanz"
+   },
+   "BulletResistDuration": {
+    "label": "Instanzendauer",
+    "postfix": " s",
+    "postvalue": "Instanzendauer"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "BonusClipSizePercent": {
+    "label": "Max. Munition",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "max. Munition"
+   }
+  }
+ },
+ "upgrade_blitz_bullets": {
+  "name": "Kommando-Kugeln",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   }
+  }
+ },
+ "upgrade_veil_walker": {
+  "name": "Mystischer Schleier",
+  "desc": "Beim Durchqueren eines <span class=\"highlight\">Kosmischen Schleiers</span> wirst Du <span class=\"highlight\">getarnt</span>, <span class=\"highlight\">geheilt</span> und erhältst zusätzliches <span class=\"highlight\">Bewegungstempo</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "InvisFadeToDuration": {
+    "label": "Übergangsdauer",
+    "postfix": " s",
+    "postvalue": "Übergangsdauer"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Sprinttempo (unsichtbar)",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo (unsichtbar)"
+   },
+   "SpottedRadius": {
+    "label": "Enttarnungsradius",
+    "postfix": " m",
+    "postvalue": "Enttarnungsradius"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "SpiritPower": {
+    "label": "Magiekraft",
+    "prefix": "+",
+    "postvalue": "Magiekraft"
+   },
+   "InvisDuration": {
+    "label": "Unsichtbarkeitsdauer",
+    "postfix": " s",
+    "postvalue": "Unsichtbarkeitsdauer"
+   }
+  }
+ },
+ "upgrade_vex_barrier": {
+  "name": "Reaktive Barriere",
+  "desc": "Du erhältst eine <span class=\"highlight\">Barriere</span>, wenn Du <span class=\"highlight\">in Schlaf versetzt, betäubt, angekettet, festgesetzt oder verstummt</span> wirst.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Barrierepunkte",
+    "postvalue": "Barrierepunkte"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   }
+  }
+ },
+ "upgrade_auto_cleanse": {
+  "name": "Unbezwingbar",
+  "desc": "Der nächste Schwächungseffekt, der Dich <span class=\"highlight\">betäubt, ankettet, festsetzt, verstummen lässt oder in Schlaf bzw. Furcht versetzt</span>, wird automatisch entfernt. In diesem Fall erhältst Du eine <span class=\"highlight\">Barriere</span> und die <span class=\"highlight\">Abklingzeit Deiner Fähigkeiten</span> wird um {s:CooldownReductionOnProc} % reduziert.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "BulletResist": {
+    "label": "Kugelresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "CooldownReductionOnProc": {
+    "label": "Abklingzeitreduzierung",
+    "prefix": "{s:sign}",
+    "postfix": " s",
+    "postvalue": "Abklingzeitreduzierung"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Barrierepunkte",
+    "postvalue": "Barrierepunkte"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   }
+  }
+ },
+ "upgrade_medic_bullets": {
+  "name": "Heilende Kugel",
+  "desc": "Deine nächste Kugel <span class=\"highlight\">heilt</span> Dich basierend auf dem Einheitentyp, den Du triffst.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "ProcChance": {
+    "label": "Auslösechance",
+    "postfix": " %",
+    "postvalue": "Auslösechance"
+   },
+   "HealFromHero": {
+    "label": "Heilung (Helden)",
+    "postvalue": "Heilung (Helden)"
+   },
+   "HealFromNPC": {
+    "label": "Heilung (NSC/Seelenessenzen)",
+    "postvalue": "Heilung (NSC/Seelenessenzen)"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   }
+  }
+ },
+ "upgrade_titan_round": {
+  "name": "Riesiges Magazin",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Max. Munition",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "max. Munition"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   }
+  }
+ },
+ "upgrade_split_shot": {
+  "name": "Splitterkugel",
+  "desc": "Deine Waffe feuert eine <span class=\"highlight\">Salve</span> ab.<br><br>Wenn Du mehr als einen Helden pro Angriff triffst, erhältst Du <span class=\"highlight\">sich aufsummierenden Bonuswaffenschaden</span>.<br><br><span class=\"diminish\">Ziele können pro Salve nur einmal getroffen werden.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "BonusShotsDuration": {
+    "label": "Stärkungsdauer",
+    "postfix": " s",
+    "postvalue": "Stärkungsdauer"
+   },
+   "BulletSplitShot": {
+    "label": "Projektile pro Salve",
+    "postvalue": "Projektile pro Salve"
+   },
+   "WeaponDamageBonusDuration": {
+    "label": "Instanzendauer",
+    "prefix": "",
+    "postfix": " s",
+    "postvalue": "Instanzendauer"
+   },
+   "WeaponDamagePerStack": {
+    "label": "Waffenschaden pro Instanz",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Waffenschaden pro Instanz"
+   },
+   "MaxStacks": {
+    "label": "max. Instanzen",
+    "postvalue": "max. Instanzen"
+   }
+  }
+ },
+ "upgrade_active_reload": {
+  "name": "Schnelllader-Magazin",
+  "desc": "Drücke beim Nachladen {g:citadel_binding:'Reload'}, während sich der Indikator im hervorgehobenen Abschnitt befindet, um das <span class=\"highlight\">Nachladen sofort abzuschließen</span> und zusätzlich <span class=\"highlight\">Feuerrate</span>, <span class=\"highlight\">Kugellebensraub</span> und <span class=\"highlight\">Bewegungstempo</span> zu erhalten.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "BulletLifestealPercent": {
+    "label": "Kugellebensraub",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugellebensraub"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "BonusClipSizePercent": {
+    "label": "Max. Munition",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "max. Munition"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   }
+  }
+ },
+ "upgrade_magic_carpet": {
+  "name": "Fliegender Teppich",
+  "desc": "Beschwört einen Fliegenden Teppich, auf dem Du <span class=\"highlight\">davonfliegen</span> kannst. Im Flug kannst Du nicht verlangsamt werden. Wenn Du Aktionen ausführst, verschwindet der Fliegende Teppich.<br><span class=\"diminish\">Du kannst keine Fähigkeiten einsetzen, während der Fliegende Teppich beschworen wird.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "SummonDuration": {
+    "label": "Beschwörungsdauer",
+    "postfix": " s",
+    "postvalue": "Beschwörungsdauer"
+   },
+   "FlyMoveSpeed": {
+    "label": "Bonusflugtempo",
+    "prefix": "+",
+    "postfix": " m/s",
+    "postvalue": "Bonusflugtempo"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Fähigkeitsdauer",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsdauer"
+   },
+   "AirControlPercent": {
+    "label": "Kontrolle in der Luft",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kontrolle in der Luft"
+   },
+   "GravityScale": {
+    "label": "Schwerkraftmodifikator",
+    "postfix": " %",
+    "postvalue": "Schwerkraftmodifikator"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_spirit_burn": {
+  "name": "Magiebrand",
+  "desc": "Wenn Du einem Gegner innerhalb von {s:DamageThresholdDuration} s erheblichen {g:citadel_inline_attribute:'SpiritDamage'} zufügst, wird eine Explosion ausgelöst, wodurch dieser in Brand gesetzt wird und Schaden erleidet. Der brennende Gegner erleidet kontinuierlich Schaden und seine Heilung wird reduziert.<br><span class=\"diminish\">Die Abklingzeit gilt pro Gegner, also kann ein Ziel nur einmal pro Abklingzeit von diesem Effekt betroffen werden. Nicht-Heldeneinheiten erleiden nur den halben Schaden.</span>",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Fähigkeitsreichweite",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsreichweite"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Radius"
+   },
+   "DamageThreshold": {
+    "label": "Schadensschwelle",
+    "postvalue": "Schadensschwelle"
+   },
+   "ExplosionDamage": {
+    "label": "Explosionsschaden",
+    "postfix": "",
+    "postvalue": "Explosionsschaden"
+   },
+   "ExplosionRadius": {
+    "label": "Explosionsradius",
+    "postfix": " m",
+    "postvalue": "Explosionsradius"
+   },
+   "DPS": {
+    "label": "Schaden pro Sek.",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Schaden pro Sek."
+   },
+   "DebuffDuration": {
+    "label": "Schwächungs­dauer",
+    "postfix": " s",
+    "postvalue": "Schwächungs­dauer"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Eingehende Heilung",
+    "prefix": "",
+    "postfix": " %",
+    "postvalue": "eingehende Heilung"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Eingehende Heilung",
+    "postfix": " %",
+    "postvalue": "eingehende Heilung"
+   },
+   "ImmunityDuration": {
+    "label": "Immunitätsdauer",
+    "postfix": " s",
+    "postvalue": "Immunitätsdauer"
+   }
+  }
+ },
+ "upgrade_ultimate_burst": {
+  "name": "Schriftrolle des Blitzes",
+  "desc": "<span class=\"highlight\">Schaden durch Deine ultimative Fähigkeit fügt nach einer kurzen Verzögerung {g:citadel_inline_attribute:'BonusSpiritDamage'} zu und {g:citadel_inline_attribute:'Stun'}.</span>",
+  "sections": {
+   "upgrade_ultimate_burst_desc": "<span class=\"highlight\">Schaden durch Deine ultimative Fähigkeit fügt nach einer kurzen Verzögerung {g:citadel_inline_attribute:'BonusSpiritDamage'} zu und {g:citadel_inline_attribute:'Stun'}.</span>",
+   "upgrade_ultimate_burst_hint": "<span class=\"diminish\">Dieser Effekt kann nur einmal pro Ziel und pro eingesetzter ultimativer Fähigkeit ausgelöst werden.</span>",
+   "upgrade_ultimate_burst_upgrade": "<span class=\"highlight\">Effekte von Mystische Verlangsamung</span>"
+  },
+  "labels": {
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "Damage": {
+    "label": "Schaden",
+    "postvalue": "Schaden"
+   },
+   "SlowPercent": {
+    "label": "Bewegungstempo",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Bewegungstempo"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "StunDuration": {
+    "label": "Betäubungs­dauer",
+    "postfix": " s",
+    "postvalue": "Betäubungs­dauer"
+   },
+   "DelayBeforeStun": {
+    "label": "Verzögerung vor Effekt",
+    "postfix": " s",
+    "postvalue": "Verzögerung vor Effekt"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   },
+   "MovementSpeedSlow": {
+    "label": "Bewegungstempo bei Magieschaden",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Bewegungstempo bei Magieschaden"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Spurtdistanz",
+    "postfix": " %",
+    "postvalue": "Spurtdistanz"
+   }
+  }
+ },
+ "upgrade_absorbing_armor": {
+  "name": "Hexen-Panzer",
+  "desc": "Wenn Du erheblichen {g:citadel_inline_attribute:'SpiritDamage'} von einem Gegner erleidest, reduziert sich eine <span class=\"highlight\">zufällige Fähigkeitsabklingzeit</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "CooldownReductionPerHit": {
+    "label": "Abklingzeitred. pro Treffer",
+    "postfix": " s",
+    "postvalue": "Abklingzeitred. pro Treffer"
+   },
+   "CooldownReduction": {
+    "label": "Abklingzeitred. für Fähigkeit",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Abklingzeitred. für Fähigkeit"
+   },
+   "DamageThreshold": {
+    "label": "Schadensschwelle",
+    "postvalue": "Schadensschwelle"
+   }
+  }
+ },
+ "upgrade_healbuff": {
+  "name": "Heilungstempo",
+  "desc": "Wenn Du oder ein Verbündeter {g:citadel_inline_attribute:'Healing'} erhalten, wird dem entsprechenden Ziel auch {g:citadel_inline_attribute:'BonusFireRate'} und {g:citadel_inline_attribute:'BonusMoveSpeed'} gewährt.<br><br><span class=\"diminish\">Wird nicht durch eigene Regeneration oder passiven Kugel- und Magielebensraub ausgelöst.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "BuffDuration": {
+    "label": "Stärkungsdauer",
+    "postfix": " s",
+    "postvalue": "Stärkungsdauer"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "BonusHealthRegen": {
+    "label": "Lebensregeneration",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Lebensregeneration"
+   },
+   "HealAmpCastPercent": {
+    "label": "Ausgehende Heilung",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "ausgehende Heilung"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": " %"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   }
+  }
+ },
+ "upgrade_aprounds": {
+  "name": "Panzerbrechende Munition",
+  "desc": "Deine Kugeln haben eine Chance, dass Gegner ihnen nicht ausweichen können, diese <span class=\"highlight\">durchdringen</span> und deren <span class=\"highlight\">Kugelresistenz ignorieren</span>.",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Kugeltempo",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugeltempo"
+   },
+   "ProcChance": {
+    "label": "Auslösechance",
+    "postfix": " %",
+    "postvalue": "Auslösechance"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   }
+  }
+ },
+ "upgrade_infinite_rounds": {
+  "name": "Unbegrenzte Munition",
+  "desc": "Du hast <span class=\"highlight\">unendlich</span> Munition.",
+  "sections": {
+   "upgrade_aprounds_desc": "Deine Kugeln haben eine Chance, dass Gegner ihnen nicht ausweichen können, diese <span class=\"highlight\">durchdringen</span> und deren <span class=\"highlight\">Kugelresistenz ignorieren</span>.",
+   "upgrade_infinite_rounds_desc": "Du hast <span class=\"highlight\">unendlich</span> Munition."
+  },
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Kugeltempo",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugeltempo"
+   },
+   "ProcChance": {
+    "label": "Auslösechance",
+    "postfix": " %",
+    "postvalue": "Auslösechance"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   }
+  }
+ },
+ "upgrade_deflecting_armor": {
+  "name": "Panzerrüstung",
+  "desc": "Du erhältst eine Chance, eingehende Kugeln abzulenken, wodurch der gesamte {g:citadel_inline_attribute:'WeaponDamage'} negiert wird, oder alle <span class=\"highlight\">Treffereffekte</span> von Kugeln zu negieren.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "DeflectionPercent": {
+    "label": "Ablenkungschance",
+    "postfix": " %",
+    "postvalue": "Ablenkungschance"
+   },
+   "BulletProcDeflectionPercent": {
+    "label": "Chance auf Effektnegierung",
+    "postfix": " %",
+    "postvalue": "Chance auf Effektnegierung"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_spellbreaker": {
+  "name": "Zauberbrecher",
+  "desc": "Die nächste Instanz von hohem {g:citadel_inline_attribute:'SpiritDamage'}, den Du erleidest, wird erheblich reduziert.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "TechResist": {
+    "label": "Magieresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Magieresistenz"
+   },
+   "StatusResistancePercent": {
+    "label": "Schwächungsresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Schwächungsresistenz"
+   },
+   "DamageThreshold": {
+    "label": "Schadensschwelle",
+    "postvalue": "Schadensschwelle"
+   },
+   "SpiritDamageReductionProc": {
+    "label": "Magieschadens­reduzierung",
+    "postfix": " %",
+    "postvalue": "Magieschadens­reduzierung"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_juggernaut": {
+  "name": "Moloch",
+  "desc": "Verlangsamt die <span class=\"highlight\">Feuerrate</span> von Gegnern, die auf Dich schießen.",
+  "labels": {
+   "MeleeResistPercent": {
+    "label": "Nahkampfresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Nahkampfresistenz"
+   },
+   "SlowResistancePercent": {
+    "label": "Verlangsamungsresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Verlangsamungsresistenz"
+   },
+   "FireRateSlow": {
+    "label": "Feuerrate",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "BonusHealthRegen": {
+    "label": "Lebensregeneration",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Lebensregeneration"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "FireRateSlowDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   }
+  }
+ },
+ "upgrade_enchanted_holsters": {
+  "name": "Zauberschütze",
+  "desc": "Immer wenn Du während eines Kampfes eine Fähigkeit oder einen Gegenstand einsetzt, erhältst Du einen sich aufsummierenden Stärkungseffekt, der die Feuerrate und das Nachladetempo erhöht.<br><span class=\"diminish\">Jede Instanz setzt die Dauer zurück.</span>",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Abklingzeitred. für Fähigkeit",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Abklingzeitred. für Fähigkeit"
+   },
+   "BonusFireRate": {
+    "label": "Feuerrate",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Feuerrate"
+   },
+   "ReloadSpeedMultipler": {
+    "label": "Nachladedauer",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Nachladedauer"
+   },
+   "BuffDuration": {
+    "label": "Stärkungsdauer",
+    "postfix": " s",
+    "postvalue": "Stärkungsdauer"
+   },
+   "MaxStacks": {
+    "label": "max. Instanzen",
+    "postvalue": "max. Instanzen"
+   }
+  }
+ },
+ "upgrade_weapon_backstabber": {
+  "name": "Verräter-Klinge",
+  "desc": "Wenn Gegner im Nahbereich {g:citadel_inline_attribute:'WeaponDamage'} erleiden, werden diese verwundet und Du erhältst {g:citadel_inline_attribute:'BonusMoveSpeed'}. <br><br>Verwundete Gegner erleiden {g:citadel_inline_attribute:'SpiritDPS'}, ihre {g:citadel_inline_attribute:'BulletResist'} wird reduziert und sie werden <span class=\"highlight\">durch Wände</span> aufgedeckt.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "DPS": {
+    "label": "Schaden pro Sek.",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Schaden pro Sek."
+   },
+   "ProcRadius": {
+    "label": "Nahbereich",
+    "postfix": " m",
+    "postvalue": "Nahbereich"
+   },
+   "DebuffRadius": {
+    "label": "Bonusradius",
+    "prefix": "",
+    "postfix": " m",
+    "postvalue": "Bonusradius"
+   },
+   "BulletResistReduction": {
+    "label": "Kugelresistenz",
+    "postfix": " %",
+    "postvalue": "Kugelresistenz"
+   },
+   "DebuffDuration": {
+    "label": "Schwächungs­dauer",
+    "postfix": " s",
+    "postvalue": "Schwächungs­dauer"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "ReduceFootstepSound": {
+    "label": "Distanz für Schrittgeräusche",
+    "postfix": " %",
+    "postvalue": "Distanz für Schrittgeräusche"
+   }
+  }
+ },
+ "upgrade_express_shot": {
+  "name": "Schnellschuss",
+  "desc": "Dein nächster Angriff wird <span class=\"highlight\">doppelt</span> in schneller Folge mit <span class=\"highlight\">erhöhtem Schaden</span> und Kugeltempo abgefeuert. Dieser Angriff verbraucht zusätzliche Munition.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Kugeltempo",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugeltempo"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "ProcAmmoConsumed": {
+    "label": "Zus. verbrauchte Munition",
+    "postfix": "",
+    "postvalue": "zus. verbrauchte Munition"
+   },
+   "ProcBulletVelocity": {
+    "label": "Kugeltempo",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kugeltempo"
+   },
+   "ProcBaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "ProcBaseAttackDamagePercentAltFire": {
+    "label": "Waffenschaden (alt. Feuermodus)",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden (alt. Feuermodus)"
+   }
+  }
+ },
+ "upgrade_icarus_wings": {
+  "name": "Seraphim-Flügel",
+  "desc": "Du fügst in der Luft mehr Schaden zu und erleidest auch weniger Schaden. Ermöglicht <span class=\"highlight\">unbegrenzt</span> Luftspurte und Luftsprünge.",
+  "labels": {
+   "AirBonusDamageGiven": {
+    "label": "Schaden in der Luft",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Schaden in der Luft"
+   },
+   "AirBonusDamageTaken": {
+    "label": "Erlittener Schaden in der Luft",
+    "postfix": " %",
+    "postvalue": "erlittener Schaden in der Luft"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Ausdauer­regeneration",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Ausdauer­regeneration"
+   },
+   "GravityScale": {
+    "label": "Schwerkraftmodifikator",
+    "postfix": " %",
+    "postvalue": "Schwerkraftmodifikator"
+   },
+   "AirControlPercent": {
+    "label": "Kontrolle in der Luft",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kontrolle in der Luft"
+   },
+   "AirControlAccelPercent": {
+    "label": "Beschleunigung in der Luft",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Beschleunigung in der Luft"
+   }
+  }
+ },
+ "upgrade_mystical_piano": {
+  "name": "Mystisches Klavier",
+  "desc": "Nach einer kurzen Verzögerung werden Gegner im Zielgebiet betäubt und ihre Ausdauer erschöpft. Nach der Betäubung sind sie vorübergehend benommen.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "AbilityCastDelay": {
+    "label": "Zauberverzögerung",
+    "postfix": " s",
+    "postvalue": "Zauberverzögerung"
+   },
+   "StunDelay": {
+    "label": "Betäubungs­verzögerung",
+    "postfix": " s",
+    "postvalue": "Betäubungs­verzögerung"
+   },
+   "StunDuration": {
+    "label": "Betäubungs­dauer",
+    "postfix": " s",
+    "postvalue": "Betäubungs­dauer"
+   },
+   "DazeDuration": {
+    "label": "Benommenheitsdauer",
+    "postfix": " s",
+    "postvalue": "Benommenheitsdauer"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_nullification_aura": {
+  "name": "Annullierungs-Impuls",
+  "desc": "Entfernt alle Stärkungseffekte und verhindert den Ausdauereinsatz sowie Heilungseffekte betroffener Gegner.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "SpreadDuration": {
+    "postfix": " s"
+   },
+   "EndRadius": {
+    "label": "Endradius",
+    "postfix": " m",
+    "postvalue": "Endradius"
+   },
+   "Damage": {
+    "label": "Schaden",
+    "postvalue": "Schaden"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "StatusResistancePercent": {
+    "label": "Schwächungsresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Schwächungsresistenz"
+   }
+  }
+ },
+ "upgrade_celestial_guidance": {
+  "name": "Himmlischer Segen",
+  "desc": "Wendet einen extrem starken Segen an, der Verbündete auf der gesamten Karte heilt und stärkt.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "MinHeal": {
+    "label": "Min. Heilung",
+    "postvalue": "min. Heilung"
+   },
+   "HealPercentAmount": {
+    "label": "Heilung",
+    "postfix": " %",
+    "postvalue": "Heilung"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "BuffDuration": {
+    "label": "Stärkungsdauer",
+    "postfix": " s",
+    "postvalue": "Stärkungsdauer"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Ausdauer­regeneration",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Ausdauer­regeneration"
+   },
+   "BuffMoveSpeedBonus": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   }
+  }
+ },
+ "upgrade_eternal_gift": {
+  "name": "Geschenk der Ewigkeit",
+  "desc": "Gewährt regelmäßig einen zufälligen dauerhaften Attributbonus.",
+  "sections": {
+   "upgrade_eternal_gift_desc": "Gewährt regelmäßig einen zufälligen dauerhaften Attributbonus.",
+   "upgrade_eternal_gift_respawn_desc": "Reduziert die Wiedereinstiegszeit bei Deinem nächsten Tod."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "RespawnTime": {
+    "label": "Wiedereinstiegszeit",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Wiedereinstiegszeit"
+   },
+   "BuffFrequency": {
+    "label": "Stärkungshäufigkeit",
+    "postfix": " s",
+    "postvalue": "Stärkungshäufigkeit"
+   }
+  }
+ },
+ "upgrade_patrons_blessing": {
+  "name": "Mystische Bindung",
+  "desc": "Verleiht Dir und Deinen Verbündeten eine starke, auf Magie fokussierte Aura. Reduzierte Werte für Verbündete.",
+  "sections": {
+   "upgrade_patrons_blessing_desc": "Verleiht Dir und Deinen Verbündeten eine starke, auf Magie fokussierte Aura. Reduzierte Werte für Verbündete.",
+   "upgrade_patrons_blessing_proc_desc": "Wenn Du einem gegnerischen Helden innerhalb von {s:DamageThresholdDuration} s erheblichen <span class=\"highlight\">Schaden</span> zufügst, werden sowohl Du als auch Verbündete in der Nähe geheilt."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "TechRangeMultiplier": {
+    "label": "Fähigkeitsreichweite",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsreichweite"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Radius"
+   },
+   "CooldownReduction": {
+    "label": "Abklingzeitred. für Fähigkeit",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Abklingzeitred. für Fähigkeit"
+   },
+   "AllyPercentage": {
+    "label": "Prozentsatz (Verbündete)",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Prozentsatz (Verbündete)"
+   },
+   "HealAmount": {
+    "label": "Heilung",
+    "postvalue": "Heilung"
+   },
+   "HealRadius": {
+    "label": "Heilungsradius",
+    "postfix": " m",
+    "postvalue": "Heilungsradius"
+   },
+   "DamageThreshold": {
+    "label": "Schadensschwelle",
+    "postvalue": "Schadensschwelle"
+   }
+  }
+ },
+ "upgrade_eldritch_shot": {
+  "name": "Heimsuchende Kugel",
+  "desc": "Deine nächste Kugel fügt einen starken Schwächungseffekt zu, der den ausgehenden Schaden, die Heilung und das Bewegungstempo eines Gegners reduziert. Außerdem fügt die Kugel auch {g:citadel_inline_attribute:'BonusSpiritDamage'} basierend auf den aktuellen Lebenspunkten des Ziels zu.<br><br>Die Kugel hat einen größeren Radius und durchdringt Ziele.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "ProcChance": {
+    "label": "Auslösechance",
+    "postfix": " %",
+    "postvalue": "Auslösechance"
+   },
+   "ProcCooldown": {
+    "label": "max. Zufügungshäufigkeit",
+    "postfix": " s",
+    "postvalue": "max. Zufügungshäufigkeit"
+   },
+   "BulletRadius": {
+    "label": "Kugelradius",
+    "postfix": " m",
+    "postvalue": "Kugelradius"
+   },
+   "DebuffDuration": {
+    "label": "Schwächungs­dauer",
+    "postfix": " s",
+    "postvalue": "Schwächungs­dauer"
+   },
+   "HealthPctDamage": {
+    "label": "Aktuelle LP als Schaden",
+    "postfix": " %",
+    "postvalue": "aktuelle LP als Schaden"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Schadensmalus",
+    "postfix": " %",
+    "postvalue": "Schadensmalus"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Eingehende Heilung",
+    "prefix": "",
+    "postfix": " %",
+    "postvalue": "eingehende Heilung"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Eingehende Heilung",
+    "postfix": " %",
+    "postvalue": "eingehende Heilung"
+   },
+   "MovementSpeedSlow": {
+    "label": "Bewegungstempo",
+    "prefix": "−",
+    "postfix": " %",
+    "postvalue": "Bewegungstempo"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Spurtdistanz",
+    "postfix": " %",
+    "postvalue": "Spurtdistanz"
+   }
+  }
+ },
+ "upgrade_cloak_of_opportunity": {
+  "name": "Mantel der Möglichkeiten",
+  "desc": "Blockt den nächsten Schwächungseffekt, der die <span class=\"highlight\">Bewegung einschränken, betäuben, anketten, festsetzen und in Schlaf oder Furcht versetzen</span> würde, und gewährt <span class=\"highlight\">Unaufhaltsamkeit</span>. Gewährt außerdem eine <span class=\"highlight\">Barriere</span> und zusätzliches {g:citadel_inline_attribute:'MoveSpeed'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "CombatBarrier": {
+    "label": "Barrierepunkte",
+    "postvalue": "Barrierepunkte"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "BuffDuration": {
+    "label": "Stärkungsdauer",
+    "postfix": " s",
+    "postvalue": "Stärkungsdauer"
+   },
+   "StatusImmuneDuration": {
+    "label": "Unaufhaltsamkeitsdauer",
+    "postfix": " s",
+    "postvalue": "Unaufhaltsamkeitsdauer"
+   }
+  }
+ },
+ "upgrade_runed_gauntlets": {
+  "name": "Runenhandschuhe",
+  "desc": "Immer wenn Du einen schweren Nahkampfangriff landest, werden Deine bestehenden Abklingzeiten reduziert.",
+  "sections": {
+   "upgrade_runed_gauntlets_parry_desc": "Kann nicht pariert werden.",
+   "upgrade_runed_gauntlets_desc": "Immer wenn Du einen schweren Nahkampfangriff landest, werden Deine bestehenden Abklingzeiten reduziert."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "MeleeDistanceScale": {
+    "label": "Reichweite für schweren Nahkampfangriff",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Reichweite (schwerer Nahkampfangriff)"
+   },
+   "MeleeResistPercent": {
+    "label": "Nahkampfresistenz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Nahkampfresistenz"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Nahkampfschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Nahkampfschaden"
+   },
+   "CooldownReductionOnHitMin": {
+    "label": "Min. Reduzierung",
+    "postfix": " s",
+    "postvalue": "min. Reduzierung"
+   },
+   "CooldownReductionOnHitPct": {
+    "label": "Abklingzeitred. bei Treffer",
+    "postfix": " %",
+    "postvalue": "Abklingzeitred. bei Treffer"
+   }
+  }
+ },
+ "upgrade_electric_slippers": {
+  "name": "Elektrische Schlappen",
+  "desc": "Gewährt beim Rutschen Ausweichchance sowie Feuerrate und fügt Gegnern im Umkreis Schaden zu. <span class=\"diminish\"><br><br>Dieser Effekt hat für jedes Ziel eine eigene Abklingzeit.</span>",
+  "labels": {
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "ProcCooldown": {
+    "label": "max. Zufügungshäufigkeit",
+    "postfix": " s",
+    "postvalue": "max. Zufügungshäufigkeit"
+   },
+   "Damage": {
+    "label": "Schaden",
+    "postvalue": "Schaden"
+   },
+   "SlideScale": {
+    "label": "Rutschdistanz",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Rutschdistanz"
+   },
+   "EvasionWhileSliding": {
+    "label": "Ausweichchance beim Rutschen",
+    "postfix": " %",
+    "postvalue": "Ausweichchance beim Rutschen"
+   },
+   "Stamina": {
+    "label": "Ausdauer",
+    "prefix": "{s:sign}",
+    "postvalue": "Ausdauer"
+   },
+   "FireRateWhileSliding": {
+    "label": "Feuerrate beim Rutschen",
+    "postfix": " %",
+    "postvalue": "Feuerrate beim Rutschen"
+   }
+  }
+ },
+ "upgrade_prism_blast": {
+  "name": "Prismen-Strahl",
+  "desc": "Du betrittst eine Dimension der Leere, wodurch Du für kurze Zeit <span class=\"highlight\">nicht mehr anvisiert werden kannst und unverwundbar wirst</span>. Währenddessen werden um Dich rotierende Laserstrahlen abgefeuert.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "BeamLength": {
+    "label": "Strahllänge",
+    "postfix": " m",
+    "postvalue": "Strahllänge"
+   },
+   "BeamWidth": {
+    "label": "Strahlbreite",
+    "postfix": " m",
+    "postvalue": "Strahlbreite"
+   },
+   "DPS": {
+    "label": "Schaden pro Sek.",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Schaden pro Sek."
+   },
+   "FloatMoveSpeed": {
+    "label": "Schwebetempo",
+    "prefix": "",
+    "postfix": " m/s",
+    "postvalue": "Schwebetempo"
+   }
+  }
+ },
+ "upgrade_unstable_concoction": {
+  "name": "Instabiles Gebräu",
+  "desc": "Du trinkst ein Gebräu, das Dich <span class=\"highlight\">Unaufhaltsam</span> macht und Dir einen Bonus auf <span class=\"highlight\">Bewegungstempo, Lebenspunkte, Magie- und Waffenschaden</span> gewährt. Nach einer kurzen Dauer <span class=\"highlight\">stirbst Du und explodierst</span>, wobei Du Gegner in der Nähe betäubst und Schaden basierend auf Deinen maximalen Lebenspunkten zufügst. Wenn Du auf diese Weise stirbst, reduziert sich Deine Wiedereinstiegszeit um <span class=\"highlight\">{s:RespawnTimeMod} %</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "TechPower": {
+    "label": "Magiekraft",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Magiekraft"
+   },
+   "BonusMoveSpeed": {
+    "label": "Bewegungstempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Bewegungstempo"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "MaxHPDamage": {
+    "label": "Schaden (max. LP)",
+    "postfix": " %",
+    "postvalue": "Schaden (max. LP)"
+   },
+   "StunDuration": {
+    "label": "Betäubungs­dauer",
+    "postfix": " s",
+    "postvalue": "Betäubungs­dauer"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_shivas_bracelet": {
+  "name": "Talisman der Kälte",
+  "desc": "Die veredelte Fähigkeit erhält eine <span class=\"highlight\">reduzierte Abklingzeit</span> und <span class=\"highlight\">Magiekraft</span>. Wenn die Fähigkeit Schaden zufügt, wird das Ziel <span class=\"highlight\">eingefroren</span> und erleidet <span class=\"highlight\">Bonusschaden</span>. <span class=\"diminish\"><br><br>Die Abklingzeit gilt pro Ziel.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "ImbuedCooldownReduction": {
+    "label": "Abklingzeitred. für veredelte Fähigkeit",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Abklingzeitred. für veredelte Fähigkeit"
+   },
+   "ImbuedTechPower": {
+    "label": "Magiekraft für veredelte Fähigkeit",
+    "prefix": "{s:sign}",
+    "postvalue": "Magiekraft für veredelte Fähigkeit"
+   },
+   "Damage": {
+    "label": "Schaden",
+    "postvalue": "Schaden"
+   },
+   "FreezeDuration": {
+    "label": "Einfrierungsdauer",
+    "postfix": " s",
+    "postvalue": "Einfrierungsdauer"
+   }
+  }
+ },
+ "upgrade_shadow_strike": {
+  "name": "Mantel der Schatten",
+  "desc": "Du wirst beim <span class=\"highlight\">Ausdauereinsatz</span> <span class=\"highlight\">unsichtbar</span>. Der Effekt hat keine Enttarnungsreichweite. Wenn Du während der Unsichtbarkeit mit einem <span class=\"highlight\">Nahkampfangriff</span> triffst, stiehlst Du <span class=\"highlight\">Kugel- und Magieresistenz</span> und das Ziel erleidet <span class=\"highlight\">kontinuierlich Schaden</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Unsichtbarkeitsdauer",
+    "postfix": " s",
+    "postvalue": "Unsichtbarkeitsdauer"
+   },
+   "InvisFadeToDuration": {
+    "label": "Übergangsdauer",
+    "postfix": " s",
+    "postvalue": "Übergangsdauer"
+   },
+   "ResistStealAmount": {
+    "label": "Gestohlene Resistenz",
+    "postfix": " %",
+    "postvalue": "gestohlene Resistenz"
+   },
+   "DPS": {
+    "label": "Schaden pro Sek.",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Schaden pro Sek."
+   },
+   "MaxStacks": {
+    "label": "max. Instanzen",
+    "postvalue": "max. Instanzen"
+   },
+   "StealDuration": {
+    "label": "Stehldauer",
+    "postfix": " s",
+    "postvalue": "Stehldauer"
+   },
+   "Stamina": {
+    "label": "Ausdauer",
+    "prefix": "{s:sign}",
+    "postvalue": "Ausdauer"
+   },
+   "BonusHealth": {
+    "label": "Bonuslebenspunkte",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonuslebenspunkte"
+   }
+  }
+ },
+ "upgrade_bulletshredimbue": {
+  "name": "Ballistische Verzauberung",
+  "desc": "Veredelt eine Fähigkeit mit erhöhter <span class=\"highlight\">Reichweite</span>. Wenn Du mit dieser Fähigkeit Schaden zufügst, erhältst Du erhöhten <span class=\"highlight\">Waffenschaden</span> für <span class=\"highlight\">jeden einzelnen getroffenen Helden</span>. Hat einen reduzierten Effekt auf Nicht-Helden.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Dauer",
+    "postfix": " s",
+    "postvalue": "Dauer"
+   },
+   "TechRangeMultiplier": {
+    "label": "Fähigkeitsreichweite",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fähigkeitsreichweite"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Radius"
+   },
+   "WeaponPowerPerStack": {
+    "label": "Waffenschaden pro Instanz",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden pro Instanz"
+   },
+   "WeaponPowerPerStackNonHero": {
+    "label": "Waffenschaden (Nicht-Helden)",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden (Nicht-Helden)"
+   },
+   "NonHeroStackLimit": {
+    "label": "Instanzenlimit (Nicht-Helden)",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Instanzenlimit (Nicht-Helden)"
+   }
+  }
+ },
+ "upgrade_rechargingbullets": {
+  "name": "Aufladbare Kugeln",
+  "desc": "Wenn Du erheblichen {g:citadel_inline_attribute:'WeaponDamage'} zufügst, wird für <span class=\"highlight\">jede Deiner Fähigkeiten mit Aufladungen</span> eine Aufladung wiederhergestellt.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Abklingzeit",
+    "postfix": " s",
+    "postvalue": "Abklingzeit"
+   },
+   "BonusClipSizePercent": {
+    "label": "Max. Munition",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "max. Munition"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Waffenschaden",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Waffenschaden"
+   },
+   "DamageThreshold": {
+    "label": "Schadensschwelle",
+    "postvalue": "Schadensschwelle"
+   },
+   "DamageWindow": {
+    "label": "Zeitraum",
+    "postfix": " s",
+    "postvalue": "Zeitraum"
+   }
+  }
+ },
+ "upgrade_goose_egg": {
+  "name": "Goldenes Gänseei",
+  "desc": "Wenn das Ei verbraucht wird, gewährt es <span class=\"highlight\">Seelen</span> und <span class=\"highlight\">dauerhafte Stärkungseffekte</span>.<br><br>Die gewährten Seelen steigen, je länger der Gegenstand behalten wird.<br><br><span class=\"diminish\">Gewährt einen dauerhaften Stärkungseffekt pro {s:BonusBuffsPerGold} angesammelten Seelen beim Verbrauchen.",
+  "labels": {
+   "AbilityChannelTime": {
+    "label": "Kanalisierungs­dauer",
+    "postfix": " s",
+    "postvalue": "Kanalisierungs­dauer"
+   },
+   "BonusGoldPerMinute": {
+    "postvalue": "Seelen pro Minute"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Schadensmalus",
+    "postfix": " %",
+    "postvalue": "Schadensmalus"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprinttempo",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Sprinttempo"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneration außerh. des Kampfes",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Regeneration außerh. des Kampfes"
+   }
+  }
+ }
+}

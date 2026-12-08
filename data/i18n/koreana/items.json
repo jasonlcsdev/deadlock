@@ -1,0 +1,6330 @@
+{
+ "upgrade_clip_size": {
+  "name": "확장 탄창",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "최대 탄약",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "최대 탄약"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   }
+  }
+ },
+ "upgrade_non_player_bonus": {
+  "name": "괴수탄",
+  "labels": {
+   "NonPlayerBonusWeaponPower": {
+    "label": "비영웅 대상 무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "비영웅 대상 무기 피해"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   },
+   "NonPlayerBulletResist": {
+    "label": "비영웅 대상 총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "비영웅 대상 총탄 저항"
+   }
+  }
+ },
+ "upgrade_non_player_bonus_sacrifice": {
+  "name": "희생 제물",
+  "desc": "대상 적군 NPC를 섭취해 <span class=\"highlight\">{s:BonusSoulsPct}%의 보너스 영혼</span> 및 오래 지속되는 강력한 강화 효과를 얻습니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "비영웅 대상 무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "비영웅 대상 무기 피해"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   },
+   "NonPlayerBulletResist": {
+    "label": "비영웅 대상 총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "비영웅 대상 총탄 저항"
+   },
+   "BonusSoulsPct": {
+    "label": "보너스 영혼",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "보너스 영혼"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "BonusAbilityCharges": {
+    "label": "보너스 능력 충전",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 능력 충전"
+   },
+   "TechRangeMultiplier": {
+    "label": "능력 범위",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 범위"
+   },
+   "TechRadiusMultiplier": {
+    "label": "반경",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "반경"
+   }
+  }
+ },
+ "upgrade_chain_lightning": {
+  "name": "전류탄",
+  "desc": "대상이 총탄에 맞으면 일정 확률로 대상에 <span class=\"highlight\">전기 충격</span> 피해를 입힙니다. <span class=\"highlight\">전기 충격</span>은 근처 적군에게 연쇄 피해를 입힙니다.",
+  "labels": {
+   "ProcCooldown": {
+    "label": "최대 빈도",
+    "postfix": "초",
+    "postvalue": "최대 빈도"
+   },
+   "DamagePerChain": {
+    "label": "전기 충격 피해",
+    "postvalue": "전기 충격 피해"
+   },
+   "BonusPerChain": {
+    "label": "연쇄 피해",
+    "postvalue": "연쇄 피해"
+   },
+   "ChainRadius": {
+    "label": "연쇄 피해 반경",
+    "postfix": "m",
+    "postvalue": "연쇄 피해 반경"
+   },
+   "ProcChance": {
+    "label": "발동 확률",
+    "postfix": "%",
+    "postvalue": "발동 확률"
+   },
+   "ChainCount": {
+    "label": "최대 연쇄 피해 수",
+    "postvalue": "최대 연쇄 피해 수"
+   }
+  }
+ },
+ "upgrade_capacitor": {
+  "name": "축전기",
+  "desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'} 피해</span>를 입히는 투사체를 발사해 시간이 지남에 따라 회복되는 강력한 둔화 효과를 적용하고, <span class=\"highlight\">활력 사용을 막고</span>, <span class=\"highlight\">이동 기반 아이템과 능력</span>에 <span class=\"highlight\">침묵</span>을 적용합니다.",
+  "sections": {
+   "upgrade_chain_lightning_desc": "대상이 총탄에 맞으면 일정 확률로 대상에 <span class=\"highlight\">전기 충격</span> 피해를 입힙니다. <span class=\"highlight\">전기 충격</span>은 근처 적군에게 연쇄 피해를 입힙니다.",
+   "upgrade_capacitor_desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'} 피해</span>를 입히는 투사체를 발사해 시간이 지남에 따라 회복되는 강력한 둔화 효과를 적용하고, <span class=\"highlight\">활력 사용을 막고</span>, <span class=\"highlight\">이동 기반 아이템과 능력</span>에 <span class=\"highlight\">침묵</span>을 적용합니다."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "ProcCooldown": {
+    "label": "최대 빈도",
+    "postfix": "초",
+    "postvalue": "최대 빈도"
+   },
+   "DamagePerChain": {
+    "label": "전기 충격 피해",
+    "postvalue": "전기 충격 피해"
+   },
+   "BonusPerChain": {
+    "label": "연쇄 피해",
+    "postvalue": "연쇄 피해"
+   },
+   "ChainRadius": {
+    "label": "연쇄 피해 반경",
+    "postfix": "m",
+    "postvalue": "연쇄 피해 반경"
+   },
+   "ProcChance": {
+    "label": "발동 확률",
+    "postfix": "%",
+    "postvalue": "발동 확률"
+   },
+   "ChainCount": {
+    "label": "최대 연쇄 피해 수",
+    "postvalue": "최대 연쇄 피해 수"
+   },
+   "Damage": {
+    "label": "피해",
+    "postvalue": "피해"
+   },
+   "MaxSlowPercent": {
+    "label": "최대 이동 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "최대 이동 속도"
+   },
+   "SlowDuration": {
+    "label": "둔화 지속 시간",
+    "postfix": "초",
+    "postvalue": "둔화 지속 시간"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   }
+  }
+ },
+ "upgrade_hollow_point_rounds": {
+  "name": "중공탄",
+  "desc": "자신의 <span class=\"highlight\">체력이 {s:LifeThreshold}% 이상</span>일 경우, 추가 <span class=\"highlight\">무기 피해</span>를 입히며 총탄에 맞은 적군의 <span class=\"highlight\">총탄 저항</span>이 감소합니다.",
+  "labels": {
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "BulletArmorReduction": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "DebuffDuration": {
+    "label": "약화 지속 시간",
+    "postfix": "초",
+    "postvalue": "약화 지속 시간"
+   }
+  }
+ },
+ "upgrade_pristine_emblem": {
+  "name": "개방탄",
+  "desc": "<span class=\"highlight\">체력이 {s:EnemyLifeThreshold}% 이상인 적군</span>에게 추가 <span class=\"highlight\">무기 피해</span>를 입힙니다.",
+  "labels": {
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "EnemyLifeThreshold": {
+    "postfix": "%"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "총탄 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 속도"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "BaseAttackDamagePercentBonus": {
+    "label": "무기 피해",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   }
+  }
+ },
+ "upgrade_high_velocity_mag": {
+  "name": "고속탄",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "총탄 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 속도"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   }
+  }
+ },
+ "upgrade_lifestrike_gauntlets": {
+  "name": "근거리 공격 체력 흡수",
+  "desc": "다음 <span class=\"highlight\">근거리</span> 공격 시 <span class=\"highlight\">자신을 치유</span>합니다. <span class=\"diminish\"><br><br>비영웅 상대 시 전체 치유량의 {s:NonHeroHealPct}%를 치유합니다.<br>약한 근거리 공격이 적중하면 쿨다운이 {s:LightMeleeCooldownMult}배로 증가합니다.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "근거리 공격 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "근거리 공격 피해"
+   },
+   "LifestrikeHeal": {
+    "label": "근거리 공격 타격 시 치유",
+    "postvalue": "근거리 공격 타격 시 치유"
+   }
+  }
+ },
+ "upgrade_melee_rebuttal": {
+  "name": "반격",
+  "desc": "적군 영웅을 상대로 <span class=\"highlight\">방어</span>에 성공하면 방어한 피해만큼 자신을 <span class=\"highlight\">치유</span>하고 해당 피해를 대상에게 돌려줍니다. 또한 일시적으로 <span class=\"highlight\">피해</span>가 증가합니다.",
+  "labels": {
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "ParryCooldownReduction": {
+    "label": "방어 쿨다운",
+    "prefix": "-",
+    "postfix": "초",
+    "postvalue": "방어 쿨다운"
+   },
+   "BuffDuration": {
+    "label": "강화 지속 시간",
+    "postfix": "초",
+    "postvalue": "강화 지속 시간"
+   },
+   "BonusDamagePercent": {
+    "label": "보너스 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "피해 보너스"
+   },
+   "ParrySuccessHealPercentage": {
+    "label": "피해 방어 치유량",
+    "postfix": "%",
+    "postvalue": "피해 방어 치유량"
+   },
+   "MeleeResistPercent": {
+    "label": "근거리 공격 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "근거리 공격 저항"
+   }
+  }
+ },
+ "upgrade_counterspell": {
+  "name": "마법 방어",
+  "desc": "다음 방어가 <span class=\"highlight\">적군의 능력과 아이템이 입히는 피해와 효과로부터 보호</span>해 줍니다. 주문 방어에 성공하면 {g:citadel_inline_attribute:'Heal'}하고, {g:citadel_inline_attribute:'MoveSpeed'}와 {g:citadel_inline_attribute:'Spirit'}을 얻습니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "SpiritPower": {
+    "label": "마력",
+    "prefix": "+",
+    "postvalue": "마력"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "BuffDuration": {
+    "label": "강화 지속 시간",
+    "postfix": "초",
+    "postvalue": "강화 지속 시간"
+   },
+   "SpellParryDuration": {
+    "label": "마법 방어 지속 시간",
+    "postfix": "초",
+    "postvalue": "마법 방어 지속 시간"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "SpiritPowerInnate": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "HealOnSuccess": {
+    "label": "치유",
+    "postvalue": "치유"
+   }
+  }
+ },
+ "upgrade_weighted_shots": {
+  "name": "중량탄",
+  "desc": "적군이 총탄에 맞으면 효과가 축적되어 <span class=\"highlight\">이동 속도가 둔화</span>됩니다.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "StatusResistancePercent": {
+    "label": "약화 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "약화 저항"
+   },
+   "StaminaCooldownReduction": {
+    "label": "활력 회복",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "활력 회복"
+   },
+   "SlowPercent": {
+    "label": "이동 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "이동 속도"
+   },
+   "GroundDashReductionPercent": {
+    "label": "대시 거리",
+    "postfix": "%",
+    "postvalue": "대시 거리"
+   },
+   "SlowDuration": {
+    "label": "둔화 지속 시간",
+    "postfix": "초",
+    "postvalue": "둔화 지속 시간"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   }
+  }
+ },
+ "upgrade_close_range": {
+  "name": "클로즈 쿼터",
+  "desc": "<span class=\"highlight\">근거리</span>에 있는 대상에 추가 <span class=\"highlight\">무기 피해</span>를 입힙니다.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "근거리",
+    "postfix": "m",
+    "postvalue": "근거리"
+   },
+   "MeleeResistPercent": {
+    "label": "근거리 공격 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "근거리 공격 저항"
+   }
+  }
+ },
+ "upgrade_long_range": {
+  "name": "장거리 사격",
+  "desc": "대상과의 거리가 <span class=\"highlight\">최소 거리 이상</span>이면 추가 <span class=\"highlight\">무기 피해</span>를 입힙니다.",
+  "labels": {
+   "LongRangeBonusWeaponPower": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "최소 거리",
+    "postfix": "m",
+    "postvalue": "최소 거리"
+   },
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   },
+   "BonusAttackRangePercent": {
+    "label": "무기 피해 감소 범위",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해 감소 범위"
+   }
+  }
+ },
+ "upgrade_slowing_bullets": {
+  "name": "둔화탄",
+  "desc": "적군이 총탄에 맞으면 효과가 축적되다 <span class=\"highlight\">이동 속도가 둔화</span>됩니다.",
+  "labels": {
+   "SlowPercent": {
+    "label": "이동 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "이동 속도"
+   },
+   "GroundDashReductionPercent": {
+    "label": "대시 거리",
+    "postfix": "%",
+    "postvalue": "대시 거리"
+   },
+   "SlowDuration": {
+    "label": "둔화 지속 시간",
+    "postfix": "초",
+    "postvalue": "둔화 지속 시간"
+   }
+  }
+ },
+ "upgrade_inhibitor": {
+  "name": "억제탄",
+  "desc": "대상이 총탄에 맞으면 효과가 축적되어, 대상이 <span class=\"highlight\">입히는 피해</span>가 감소하고 대상에게 <span class=\"highlight\">치유 감소</span> 효과를 적용합니다.",
+  "labels": {
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "DebuffDuration": {
+    "label": "약화 지속 시간",
+    "postfix": "초",
+    "postvalue": "약화 지속 시간"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "피해 페널티",
+    "postfix": "%",
+    "postvalue": "피해 페널티"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "받는 치유량",
+    "postfix": "%",
+    "postvalue": "받는 치유량"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "받는 치유량",
+    "postfix": "%",
+    "postvalue": "받는 치유량"
+   }
+  }
+ },
+ "upgrade_tech_defense_shredders": {
+  "name": "마법 분쇄",
+  "desc": "대상이 총탄에 맞으면 대상의 <span class=\"highlight\">마법 저항</span>이 감소하는 약화 효과를 적용하고 자신과 아군에게 해당 대상에 대한 <span class=\"highlight\">마법 체력 흡수</span> 효과가 부여됩니다.",
+  "labels": {
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "DebuffDuration": {
+    "label": "약화 지속 시간",
+    "postfix": "초",
+    "postvalue": "약화 지속 시간"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "마법 체력 흡수",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 체력 흡수"
+   }
+  }
+ },
+ "upgrade_dps_aura": {
+  "name": "영웅의 오라",
+  "desc": "근처 아군 유닛에게 <span class=\"highlight\">총탄 저항</span>을 부여합니다.",
+  "sections": {
+   "upgrade_dps_aura_desc": "근처 아군 유닛에게 <span class=\"highlight\">총탄 저항</span>을 부여합니다.",
+   "upgrade_dps_aura_active_desc": "자신과 근처 아군에게 <span class=\"highlight\">{g:citadel_inline_attribute:'MoveSpeed'}</span>, <span class=\"highlight\">{g:citadel_inline_attribute:'FireRate'}</span>를 부여합니다. <span class=\"highlight\">미니언</span>은 효과를 두 배로 받습니다."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "Radius": {
+    "label": "반경",
+    "postfix": "m",
+    "postvalue": "반경"
+   },
+   "ActiveRadius": {
+    "label": "활성 반경",
+    "postfix": "m",
+    "postvalue": "활성 반경"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   }
+  }
+ },
+ "upgrade_targeted_silence": {
+  "name": "침묵파",
+  "desc": "점차 커지는 투사체를 발사해 적군에게 잠시 동안 <span class=\"highlight\">침묵</span>을 적용하고 충격 피해를 입힙니다. <br><br><span class=\"diminish\">침묵은 능력 집중을 방해하지 않습니다.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "Damage": {
+    "label": "피해",
+    "postvalue": "피해"
+   }
+  }
+ },
+ "upgrade_proc_silence": {
+  "name": "침묵탄",
+  "desc": "대상이 총탄에 맞으면 효과가 축적되다 <span class=\"highlight\">침묵</span>에 걸립니다. 침묵에 걸린 대상은 침묵이 만료된 후 <span class=\"highlight\">{s:ImmunityDuration}초</span> 동안 축적에 면역됩니다.",
+  "sections": {
+   "upgrade_proc_silence_debuff_desc": "대상이 총탄에 맞으면 대상이 <span class=\"highlight\">입히는 마법 피해</span>가 감소합니다.",
+   "upgrade_proc_silence_desc": "대상이 총탄에 맞으면 효과가 축적되다 <span class=\"highlight\">침묵</span>에 걸립니다. 침묵에 걸린 대상은 침묵이 만료된 후 <span class=\"highlight\">{s:ImmunityDuration}초</span> 동안 축적에 면역됩니다."
+  },
+  "labels": {
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "TechDamageReduction": {
+    "label": "마법 피해 감소",
+    "postfix": "%",
+    "postvalue": "마법 피해 감소"
+   },
+   "SilenceDuration": {
+    "label": "침묵 지속 시간",
+    "postfix": "초",
+    "postvalue": "침묵 지속 시간"
+   },
+   "DebuffDuration": {
+    "label": "약화 지속 시간",
+    "postfix": "초",
+    "postvalue": "약화 지속 시간"
+   },
+   "ImmunityDuration": {
+    "label": "면역 지속 시간",
+    "postfix": "초",
+    "postvalue": "면역 지속 시간"
+   }
+  }
+ },
+ "upgrade_berserker": {
+  "name": "광전사",
+  "desc": "지속 피해가 중첩될 때마다 <span class=\"highlight\">무기 피해</span>가 증가합니다.",
+  "labels": {
+   "DamageDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "DamageToStack": {
+    "label": "중첩으로 전환되는 피해",
+    "postvalue": "중첩으로 전환되는 피해"
+   },
+   "WeaponPowerPerStack": {
+    "label": "중첩당 무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "중첩당 무기 피해"
+   },
+   "MaxStacks": {
+    "label": "최대 중첩",
+    "postvalue": "최대 중첩"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   }
+  }
+ },
+ "upgrade_fervor": {
+  "name": "광란",
+  "desc": "<span class=\"highlight\">체력이 {s:LowHealthThreshold}% 미만</span>이면 일정 시간 동안 능력치 보너스를 획득하고, 기존 약화 효과가 감소합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "LowHealthThreshold": {
+    "label": "체력 임곗값",
+    "postfix": "%",
+    "postvalue": "체력 임곗값"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "BulletLifestealPercent": {
+    "label": "총탄 체력 흡수",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 체력 흡수"
+   },
+   "FervorMovespeed": {
+    "label": "이동 속도",
+    "postfix": "m(초당)",
+    "postvalue": "이동 속도"
+   },
+   "FervorFireRate": {
+    "label": "연사 속도",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "FervorStatusResistancePercent": {
+    "label": "약화 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "약화 저항"
+   }
+  }
+ },
+ "upgrade_siphon_bullets": {
+  "name": "흡수탄",
+  "desc": "총탄이 일시적으로 적군의 <span class=\"highlight\">최대 체력을 훔칩니다</span>. 약화 효과가 만료되면, 적군이 잃은 체력을 되찾습니다.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "MaxStacks": {
+    "label": "최대 중첩",
+    "postvalue": "최대 중첩"
+   },
+   "StealDuration": {
+    "label": "흡수 지속 시간",
+    "postfix": "초",
+    "postvalue": "흡수 지속 시간"
+   },
+   "ProcCooldown": {
+    "label": "최대 빈도",
+    "postfix": "초",
+    "postvalue": "최대 빈도"
+   },
+   "HealthStealPctHero": {
+    "label": "최대 체력 흡수",
+    "postfix": "%",
+    "postvalue": "최대 체력 흡수"
+   }
+  }
+ },
+ "upgrade_headshot_booster": {
+  "name": "헤드샷 부스터",
+  "desc": "적군 영웅을 대상으로 하는 다음 <span class=\"highlight\">헤드샷</span>이 {g:citadel_inline_attribute:'BonusWeaponDamage'}를 입힙니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "HeadShotBonusDamage": {
+    "label": "헤드샷 보너스 피해",
+    "prefix": "{s:sign}",
+    "postvalue": "헤드샷 보너스 피해"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "ProcChance": {
+    "label": "발동 확률",
+    "postfix": "%",
+    "postvalue": "발동 확률"
+   }
+  }
+ },
+ "upgrade_headshot_booster2": {
+  "name": "감쇠 헤드샷",
+  "desc": "<span class=\"highlight\">헤드샷</span> 명중 시 <span class=\"highlight\">총탄 저항</span>을 감소시킵니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "BulletResistReduction": {
+    "label": "총탄 저항",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "DebuffDuration": {
+    "label": "약화 지속 시간",
+    "postfix": "초",
+    "postvalue": "약화 지속 시간"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_sharpshooter": {
+  "name": "명중 사격",
+  "desc": "대상과의 거리가 <span class=\"highlight\">최소 거리 이상</span>이면 추가 <span class=\"highlight\">무기 피해</span>를 입힙니다.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "LongRangeBonusWeaponPower": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "최소 거리",
+    "postfix": "m",
+    "postvalue": "최소 거리"
+   },
+   "BonusAttackRangePercent": {
+    "label": "무기 피해 감소 범위",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해 감소 범위"
+   },
+   "BonusZoomPercent": {
+    "label": "무기 확대",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 확대"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "총탄 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 속도"
+   }
+  }
+ },
+ "upgrade_headhunter": {
+  "name": "헤드헌터",
+  "desc": "적군 영웅을 대상으로 하는 다음 <span class=\"highlight\">헤드샷</span>이 {g:citadel_inline_attribute:'BonusWeaponDamage'}를 입히고, 자신을 {g:citadel_inline_attribute:'Heal'}하며, 잠시 동안 {g:citadel_inline_attribute:'BonusMoveSpeed'}가 부여됩니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "HeadShotBonusDamage": {
+    "label": "헤드샷 보너스 피해",
+    "prefix": "{s:sign}",
+    "postvalue": "헤드샷 보너스 피해"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "HealPercentPerHeadshot": {
+    "label": "헤드샷당 치유",
+    "postfix": "%",
+    "postvalue": "헤드샷당 치유"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "이동 속도 지속 시간",
+    "postfix": "초",
+    "postvalue": "이동 속도 지속 시간"
+   },
+   "ProcChance": {
+    "label": "발동 확률",
+    "postfix": "%",
+    "postvalue": "발동 확률"
+   }
+  }
+ },
+ "upgrade_spellslinger_headshots": {
+  "name": "영혼 강탈",
+  "desc": "대상이 총탄에 맞으면 대상의 <span class=\"highlight\">마법 저항</span>이 감소하는 약화 효과를 적용하고 자신과 아군에게 해당 대상에 대한 <span class=\"highlight\">마법 체력 흡수</span> 효과가 부여됩니다.",
+  "sections": {
+   "upgrade_spellslinger_headshots_part1_desc": "대상이 총탄에 맞으면 대상의 <span class=\"highlight\">마법 저항</span>이 감소하는 약화 효과를 적용하고 자신과 아군에게 해당 대상에 대한 <span class=\"highlight\">마법 체력 흡수</span> 효과가 부여됩니다.",
+   "upgrade_spellslinger_headshots_part2_desc": "<span class=\"highlight\">헤드샷</span> 명중 시 대상의 <span class=\"highlight\">마법 저항</span>이 추가로 감소합니다."
+  },
+  "labels": {
+   "ProcCooldown": {
+    "label": "최대 빈도",
+    "postfix": "초",
+    "postvalue": "최대 빈도"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "MaxStacks": {
+    "label": "최대 중첩",
+    "postvalue": "최대 중첩"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "마법 체력 흡수",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 체력 흡수"
+   },
+   "MagicResistReduction": {
+    "label": "헤드샷 명중 시 마법 저항",
+    "postfix": "%",
+    "postvalue": "헤드샷 명중 시 마법 저항"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "DebuffDuration": {
+    "label": "약화 지속 시간",
+    "postfix": "초",
+    "postvalue": "약화 지속 시간"
+   }
+  }
+ },
+ "upgrade_banshee_slugs": {
+  "name": "약화 헤드샷",
+  "desc": "<span class=\"highlight\">헤드샷</span> 명중 시 대상의 <span class=\"highlight\">총탄, 마법 저항, 받는 치유량</span>이 감소합니다.",
+  "labels": {
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "BulletResistReduction": {
+    "label": "총탄 저항",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "MagicResistReduction": {
+    "label": "마법 저항",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "받는 치유량",
+    "postfix": "%",
+    "postvalue": "받는 치유량"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "받는 치유량",
+    "postfix": "%",
+    "postvalue": "받는 치유량"
+   },
+   "DebuffDuration": {
+    "label": "약화 지속 시간",
+    "postfix": "초",
+    "postvalue": "약화 지속 시간"
+   }
+  }
+ },
+ "upgrade_crackshot": {
+  "name": "신비탄",
+  "desc": "다음 총탄이 보너스 {g:citadel_inline_attribute:'SpiritDamage'}를 입힙니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "Radius": {
+    "label": "반경",
+    "postfix": "m",
+    "postvalue": "반경"
+   },
+   "ProcChance": {
+    "label": "발동 확률",
+    "postfix": "%",
+    "postvalue": "발동 확률"
+   },
+   "ProcCooldown": {
+    "label": "최대 빈도",
+    "postfix": "초",
+    "postvalue": "최대 빈도"
+   },
+   "ProcBonusMagicDamage": {
+    "label": "마법 피해",
+    "prefix": "{s:sign}",
+    "postvalue": "마법 피해"
+   },
+   "SpiritPower": {
+    "label": "마력",
+    "prefix": "+",
+    "postvalue": "마력"
+   }
+  }
+ },
+ "upgrade_critshot": {
+  "name": "행운탄",
+  "desc": "일정 확률로 총탄이 강화되어 적중 시 <span class=\"highlight\">보너스 무기 피해</span>를 입힙니다.<br><span class=\"diminish\">보너스 피해로 치명타를 입힐 수 없습니다.</span>",
+  "labels": {
+   "Radius": {
+    "label": "반경",
+    "postfix": "m",
+    "postvalue": "반경"
+   },
+   "ProcChance": {
+    "label": "발동 확률",
+    "postfix": "%",
+    "postvalue": "발동 확률"
+   },
+   "CritDamagePercent": {
+    "label": "보너스 무기 피해",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "보너스 무기 피해"
+   },
+   "BonusClipSizePercent": {
+    "label": "최대 탄약",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "최대 탄약"
+   }
+  }
+ },
+ "upgrade_close_quarter_combat": {
+  "name": "초근접 사격",
+  "desc": "<span class=\"highlight\">근거리</span>에 있는 대상에 추가 <span class=\"highlight\">무기 피해</span>를 입히고 대상이 총탄에 맞으면 <span class=\"highlight\">이동 속도 둔화</span> 효과가 적용됩니다.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "SlowPercent": {
+    "label": "이동 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "이동 속도"
+   },
+   "SlowDuration": {
+    "label": "둔화 지속 시간",
+    "postfix": "초",
+    "postvalue": "둔화 지속 시간"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "근거리",
+    "postfix": "m",
+    "postvalue": "근거리"
+   },
+   "MeleeResistPercent": {
+    "label": "근거리 공격 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "근거리 공격 저항"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_toxic_bullets": {
+  "name": "독성탄",
+  "desc": "대상이 총탄에 맞으면 독성이 축적됩니다. 축적이 완료되면 <span class=\"highlight\">최대 체력</span>의 <span class=\"highlight\">일정 비율</span>로 <span class=\"highlight\">출혈 피해</span>를 입힙니다. 출혈 피해를 입은 대상은 <span class=\"highlight\">받는 치유량</span>도 감소됩니다.",
+  "labels": {
+   "DotHealthPercent": {
+    "label": "출혈 피해",
+    "postfix": "% 초당 피해",
+    "postvalue": "출혈 피해"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "받는 치유량",
+    "postfix": "%",
+    "postvalue": "받는 치유량"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "받는 치유량",
+    "postfix": "%",
+    "postvalue": "받는 치유량"
+   }
+  }
+ },
+ "upgrade_ricochet": {
+  "name": "도탄",
+  "desc": "대상이 총탄에 맞으면 근처 적군에게 총탄이 <span class=\"highlight\">튕기고</span> <span class=\"highlight\">모든 확률 기반 총탄 효과가 적용</span>되며 <span class=\"highlight\">기본 피해의 일정 비율로 피해를 입힙니다.</span>",
+  "labels": {
+   "RicochetDamagePercent": {
+    "label": "도탄 피해",
+    "postfix": "%",
+    "postvalue": "도탄 피해"
+   },
+   "RicochetRadius": {
+    "label": "도탄 범위",
+    "postfix": "m",
+    "postvalue": "도탄 범위"
+   },
+   "RicochetTargets": {
+    "label": "도탄 대상",
+    "postvalue": "도탄 대상"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   }
+  }
+ },
+ "upgrade_health": {
+  "name": "추가 체력",
+  "labels": {
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_vampire": {
+  "name": "총탄 체력 흡수",
+  "labels": {
+   "BulletLifestealPercent": {
+    "label": "총탄 체력 흡수",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 체력 흡수"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   }
+  }
+ },
+ "upgrade_debuff_reducer": {
+  "name": "약화 감소",
+  "desc": "자신에게 적용된 모든 부정적인 효과의 <span class=\"highlight\">지속 시간</span>이 감소합니다.",
+  "labels": {
+   "StatusResistancePercent": {
+    "label": "약화 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "약화 저항"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_reduce_debuff_duration": {
+  "name": "마법 해제",
+  "desc": "궁극기를 제외하고 현재 자신에게 적용된 <span class=\"highlight\">모든 부정적인 효과를 정화</span>합니다. 부정적인 효과가 제거되면 <span class=\"highlight\">자신을 치유</span>하고 <span class=\"highlight\">이동 속도 보너스</span>를 얻습니다.<br><span class=\"diminish\">기절 또는 수면 상태에서는 사용할 수 없습니다.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "BuffDuration": {
+    "label": "강화 지속 시간",
+    "postfix": "초",
+    "postvalue": "강화 지속 시간"
+   },
+   "HealOnActivate": {
+    "label": "치유량",
+    "postvalue": "치유량"
+   }
+  }
+ },
+ "upgrade_tech_purge": {
+  "name": "마법 저항",
+  "desc": "체력이 <span class=\"highlight\">{s:HealthThreshold}% 미만</span>으로 내려가면 추가 마법 저항을 얻습니다.",
+  "labels": {
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   }
+  }
+ },
+ "upgrade_improved_bullet_armor": {
+  "name": "총탄 저항",
+  "desc": "체력이 <span class=\"highlight\">{s:HealthThreshold}% 미만</span>으로 내려가면 추가 <span class=\"highlight\">총탄 저항</span>을 추가로 얻습니다.",
+  "labels": {
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   }
+  }
+ },
+ "upgrade_metal_skin": {
+  "name": "강철 피부",
+  "desc": "<span class=\"highlight\">총탄에 면역</span>이 됩니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "ActiveMoveSpeedPenalty": {
+    "label": "활성화 시 이동 속도 페널티",
+    "postfix": "m",
+    "postvalue": "활성화 시 이동 속도 페널티"
+   },
+   "GroundDashReductionPercent": {
+    "label": "대시 거리",
+    "postfix": "%",
+    "postvalue": "대시 거리"
+   },
+   "GravityScale": {
+    "label": "중력 비율",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "중력 비율"
+   }
+  }
+ },
+ "upgrade_healing_booster": {
+  "name": "치유 부스터",
+  "desc": "플레이어의 <span class=\"highlight\">치유</span> 효과가 증가합니다.",
+  "labels": {
+   "HealAmpCastPercent": {
+    "label": "주는 치유량",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "주는 치유량"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   }
+  }
+ },
+ "upgrade_chonky": {
+  "name": "불사의 정신",
+  "desc": "일정 시간 동안 피해를 입지 않으면 체력 재생을 얻습니다.",
+  "sections": {
+   "upgrade_chonky_desc": "일정 시간 동안 피해를 입지 않으면 체력 재생을 얻습니다.",
+   "upgrade_chonky_high_health_passive_desc": "<span class=\"highlight\">체력이 {s:HealthThreshold}% 이상일 경우</span> 보너스 <span class=\"highlight\">이동 속도</span>를 얻습니다."
+  },
+  "labels": {
+   "RestoreDelay": {
+    "label": "회복 지연",
+    "prefix": "{s:sign}",
+    "postfix": " 초",
+    "postvalue": "회복 지연"
+   },
+   "HealLifePercentOutOfCombat": {
+    "label": "최대 체력 재생",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "최대 체력 재생"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_damage_recycler": {
+  "name": "거머리",
+  "desc": "적군이 적용한 <span class=\"highlight\">치유 감소</span> 효과가 감소합니다.",
+  "labels": {
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "마법 체력 흡수",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 체력 흡수"
+   },
+   "BulletLifestealPercent": {
+    "label": "총탄 체력 흡수",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 체력 흡수"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_sprint_booster": {
+  "name": "쾌속 장화",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   }
+  }
+ },
+ "upgrade_trophy_collector": {
+  "name": "전리품 수집가",
+  "desc": "<span class=\"highlight\">도움 또는 처치</span>를 기록할 때마다 추가 <span class=\"highlight\">질주</span>, <span class=\"highlight\">능력 범위</span> 및 <span class=\"highlight\">지속 영혼 생성</span>을 추가로 얻습니다. 이 효과는 중첩되며 사망 후에도 유지됩니다.",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   },
+   "StackingBonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   },
+   "StackingTechRangeMultiplier": {
+    "label": "능력 범위",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 범위"
+   },
+   "StackingGoldPerMinute": {
+    "label": "분당 영혼",
+    "postvalue": "분당 영혼"
+   },
+   "MaxStacks": {
+    "label": "최대 중첩",
+    "postvalue": "최대 중첩"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "비영웅 대상 무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "비영웅 대상 무기 피해"
+   }
+  }
+ },
+ "upgrade_cardio_calibrator": {
+  "name": "쾌속 질주",
+  "desc": "자신에게 적용된 <span class=\"highlight\">이동 속도</span> 페널티가 감소합니다.",
+  "labels": {
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "SlowResistancePercent": {
+    "label": "둔화 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "둔화 저항"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   }
+  }
+ },
+ "upgrade_superior_stamina": {
+  "name": "활력의 대가",
+  "desc": "착지 전에 <span class=\"highlight\">공중 점프</span> 또는 <span class=\"highlight\">공중 대시</span>를 추가로 사용할 수 있습니다.",
+  "labels": {
+   "Stamina": {
+    "label": "활력",
+    "prefix": "{s:sign}",
+    "postvalue": "활력"
+   },
+   "StaminaCooldownReduction": {
+    "label": "활력 회복",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "활력 회복"
+   },
+   "AirMoveIncreasePercent": {
+    "label": "공중 점프/대시 거리",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "공중 점프/대시 거리"
+   }
+  }
+ },
+ "upgrade_rapid_rounds": {
+  "name": "급속탄",
+  "labels": {
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   }
+  }
+ },
+ "upgrade_improved_stamina": {
+  "name": "추가 활력",
+  "labels": {
+   "Stamina": {
+    "label": "활력",
+    "prefix": "{s:sign}",
+    "postvalue": "활력"
+   },
+   "StaminaCooldownReduction": {
+    "label": "활력 회복",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "활력 회복"
+   }
+  }
+ },
+ "upgrade_bullet_armor_reduction_aura": {
+  "name": "헌터의 오라",
+  "desc": "근처 적군의 <span class=\"highlight\">총탄 저항 및 연사 속도</span>가 감소합니다. 근처에 적군 영웅이 단 한 명만 있으면 <span class=\"highlight\">효과가 2배</span>로 증가합니다.",
+  "labels": {
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "Radius": {
+    "label": "반경",
+    "postfix": "m",
+    "postvalue": "반경"
+   },
+   "BulletArmorReduction": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "FireRateSlow": {
+    "label": "연사 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   }
+  }
+ },
+ "upgrade_grit": {
+  "name": "근성",
+  "desc": "짧은 시간 동안 <span class=\"highlight\">방벽</span>을 획득합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "CombatBarrier": {
+    "label": "방벽",
+    "postvalue": "방벽"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   },
+   "BarrierDuration": {
+    "label": "방벽 지속 시간",
+    "postfix": "초",
+    "postvalue": "방벽 지속 시간"
+   }
+  }
+ },
+ "upgrade_weapon_shielding": {
+  "name": "무기 차폐",
+  "desc": "짧은 제한 시간 내에 적 영웅으로부터 상당한 {g:citadel_inline_attribute:'WeaponDamage'}를 입을 때마다 <span class=\"highlight\">방벽</span>을 얻습니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "DamageWindow": {
+    "label": "제한 시간",
+    "postfix": "초",
+    "postvalue": "제한 시간"
+   },
+   "DamageThreshold": {
+    "label": "피해 임곗값",
+    "postvalue": "피해 임곗값"
+   },
+   "CombatBarrier": {
+    "label": "방벽",
+    "postvalue": "방벽"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   },
+   "BarrierDuration": {
+    "label": "방벽 지속 시간",
+    "postfix": "초",
+    "postvalue": "방벽 지속 시간"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   }
+  }
+ },
+ "upgrade_spirit_bubble": {
+  "name": "마법 차폐",
+  "desc": "짧은 제한 시간 내에 적 영웅으로부터 상당한 {g:citadel_inline_attribute:'SpiritDamage'}를 입을 때마다 <span class=\"highlight\">방벽</span>을 얻습니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "DamageWindow": {
+    "label": "제한 시간",
+    "postfix": "초",
+    "postvalue": "제한 시간"
+   },
+   "DamageThreshold": {
+    "label": "피해 임곗값",
+    "postvalue": "피해 임곗값"
+   },
+   "CombatBarrier": {
+    "label": "방벽",
+    "postvalue": "방벽"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   },
+   "BarrierDuration": {
+    "label": "방벽 지속 시간",
+    "postfix": "초",
+    "postvalue": "방벽 지속 시간"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   }
+  }
+ },
+ "upgrade_regenerating_bullet_shield": {
+  "name": "전투 조끼",
+  "desc": "체력이 <span class=\"highlight\">{s:LifeThreshold}%</span> 이상이면 <span class=\"highlight\">{g:citadel_inline_attribute:'WeaponDamage'}</span> 및 <span class=\"highlight\">{g:citadel_inline_attribute:'BonusFireRate'}</span>를 얻습니다.",
+  "labels": {
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   }
+  }
+ },
+ "upgrade_magic_shield": {
+  "name": "마법사의 문장",
+  "desc": "체력이 <span class=\"highlight\">{s:LifeThreshold}%</span> 이상이면 보너스 <span class=\"highlight\">{g:citadel_inline_attribute:'Spirit'}</span> 및 <span class=\"highlight\">쿨다운 감소</span>를 얻습니다.",
+  "labels": {
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "CooldownReduction": {
+    "label": "능력 쿨다운 감소",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 쿨다운 감소"
+   }
+  }
+ },
+ "upgrade_improved_spirit": {
+  "name": "추가 마법",
+  "labels": {
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   }
+  }
+ },
+ "upgrade_mystic_regeneration": {
+  "name": "신비의 회복",
+  "desc": "적군 영웅에게 {g:citadel_inline_attribute:'SpiritDamage'}를 입히면 보너스 {g:citadel_inline_attribute:'Regen'}을 얻습니다. 다른 영웅에게 피해를 입히면 중첩됩니다.",
+  "labels": {
+   "Regeneration": {
+    "label": "재생",
+    "postfix": " 체력(초당)",
+    "postvalue": "재생"
+   },
+   "RegenerationDuration": {
+    "label": "재생 지속 시간",
+    "postfix": "초",
+    "postvalue": "재생 지속 시간"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_soaring_spirit": {
+  "name": "마법 강화",
+  "labels": {
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   }
+  }
+ },
+ "upgrade_tech_overflow": {
+  "name": "영혼의 너울",
+  "desc": "영웅이 총탄에 맞으면 강화 효과가 <span class=\"highlight\">축적</span>됩니다. 축적이 완료되면 보너스 <span class=\"highlight\">연사 속도</span>, <span class=\"highlight\">마력</span>, <span class=\"highlight\">마법 체력 흡수</span>를 얻습니다.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "마법 체력 흡수",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 체력 흡수"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "BonusSpirit": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "BonusSpiritLifesteal": {
+    "label": "마법 체력 흡수",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 체력 흡수"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "능력 지속 시간",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 지속 시간"
+   }
+  }
+ },
+ "upgrade_return_fire": {
+  "name": "보복 사격",
+  "desc": "적군이 능력 또는 무기로 공격하여 자신이 피해를 입으면 자동으로 해당 적군에게 <span class=\"highlight\">총탄을 발사</span>합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "BulletDamageReflectedPct": {
+    "label": "총탄 피해 반사",
+    "postfix": "%",
+    "postvalue": "총탄 피해 반사"
+   },
+   "SpiritDamageReflectedPct": {
+    "label": "마법 피해 반사",
+    "postfix": "%",
+    "postvalue": "마법 피해 반사"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   }
+  }
+ },
+ "upgrade_tech_range": {
+  "name": "대확장",
+  "desc": "능력과 아이템의 <span class=\"highlight\">범위</span> 및 <span class=\"highlight\">효과 반경</span>이 증가합니다.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "능력 범위",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 범위"
+   },
+   "TechRadiusMultiplier": {
+    "label": "반경",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "반경"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   }
+  }
+ },
+ "upgrade_magic_reach": {
+  "name": "신비의 확장",
+  "desc": "능력을 보강해 <span class=\"highlight\">범위</span>와 <span class=\"highlight\">효과 반경</span>을 넓힙니다.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "능력 범위",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 범위"
+   },
+   "TechRadiusMultiplier": {
+    "label": "반경",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "반경"
+   }
+  }
+ },
+ "upgrade_extra_charge": {
+  "name": "추가 충전",
+  "labels": {
+   "BonusAbilityCharges": {
+    "label": "보너스 능력 충전",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 능력 충전"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "충전 능력 보너스 마력",
+    "prefix": "+",
+    "postvalue": "충전 능력 보너스 마력"
+   }
+  }
+ },
+ "upgrade_health_stealing_magic": {
+  "name": "마법 체력 흡수",
+  "labels": {
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "마법 체력 흡수",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 체력 흡수"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_bullet_resist_shredder": {
+  "name": "총탄 저항 분쇄",
+  "desc": "{g:citadel_inline_attribute:'SpiritDamage'}를 입히면 적군의 <span class=\"highlight\">총탄 저항</span>이 감소합니다.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "BulletArmorReduction": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   }
+  }
+ },
+ "upgrade_mystic_reverb": {
+  "name": "신비의 반향",
+  "desc": "능력에 <span class=\"highlight\">체력 흡수</span>를 부여하고 적중한 대상에 <span class=\"highlight\">둔화</span> 효과를 적용하며 짧은 지연 시간 후 대상이 <span class=\"highlight\">입은 피해의 일정 비율</span>로 근처 적군에게 추가 피해를 입히도록 능력을 보강합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "TechDamagePercent": {
+    "postvalue": "피해"
+   },
+   "DelayDuration": {
+    "postvalue": "지연 지속 시간"
+   },
+   "Radius": {
+    "label": "반경",
+    "postfix": "m",
+    "postvalue": "반경"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "마법 체력 흡수",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 체력 흡수"
+   },
+   "ImbueAbilityLifesteal": {
+    "label": "보강한 체력 흡수",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "보강한 체력 흡수"
+   },
+   "MovementSpeedSlow": {
+    "label": "이동 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "이동 속도"
+   },
+   "MaxHealthDamage": {
+    "label": "현재 체력 보너스 피해",
+    "postfix": "%",
+    "postvalue": "현재 체력 보너스 피해"
+   }
+  }
+ },
+ "upgrade_magic_burst": {
+  "name": "신비의 폭발",
+  "desc": "시간이 지남에 따라 충전되며 {g:citadel_inline_attribute:'BonusSpiritDamage'}를 얻고, <span class=\"highlight\">{s:MinimumDamage}</span> 이상의 피해를 입히는 능력이 추가 피해를 입힙니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "Damage": {
+    "label": "보너스 피해",
+    "postvalue": "보너스 피해"
+   },
+   "AbilityChargeUpTime": {
+    "label": "충전 시간",
+    "postfix": "초",
+    "postvalue": "충전 시간"
+   }
+  }
+ },
+ "upgrade_magic_shock": {
+  "name": "탱크버스터",
+  "desc": "시간이 지남에 따라 충전되며 {g:citadel_inline_attribute:'BonusSpiritDamage'}를 얻고, <span class=\"highlight\">{s:MinimumDamage}</span> 이상의 피해를 입히는 능력이 추가 피해를 입힙니다. <span class=\"highlight\">마법 저항을 무시합니다.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "CurrentHealthDamage": {
+    "label": "현재 체력 보너스 피해",
+    "postfix": "%",
+    "postvalue": "현재 체력 보너스 피해"
+   },
+   "Damage": {
+    "label": "피해",
+    "postvalue": "피해"
+   },
+   "AbilityChargeUpTime": {
+    "label": "충전 시간",
+    "postfix": "초",
+    "postvalue": "충전 시간"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_magic_vulnerability": {
+  "name": "신비의 상처",
+  "desc": "적이 {g:citadel_inline_attribute:'SpiritDamage'}를 입을 때, 해당 적군의 {g:citadel_inline_attribute:'SpiritResist'}이 감소합니다.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   }
+  }
+ },
+ "upgrade_healbane": {
+  "name": "치유 억제",
+  "desc": "내 {g:citadel_inline_attribute:'SpiritDamage'}가 적군의 <span class=\"highlight\">받는 치유량</span>을 감소시킵니다. 이 효과가 적용된 적군 영웅이 사망하면 자신의 체력이 크게 치유됩니다.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "받는 치유량",
+    "postfix": "%",
+    "postvalue": "받는 치유량"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "받는 치유량",
+    "postfix": "%",
+    "postvalue": "받는 치유량"
+   },
+   "HealOnKill": {
+    "label": "영웅 처치 시 치유",
+    "postvalue": "영웅 처치 시 치유"
+   }
+  }
+ },
+ "upgrade_magic_slow": {
+  "name": "신비의 둔화",
+  "desc": "대상이 {g:citadel_inline_attribute:'SpiritDamage'}를 입으면 <span class=\"highlight\">이동 속도</span>가 감소합니다.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "MovementSpeedSlow": {
+    "label": "이동 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "이동 속도"
+   },
+   "GroundDashReductionPercent": {
+    "label": "대시 거리",
+    "postfix": "%",
+    "postvalue": "대시 거리"
+   },
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_escalating_exposure": {
+  "name": "마법 증폭 중첩",
+  "desc": "{g:citadel_inline_attribute:'SpiritDamage'}를 입히면 대상에 중첩되는 <span class=\"highlight\">마법 증폭</span>이 적용되어 플레이어가 대상에 입히는 {g:citadel_inline_attribute:'SpiritDamage'}가 증가합니다.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "ProcCooldown": {
+    "label": "대상당 최대 중첩 쿨다운",
+    "postfix": "초",
+    "postvalue": "대상당 최대 중첩 쿨다운"
+   },
+   "MagicIncreasePerStack": {
+    "label": "중첩당 마법 증폭",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "중첩당 마법 증폭"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "MaxStacks": {
+    "label": "최대 중첩",
+    "postvalue": "최대 중첩"
+   },
+   "TechArmorDamageReduction": {
+    "label": "마법 피해 시 마법 저항 감소",
+    "postfix": "%",
+    "postvalue": "마법 피해 시 마법 저항 감소"
+   }
+  }
+ },
+ "upgrade_rapid_recharge": {
+  "name": "급속 재충전",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "충전 시간 단축",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "충전 시간 단축"
+   },
+   "BonusAbilityCharges": {
+    "label": "보너스 능력 충전",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 능력 충전"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "충전 능력 쿨다운 감소",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "충전 능력 쿨다운 감소"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "충전 능력 보너스 마력",
+    "prefix": "+",
+    "postvalue": "충전 능력 보너스 마력"
+   }
+  }
+ },
+ "upgrade_omnicharge_pendant": {
+  "name": "만능충전 인장",
+  "desc": "활성 상태의 비궁극기 능력을 보강해 <span class=\"highlight\">보너스 능력 충전</span>을 부여합니다. 이미 충전된 능력은 더 많은 보너스 충전을 받습니다.",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "충전 시간 단축",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "충전 시간 단축"
+   },
+   "BonusAbilityCharges": {
+    "label": "충전 능력",
+    "prefix": "{s:sign}",
+    "postvalue": "충전 능력"
+   },
+   "BonusAbilityChargesNonCharge": {
+    "label": "비충전 능력",
+    "prefix": "{s:sign}",
+    "postvalue": "비충전 능력"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "충전 능력 쿨다운 감소",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "충전 능력 쿨다운 감소"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "충전 능력 보너스 마력",
+    "prefix": "+",
+    "postvalue": "충전 능력 보너스 마력"
+   }
+  }
+ },
+ "upgrade_magic_tempo": {
+  "name": "쿨다운 압축",
+  "desc": "능력을 보강해 <span class=\"highlight\">쿨다운</span>을 단축합니다.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "능력 쿨다운 감소",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 쿨다운 감소"
+   }
+  }
+ },
+ "upgrade_cooldown_reduction": {
+  "name": "절대 쿨다운",
+  "desc": "능력의 <span class=\"highlight\">쿨다운</span>이 감소합니다.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "능력 쿨다운 감소",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 쿨다운 감소"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   }
+  }
+ },
+ "upgrade_transcendent_cooldown": {
+  "name": "초월 쿨다운",
+  "desc": "능력과 아이템의 <span class=\"highlight\">쿨다운</span>이 감소합니다.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "능력 쿨다운 감소",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 쿨다운 감소"
+   },
+   "ItemCooldownReduction": {
+    "label": "아이템 쿨다운 감소",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "아이템 쿨다운 감소"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   }
+  }
+ },
+ "upgrade_containment": {
+  "name": "둔화 주술",
+  "desc": "대상 적군의 <span class=\"highlight\">이동 속도를 둔화</span>합니다. 또한 대상의 <span class=\"highlight\">이동 기반 아이템과 능력</span>에 <span class=\"highlight\">침묵</span>을 적용합니다.<br><span class=\"diminish\">대상의 중력을 증가시킵니다.<br>대상의 활력 사용에는 영향을 미치지 않습니다.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "SlowPercent": {
+    "label": "이동 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "이동 속도"
+   },
+   "GroundDashReductionPercent": {
+    "label": "대시 거리",
+    "postfix": "%",
+    "postvalue": "대시 거리"
+   },
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   }
+  }
+ },
+ "upgrade_spirit_sap": {
+  "name": "영혼 채취",
+  "desc": "대상 적군의 <span class=\"highlight\">마법 저항력</span> 및 <span class=\"highlight\">마력을 감소</span>시킵니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "MagicResistReduction": {
+    "label": "마법 저항",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "TechPowerReduction": {
+    "label": "마력",
+    "postvalue": "마력"
+   }
+  }
+ },
+ "upgrade_focus_lens": {
+  "name": "포커스 렌즈",
+  "desc": "대상 적군에게 <span class=\"highlight\">침묵</span>을 적용합니다. 침묵이 종료된 후, 침묵 중에 <span class=\"highlight\">입힌 전체 피해량</span> 중 일정량이 대상에게 적용됩니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "PercentDamage": {
+    "label": "침묵 만료 시 피해",
+    "postfix": "%",
+    "postvalue": "침묵 만료 시 피해"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "MagicResistReduction": {
+    "label": "마법 저항",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "TechPowerReduction": {
+    "label": "마력",
+    "postvalue": "마력"
+   },
+   "ResistReductionDuration": {
+    "label": "저항 감소 지속 시간",
+    "postfix": "초",
+    "postvalue": "저항 감소 지속 시간"
+   }
+  }
+ },
+ "upgrade_withering_whip": {
+  "name": "녹슨 총신",
+  "desc": "대상 적군의 <span class=\"highlight\">연사 속도</span>와 <span class=\"highlight\">총탄 저항</span>을 감소시킵니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "Damage": {
+    "label": "피해",
+    "postvalue": "피해"
+   },
+   "FireRateSlow": {
+    "label": "연사 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   },
+   "BulletArmorReduction": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   }
+  }
+ },
+ "upgrade_greater_withering_whip": {
+  "name": "무장 해제 주술",
+  "desc": "대상 적군을 <span class=\"highlight\">무장 해제</span>시키고 <span class=\"highlight\">총탄 저항</span>을 감소시킵니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "BulletArmorReduction": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   }
+  }
+ },
+ "upgrade_rescue_beam": {
+  "name": "구호 광선",
+  "desc": "대상 아군 영웅과 자신을 <span class=\"highlight\">최대 체력</span>의 일정 비율로 <span class=\"highlight\">치유</span>합니다. 치유 중에 한 번 <span class=\"highlight\">대상을 자신 쪽으로 끌어당길</span> 수 있습니다. 자신에게 시전할 수 있습니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityChannelTime": {
+    "label": "능력 집중 지속 시간",
+    "postfix": "초",
+    "postvalue": "능력 집중 지속 시간"
+   },
+   "HealPercentAmount": {
+    "label": "치유",
+    "postfix": "%",
+    "postvalue": "치유량"
+   },
+   "HealInterval": {
+    "label": "치유 간격",
+    "postfix": "초",
+    "postvalue": "치유 간격"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   },
+   "SelfModifier": {
+    "postfix": "%"
+   },
+   "TechRangeMultiplier": {
+    "label": "능력 범위",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 범위"
+   },
+   "TechRadiusMultiplier": {
+    "label": "반경",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "반경"
+   }
+  }
+ },
+ "upgrade_rupture": {
+  "name": "부패",
+  "desc": "대상의 현재 체력에 비례하여 <span class=\"highlight\">지속 피해</span>를 입힙니다.<br>부패 피해로는 적군을 처치할 수 없으며 아이템 효과가 가중되지 않습니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "받는 치유량",
+    "postfix": "%",
+    "postvalue": "받는 치유량"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "받는 치유량",
+    "postfix": "%",
+    "postvalue": "받는 치유량"
+   },
+   "DotHealthPercent": {
+    "label": "출혈 피해",
+    "postfix": "% 초당 피해",
+    "postvalue": "출혈 피해"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_discord": {
+  "name": "재앙",
+  "desc": "아군 대상에게 <span class=\"highlight\">마법 저항</span>, <span class=\"highlight\">약화 저항</span>을 부여하고, 적군의 최대 체력에 비례하여 <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'} 피해</span>를 입히는 오라를 부여합니다. 대상에 걸려 있던 약화는 감소합니다.<br>자신에게 시전할 수 있습니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "MaxHealthPercentAsDPS": {
+    "label": "초당 최대 체력",
+    "postfix": "%",
+    "postvalue": "초당 최대 체력"
+   },
+   "AuraRadius": {
+    "label": "오라 반경",
+    "postfix": "m",
+    "postvalue": "오라 반경"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "CombatBarrier": {
+    "label": "방벽",
+    "postvalue": "방벽"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "StatusResistancePercent": {
+    "label": "약화 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "약화 저항"
+   }
+  }
+ },
+ "upgrade_target_stun": {
+  "name": "충격의 모루",
+  "desc": "<span class=\"highlight\">{s:StunDelay}</span>초 후 <span class=\"highlight\">기절</span>을 적용합니다. <span class=\"highlight\">공중에 뜬</span> 적군에게는 기절 지속 시간이 증가합니다.<br><br><span class=\"diminish\">기절 지속 시간 동안 대상의 중력이 증가합니다</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "StunDelay": {
+    "label": "기절 지연",
+    "postfix": "초",
+    "postvalue": "기절 지연 시간"
+   },
+   "StunDuration": {
+    "label": "기절 지속 시간",
+    "postfix": "초",
+    "postvalue": "기절 지속 시간"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "TechRangeMultiplier": {
+    "label": "능력 범위",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 범위"
+   },
+   "TechRadiusMultiplier": {
+    "label": "반경",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "반경"
+   }
+  }
+ },
+ "upgrade_phantom_strike": {
+  "name": "유령 타격",
+  "desc": "대상 적에게 <span class=\"highlight\">순간이동</span>하고 지면으로 끌어당깁니다. <span class=\"highlight\">피해를 입히고</span>, <span class=\"highlight\">이동 속도</span>를 감소시키며, <span class=\"highlight\">무장 해제</span>됩니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "SlowPercent": {
+    "label": "이동 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "이동 속도"
+   },
+   "SlowDuration": {
+    "label": "약화 지속 시간",
+    "postfix": "초",
+    "postvalue": "약화 지속 시간"
+   },
+   "ImpactDamage": {
+    "label": "충돌 피해",
+    "postvalue": "충돌 피해"
+   }
+  }
+ },
+ "upgrade_warp_stone": {
+  "name": "시공의 돌",
+  "desc": "전방으로 <span class=\"highlight\">순간이동</span>하고 <span class=\"highlight\">총탄 저항</span>을 얻습니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityCastRange": {
+    "label": "순간이동 범위",
+    "postfix": "m",
+    "postvalue": "순간이동 범위"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "CasterBuffDuration": {
+    "label": "강화 지속 시간",
+    "postfix": "초",
+    "postvalue": "강화 지속 시간"
+   }
+  }
+ },
+ "upgrade_aoe_root": {
+  "name": "소용돌이 거미줄",
+  "desc": "<span class=\"highlight\">진공</span> 수류탄을 던져 모든 적을 좁은 공간에 끌어들이고 <span class=\"highlight\">둔화 주술</span>을 겁니다. <span class=\"diminish\"><br><br>대체 시전하면 유닛을 대상으로 합니다.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "CaptureRadius": {
+    "label": "결박 반경",
+    "postfix": "m",
+    "postvalue": "결박 반경"
+   },
+   "TetherDuration": {
+    "label": "속박 지속 시간",
+    "postfix": "초",
+    "postvalue": "속박 지속 시간"
+   },
+   "TetherRadius": {
+    "postfix": "m"
+   },
+   "SlowPercent": {
+    "label": "이동 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "이동 속도"
+   },
+   "GroundDashReductionPercent": {
+    "label": "대시 거리",
+    "postfix": "%",
+    "postvalue": "대시 거리"
+   },
+   "TechRangeMultiplier": {
+    "label": "능력 범위",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 범위"
+   },
+   "TechRadiusMultiplier": {
+    "label": "반경",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "반경"
+   },
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   }
+  }
+ },
+ "upgrade_ability_refresher": {
+  "name": "복원의 빛",
+  "desc": "모든 능력의 <span class=\"highlight\">쿨다운이 초기화</span>되고 <span class=\"highlight\">모든 충전이 복원</span>됩니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   }
+  }
+ },
+ "upgrade_ability_power_shard": {
+  "name": "공명의 파편",
+  "desc": "궁극이 아닌 보강된 능력의 <span class=\"highlight\">쿨다운을 초기화합니다</span>.<br><br>이 아이템의 쿨다운이 <span class=\"highlight\">보강된 능력의 쿨다운</span>만큼 증가합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "ImbuedCooldownMultiplier": {
+    "label": "보강한 능력 쿨다운",
+    "postfix": "%",
+    "postvalue": "보강한 능력 쿨다운"
+   }
+  }
+ },
+ "upgrade_tech_damage_pulse": {
+  "name": "고통의 파동",
+  "desc": "가장 가까이 있는 적군 2명에게 주기적으로 {g:citadel_inline_attribute:'SpiritDamage'}를 입힙니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "DamagePulseAmount": {
+    "label": "파동 피해",
+    "postvalue": "파동 피해"
+   },
+   "DamagePulseRadius": {
+    "label": "파동 반경",
+    "postfix": "m",
+    "postvalue": "파동 반경"
+   },
+   "MeleeResistPercent": {
+    "label": "근거리 공격 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "근거리 공격 저항"
+   }
+  }
+ },
+ "upgrade_cheat_death": {
+  "name": "죽음 속이기",
+  "desc": "치명상을 입을 경우, <span class=\"highlight\">일시적으로 사망 면역</span> 상태가 되며, <span class=\"highlight\">기절을 제외한 모든 약화 효과를 제거</span>합니다. <br><br>사망 면역 상태에서는 <span class=\"highlight\">입히는 피해가 감소</span>하고, <span class=\"highlight\">받는 치유량이 감소</span>합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "DeathImmunityDuration": {
+    "label": "사망 면역 지속 시간",
+    "postfix": "초",
+    "postvalue": "사망 면역 지속 시간"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "DeathImmunityDamageReduction": {
+    "label": "피해 감소",
+    "postfix": "%",
+    "postvalue": "피해 감소"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "받는 치유량",
+    "postfix": "%",
+    "postvalue": "받는 치유량"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "받는 치유량",
+    "postfix": "%",
+    "postvalue": "받는 치유량"
+   }
+  }
+ },
+ "upgrade_cloaking_device_active": {
+  "name": "그림자 장막",
+  "desc": "<span class=\"highlight\">은신</span> 상태가 됩니다. 은신 상태에서 피해를 입으면 짧은 시간 동안 모습이 노출됩니다.",
+  "sections": {
+   "upgrade_cloaking_device_active_desc": "<span class=\"highlight\">은신</span> 상태가 됩니다. 은신 상태에서 피해를 입으면 짧은 시간 동안 모습이 노출됩니다.",
+   "upgrade_cloaking_device_active_ambush_desc": "<br>공격하거나 능력을 시전하여 은신 상태가 해제되면 <span class=\"highlight\">기습</span>이 시작됩니다. 일시적으로 보너스 <span class=\"highlight\">무기 피해</span>와 <span class=\"highlight\">마력</span>이 부여됩니다."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "은신 지속 시간",
+    "postfix": "초",
+    "postvalue": "은신 지속 시간"
+   },
+   "InvisFadeToDuration": {
+    "label": "투명화 전환 시간",
+    "postfix": "초",
+    "postvalue": "투명 상태 지속 시간"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "투명 상태 질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "투명 상태 질주 속도"
+   },
+   "SpottedRadius": {
+    "label": "감지 반경",
+    "postfix": "m",
+    "postvalue": "감지 반경"
+   },
+   "AmbushDuration": {
+    "label": "기습 지속 시간",
+    "postfix": "초",
+    "postvalue": "기습 지속 시간"
+   },
+   "AmbushBuildUpDuration": {
+    "label": "기습 최대 효과 도달 시간",
+    "postfix": "초",
+    "postvalue": "기습 최대 효과 도달 시간"
+   },
+   "AmbushBonusWeaponDamage": {
+    "label": "기습 무기 피해",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "기습 무기 피해"
+   },
+   "AmbushBonusTechPower": {
+    "label": "기습 시 마력",
+    "prefix": "+",
+    "postvalue": "기습 시 마력"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   },
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   }
+  }
+ },
+ "upgrade_rocket_booster": {
+  "name": "용맹의 도약",
+  "desc": "공중으로 높이 <span class=\"highlight\">날아올라</span> 자신에게 <span class=\"highlight\">방벽</span>을 부여합니다. 공중에 떠 있을 때 능력을 다시 사용하여 빠르게 낙하할 수 있습니다.<br><br><span class=\"diminish\">적군 영웅에게 공격을 받으면 {s:InterruptCooldown}초 동안 사용할 수 없습니다.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "InterruptCooldown": {
+    "label": "중단 시 쿨다운",
+    "postfix": "초",
+    "postvalue": "중단 시 쿨다운"
+   },
+   "AirControlPercent": {
+    "label": "공중 제어",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "공중 제어"
+   },
+   "AirControlPercentBarrier": {
+    "label": "공중 제어",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "공중 제어"
+   },
+   "SlamDownRadius": {
+    "postfix": "m"
+   },
+   "SlowPercent": {
+    "label": "이동 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "이동 속도"
+   },
+   "SlowDuration": {
+    "label": "둔화 지속 시간",
+    "postfix": "초",
+    "postvalue": "둔화 지속 시간"
+   },
+   "CombatBarrier": {
+    "label": "방벽",
+    "postvalue": "방벽"
+   },
+   "BarrierDuration": {
+    "label": "방벽 지속 시간",
+    "postfix": "초",
+    "postvalue": "방벽 지속 시간"
+   }
+  }
+ },
+ "upgrade_health_nova": {
+  "name": "치유의 빛",
+  "desc": "자신과 주변 아군을 <span class=\"highlight\">치유</span>합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "TotalHealthRegen": {
+    "label": "체력 재생 총합",
+    "postvalue": "체력 재생 총합"
+   },
+   "RegenDuration": {
+    "label": "재생 지속 시간",
+    "postfix": "초",
+    "postvalue": "재생 지속 시간"
+   },
+   "AuraRadius": {
+    "label": "오라 반경",
+    "postfix": "m",
+    "postvalue": "오라 반경"
+   },
+   "SpiritPower": {
+    "label": "마력",
+    "prefix": "+",
+    "postvalue": "마력"
+   },
+   "TechRangeMultiplier": {
+    "label": "능력 범위",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 범위"
+   },
+   "TechRadiusMultiplier": {
+    "label": "반경",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "반경"
+   }
+  }
+ },
+ "upgrade_restorative_locket": {
+  "name": "회복 목걸이",
+  "desc": "반경 {s:Radius}m 내에서 적군이 능력을 사용하면 <span class=\"highlight\">회복 중첩</span>을 1회 저장합니다. <br><br>중첩을 모두 소모하여 <span class=\"highlight\">자신을 치유</span>하고 중첩 수에 따라 <span class=\"highlight\">활력을 최대 {s:MaxStaminaRestore}칸</span> 보충합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "Radius": {
+    "label": "반경",
+    "postfix": "m",
+    "postvalue": "반경"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "HealPerStack": {
+    "label": "중첩당 치유",
+    "postvalue": "중첩당 치유"
+   },
+   "MaxStacks": {
+    "label": "최대 중첩",
+    "postvalue": "최대 중첩"
+   },
+   "MinStaminaRestore": {
+    "label": "최소 활력 회복",
+    "postvalue": "최소 활력 회복"
+   },
+   "MaxStaminaRestore": {
+    "label": "최대 활력 회복",
+    "postvalue": "최대 활력 회복"
+   }
+  }
+ },
+ "upgrade_health_stimpak": {
+  "name": "치유 의식",
+  "desc": "대상에 <span class=\"highlight\">재생</span> 및 <span class=\"highlight\">질주 속도</span>가 부여됩니다. 적군 영웅이나 주요 목표물의 공격으로 피해를 입으면 효과가 중단됩니다. 자신에게 시전할 수 있습니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "TotalHealthRegen": {
+    "label": "체력 재생 총합",
+    "postvalue": "체력 재생 총합"
+   },
+   "RegenDuration": {
+    "label": "재생 지속 시간",
+    "postfix": "초",
+    "postvalue": "재생 지속 시간"
+   },
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   }
+  }
+ },
+ "upgrade_shrink_ray": {
+  "name": "축소 광선",
+  "desc": "대상의 <span class=\"highlight\">모델 사이즈</span>를 줄이고 <span class=\"highlight\">이동 속도</span>를 부여합니다. 이 모드에서는 <span class=\"highlight\">터널을 이용</span>할 수 있습니다. 자신에게 시전할 수 있습니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "ShrinkDuration": {
+    "label": "축소 지속 시간",
+    "postfix": "초",
+    "postvalue": "축소 지속 시간"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "모델 비율",
+    "postfix": "%",
+    "postvalue": "모델 비율"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   }
+  }
+ },
+ "upgrade_infuser": {
+  "name": "신비의 숨결",
+  "desc": "<span class=\"highlight\">마법 체력 흡수</span> 및 <span class=\"highlight\">마력</span>을 얻습니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "BonusSpirit": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "마법 체력 흡수",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 체력 흡수"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "AbilityLifestealPercentHeroPassive": {
+    "label": "마법 체력 흡수",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 체력 흡수"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   }
+  }
+ },
+ "upgrade_guardian_ward": {
+  "name": "수호 결계",
+  "desc": "대상에게 <span class=\"highlight\">방벽</span> 및 일시적인 <span class=\"highlight\">이동 속도</span>를 부여합니다. <span class=\"diminish\"><br>자신에게 시전할 수 있습니다.<br>자신이 아닌 대상에게 시전하면 쿨다운이 절반으로 감소합니다.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   },
+   "BuffDuration": {
+    "label": "강화 지속 시간",
+    "postfix": "초",
+    "postvalue": "강화 지속 시간"
+   },
+   "GuardianWardCombatBarrier": {
+    "label": "방벽",
+    "postvalue": "방벽"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "TechRangeMultiplier": {
+    "label": "능력 범위",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 범위"
+   },
+   "TechRadiusMultiplier": {
+    "label": "반경",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "반경"
+   }
+  }
+ },
+ "upgrade_divine_barrier": {
+  "name": "수호 방벽",
+  "desc": "대상으로부터 <span class=\"highlight\">기절을 제외한 모든 약화 효과를 제거</span>하고 <span class=\"highlight\">방벽</span> 및 <span class=\"highlight\">이동 속도</span>를 부여합니다. <span class=\"diminish\"><br>자신에게 시전할 수 있습니다. 자신이 아닌 대상에게 시전하면 쿨다운이 절반으로 감소합니다.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   },
+   "BuffDuration": {
+    "label": "강화 지속 시간",
+    "postfix": "초",
+    "postvalue": "강화 지속 시간"
+   },
+   "CombatBarrier": {
+    "label": "방벽",
+    "postvalue": "방벽"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "TechRangeMultiplier": {
+    "label": "능력 범위",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 범위"
+   },
+   "TechRadiusMultiplier": {
+    "label": "반경",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "반경"
+   }
+  }
+ },
+ "upgrade_thermal_detonator": {
+  "name": "화염 연금술",
+  "desc": "접촉 시 폭발하는 플라스크를 투척합니다. 폭발 반경 내에 있는 적군에게 점차 증가하는 <span class=\"highlight\">초당</span> {g:citadel_inline_attribute:'SpiritDamage'}를 입히고 적군의 <span class=\"highlight\">총탄 저항</span>을 감소시킵니다.<br><br>비영웅 대상 시 효과가 {s:NonHeroReductionPercent}% 감소합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "DPS": {
+    "label": "초당 피해",
+    "postvalue": "초당 피해"
+   },
+   "DPSMax": {
+    "label": "최대 초당 피해",
+    "postvalue": "최대 초당 피해"
+   },
+   "Radius": {
+    "label": "반경",
+    "postfix": "m",
+    "postvalue": "반경"
+   },
+   "BulletArmorReduction": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "SpiritPower": {
+    "label": "마력",
+    "prefix": "+",
+    "postvalue": "마력"
+   }
+  }
+ },
+ "upgrade_blood_tribute": {
+  "name": "피의 공물",
+  "desc": "전환: 지속적으로 체력을 희생시켜 {g:citadel_inline_attribute:'FireRate'}, <span class=\"highlight\">약화 효과 저항</span> 및 <span class=\"highlight\">이동 속도</span>를 높입니다.",
+  "labels": {
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "HealthDrainedPerSecond": {
+    "label": "체력 흡수",
+    "postfix": "(초당)",
+    "postvalue": "체력 흡수"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "StatusResistancePercent": {
+    "label": "약화 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "약화 저항"
+   },
+   "InnateStatusResistancePercent": {
+    "label": "약화 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "약화 저항"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   }
+  }
+ },
+ "upgrade_fleetfoot_boots": {
+  "name": "민첩 걸음",
+  "desc": "사격 중에 적용되는 <span class=\"highlight\">이동 속도</span> 페널티를 제거합니다.",
+  "sections": {
+   "upgrade_fleetfoot_boots_passive_desc": "사격 중에 적용되는 <span class=\"highlight\">이동 속도</span> 페널티를 제거합니다.",
+   "upgrade_fleetfoot_boots_active_desc": "보너스 <span class=\"highlight\">이동 속도</span> 및 <span class=\"highlight\">둔화 저항</span>을 얻습니다."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "SlideScale": {
+    "label": "활주 거리",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "활주 거리"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "SlowResistancePercent": {
+    "label": "둔화 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "둔화 저항"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   }
+  }
+ },
+ "upgrade_kinetic_sash": {
+  "name": "반응성 대시",
+  "desc": "<span class=\"highlight\">대시 점프</span> 시 다음 재장전까지 <span class=\"highlight\">연사 속도</span>와 보너스 <span class=\"highlight\">탄약</span>을 얻습니다. 최대 {s:AbilityDuration}초 동안 지속됩니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "BonusClipSize": {
+    "label": "임시 탄약",
+    "prefix": "{s:sign}",
+    "postvalue": "임시 탄약"
+   },
+   "Stamina": {
+    "label": "활력",
+    "prefix": "{s:sign}",
+    "postvalue": "활력"
+   },
+   "StaminaCooldownReduction": {
+    "label": "활력 회복",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "활력 회복"
+   }
+  }
+ },
+ "upgrade_arcane_surge": {
+  "name": "신비의 확산",
+  "desc": "<span class=\"highlight\">대시 점프</span> 후 {s:ArcaneSurgeWindow}초 내에 사용하는 <span class=\"highlight\">다음 능력</span>에 <span class=\"highlight\">범위, 지속 시간, 마력</span> 보너스가 적용됩니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "시전 제한 시간",
+    "postfix": "초",
+    "postvalue": "시전 제한 시간"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "능력 지속 시간",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 지속 시간"
+   },
+   "SpiritPower": {
+    "label": "마력",
+    "prefix": "+",
+    "postvalue": "마력"
+   },
+   "TechRadiusMultiplierBuff": {
+    "label": "반경",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "반경"
+   },
+   "TechRangeMultiplierBuff": {
+    "label": "능력 범위",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 범위"
+   },
+   "Stamina": {
+    "label": "활력",
+    "prefix": "{s:sign}",
+    "postvalue": "활력"
+   },
+   "StaminaCooldownReduction": {
+    "label": "활력 회복",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "활력 회복"
+   }
+  }
+ },
+ "upgrade_unstoppable": {
+  "name": "절대 저항",
+  "desc": "일시적으로 <span class=\"highlight\">부정적 상태 효과</span>를 억제하고 <span class=\"highlight\">기절, 침묵, 수면, 이동 불가, 무장 해제</span> 효과에 <span class=\"highlight\">면역</span>이 됩니다.<br><span class=\"highlight\">기절</span> 또는 <span class=\"highlight\">수면</span> 상태에서는 사용할 수 없습니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "StatusResistancePercent": {
+    "label": "약화 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "약화 저항"
+   }
+  }
+ },
+ "upgrade_colossus": {
+  "name": "거인",
+  "desc": "몸의 <span class=\"highlight\">크기가 커지고</span>, {g:citadel_inline_attribute:'BulletResist'}, {g:citadel_inline_attribute:'SpiritResist'}, {g:citadel_inline_attribute:'MeleeDamage'}을 얻습니다. <br><br>근처의 적군은 {g:citadel_inline_attribute:'Slow'} 효과에 걸리고 <span class=\"highlight\">대시 속도</span>가 감소합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "BonusBaseHealth": {
+    "label": "기본 체력",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "기본 체력"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "BuffBulletResist": {
+    "label": "총탄 저항",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "BuffTechResist": {
+    "label": "마법 저항",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "SlowPercent": {
+    "label": "이동 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "이동 속도"
+   },
+   "GroundDashReductionPercent": {
+    "label": "대시 거리",
+    "postfix": "%",
+    "postvalue": "대시 거리"
+   },
+   "Radius": {
+    "label": "반경",
+    "postfix": "m",
+    "postvalue": "반경"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "모델 비율",
+    "postfix": "%",
+    "postvalue": "모델 비율"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "근거리 공격 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "근거리 공격 피해"
+   }
+  }
+ },
+ "upgrade_cold_front": {
+  "name": "얼음 전선",
+  "desc": "확장하는 얼음 폭풍을 시전하여 적중한 대상에 {g:citadel_inline_attribute:'SpiritDamage'}를 입히고 <span class=\"highlight\">둔화</span>를 적용합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "SpreadDuration": {
+    "postfix": "초"
+   },
+   "EndRadius": {
+    "label": "종료 반경",
+    "postfix": "m",
+    "postvalue": "종료 반경"
+   },
+   "MovementSpeedSlow": {
+    "label": "이동 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "이동 속도"
+   },
+   "Damage": {
+    "label": "피해",
+    "postvalue": "피해"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   }
+  }
+ },
+ "upgrade_arctic_blast": {
+  "name": "극지 돌풍",
+  "desc": "확장하는 얼음 폭풍을 발사하여 타격하는 대상에게 {g:citadel_inline_attribute:'SpiritDamage'}를 입히고, 대상을 <span class=\"highlight\">동결</span>시킨 후 <span class=\"highlight\">둔화</span> 효과를 부여합니다.<br><br>둔화된 대상은 <span class=\"highlight\">활력 재생이 동결</span>됩니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "SpreadDuration": {
+    "postfix": "초"
+   },
+   "EndRadius": {
+    "label": "종료 반경",
+    "postfix": "m",
+    "postvalue": "종료 반경"
+   },
+   "SlowPercent": {
+    "label": "이동 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "이동 속도"
+   },
+   "SlowDuration": {
+    "label": "둔화 지속 시간",
+    "postfix": "초",
+    "postvalue": "둔화 지속 시간"
+   },
+   "Damage": {
+    "label": "피해",
+    "postvalue": "피해"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "FreezeDuration": {
+    "label": "동결 지속 시간",
+    "postfix": "초",
+    "postvalue": "동결 지속 시간"
+   }
+  }
+ },
+ "upgrade_self_bubble": {
+  "name": "공허의 화신",
+  "desc": "즉시 공허 상태에 진입하여 짧은 시간 동안 무적 상태가 됩니다.",
+  "sections": {
+   "upgrade_self_bubble_desc": "즉시 공허 상태에 진입하여 짧은 시간 동안 무적 상태가 됩니다.",
+   "upgrade_self_bubble_desc2": "이후 다음과 같은 여러 임시 강화 효과를 얻습니다:"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "BuffDuration": {
+    "label": "강화 지속 시간",
+    "postfix": "초",
+    "postvalue": "강화 지속 시간"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "BonusSpirit": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "FloatMoveSpeed": {
+    "label": "공중 이동 속도",
+    "postfix": "m",
+    "postvalue": "공중 이동 속도"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   }
+  }
+ },
+ "upgrade_glitch": {
+  "name": "저주받은 유물",
+  "desc": "적을 저주하여 <span class=\"highlight\">방해하고, 침묵시키고, 무장 해제시키고</span>, <span class=\"highlight\">아이템 사용을 차단합니다</span>. <span class=\"highlight\">궁극기가 아닌 버프를 모두 제거합니다</span>.<br><br>지속 시간 동안 플레이어의 <span class=\"highlight\">피해량</span>이 감소합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "AbilityCastRange": {
+    "label": "시전 범위",
+    "postfix": "m",
+    "postvalue": "시전 범위"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "피해 페널티",
+    "postfix": "%",
+    "postvalue": "피해 페널티"
+   }
+  }
+ },
+ "upgrade_arcane_extension": {
+  "name": "지속 시간 연장",
+  "desc": "능력을 보강해 <span class=\"highlight\">지속 시간</span>을 늘립니다.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "능력 지속 시간",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 지속 시간"
+   }
+  }
+ },
+ "upgrade_imbued_duration_extender": {
+  "name": "절대 지속",
+  "desc": "능력과 아이템의 <span class=\"highlight\">지속 시간</span>이 증가합니다.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "능력 지속 시간",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 지속 시간"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   }
+  }
+ },
+ "upgrade_glass_cannon": {
+  "name": "유리 대포",
+  "desc": "영웅을 처치할 때마다 <span class=\"highlight\">영구적으로 발사 속도</span>를 얻습니다. 최대 {s:MaxStacks}회까지 중첩되며 사망 시 중첩 1회를 잃습니다.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "MaxHealthLossPercent": {
+    "label": "최대 체력",
+    "postfix": "%",
+    "postvalue": "최대 체력"
+   },
+   "BonusClipPerKill": {
+    "label": "처치당 탄약 보너스",
+    "prefix": "{s:sign}",
+    "postvalue": "처치당 탄약 보너스"
+   },
+   "FireRatePerKill": {
+    "label": "처치당 연사 속도",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "처치당 연사 속도"
+   },
+   "MaxStacks": {
+    "label": "최대 중첩",
+    "postvalue": "최대 중첩"
+   },
+   "SlowPercent": {
+    "label": "총탄 둔화 확률",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "총탄 둔화 확률"
+   },
+   "SlowDuration": {
+    "label": "둔화 지속 시간",
+    "postfix": "초",
+    "postvalue": "둔화 지속 시간"
+   }
+  }
+ },
+ "upgrade_fury_trance": {
+  "name": "격노 각성",
+  "desc": "<span class=\"highlight\">연사 속도</span>, <span class=\"highlight\">마법 저항</span>, <span class=\"highlight\">이동 속도</span>가 증가하고, 사격 중의 <span class=\"highlight\">이동 속도</span> 페널티가 제거됩니다. 대신 <span class=\"highlight\">침묵</span>에 걸리고 <span class=\"highlight\">활력 사용과 재생이 비활성화됩니다</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "BulletLifestealPercent": {
+    "label": "총탄 체력 흡수",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 체력 흡수"
+   },
+   "ActiveBonusFireRate": {
+    "label": "연사 속도",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   }
+  }
+ },
+ "upgrade_surging_power": {
+  "name": "불멸의 기세",
+  "desc": "<span class=\"highlight\">체력 흡수</span>, <span class=\"highlight\">연사 속도</span>, <span class=\"highlight\">탄약</span>이 부여됩니다. 추가된 탄약은 최대 탄창 크기에 제한받지 않습니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "ActiveBonusFireRate": {
+    "label": "연사 속도",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "ActiveBonusLifesteal": {
+    "label": "총탄 체력 흡수",
+    "postfix": "%",
+    "postvalue": "총탄 체력 흡수"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "ActiveReloadPercent": {
+    "label": "탄약",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "탄약"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "BulletLifestealPercent": {
+    "label": "총탄 체력 흡수",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 체력 흡수"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   }
+  }
+ },
+ "upgrade_boxing_glove": {
+  "name": "생명 강타",
+  "desc": "<span class=\"highlight\">근거리 공격</span> 시 대상에 <span class=\"highlight\">이동 속도 둔화</span> 효과를 적용하고 대상에 입히는 <span class=\"highlight\">근거리 피해</span>의 일정 비율과 고정된 수치의 총합만큼 자신을 <span class=\"highlight\">치유</span>합니다. <span class=\"diminish\"><br><br>비영웅 상대 시 전체 치유량의 {s:NonHeroHealPct}%를 치유합니다. <br>약한 근거리 공격이 적중하면 쿨다운이 {s:LightMeleeCooldownMult}배로 증가합니다.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "SlowPercent": {
+    "label": "이동 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "이동 속도"
+   },
+   "SlowDuration": {
+    "label": "둔화 지속 시간",
+    "postfix": "초",
+    "postvalue": "둔화 지속 시간"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "근거리 공격 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "근거리 공격 피해"
+   },
+   "LifestealHeal": {
+    "label": "근거리 공격 타격 시 치유",
+    "postvalue": "근거리 공격 타격 시 치유"
+   },
+   "LifestealHealPercent": {
+    "label": "근거리 공격 적중 치유",
+    "postfix": "%",
+    "postvalue": "근거리 공격 적중 치유"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_acolytes_glove": {
+  "name": "마법 강타",
+  "desc": "영웅을 대상으로 <span class=\"highlight\">약한 근거리 공격 또는 강한 근거리 공격</span>을 가하면 추가 {g:citadel_inline_attribute:'SpiritDamage'}를 입히고 대상의 <span class=\"highlight\">마법 저항력</span>을 감소시킵니다.<span class=\"diminish\"><br><br>약한 근거리 공격이 적중하면 쿨다운이 {s:LightMeleeCooldownMult}배로 증가합니다.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "SpiritDamage": {
+    "label": "마법 피해",
+    "postvalue": "마법 피해"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   }
+  }
+ },
+ "upgrade_spirit_snatch": {
+  "name": "마법 손아귀",
+  "desc": "영웅을 대상으로 <span class=\"highlight\">약한 근거리 공격 또는 강한 근거리 공격</span>을 가하면, 공격이 추가 {g:citadel_inline_attribute:'SpiritDamage'}를 입히고 대상의 <span class=\"highlight\">마법 저항력</span>과 <span class=\"highlight\">마력</span>을 훔칩니다.<span class=\"diminish\"><br><br>약한 근거리 공격이 적중하면 효과가 {s:LightMeleeReduction}% 감소합니다.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "SpiritDamage": {
+    "label": "마법 피해",
+    "postvalue": "마법 피해"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "TechArmorGain": {
+    "label": "마법 저항 흡수",
+    "postfix": "%",
+    "postvalue": "마법 저항 흡수"
+   },
+   "TechPowerReduction": {
+    "label": "마력",
+    "postvalue": "마력"
+   },
+   "TechPowerGain": {
+    "label": "마력 흡수",
+    "postvalue": "마력 흡수"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "근거리 공격 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "근거리 공격 피해"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_melee_charge": {
+  "name": "근거리 돌격",
+  "desc": "적군을 대상으로 하는 다음 <span class=\"highlight\">강한 근거리 공격</span>의 <span class=\"highlight\">입히는 피해가 증가</span>합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "근거리 공격 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "근거리 공격 피해"
+   },
+   "MeleeDistanceScale": {
+    "label": "강한 근거리 공격 범위",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "강한 근거리 공격 범위"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "강한 근거리 공격 피해 보너스",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "강한 근거리 공격 피해 보너스"
+   }
+  }
+ },
+ "upgrade_crushing_fists": {
+  "name": "분쇄 주먹",
+  "desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span>을 가하면 <span class=\"highlight\">탄약을 회복</span>하고 적군에게 <span class=\"highlight\">중첩되는 총탄 저항 약화 효과</span>를 적용합니다. 강한 근거리 공격을 가할 경우 2회 중첩됩니다.<br><br>최대 중첩에 도달하면 대상이 <span class=\"highlight\">기절</span>합니다.",
+  "sections": {
+   "upgrade_melee_charge_desc": "적군을 대상으로 하는 다음 <span class=\"highlight\">강한 근거리 공격</span>의 <span class=\"highlight\">입히는 피해가 증가</span>합니다.",
+   "upgrade_crushing_fists_desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span>을 가하면 <span class=\"highlight\">탄약을 회복</span>하고 적군에게 <span class=\"highlight\">중첩되는 총탄 저항 약화 효과</span>를 적용합니다. 강한 근거리 공격을 가할 경우 2회 중첩됩니다.<br><br>최대 중첩에 도달하면 대상이 <span class=\"highlight\">기절</span>합니다."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "근거리 공격 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "근거리 공격 피해"
+   },
+   "MeleeDistanceScale": {
+    "label": "강한 근거리 공격 범위",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "강한 근거리 공격 범위"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "강한 근거리 공격 피해 보너스",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "강한 근거리 공격 피해 보너스"
+   },
+   "MaxStacks": {
+    "label": "최대 중첩",
+    "postvalue": "최대 중첩"
+   },
+   "DebuffDuration": {
+    "label": "약화 지속 시간",
+    "postfix": "초",
+    "postvalue": "약화 지속 시간"
+   },
+   "StunDuration": {
+    "label": "기절 지속 시간",
+    "postfix": "초",
+    "postvalue": "기절 지속 시간"
+   },
+   "LightMeleeAmmo": {
+    "label": "탄약",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "탄약"
+   },
+   "HeavyMeleeMultiplier": {
+    "label": "강한 근거리 공격 보너스",
+    "postfix": "x",
+    "postvalue": "강한 근거리 공격 보너스"
+   },
+   "BulletResistReduction": {
+    "label": "총탄 저항",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   }
+  }
+ },
+ "upgrade_diviners_kevlar": {
+  "name": "예언자의 방탄복",
+  "desc": "<span class=\"highlight\">궁극기</span> 시전 시 <span class=\"highlight\">방벽</span>을 얻고 일시적으로 <span class=\"highlight\">마력</span>을 얻습니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "CombatBarrier": {
+    "label": "방벽",
+    "postvalue": "방벽"
+   },
+   "BuffDuration": {
+    "label": "강화 지속 시간",
+    "postfix": "초",
+    "postvalue": "강화 지속 시간"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "능력 지속 시간",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 지속 시간"
+   },
+   "UltimateCooldownReduction": {
+    "label": "궁극기 쿨다운 감소",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "궁극기 쿨다운 감소"
+   }
+  }
+ },
+ "upgrade_resonant_healing": {
+  "name": "찬란한 회복",
+  "desc": "전투 중 능력을 시전할 때 자신을 <span class=\"highlight\">치유</span>하고 짧은 시간 동안 보너스 <span class=\"highlight\">이동 속도</span>를 얻습니다.",
+  "sections": {
+   "upgrade_mystic_regeneration_desc": "적군 영웅에게 {g:citadel_inline_attribute:'SpiritDamage'}를 입히면 보너스 {g:citadel_inline_attribute:'Regen'}을 얻습니다. 다른 영웅에게 피해를 입히면 중첩됩니다.",
+   "upgrade_resonant_healing_desc": "전투 중 능력을 시전할 때 자신을 <span class=\"highlight\">치유</span>하고 짧은 시간 동안 보너스 <span class=\"highlight\">이동 속도</span>를 얻습니다."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "HealingPerCast": {
+    "postvalue": "능력 시전 시 치유"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "Regeneration": {
+    "label": "재생",
+    "postfix": " 체력(초당)",
+    "postvalue": "재생"
+   },
+   "RegenerationDuration": {
+    "label": "재생 지속 시간",
+    "postfix": "초",
+    "postvalue": "재생 지속 시간"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_boundless_spirit": {
+  "name": "영혼의 해방",
+  "labels": {
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   },
+   "TechPowerPercent": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마력"
+   }
+  }
+ },
+ "upgrade_burst_fire": {
+  "name": "급속 사격",
+  "desc": "총탄이 1발이라도 영웅에게 적중하면 잠시 동안 <span class=\"highlight\">연사 속도</span>와 <span class=\"highlight\">이동 속도</span>가 증가합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "ActivatedFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "SlideScale": {
+    "label": "활주 거리",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "활주 거리"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   }
+  }
+ },
+ "upgrade_endurance": {
+  "name": "추가 재생",
+  "labels": {
+   "BonusHealthRegen": {
+    "label": "체력 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "체력 재생"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   }
+  }
+ },
+ "upgrade_magic_storm": {
+  "name": "격동의 기세",
+  "desc": "<span class=\"highlight\">영구적으로 마력</span>을 부여하여 능력을 보강합니다. 해당 능력을 사용하면 보너스 <span class=\"highlight\">이동 속도</span>를 얻고 공격 중에도 최대 속도를 유지합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "ImbuedTechPower": {
+    "label": "보강한 능력 마력",
+    "prefix": "{s:sign}",
+    "postvalue": "보강한 능력 마력"
+   },
+   "FireRateBonus": {
+    "label": "연사 속도 보너스",
+    "postfix": "%",
+    "postvalue": "연사 속도 보너스"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "이동 속도 지속 시간",
+    "postfix": "초",
+    "postvalue": "이동 속도 지속 시간"
+   }
+  }
+ },
+ "upgrade_suppressor": {
+  "name": "억제",
+  "desc": "적군에게 {g:citadel_inline_attribute:'SpiritDamage'}를 입히면 적군의 <span class=\"highlight\">연사 속도</span>가 감소합니다.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "FireRateSlow": {
+    "label": "연사 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   }
+  }
+ },
+ "upgrade_quick_silver": {
+  "name": "즉시 재장전",
+  "desc": "보강된 능력이 시간이 지남에 따라 충전되며 {g:citadel_inline_attribute:'BonusSpiritDamage'}, {g:citadel_inline_attribute:'BonusFireRate'} 효과를 얻고, 사용 시 <span class=\"highlight\">총탄을 재장전</span>합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "BuffDuration": {
+    "label": "강화 지속 시간",
+    "postfix": "초",
+    "postvalue": "강화 지속 시간"
+   },
+   "Damage": {
+    "label": "피해",
+    "postvalue": "피해"
+   },
+   "AmmoReloadPercent": {
+    "label": "총탄 재장전",
+    "postfix": "%",
+    "postvalue": "총탄 재장전"
+   },
+   "AbilityChargeUpTime": {
+    "label": "충전 시간",
+    "postfix": "초",
+    "postvalue": "충전 시간"
+   }
+  }
+ },
+ "upgrade_ethereal_bullets": {
+  "name": "수은 매그넘",
+  "desc": "보강된 능력이 시간이 지남에 따라 충전되며 {g:citadel_inline_attribute:'BonusSpiritDamage'}, {g:citadel_inline_attribute:'BonusFireRate'} 효과를 얻고, 사용 시 <span class=\"highlight\">총탄을 재장전</span>합니다. 다음 재장전까지 마력에 비례하여 <span class=\"highlight\">총탄이 {g:citadel_inline_attribute:'BonusSpiritDamage'}</span>를 입힙니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "BuffDuration": {
+    "label": "강화 지속 시간",
+    "postfix": "초",
+    "postvalue": "강화 지속 시간"
+   },
+   "Damage": {
+    "label": "피해",
+    "postvalue": "피해"
+   },
+   "AmmoReloadPercent": {
+    "label": "총탄 재장전",
+    "postfix": "%",
+    "postvalue": "총탄 재장전"
+   },
+   "AbilityChargeUpTime": {
+    "label": "충전 시간",
+    "postfix": "초",
+    "postvalue": "충전 시간"
+   },
+   "BulletsBonusMagicDamage": {
+    "label": "기본 총탄 피해",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "기본 총탄 피해"
+   },
+   "BonusClipSizePercent": {
+    "label": "최대 탄약",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "최대 탄약"
+   }
+  }
+ },
+ "upgrade_intensifying_clip": {
+  "name": "강화 탄창",
+  "desc": "무기를 연사할수록 <span class=\"highlight\">무기 피해</span>가 증가합니다.",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "최대 탄약",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "최대 탄약"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "ShootDurationForMax": {
+    "label": "최대 피해 도달 시간",
+    "postfix": "초",
+    "postvalue": "최대 피해 도달 시간"
+   },
+   "BaseAttackDamagePercentAtMaxDuration": {
+    "label": "최대 무기 피해",
+    "postfix": "%",
+    "postvalue": "최대 무기 피해"
+   }
+  }
+ },
+ "upgrade_reinforcing_casings": {
+  "name": "저항 증대",
+  "desc": "영웅에게 총탄 피해를 입히면 <span class=\"highlight\">총탄 저항</span>이 부여됩니다. <span class=\"highlight\">각 총탄은 중첩 1회에 해당하는 총탄 저항만 부여합니다.</span>",
+  "labels": {
+   "WeaponPower": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "MaxArmorStacks": {
+    "label": "최대 총탄 저항",
+    "postfix": "%",
+    "postvalue": "최대 총탄 저항"
+   },
+   "BulletResistPerStack": {
+    "label": "중첩당 총탄 저항",
+    "postfix": "%",
+    "postvalue": "중첩당 총탄 저항"
+   },
+   "BulletResistDuration": {
+    "label": "중첩 지속 시간",
+    "postfix": "초",
+    "postvalue": "중첩 지속 시간"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "BonusClipSizePercent": {
+    "label": "최대 탄약",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "최대 탄약"
+   }
+  }
+ },
+ "upgrade_blitz_bullets": {
+  "name": "고속 연사",
+  "labels": {
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   }
+  }
+ },
+ "upgrade_veil_walker": {
+  "name": "장막 걸음",
+  "desc": "<span class=\"highlight\">우주 장막</span>을 통과하여 걸으면 <span class=\"highlight\">은신</span> 상태가 되고 <span class=\"highlight\">치유</span>되며 <span class=\"highlight\">이동 속도</span>가 증가합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "InvisFadeToDuration": {
+    "label": "투명화 전환 시간",
+    "postfix": "초",
+    "postvalue": "투명 상태 지속 시간"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "투명 상태 질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "투명 상태 질주 속도"
+   },
+   "SpottedRadius": {
+    "label": "감지 반경",
+    "postfix": "m",
+    "postvalue": "감지 반경"
+   },
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "SpiritPower": {
+    "label": "마력",
+    "prefix": "+",
+    "postvalue": "마력"
+   },
+   "InvisDuration": {
+    "label": "투명 지속 시간",
+    "postfix": "초",
+    "postvalue": "투명 지속 시간"
+   }
+  }
+ },
+ "upgrade_vex_barrier": {
+  "name": "반응성 방벽",
+  "desc": "<span class=\"highlight\">기절, 속박, 이동 불가, 수면 또는 침묵</span>에 걸리면 <span class=\"highlight\">방벽</span>을 획득합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "방벽",
+    "postvalue": "방벽"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   }
+  }
+ },
+ "upgrade_auto_cleanse": {
+  "name": "진압 불가",
+  "desc": "다음에 걸리는 <span class=\"highlight\">기절, 속박, 이동 불가, 수면, 침묵 또는 공포</span>를 자동으로 정화합니다. 정화가 발동하면 <span class=\"highlight\">방벽</span>을 획득하고 모든 <span class=\"highlight\">능력 쿨다운</span>이 {s:CooldownReductionOnProc}% 감소합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "BulletResist": {
+    "label": "총탄 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "CooldownReductionOnProc": {
+    "label": "쿨다운 감소",
+    "prefix": "{s:sign}",
+    "postfix": "초",
+    "postvalue": "쿨다운 감소"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "방벽",
+    "postvalue": "방벽"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   }
+  }
+ },
+ "upgrade_medic_bullets": {
+  "name": "회복탄",
+  "desc": "다음 총탄이 적중한 대상에 따라 자신을 <span class=\"highlight\">치유</span>합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "Radius": {
+    "label": "반경",
+    "postfix": "m",
+    "postvalue": "반경"
+   },
+   "ProcChance": {
+    "label": "발동 확률",
+    "postfix": "%",
+    "postvalue": "발동 확률"
+   },
+   "HealFromHero": {
+    "label": "영웅 사격 시 치유",
+    "postvalue": "영웅 사격 시 치유"
+   },
+   "HealFromNPC": {
+    "label": "비영웅/구슬 사격 시 치유",
+    "postvalue": "비영웅/구슬 사격 시 치유"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   }
+  }
+ },
+ "upgrade_titan_round": {
+  "name": "대형 탄창",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "최대 탄약",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "최대 탄약"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   }
+  }
+ },
+ "upgrade_split_shot": {
+  "name": "분할탄",
+  "desc": "무기에 <span class=\"highlight\">다중 사격</span> 효과가 부여됩니다.<br><br> 1회 공격이 둘 이상의 영웅에 적중하면 <span class=\"highlight\">무기 피해 보너스가 중첩</span>됩니다. <br><br><span class=\"diminish\">한 번의 다중 사격은 한 대상에게 2회 이상 적중할 수 없습니다.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "BonusShotsDuration": {
+    "label": "강화 지속 시간",
+    "postfix": "초",
+    "postvalue": "강화 지속 시간"
+   },
+   "BulletSplitShot": {
+    "label": "다발 공격",
+    "postvalue": "다발 공격"
+   },
+   "WeaponDamageBonusDuration": {
+    "label": "중첩 지속 시간",
+    "postfix": "초",
+    "postvalue": "중첩 지속 시간"
+   },
+   "WeaponDamagePerStack": {
+    "label": "중첩당 무기 피해",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "중첩당 무기 피해"
+   },
+   "MaxStacks": {
+    "label": "최대 중첩",
+    "postvalue": "최대 중첩"
+   }
+  }
+ },
+ "upgrade_active_reload": {
+  "name": "급속 재장전",
+  "desc": "장전 중 급속 재장전 구간에서 {g:citadel_binding:'Reload'} 키를 누르면 <span class=\"highlight\">재장전이 즉시 완료</span>되고 <span class=\"highlight\">연사 속도</span>, <span class=\"highlight\">총탄 체력 흡수</span>, <span class=\"highlight\">이동 속도</span>가 부여됩니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "BulletLifestealPercent": {
+    "label": "총탄 체력 흡수",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 체력 흡수"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "BonusClipSizePercent": {
+    "label": "최대 탄약",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "최대 탄약"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   }
+  }
+ },
+ "upgrade_magic_carpet": {
+  "name": "마법 양탄자",
+  "desc": "마법 양탄자를 소환해 <span class=\"highlight\">비행</span>합니다. 비행 중에는 둔화 효과에 면역이 되지만, 동작을 취하면 양탄자가 사라집니다. <span class=\"diminish\"><br>양탄자 소환된 동안에는 능력을 사용할 수 없습니다.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "SummonDuration": {
+    "label": "소환 지속 시간",
+    "postfix": "초",
+    "postvalue": "소환 지속 시간"
+   },
+   "FlyMoveSpeed": {
+    "label": "보너스 비행 속도",
+    "prefix": "+",
+    "postfix": "m",
+    "postvalue": "보너스 비행 속도"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "능력 지속 시간",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 지속 시간"
+   },
+   "AirControlPercent": {
+    "label": "공중 제어",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "공중 제어"
+   },
+   "GravityScale": {
+    "label": "중력 비율",
+    "postfix": "%",
+    "postvalue": "중력 비율"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_spirit_burn": {
+  "name": "영혼 화상",
+  "desc": "{s:DamageThresholdDuration}초 내에 적군에게 상당한 {g:citadel_inline_attribute:'SpiritDamage'}를 입히면 폭발을 일으켜 해당 적군에게 피해를 입히고 화상을 적용합니다. 화상 상태인 적군은 지속 피해를 입으며 받는 치유량이 감소합니다.<br><span class=\"diminish\">쿨다운은 적마다 따로 적용되므로, 각 대상은 쿨다운 한 번당 한 번만 화상을 입을 수 있습니다. 비영웅 대상에게는 절반의 피해만 입힙니다.</span>",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "능력 범위",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 범위"
+   },
+   "TechRadiusMultiplier": {
+    "label": "반경",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "반경"
+   },
+   "DamageThreshold": {
+    "label": "피해 임곗값",
+    "postvalue": "피해 임곗값"
+   },
+   "ExplosionDamage": {
+    "label": "폭발 피해",
+    "postvalue": "폭발 피해"
+   },
+   "ExplosionRadius": {
+    "label": "폭발 반경",
+    "postfix": "m",
+    "postvalue": "폭발 반경"
+   },
+   "DPS": {
+    "label": "초당 피해",
+    "postvalue": "초당 피해"
+   },
+   "DebuffDuration": {
+    "label": "약화 지속 시간",
+    "postfix": "초",
+    "postvalue": "약화 지속 시간"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "받는 치유량",
+    "postfix": "%",
+    "postvalue": "받는 치유량"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "받는 치유량",
+    "postfix": "%",
+    "postvalue": "받는 치유량"
+   },
+   "ImmunityDuration": {
+    "label": "면역 지속 시간",
+    "postfix": "초",
+    "postvalue": "면역 지속 시간"
+   }
+  }
+ },
+ "upgrade_ultimate_burst": {
+  "name": "섬광의 고서",
+  "desc": "궁극기로 피해를 입히면, 잠시 후 {g:citadel_inline_attribute:'Stun'} 효과를 적용하고 {g:citadel_inline_attribute:'BonusSpiritDamage'}를 입힙니다.</span>",
+  "sections": {
+   "upgrade_ultimate_burst_desc": "궁극기로 피해를 입히면, 잠시 후 {g:citadel_inline_attribute:'Stun'} 효과를 적용하고 {g:citadel_inline_attribute:'BonusSpiritDamage'}를 입힙니다.</span>",
+   "upgrade_ultimate_burst_hint": "<span class=\"diminish\">이 효과는 궁극기 1회 사용당 각 대상에게 한 번만 발동합니다.</span>",
+   "upgrade_ultimate_burst_upgrade": "<span class=\"highlight\">신비의 둔화 효과</span>"
+  },
+  "labels": {
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "Damage": {
+    "label": "피해",
+    "postvalue": "피해"
+   },
+   "SlowPercent": {
+    "label": "이동 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "이동 속도"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "StunDuration": {
+    "label": "기절 지속 시간",
+    "postfix": "초",
+    "postvalue": "기절 지속 시간"
+   },
+   "DelayBeforeStun": {
+    "label": "효과 발동 전 지연 시간",
+    "postfix": "초",
+    "postvalue": "효과 발동 전 지연 시간"
+   },
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   },
+   "MovementSpeedSlow": {
+    "label": "마법 피해 시 이동 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "마법 피해 시 이동 속도"
+   },
+   "GroundDashReductionPercent": {
+    "label": "대시 거리",
+    "postfix": "%",
+    "postvalue": "대시 거리"
+   }
+  }
+ },
+ "upgrade_absorbing_armor": {
+  "name": "마력 사슬 갑옷",
+  "desc": "적에게 강한 {g:citadel_inline_attribute:'SpiritDamage'}를 입으면 <span class=\"highlight\">무작위 능력의 재사용 대기시간</span>이 감소합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "CooldownReductionPerHit": {
+    "label": "타격당 쿨다운 감소",
+    "postfix": "초",
+    "postvalue": "타격당 쿨다운 감소"
+   },
+   "CooldownReduction": {
+    "label": "능력 쿨다운 감소",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 쿨다운 감소"
+   },
+   "DamageThreshold": {
+    "label": "피해 임곗값",
+    "postvalue": "피해 임곗값"
+   }
+  }
+ },
+ "upgrade_healbuff": {
+  "name": "치유 리듬",
+  "desc": "자신 또는 아군을 {g:citadel_inline_attribute:'Heal'}하면 대상에게 {g:citadel_inline_attribute:'BonusFireRate'} 및 {g:citadel_inline_attribute:'BonusMoveSpeed'}를 부여합니다.<br><br><span class=\"diminish\">자체 재생 또는 자체 총탄/마법 체력 흡수에는 적용되지 않습니다.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "BuffDuration": {
+    "label": "강화 지속 시간",
+    "postfix": "초",
+    "postvalue": "강화 지속 시간"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "BonusHealthRegen": {
+    "label": "체력 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "체력 재생"
+   },
+   "HealAmpCastPercent": {
+    "label": "주는 치유량",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "주는 치유량"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   }
+  }
+ },
+ "upgrade_aprounds": {
+  "name": "방어 관통",
+  "desc": "일정 확률로 피할 수 없는 총탄을 발사합니다. 이 총탄은 적을 <span class=\"highlight\"></span>관통하고 <span class=\"highlight\">총탄 저항을 무시</span>합니다.",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "총탄 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 속도"
+   },
+   "ProcChance": {
+    "label": "발동 확률",
+    "postfix": "%",
+    "postvalue": "발동 확률"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   }
+  }
+ },
+ "upgrade_infinite_rounds": {
+  "name": "무한탄",
+  "desc": "탄약이 <span class=\"highlight\">무한</span>이 됩니다.",
+  "sections": {
+   "upgrade_aprounds_desc": "일정 확률로 피할 수 없는 총탄을 발사합니다. 이 총탄은 적을 <span class=\"highlight\"></span>관통하고 <span class=\"highlight\">총탄 저항을 무시</span>합니다.",
+   "upgrade_infinite_rounds_desc": "탄약이 <span class=\"highlight\">무한</span>이 됩니다."
+  },
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "총탄 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 속도"
+   },
+   "ProcChance": {
+    "label": "발동 확률",
+    "postfix": "%",
+    "postvalue": "발동 확률"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   }
+  }
+ },
+ "upgrade_deflecting_armor": {
+  "name": "판금 갑옷",
+  "desc": "일정 확률로 날아오는 총탄을 튕겨내어 모든 {g:citadel_inline_attribute:'WeaponDamage'}를 차단하거나 총탄으로 인한 모든 <span class=\"highlight\">적중 시 효과</span>를 차단합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "DeflectionPercent": {
+    "label": "튕겨내기 확률",
+    "postfix": "%",
+    "postvalue": "튕겨내기 확률"
+   },
+   "BulletProcDeflectionPercent": {
+    "label": "적중 시 효과 차단 확률",
+    "postfix": "%",
+    "postvalue": "적중 시 효과 차단 확률"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_spellbreaker": {
+  "name": "마법 차단",
+  "desc": "다음에 큰 {g:citadel_inline_attribute:'SpiritDamage'}를 입는 경우, 해당 피해가 크게 감소합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "TechResist": {
+    "label": "마법 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "마법 저항"
+   },
+   "StatusResistancePercent": {
+    "label": "약화 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "약화 저항"
+   },
+   "DamageThreshold": {
+    "label": "피해 임곗값",
+    "postvalue": "피해 임곗값"
+   },
+   "SpiritDamageReductionProc": {
+    "label": "마법 피해 감소",
+    "postfix": "%",
+    "postvalue": "마법 피해 감소"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_juggernaut": {
+  "name": "저거노트",
+  "desc": "자신을 사격하는 적군의 <span class=\"highlight\">연사 속도</span>가 둔화됩니다.",
+  "labels": {
+   "MeleeResistPercent": {
+    "label": "근거리 공격 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "근거리 공격 저항"
+   },
+   "SlowResistancePercent": {
+    "label": "둔화 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "둔화 저항"
+   },
+   "FireRateSlow": {
+    "label": "연사 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "BonusHealthRegen": {
+    "label": "체력 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "체력 재생"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "FireRateSlowDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   }
+  }
+ },
+ "upgrade_enchanted_holsters": {
+  "name": "주문 난사",
+  "desc": "전투 중에 능력을 시전하거나 아이템을 사용할 때마다 발사 속도와 재장전 속도를 향상시키는 중첩 강화 효과를 얻습니다. <br><span class=\"diminish\">효과가 중첩될 때마다 지속 시간이 초기화됩니다.</span>",
+  "labels": {
+   "CooldownReduction": {
+    "label": "능력 쿨다운 감소",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 쿨다운 감소"
+   },
+   "BonusFireRate": {
+    "label": "연사 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "연사 속도"
+   },
+   "ReloadSpeedMultipler": {
+    "label": "재장전 시간",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "재장전 시간"
+   },
+   "BuffDuration": {
+    "label": "강화 지속 시간",
+    "postfix": "초",
+    "postvalue": "강화 지속 시간"
+   },
+   "MaxStacks": {
+    "label": "최대 중첩",
+    "postvalue": "최대 중첩"
+   }
+  }
+ },
+ "upgrade_weapon_backstabber": {
+  "name": "추격자",
+  "desc": "근거리에서 {g:citadel_inline_attribute:'WeaponDamage'}를 입히면 상처를 내고, {g:citadel_inline_attribute:'BonusMoveSpeed'}를 얻습니다. <br><br>상처가 생긴 적은 {g:citadel_inline_attribute:'SpiritDPS'}를 입고, {g:citadel_inline_attribute:'BulletResist'}이 감소하며, <span class=\"highlight\">벽 너머로</span> 노출됩니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "DPS": {
+    "label": "초당 피해",
+    "postvalue": "초당 피해"
+   },
+   "ProcRadius": {
+    "label": "근거리",
+    "postfix": "m",
+    "postvalue": "근거리"
+   },
+   "DebuffRadius": {
+    "label": "보너스 반경",
+    "postfix": "m",
+    "postvalue": "보너스 반경"
+   },
+   "BulletResistReduction": {
+    "label": "총탄 저항",
+    "postfix": "%",
+    "postvalue": "총탄 저항"
+   },
+   "DebuffDuration": {
+    "label": "약화 지속 시간",
+    "postfix": "초",
+    "postvalue": "약화 지속 시간"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "ReduceFootstepSound": {
+    "label": "발소리 거리",
+    "postfix": "%",
+    "postvalue": "발소리 거리"
+   }
+  }
+ },
+ "upgrade_express_shot": {
+  "name": "신속탄",
+  "desc": "다음 공격이 빠르게 연속으로 <span class=\"highlight\">두 번 발사</span>되며, <span class=\"highlight\">피해</span> 및 탄속이 증가합니다. 이 공격은 추가 탄약을 소모합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "총탄 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 속도"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "ProcAmmoConsumed": {
+    "label": "추가 탄약 소모",
+    "postvalue": "추가 탄약 소모"
+   },
+   "ProcBulletVelocity": {
+    "label": "총탄 속도",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "총탄 속도"
+   },
+   "ProcBaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "ProcBaseAttackDamagePercentAltFire": {
+    "label": "보조 사격 무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "보조 사격 무기 피해"
+   }
+  }
+ },
+ "upgrade_icarus_wings": {
+  "name": "세라핌의 날개",
+  "desc": "공중에 떠 있는 상태에서 입히는 피해가 증가하고, 입는 피해가 감소합니다. 공중 대시 및 점프를 <span class=\"highlight\">무제한</span>으로 할 수 있습니다.",
+  "labels": {
+   "AirBonusDamageGiven": {
+    "label": "공중 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "공중 피해"
+   },
+   "AirBonusDamageTaken": {
+    "label": "받는 공중 피해",
+    "postfix": "%",
+    "postvalue": "받는 공중 피해"
+   },
+   "StaminaCooldownReduction": {
+    "label": "활력 회복",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "활력 회복"
+   },
+   "GravityScale": {
+    "label": "중력 비율",
+    "postfix": "%",
+    "postvalue": "중력 비율"
+   },
+   "AirControlPercent": {
+    "label": "공중 제어",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "공중 제어"
+   },
+   "AirControlAccelPercent": {
+    "label": "공중 가속",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "공중 가속"
+   }
+  }
+ },
+ "upgrade_mystical_piano": {
+  "name": "신비한 피아노",
+  "desc": "짧은 지연 시간 후 대상 영역에 있는 적들은 기절하고 활력이 고갈됩니다. 기절 상태가 끝나면 일시적으로 멍해짐 상태가 됩니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "AbilityCastDelay": {
+    "label": "시전 지연",
+    "postfix": "초",
+    "postvalue": "시전 지연 시간"
+   },
+   "StunDelay": {
+    "label": "기절 지연",
+    "postfix": "초",
+    "postvalue": "기절 지연 시간"
+   },
+   "StunDuration": {
+    "label": "기절 지속 시간",
+    "postfix": "초",
+    "postvalue": "기절 지속 시간"
+   },
+   "DazeDuration": {
+    "label": "멍해짐 지속 시간",
+    "postfix": "초",
+    "postvalue": "멍해짐 지속 시간"
+   },
+   "Radius": {
+    "label": "반경",
+    "postfix": "m",
+    "postvalue": "반경"
+   }
+  }
+ },
+ "upgrade_nullification_aura": {
+  "name": "무효화 오라",
+  "desc": "적군의 강화 효과를 제거하고 활력 사용과 치유를 차단합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "SpreadDuration": {
+    "postfix": "초"
+   },
+   "EndRadius": {
+    "label": "종료 반경",
+    "postfix": "m",
+    "postvalue": "종료 반경"
+   },
+   "Damage": {
+    "label": "피해",
+    "postvalue": "피해"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "StatusResistancePercent": {
+    "label": "약화 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "약화 저항"
+   }
+  }
+ },
+ "upgrade_celestial_guidance": {
+  "name": "천상의 축복",
+  "desc": "매우 강력한 정화 효과를 부여해 모든 아군을 회복시킵니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "MinHeal": {
+    "label": "최소 치유",
+    "postvalue": "최소 치유"
+   },
+   "HealPercentAmount": {
+    "label": "치유",
+    "postfix": "%",
+    "postvalue": "치유량"
+   },
+   "Radius": {
+    "label": "반경",
+    "postfix": "m",
+    "postvalue": "반경"
+   },
+   "BuffDuration": {
+    "label": "강화 지속 시간",
+    "postfix": "초",
+    "postvalue": "강화 지속 시간"
+   },
+   "StaminaCooldownReduction": {
+    "label": "활력 회복",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "활력 회복"
+   },
+   "BuffMoveSpeedBonus": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   }
+  }
+ },
+ "upgrade_eternal_gift": {
+  "name": "영원의 선물",
+  "desc": "주기적으로 무작위 영구 능력치 강화 효과를 얻습니다.",
+  "sections": {
+   "upgrade_eternal_gift_desc": "주기적으로 무작위 영구 능력치 강화 효과를 얻습니다.",
+   "upgrade_eternal_gift_respawn_desc": "다음 사망 시 부활 시간이 감소합니다."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "RespawnTime": {
+    "label": "부활 시간",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "부활 시간"
+   },
+   "BuffFrequency": {
+    "label": "강화 빈도",
+    "postfix": "초",
+    "postvalue": "강화 빈도"
+   }
+  }
+ },
+ "upgrade_patrons_blessing": {
+  "name": "신비의 도관",
+  "desc": "자신과 아군에게 강력한 마법 집중 오라를 부여합니다. 아군에게는 효과가 감소합니다.",
+  "sections": {
+   "upgrade_patrons_blessing_desc": "자신과 아군에게 강력한 마법 집중 오라를 부여합니다. 아군에게는 효과가 감소합니다.",
+   "upgrade_patrons_blessing_proc_desc": "{s:DamageThresholdDuration}초 내에 적군 영웅 한 명에게 상당한 <span class=\"highlight\">피해</span>를 입히면 자신과 근처 아군을 치유합니다."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "Radius": {
+    "label": "반경",
+    "postfix": "m",
+    "postvalue": "반경"
+   },
+   "TechRangeMultiplier": {
+    "label": "능력 범위",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 범위"
+   },
+   "TechRadiusMultiplier": {
+    "label": "반경",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "반경"
+   },
+   "CooldownReduction": {
+    "label": "능력 쿨다운 감소",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 쿨다운 감소"
+   },
+   "AllyPercentage": {
+    "label": "아군 비율",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "아군 비율"
+   },
+   "HealAmount": {
+    "label": "치유",
+    "postvalue": "치유량"
+   },
+   "HealRadius": {
+    "label": "치유 반경",
+    "postfix": "m",
+    "postvalue": "치유 반경"
+   },
+   "DamageThreshold": {
+    "label": "피해 임곗값",
+    "postvalue": "피해 임곗값"
+   }
+  }
+ },
+ "upgrade_eldritch_shot": {
+  "name": "섬뜩한 사격",
+  "desc": "다음 총탄이 적군의 피해량, 치유량, 이동 속도를 감소시키는 강력한 약화 효과를 부여합니다. 또한 대상의 현재 체력에 비례한 {g:citadel_inline_attribute:'BonusSpiritDamage'}를 입힙니다.<br><br>총탄이 커지고 대상을 관통합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "Radius": {
+    "label": "반경",
+    "postfix": "m",
+    "postvalue": "반경"
+   },
+   "ProcChance": {
+    "label": "발동 확률",
+    "postfix": "%",
+    "postvalue": "발동 확률"
+   },
+   "ProcCooldown": {
+    "label": "최대 빈도",
+    "postfix": "초",
+    "postvalue": "최대 빈도"
+   },
+   "BulletRadius": {
+    "label": "총탄 반경",
+    "postfix": "m",
+    "postvalue": "총탄 반경"
+   },
+   "DebuffDuration": {
+    "label": "약화 지속 시간",
+    "postfix": "초",
+    "postvalue": "약화 지속 시간"
+   },
+   "HealthPctDamage": {
+    "label": "현재 체력 비례 피해",
+    "postfix": "%",
+    "postvalue": "현재 체력 비례 피해"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "피해 페널티",
+    "postfix": "%",
+    "postvalue": "피해 페널티"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "받는 치유량",
+    "postfix": "%",
+    "postvalue": "받는 치유량"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "받는 치유량",
+    "postfix": "%",
+    "postvalue": "받는 치유량"
+   },
+   "MovementSpeedSlow": {
+    "label": "이동 속도",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "이동 속도"
+   },
+   "GroundDashReductionPercent": {
+    "label": "대시 거리",
+    "postfix": "%",
+    "postvalue": "대시 거리"
+   }
+  }
+ },
+ "upgrade_cloak_of_opportunity": {
+  "name": "기회의 망토",
+  "desc": "<span class=\"highlight\">이동 제한, 기절, 속박, 이동 불가, 수면 또는 공포</span> 상태를 부여하는 다음 약화 효과를 막고, <span class=\"highlight\">절대 저항</span> 상태가 됩니다. 또한 <span class=\"highlight\">방벽</span>과 보너스 {g:citadel_inline_attribute:'MoveSpeed'}를 얻습니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "CombatBarrier": {
+    "label": "방벽",
+    "postvalue": "방벽"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "BuffDuration": {
+    "label": "강화 지속 시간",
+    "postfix": "초",
+    "postvalue": "강화 지속 시간"
+   },
+   "StatusImmuneDuration": {
+    "label": "절대 저항 지속 시간",
+    "postfix": "초",
+    "postvalue": "절대 저항 지속 시간"
+   }
+  }
+ },
+ "upgrade_runed_gauntlets": {
+  "name": "룬 건틀렛",
+  "desc": "강한 근거리 공격을 적중시킬 때마다, 적용 중인 쿨다운이 감소합니다.",
+  "sections": {
+   "upgrade_runed_gauntlets_parry_desc": "방어를 뚫고 공격합니다.",
+   "upgrade_runed_gauntlets_desc": "강한 근거리 공격을 적중시킬 때마다, 적용 중인 쿨다운이 감소합니다."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "MeleeDistanceScale": {
+    "label": "강한 근거리 공격 범위",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "강한 근거리 공격 범위"
+   },
+   "MeleeResistPercent": {
+    "label": "근거리 공격 저항",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "근거리 공격 저항"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "근거리 공격 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "근거리 공격 피해"
+   },
+   "CooldownReductionOnHitMin": {
+    "label": "최소 감소",
+    "postfix": "초",
+    "postvalue": "최소 감소"
+   },
+   "CooldownReductionOnHitPct": {
+    "label": "적중 시 쿨다운 감소",
+    "postfix": "%",
+    "postvalue": "적중 시 쿨다운 감소"
+   }
+  }
+ },
+ "upgrade_electric_slippers": {
+  "name": "전기 슬리퍼",
+  "desc": "활주 시 총탄을 회피하고, 연사 속도가 증가하며, 근처 적에게 피해를 입힙니다. <span class=\"diminish\"><br><br>대상마다 개별 쿨다운이 적용됩니다.</span>",
+  "labels": {
+   "Radius": {
+    "label": "반경",
+    "postfix": "m",
+    "postvalue": "반경"
+   },
+   "ProcCooldown": {
+    "label": "최대 빈도",
+    "postfix": "초",
+    "postvalue": "최대 빈도"
+   },
+   "Damage": {
+    "label": "피해",
+    "postvalue": "피해"
+   },
+   "SlideScale": {
+    "label": "활주 거리",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "활주 거리"
+   },
+   "EvasionWhileSliding": {
+    "label": "활주 중 회피",
+    "postfix": "%",
+    "postvalue": "활주 중 회피"
+   },
+   "Stamina": {
+    "label": "활력",
+    "prefix": "{s:sign}",
+    "postvalue": "활력"
+   },
+   "FireRateWhileSliding": {
+    "label": "활주 중 연사 속도",
+    "postfix": "%",
+    "postvalue": "활주 중 연사 속도"
+   }
+  }
+ },
+ "upgrade_prism_blast": {
+  "name": "프리즘 폭발",
+  "desc": "잠시 동안 공허 상태가 되어 <span class=\"highlight\">대상 지정 불가 및 무적</span> 상태가 됩니다. 그 시간 동안 플레이어 주위를 회전하는 레이저를 발사합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "BeamLength": {
+    "label": "광선 길이",
+    "postfix": "m",
+    "postvalue": "광선 길이"
+   },
+   "BeamWidth": {
+    "label": "광선 너비",
+    "postfix": "m",
+    "postvalue": "광선 너비"
+   },
+   "DPS": {
+    "label": "초당 피해",
+    "postvalue": "초당 피해"
+   },
+   "FloatMoveSpeed": {
+    "label": "공중 이동 속도",
+    "postfix": "m",
+    "postvalue": "공중 이동 속도"
+   }
+  }
+ },
+ "upgrade_unstable_concoction": {
+  "name": "불안정 혼합물",
+  "desc": "<span class=\"highlight\">절대 저항</span>을 제공하고 <span class=\"highlight\">속도, 체력, 마법 및 무기 피해</span>를 증가시키는 혼합물을 섭취합니다. 잠시 후에 <span class=\"highlight\">사망하고 폭발</span>하며, 근처 적군을 기절시키고 플레이어의 최대 체력에 비례하는 피해를 입힙니다. 이렇게 사망하면 부활 시간이 <span class=\"highlight\">{s:RespawnTimeMod}%</span> 감소합니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "TechPower": {
+    "label": "마력",
+    "prefix": "{s:sign}",
+    "postvalue": "마력"
+   },
+   "BonusMoveSpeed": {
+    "label": "이동 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "이동 속도"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "MaxHPDamage": {
+    "label": "최대 체력 피해",
+    "postfix": "%",
+    "postvalue": "최대 체력 피해"
+   },
+   "StunDuration": {
+    "label": "기절 지속 시간",
+    "postfix": "초",
+    "postvalue": "기절 지속 시간"
+   },
+   "Radius": {
+    "label": "반경",
+    "postfix": "m",
+    "postvalue": "반경"
+   }
+  }
+ },
+ "upgrade_shivas_bracelet": {
+  "name": "동상 부적",
+  "desc": "보강된 능력의 <span class=\"highlight\">쿨다운이 감소</span>하고 <span class=\"highlight\">마력</span>이 증가합니다. 해당 능력으로 피해를 입히면, 대상을 <span class=\"highlight\">얼리고</span> <span class=\"highlight\">보너스 피해</span>를 입힙니다. <span class=\"diminish\"><br><br>대상마다 개별 쿨다운이 적용됩니다.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "ImbuedCooldownReduction": {
+    "label": "보강한 능력 쿨다운 감소",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "보강한 능력 쿨다운 감소"
+   },
+   "ImbuedTechPower": {
+    "label": "보강한 능력 마력",
+    "prefix": "{s:sign}",
+    "postvalue": "보강한 능력 마력"
+   },
+   "Damage": {
+    "label": "피해",
+    "postvalue": "피해"
+   },
+   "FreezeDuration": {
+    "label": "동결 지속 시간",
+    "postfix": "초",
+    "postvalue": "동결 지속 시간"
+   }
+  }
+ },
+ "upgrade_shadow_strike": {
+  "name": "암습",
+  "desc": "<span class=\"highlight\">활력을 사용하면</span> 감지 범위가 없는 <span class=\"highlight\">투명</span> 상태가 됩니다. 투명 상태에서 <span class=\"highlight\">근거리 공격</span>을 가하면 대상의 <span class=\"highlight\">총탄 및 마법 저항을 강탈</span>하고 <span class=\"highlight\">지속 피해</span>를 입힙니다.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "투명 지속 시간",
+    "postfix": "초",
+    "postvalue": "투명 지속 시간"
+   },
+   "InvisFadeToDuration": {
+    "label": "투명화 전환 시간",
+    "postfix": "초",
+    "postvalue": "투명 상태 지속 시간"
+   },
+   "ResistStealAmount": {
+    "label": "훔친 저항",
+    "postfix": "%",
+    "postvalue": "훔친 저항"
+   },
+   "DPS": {
+    "label": "초당 피해",
+    "postvalue": "초당 피해"
+   },
+   "MaxStacks": {
+    "label": "최대 중첩",
+    "postvalue": "최대 중첩"
+   },
+   "StealDuration": {
+    "label": "흡수 지속 시간",
+    "postfix": "초",
+    "postvalue": "흡수 지속 시간"
+   },
+   "Stamina": {
+    "label": "활력",
+    "prefix": "{s:sign}",
+    "postvalue": "활력"
+   },
+   "BonusHealth": {
+    "label": "보너스 체력",
+    "prefix": "{s:sign}",
+    "postvalue": "보너스 체력"
+   }
+  }
+ },
+ "upgrade_bulletshredimbue": {
+  "name": "폭발 강화",
+  "desc": "능력을 보강해 <span class=\"highlight\">범위</span>를 증가시킵니다. 해당 능력으로 피해를 입히면 <span class=\"highlight\">개별 영웅에 적중</span>할 때마다 <span class=\"highlight\">무기 피해</span>가 증가합니다. 비영웅에게는 효과가 감소합니다.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "지속 시간",
+    "postfix": "초",
+    "postvalue": "지속 시간"
+   },
+   "TechRangeMultiplier": {
+    "label": "능력 범위",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "능력 범위"
+   },
+   "TechRadiusMultiplier": {
+    "label": "반경",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "반경"
+   },
+   "WeaponPowerPerStack": {
+    "label": "중첩당 무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "중첩당 무기 피해"
+   },
+   "WeaponPowerPerStackNonHero": {
+    "label": "비영웅 무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "비영웅 무기 피해"
+   },
+   "NonHeroStackLimit": {
+    "label": "비영웅 중첩 한도",
+    "postvalue": "비영웅 중첩 한도"
+   }
+  }
+ },
+ "upgrade_rechargingbullets": {
+  "name": "재충전 러시",
+  "desc": "상당량의 {g:citadel_inline_attribute:'WeaponDamage'}를 입히면 <span class=\"highlight\">플레이어가 보유한 충전 능력</span>이 1회 충전됩니다.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "쿨다운",
+    "postfix": "초",
+    "postvalue": "쿨다운"
+   },
+   "BonusClipSizePercent": {
+    "label": "최대 탄약",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "최대 탄약"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "무기 피해",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "무기 피해"
+   },
+   "DamageThreshold": {
+    "label": "피해 임곗값",
+    "postvalue": "피해 임곗값"
+   },
+   "DamageWindow": {
+    "label": "제한 시간",
+    "postfix": "초",
+    "postvalue": "제한 시간"
+   }
+  }
+ },
+ "upgrade_goose_egg": {
+  "name": "황금 거위알",
+  "desc": "알을 부화시켜 <span class=\"highlight\">영혼</span>과 <span class=\"highlight\">영구 강화 효과</span>를 얻습니다.<br><br>알은 오래 보유할수록 가치가 증가합니다.<br><br><span class=\"diminish\">부화 시 누적된 영혼 {s:BonusBuffsPerGold}당 한 개의 영구 강화 효과를 얻습니다.</span>",
+  "labels": {
+   "AbilityChannelTime": {
+    "label": "능력 집중 지속 시간",
+    "postfix": "초",
+    "postvalue": "능력 집중 지속 시간"
+   },
+   "BonusGoldPerMinute": {
+    "postvalue": "분당 영혼 가치"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "피해 페널티",
+    "postfix": "%",
+    "postvalue": "피해 페널티"
+   },
+   "BonusSprintSpeed": {
+    "label": "질주 속도",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "질주 속도"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "전투 제외 재생",
+    "prefix": "{s:sign}",
+    "postvalue": "전투 제외 재생"
+   }
+  }
+ }
+}

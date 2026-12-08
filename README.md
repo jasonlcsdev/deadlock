@@ -1,0 +1,66 @@
+# Deadlock — données du wiki
+
+Extraction des données de Deadlock (Valve, Source 2) vers du JSON, base d'un futur wiki.
+
+## Prérequis
+
+- Deadlock installé (par défaut `F:/SteamLibrary/steamapps/common/Deadlock`, sinon variable `DEADLOCK_DIR`).
+- Node 20 ou plus.
+- `tools/vrf/Source2Viewer-CLI.exe` : [ValveResourceFormat](https://github.com/ValveResourceFormat/ValveResourceFormat), version CLI Windows x64.
+
+## Lancer
+
+```sh
+node scripts/build-all.mjs              # extraction + construction
+node scripts/build-all.mjs --no-extract # reconstruction depuis extract/
+```
+
+## Chaîne
+
+| Étape | Script | Sortie |
+|---|---|---|
+| Décompilation des `scripts/*.vdata_c` du VPK | Source2Viewer-CLI | `extract/scripts/*.vdata` (KV3 texte) |
+| KV3 → JSON | `scripts/dump-raw.mjs` (lecteur `scripts/kv.mjs`) | `data/raw/*.json` |
+| Héros | `scripts/build-heroes.mjs` | `data/heroes.json`, `data/i18n/<langue>/heroes.json` |
+| Objets et capacités | `scripts/build-abilities.mjs` | `data/items.json`, `data/abilities.json`, `data/i18n/<langue>/{items,abilities}.json` |
+
+Les textes sont lus directement dans `game/citadel/resource/localization/` (KeyValues1, `scripts/lang.mjs`),
+17 langues. Les fichiers `data/i18n` n'ont pas de repli sur l'anglais : un champ absent est un texte manquant dans le jeu.
+
+## Médias
+
+### Modèles 3D
+
+`node scripts/build-all.mjs --no-extract --models` (ou `scripts/build-models.mjs` puis `scripts/fix-glb.mjs`) :
+un `.glb` par héros jouable dans `extract/models/`, textures PNG à côté, et `extract/models/manifest.json`.
+
+- **Maillages** : seuls ceux visibles par défaut (masque `m_nDefaultMeshGroupMask` du modèle), niveau de détail
+  principal, sans les coques de contour. Les variantes (flacon en main, forme gonflée, têtes d'interface…) sont écartées.
+- **Animations** : quelques clips seulement (liste `ANIMS`). Au repos, les armes sont liées à un os placé à l'origine ;
+  c'est l'animation d'attente qui les met en main. `manifest.json` donne pour chaque héros `idle` (la pose à jouer
+  par défaut) et `animations`.
+- **Matériaux** (`fix-glb.mjs`) : émission ramenée à son intensité (`g_flSelfIllumScale1` < 1), et
+  `extras.blend = "additive"` + `extras.opacity` pour les flammes et lueurs. La visionneuse doit appliquer ce
+  mélange additif (`test3d/sheet.html` montre comment).
+- Contrôle : `node test3d/capture-sheet.mjs <chrome.exe>` produit `test3d/planche.png` avec les 44 héros
+  (`--web` : les modèles optimisés de `media/`, dans `test3d/planche-web.png`).
+
+### Version web (`media/`)
+
+`scripts/optimize-media.mjs` (lancé par `build-all.mjs --models`, dépendance `@gltf-transform/cli`) :
+
+- `media/models/<héros>.glb` : fichier autonome, géométrie quantifiée (`KHR_mesh_quantization`), textures WebP
+  intégrées, 1024 px au plus. three.js le lit sans décodeur supplémentaire. `media/models/manifest.json` donne
+  `file`, `idle` et `animations` par héros.
+- `media/images/…` : chaque image référencée par les données, en WebP au même chemin (`.png` → `.webp`) ; les `.svg`
+  sont copiés tels quels.
+
+### Icônes et portraits
+
+```sh
+# icônes et portraits
+tools/vrf/Source2Viewer-CLI.exe -i <jeu>/game/citadel/pak01_dir.vpk -f panorama/images/heroes/,panorama/images/upgrades/ -o extract/images -d
+```
+
+`test3d/` : page de contrôle qui charge un `.glb` avec three.js 0.186 (le chargeur du wiki D&D) et en fait une capture
+(`node test3d/capture.mjs <chemin de chrome.exe>`).

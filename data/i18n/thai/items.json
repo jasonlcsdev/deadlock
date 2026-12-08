@@ -1,0 +1,6330 @@
+{
+ "upgrade_clip_size": {
+  "name": "​​เอ็กซ์เตนเด็ด​แม็กกาซีน​​",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "กระสุนสูงสุด",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "กระสุนสูงสุด"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   }
+  }
+ },
+ "upgrade_non_player_bonus": {
+  "name": "​มอนสเตอร์​ราวด์​",
+  "labels": {
+   "NonPlayerBonusWeaponPower": {
+    "label": "ความเสียหายอาวุธต่อ NPC",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธต่อ NPC"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   },
+   "NonPlayerBulletResist": {
+    "label": "ต้านทาน​กระสุน​ต่อ NPC",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​ต่อ NPC"
+   }
+  }
+ },
+ "upgrade_non_player_bonus_sacrifice": {
+  "name": "​คัลทิสต์​แซคริไฟซ์​",
+  "desc": "เลือกเป้าหมาย NPC ฝ่ายศัตรูและกลืนกินยูนิตนั้น เพื่อรับ<span class=\"highlight\">โบนัสโซลส์ {s:BonusSoulsPct}%</span> และได้รับบัฟทรงพลังที่อยู่ยาวนาน",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "ความเสียหายอาวุธต่อ NPC",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธต่อ NPC"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   },
+   "NonPlayerBulletResist": {
+    "label": "ต้านทาน​กระสุน​ต่อ NPC",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​ต่อ NPC"
+   },
+   "BonusSoulsPct": {
+    "label": "โบนัสโซลส์",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "โบนัสโซลส์"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "BonusAbilityCharges": {
+    "label": "เพิ่มชาร์จสกิล",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มชาร์จสกิล"
+   },
+   "TechRangeMultiplier": {
+    "label": "ระยะสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะสกิล"
+   },
+   "TechRadiusMultiplier": {
+    "label": "รัศมี",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "รัศมี"
+   }
+  }
+ },
+ "upgrade_chain_lightning": {
+  "name": "​เทสลา​บุลเล็ต​",
+  "desc": "กระสุนของคุณมีโอกาสที่จะ<span class=\"highlight\">ช็อต</span>เป้าหมายของคุณ การ<span class=\"highlight\">ช็อต</span>จะชิ่งไปยังศัตรูที่อยู่ใกล้เคียง",
+  "labels": {
+   "ProcCooldown": {
+    "label": "ความถี่สูงสุด",
+    "postfix": "วิ",
+    "postvalue": "ความถี่สูงสุด"
+   },
+   "DamagePerChain": {
+    "label": "ความเสียหายช็อต",
+    "postvalue": "ความเสียหายช็อต"
+   },
+   "BonusPerChain": {
+    "label": "ความเสียหายเมื่อชิ่ง",
+    "postvalue": "ความเสียหายเมื่อชิ่ง"
+   },
+   "ChainRadius": {
+    "label": "รัศมีการชิ่ง",
+    "postfix": "ม",
+    "postvalue": "รัศมีการชิ่ง"
+   },
+   "ProcChance": {
+    "label": "โอกาสทำงาน",
+    "postfix": "%",
+    "postvalue": "โอกาสทำงาน"
+   },
+   "ChainCount": {
+    "label": "ชิ่งสูงสุด",
+    "postvalue": "ชิ่งสูงสุด"
+   }
+  }
+ },
+ "upgrade_capacitor": {
+  "name": "คาปาซิเตอร์",
+  "desc": "ปล่อยโพรเจกไทล์ซึ่งสร้าง<span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}ความเสียหาย</span> ลดความเร็วอย่างรุนแรงซึ่งจะฟื้นกลับคืนตามเวลา <span class=\"highlight\">หยุดยั้งการใช้งาน​​สแตมินา</span> และ<span class=\"highlight\">ใบ้</span><span class=\"highlight\">ไอเท็มและสกิล​ที่เกี่ยวกับ​การเคลื่อนที่​​</span>ของเป้าหมาย",
+  "sections": {
+   "upgrade_chain_lightning_desc": "กระสุนของคุณมีโอกาสที่จะ<span class=\"highlight\">ช็อต</span>เป้าหมายของคุณ การ<span class=\"highlight\">ช็อต</span>จะชิ่งไปยังศัตรูที่อยู่ใกล้เคียง",
+   "upgrade_capacitor_desc": "ปล่อยโพรเจกไทล์ซึ่งสร้าง<span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}ความเสียหาย</span> ลดความเร็วอย่างรุนแรงซึ่งจะฟื้นกลับคืนตามเวลา <span class=\"highlight\">หยุดยั้งการใช้งาน​​สแตมินา</span> และ<span class=\"highlight\">ใบ้</span><span class=\"highlight\">ไอเท็มและสกิล​ที่เกี่ยวกับ​การเคลื่อนที่​​</span>ของเป้าหมาย"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "ProcCooldown": {
+    "label": "ความถี่สูงสุด",
+    "postfix": "วิ",
+    "postvalue": "ความถี่สูงสุด"
+   },
+   "DamagePerChain": {
+    "label": "ความเสียหายช็อต",
+    "postvalue": "ความเสียหายช็อต"
+   },
+   "BonusPerChain": {
+    "label": "ความเสียหายเมื่อชิ่ง",
+    "postvalue": "ความเสียหายเมื่อชิ่ง"
+   },
+   "ChainRadius": {
+    "label": "รัศมีการชิ่ง",
+    "postfix": "ม",
+    "postvalue": "รัศมีการชิ่ง"
+   },
+   "ProcChance": {
+    "label": "โอกาสทำงาน",
+    "postfix": "%",
+    "postvalue": "โอกาสทำงาน"
+   },
+   "ChainCount": {
+    "label": "ชิ่งสูงสุด",
+    "postvalue": "ชิ่งสูงสุด"
+   },
+   "Damage": {
+    "label": "ความเสียหาย",
+    "postvalue": "ความเสียหาย"
+   },
+   "MaxSlowPercent": {
+    "label": "ความเร็ว​การ​เคลื่อนที่สูงสุด",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่สูงสุด"
+   },
+   "SlowDuration": {
+    "label": "ระยะเวลาช้าลง",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาช้าลง"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   }
+  }
+ },
+ "upgrade_hollow_point_rounds": {
+  "name": "​ฮอลโลว์​พอยต์",
+  "desc": "เมื่อคุณมี<span class=\"highlight\">พลังชีวิตมากกว่า {s:LifeThreshold}%</span> คุณจะสร้าง<span class=\"highlight\">ความเสียหายอาวุธ​</span>มากขึ้น​ และกระสุนของคุณจะลด<span class=\"highlight\">ต้านทานกระสุน</span>ของ​ศัตรู",
+  "labels": {
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "BulletArmorReduction": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "DebuffDuration": {
+    "label": "ระยะเวลาดีบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาดีบัฟ"
+   }
+  }
+ },
+ "upgrade_pristine_emblem": {
+  "name": "​โอเพนนิง​ราวด์​",
+  "desc": "การโจมตีของคุณจะสร้าง<span class=\"highlight\">ความเสียหายอาวุธ</span>เพิ่มเติม​แก่​<span class=\"highlight\">ศัตรูที่มีพลังชีวิตมากกว่า {s:EnemyLifeThreshold}%</span>",
+  "labels": {
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "EnemyLifeThreshold": {
+    "postfix": "%"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "ความเร็วกระสุน",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเร็วกระสุน"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "BaseAttackDamagePercentBonus": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   }
+  }
+ },
+ "upgrade_high_velocity_mag": {
+  "name": "​ไฮ​เวโลซิตี้​ราวด์​",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "ความเร็วกระสุน",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเร็วกระสุน"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   }
+  }
+ },
+ "upgrade_lifestrike_gauntlets": {
+  "name": "​เมเล​ไลฟ์​สตีล​",
+  "desc": "การโจมตี<span class=\"highlight\">ประชิด</span>ครั้งถัดไปของคุณจะ<span class=\"highlight\">รักษาคุณ</span> <span class=\"diminish\"><br><br>การรักษานี้มีประสิทธิภาพ {s:NonHeroHealPct}% เมื่อใช้กับยูนิตที่ไม่ใช่ฮีโร่<br>คูลดาวน์จะนานขึ้น {s:LightMeleeCooldownMult} เท่าหากโจมตี​ประชิด​ธรรมดา</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "ความเสียหายประชิด",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหาย​ประชิด"
+   },
+   "LifestrikeHeal": {
+    "label": "รักษาเมื่อโจมตี​ประชิด",
+    "postvalue": "รักษาเมื่อโจมตี​ประชิด"
+   }
+  }
+ },
+ "upgrade_melee_rebuttal": {
+  "name": "รีบัตเทิล",
+  "desc": "หาก<span class=\"highlight\">ปัดป้อง</span>ฮีโร่ศัตรูได้สำเร็จ จะ<span class=\"highlight\">รักษา</span>ตัวคุณเองเป็นจำนวนตามความเสียหายที่ปัดป้อง และสะท้อนความเสียหายนั้นกลับไปยังเป้าหมาย พร้อมกับสร้าง<span class=\"highlight\">ความเสียหาย​</span>เพิ่มขึ้นชั่วคราว",
+  "labels": {
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "ParryCooldownReduction": {
+    "label": "คูลดาวน์ปัดป้อง",
+    "prefix": "-",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์ปัดป้อง"
+   },
+   "BuffDuration": {
+    "label": "ระยะเวลาบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาบัฟ"
+   },
+   "BonusDamagePercent": {
+    "label": "เพิ่มความเสียหาย",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "เพิ่มความเสียหาย"
+   },
+   "ParrySuccessHealPercentage": {
+    "label": "รักษาจากความเสียหายที่ปัดป้อง",
+    "postfix": "%",
+    "postvalue": "รักษาจากความเสียหายที่ปัดป้อง"
+   },
+   "MeleeResistPercent": {
+    "label": "ต้านทาน​โจมตี​ประชิด​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​โจมตี​ประชิด​"
+   }
+  }
+ },
+ "upgrade_counterspell": {
+  "name": "เคาน์เตอร์​สเปล",
+  "desc": "การปัดป้องครั้งต่อไปของคุณจะ<span class=\"highlight\">ปกป้องคุณจากความเสียหายและเอฟเฟกต์ของสกิลและไอเท็มศัตรู</span> หากปัดป้องสกิลได้สำเร็จ​จะ {g:citadel_inline_attribute:'Heal'} และได้รับ {g:citadel_inline_attribute:'MoveSpeed'} และ {g:citadel_inline_attribute:'Spirit'}",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "SpiritPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "+",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "BuffDuration": {
+    "label": "ระยะเวลาบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาบัฟ"
+   },
+   "SpellParryDuration": {
+    "label": "ระยะเวลาปัดป้องสกิล",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาปัดป้องสกิล"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "SpiritPowerInnate": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "HealOnSuccess": {
+    "label": "รักษา",
+    "postvalue": "รักษา"
+   }
+  }
+ },
+ "upgrade_weighted_shots": {
+  "name": "​เวทเต็ด​ช็อต​",
+  "desc": "กระสุนของคุณจะสะสมพลังซึ่งจะ<span class=\"highlight\">ลดความเร็ว​การเคลื่อนที่</span>ของศัตรู",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "StatusResistancePercent": {
+    "label": "ต้านทานดีบัฟ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทานดีบัฟ"
+   },
+   "StaminaCooldownReduction": {
+    "label": "การฟื้น​สแตมินา",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "การฟื้น​สแตมินา"
+   },
+   "SlowPercent": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ระยะพุ่งตัว",
+    "postfix": "%",
+    "postvalue": "ระยะพุ่งตัว"
+   },
+   "SlowDuration": {
+    "label": "ระยะเวลาช้าลง",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาช้าลง"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   }
+  }
+ },
+ "upgrade_close_range": {
+  "name": "​โคลส​ควอร์เตอร์​",
+  "desc": "สร้าง<span class=\"highlight\">ความเสียหายอาวุธ</span>เพิ่มเติมเมื่ออยู่ใน<span class=\"highlight\">ระยะใกล้</span>​กับ​เป้าหมายของคุณ",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "ระยะใกล้",
+    "postfix": "ม",
+    "postvalue": "ระยะใกล้"
+   },
+   "MeleeResistPercent": {
+    "label": "ต้านทาน​โจมตี​ประชิด​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​โจมตี​ประชิด​"
+   }
+  }
+ },
+ "upgrade_long_range": {
+  "name": "​ลอง​เรนจ์​",
+  "desc": "สร้าง<span class=\"highlight\">ความเสียหายอาวุธ</span>เพิ่มเติมเมื่ออยู่<span class=\"highlight\">​ไกลกว่าระยะขั้นต่ำ​</span>จากเป้าหมายของคุณ",
+  "labels": {
+   "LongRangeBonusWeaponPower": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "ระยะทางต่ำสุด",
+    "postfix": "ม",
+    "postvalue": "ระยะทางต่ำสุด"
+   },
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   },
+   "BonusAttackRangePercent": {
+    "label": "ระยะลดทอนพลังอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะลดทอนพลังอาวุธ"
+   }
+  }
+ },
+ "upgrade_slowing_bullets": {
+  "name": "​สโลวิง​บุลเล็ต​",
+  "desc": "กระสุนของคุณจะสะสมพลังซึ่งจะ<span class=\"highlight\">ลดความเร็ว​การเคลื่อนที่</span>ของศัตรู",
+  "labels": {
+   "SlowPercent": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ระยะพุ่งตัว",
+    "postfix": "%",
+    "postvalue": "ระยะพุ่งตัว"
+   },
+   "SlowDuration": {
+    "label": "ระยะเวลาช้าลง",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาช้าลง"
+   }
+  }
+ },
+ "upgrade_inhibitor": {
+  "name": "​อินฮิบิเตอร์​",
+  "desc": "กระสุนของคุณจะสะสมพลังในการลด<span class=\"highlight\">ความ​เสียหาย​ที่สร้าง</span>ของเป้าหมาย และ<span class=\"highlight\">ลดการรักษา</span>",
+  "labels": {
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "DebuffDuration": {
+    "label": "ระยะเวลาดีบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาดีบัฟ"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "ลดทอนความเสียหายที่สร้าง",
+    "postfix": "%",
+    "postvalue": "ลดทอนความเสียหายที่สร้าง"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "การรักษาที่ได้รับ",
+    "postfix": "%",
+    "postvalue": "การรักษาที่ได้รับ"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "การรักษาที่ได้รับ",
+    "postfix": "%",
+    "postvalue": "การรักษาที่ได้รับ"
+   }
+  }
+ },
+ "upgrade_tech_defense_shredders": {
+  "name": "สปิริตเชรดเดอร์",
+  "desc": "กระสุนของคุณสร้างดีบัฟที่ลด<span class=\"highlight\">ต้านทาน​วิญญาณ</span>​ของ​​เป้าหมาย และ​มอบ​<span class=\"highlight\">วิญญาณ​ดูดพลังชีวิต​</span>​ให้​คุณ​และเพื่อนร่วมทีมของคุณเมื่อ​โจมตี​เป้าหมาย",
+  "labels": {
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "DebuffDuration": {
+    "label": "ระยะเวลาดีบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาดีบัฟ"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "วิญญาณ​ดูดพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "วิญญาณ​ดูดพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_dps_aura": {
+  "name": "​ฮีโรอิก​ออรา​",
+  "desc": "มอบ<span class=\"highlight\">ต้านทานกระสุน</span>ให้กับยูนิตฝ่ายเดียวกันใน​บริเวณ​ใกล้เคียง​",
+  "sections": {
+   "upgrade_dps_aura_desc": "มอบ<span class=\"highlight\">ต้านทานกระสุน</span>ให้กับยูนิตฝ่ายเดียวกันใน​บริเวณ​ใกล้เคียง​",
+   "upgrade_dps_aura_active_desc": "มอบ<span class=\"highlight\">{g:citadel_inline_attribute:'MoveSpeed'}</span>และ<span class=\"highlight\">{g:citadel_inline_attribute:'FireRate'}</span>ให้กับคุณและเพื่อนร่วมทีมใน​บริเวณ​ใกล้เคียง​ ส่วน<span class=\"highlight\">ลูกสมุน</span>จะได้รับเป็นสองเท่า"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "Radius": {
+    "label": "รัศมี",
+    "postfix": "ม",
+    "postvalue": "รัศมี"
+   },
+   "ActiveRadius": {
+    "label": "รัศมีเปิดใช้งาน",
+    "postfix": "ม",
+    "postvalue": "รัศมีเปิดใช้งาน"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   }
+  }
+ },
+ "upgrade_targeted_silence": {
+  "name": "​ไซเลนซ์​เวฟ​",
+  "desc": "ปล่อยโพรเจกไทล์ที่ขยายออกไป ซึ่ง<span class=\"highlight\">ใบ้</span> ศัตรูเป็นระยะเวลาสั้น ๆ และสร้างความเสียหายปะทะ <br><br><span class=\"diminish\">การใบ้จะไม่ขัดจังหวะสกิลยืนร่าย</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "Damage": {
+    "label": "ความเสียหาย",
+    "postvalue": "ความเสียหาย"
+   }
+  }
+ },
+ "upgrade_proc_silence": {
+  "name": "​ไซเลนเซอร์​",
+  "desc": "กระสุนของคุณจะสะสมพลังจนทำให้ติดดีบัฟ<span class=\"highlight\">ใบ้</span> เหยื่อจะไม่ได้รับผลจากการสะสมพลังเป็นเวลา <span class=\"highlight\">{s:ImmunityDuration}วิ</span> หลังจากดีบัฟใบ้หมดเวลา",
+  "sections": {
+   "upgrade_proc_silence_debuff_desc": "กระสุนของคุณจะลด<span class=\"highlight\">ความ​เสียหาย​วิญญาณที่สร้าง</span>ของเป้าหมาย",
+   "upgrade_proc_silence_desc": "กระสุนของคุณจะสะสมพลังจนทำให้ติดดีบัฟ<span class=\"highlight\">ใบ้</span> เหยื่อจะไม่ได้รับผลจากการสะสมพลังเป็นเวลา <span class=\"highlight\">{s:ImmunityDuration}วิ</span> หลังจากดีบัฟใบ้หมดเวลา"
+  },
+  "labels": {
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "TechDamageReduction": {
+    "label": "ลดความเสียหายวิญญาณ",
+    "postfix": "%",
+    "postvalue": "ลดความเสียหายวิญญาณ"
+   },
+   "SilenceDuration": {
+    "label": "ระยะเวลาใบ้",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาใบ้"
+   },
+   "DebuffDuration": {
+    "label": "ระยะเวลาดีบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาดีบัฟ"
+   },
+   "ImmunityDuration": {
+    "label": "ระยะเวลาป้องกัน",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาป้องกัน"
+   }
+  }
+ },
+ "upgrade_berserker": {
+  "name": "​เบอร์เซิร์ก​เกอร์​",
+  "desc": "<span class=\"highlight\">ความเสียหายอาวุธ</span>ของคุณเพิ่มขึ้นเมื่อคุณได้รับ​ความ​เสียหาย​อย่างต่อเนื่อง",
+  "labels": {
+   "DamageDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "DamageToStack": {
+    "label": "ความเสียหาย​แปลงเป็น​การซ้อนทับ",
+    "postvalue": "ความเสียหาย​แปลงเป็น​การซ้อนทับ"
+   },
+   "WeaponPowerPerStack": {
+    "label": "ความเสียหายอาวุธต่อการซ้อนทับ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธต่อการซ้อนทับ"
+   },
+   "MaxStacks": {
+    "label": "ซ้อนทับสูงสุด",
+    "postvalue": "ซ้อนทับสูงสุด"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   }
+  }
+ },
+ "upgrade_fervor": {
+  "name": "​เฟรนซี​",
+  "desc": "เมื่อคุณมี<span class=\"highlight\">พลังชีวิตต่ำกว่า {s:LowHealthThreshold}%</span> คุณจะได้รับค่าสถานะเพิ่มเติมชั่วคราว และดีบัฟที่คุณติดอยู่จะลดลง",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "LowHealthThreshold": {
+    "label": "พลังชีวิตขั้นต่ำ",
+    "postfix": "%",
+    "postvalue": "พลังชีวิตขั้นต่ำ"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "BulletLifestealPercent": {
+    "label": "กระสุนดูดพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "กระสุนดูดพลังชีวิต"
+   },
+   "FervorMovespeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "postfix": " ม/วิ",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "FervorFireRate": {
+    "label": "อัตรายิง",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "FervorStatusResistancePercent": {
+    "label": "ต้านทานดีบัฟ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทานดีบัฟ"
+   }
+  }
+ },
+ "upgrade_siphon_bullets": {
+  "name": "​ไซฟอน​บุลเล็ต​",
+  "desc": "กระสุนของคุณ<span class=\"highlight\">ขโมยพลังชีวิตสูงสุด</span>จากศัตรูชั่วคราว เมื่อดีบัฟหมดเวลาศัตรูจะได้รับพลังชีวิตที่ถูกขโมยคืน",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "MaxStacks": {
+    "label": "ซ้อนทับสูงสุด",
+    "postvalue": "ซ้อนทับสูงสุด"
+   },
+   "StealDuration": {
+    "label": "ระยะเวลาขโมย",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาขโมย"
+   },
+   "ProcCooldown": {
+    "label": "ความถี่สูงสุด",
+    "postfix": "วิ",
+    "postvalue": "ความถี่สูงสุด"
+   },
+   "HealthStealPctHero": {
+    "label": "ขโมย​พลังชีวิต​สูงสุด",
+    "postfix": "%",
+    "postvalue": "ขโมย​พลังชีวิต​สูงสุด"
+   }
+  }
+ },
+ "upgrade_headshot_booster": {
+  "name": "​เฮด​ช็อต​บูสเตอร์​",
+  "desc": "เมื่อคุณยิงกระสุนนัดถัดไปเป็น<span class=\"highlight\">​เฮดช็อต</span>ใส่ฮีโร่ศัตรู จะสร้าง{g:citadel_inline_attribute:'BonusWeaponDamage'}",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "HeadShotBonusDamage": {
+    "label": "เพิ่ม​​ความเสียหาย​เฮดช็อต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่ม​​ความเสียหาย​เฮดช็อต"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "ProcChance": {
+    "label": "โอกาสทำงาน",
+    "postfix": "%",
+    "postvalue": "โอกาสทำงาน"
+   }
+  }
+ },
+ "upgrade_headshot_booster2": {
+  "name": "วีคเคนนิงเฮดช็อต",
+  "desc": "การยิง<span class=\"highlight\">เฮดช็อต</span>จะลด<span class=\"highlight\">ต้านทานกระสุน</span>ของศัตรูนั้น",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "BulletResistReduction": {
+    "label": "ต้านทาน​กระสุน​",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "DebuffDuration": {
+    "label": "ระยะเวลาดีบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาดีบัฟ"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_sharpshooter": {
+  "name": "​ชาร์ป​ชูตเตอร์​",
+  "desc": "สร้าง<span class=\"highlight\">ความเสียหายอาวุธ</span>เพิ่มเติมเมื่ออยู่<span class=\"highlight\">​ไกลกว่าระยะขั้นต่ำ​</span>จากเป้าหมายของคุณ",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "LongRangeBonusWeaponPower": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "ระยะทางต่ำสุด",
+    "postfix": "ม",
+    "postvalue": "ระยะทางต่ำสุด"
+   },
+   "BonusAttackRangePercent": {
+    "label": "ระยะลดทอนพลังอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะลดทอนพลังอาวุธ"
+   },
+   "BonusZoomPercent": {
+    "label": "ระยะซูมอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะซูมอาวุธ"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "ความเร็วกระสุน",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเร็วกระสุน"
+   }
+  }
+ },
+ "upgrade_headhunter": {
+  "name": "​เฮด​ฮันเตอร์​",
+  "desc": "เมื่อคุณยิงกระสุนนัดถัดไปเป็น<span class=\"highlight\">​เฮดช็อต</span>ใส่ฮีโร่ศัตรู จะสร้าง{g:citadel_inline_attribute:'BonusWeaponDamage'}, {g:citadel_inline_attribute:'Heal'}ตัวคุณเอง และมอบ{g:citadel_inline_attribute:'BonusMoveSpeed'}ชั่วครู่",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "HeadShotBonusDamage": {
+    "label": "เพิ่ม​​ความเสียหาย​เฮดช็อต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่ม​​ความเสียหาย​เฮดช็อต"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "HealPercentPerHeadshot": {
+    "label": "รักษาต่อเฮดช็อต",
+    "postfix": "%",
+    "postvalue": "รักษาต่อเฮดช็อต"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "ระยะเวลา​เพิ่ม​ความเร็ว​​การ​เคลื่อนที่",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา​เพิ่ม​ความเร็ว​​การ​เคลื่อนที่"
+   },
+   "ProcChance": {
+    "label": "โอกาสทำงาน",
+    "postfix": "%",
+    "postvalue": "โอกาสทำงาน"
+   }
+  }
+ },
+ "upgrade_spellslinger_headshots": {
+  "name": "​สปิริต​เรนด์​",
+  "desc": "กระสุนของคุณสร้างดีบัฟที่ลด<span class=\"highlight\">ต้านทาน​วิญญาณ</span>​ของ​​เป้าหมาย และ​มอบ​<span class=\"highlight\">วิญญาณ​ดูดพลังชีวิต​</span>​ให้​คุณ​และเพื่อนร่วมทีมของคุณเมื่อ​โจมตี​เป้าหมาย",
+  "sections": {
+   "upgrade_spellslinger_headshots_part1_desc": "กระสุนของคุณสร้างดีบัฟที่ลด<span class=\"highlight\">ต้านทาน​วิญญาณ</span>​ของ​​เป้าหมาย และ​มอบ​<span class=\"highlight\">วิญญาณ​ดูดพลังชีวิต​</span>​ให้​คุณ​และเพื่อนร่วมทีมของคุณเมื่อ​โจมตี​เป้าหมาย",
+   "upgrade_spellslinger_headshots_part2_desc": "การยิง<span class=\"highlight\">เฮดช็อต</span>ใส่เป้าหมายจะลด<span class=\"highlight\">ต้านทาน​วิญญาณ</span>ของเป้าหมายลงไปอีก"
+  },
+  "labels": {
+   "ProcCooldown": {
+    "label": "ความถี่สูงสุด",
+    "postfix": "วิ",
+    "postvalue": "ความถี่สูงสุด"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "MaxStacks": {
+    "label": "ซ้อนทับสูงสุด",
+    "postvalue": "ซ้อนทับสูงสุด"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "วิญญาณ​ดูดพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "วิญญาณ​ดูดพลังชีวิต"
+   },
+   "MagicResistReduction": {
+    "label": "ต้านทาน​วิญญาณ​เมื่อเฮดช็อต",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​เมื่อเฮดช็อต"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "DebuffDuration": {
+    "label": "ระยะเวลาดีบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาดีบัฟ"
+   }
+  }
+ },
+ "upgrade_banshee_slugs": {
+  "name": "​คริปพลิง​เฮดช็อต​",
+  "desc": "การยิง<span class=\"highlight\">เฮดช็อต</span>จะลด<span class=\"highlight\">ต้านทานกระสุน ต้านทานวิญญาณ และการรักษาที่ได้รับ</span>ของศัตรูนั้น",
+  "labels": {
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "BulletResistReduction": {
+    "label": "ต้านทาน​กระสุน​",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "MagicResistReduction": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "การรักษาที่ได้รับ",
+    "postfix": "%",
+    "postvalue": "การรักษาที่ได้รับ"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "การรักษาที่ได้รับ",
+    "postfix": "%",
+    "postvalue": "การรักษาที่ได้รับ"
+   },
+   "DebuffDuration": {
+    "label": "ระยะเวลาดีบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาดีบัฟ"
+   }
+  }
+ },
+ "upgrade_crackshot": {
+  "name": "​มิสติก​ช็อต​",
+  "desc": "กระสุนนัดถัดไปของคุณจะสร้าง {g:citadel_inline_attribute:'SpiritDamage'} เพิ่มเติม",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "Radius": {
+    "label": "รัศมี",
+    "postfix": "ม",
+    "postvalue": "รัศมี"
+   },
+   "ProcChance": {
+    "label": "โอกาสทำงาน",
+    "postfix": "%",
+    "postvalue": "โอกาสทำงาน"
+   },
+   "ProcCooldown": {
+    "label": "ความถี่สูงสุด",
+    "postfix": "วิ",
+    "postvalue": "ความถี่สูงสุด"
+   },
+   "ProcBonusMagicDamage": {
+    "label": "ความ​เสียหาย​วิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "ความ​เสียหาย​วิญญาณ"
+   },
+   "SpiritPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "+",
+    "postvalue": "พลังวิญญาณ"
+   }
+  }
+ },
+ "upgrade_critshot": {
+  "name": "​ลัคกี้​ช็อต​",
+  "desc": "กระสุนของคุณมีโอกาสที่จะได้รับการเสริมพลัง ทำให้กระสุนสร้าง<span class=\"highlight\">ความเสียหายอาวุธเพิ่มเติม</span>แก่เป้าหมายเมื่อยิงโดน<br><span class=\"diminish\">ความเสียหายเพิ่มเติมจะไม่สามารถติดคริติคอล</span>",
+  "labels": {
+   "Radius": {
+    "label": "รัศมี",
+    "postfix": "ม",
+    "postvalue": "รัศมี"
+   },
+   "ProcChance": {
+    "label": "โอกาสทำงาน",
+    "postfix": "%",
+    "postvalue": "โอกาสทำงาน"
+   },
+   "CritDamagePercent": {
+    "label": "ความเสียหายอาวุธเพิ่มเติม",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "โบนัสความเสียหายอาวุธ"
+   },
+   "BonusClipSizePercent": {
+    "label": "กระสุนสูงสุด",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "กระสุนสูงสุด"
+   }
+  }
+ },
+ "upgrade_close_quarter_combat": {
+  "name": "​พอยต์​แบลงก์​",
+  "desc": "เมื่ออยู่ใน<span class=\"highlight\">ระยะใกล้</span>กับ​เป้าหมายของคุณ คุณจะสร้าง<span class=\"highlight\">ความเสียหายอาวุธ</span>เพิ่มขึ้น และกระสุนของคุณจะ<span class=\"highlight\">ลดความเร็ว​การเคลื่อนที่</span>ของ​เป้าหมาย",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "SlowPercent": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "SlowDuration": {
+    "label": "ระยะเวลาช้าลง",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาช้าลง"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "ระยะใกล้",
+    "postfix": "ม",
+    "postvalue": "ระยะใกล้"
+   },
+   "MeleeResistPercent": {
+    "label": "ต้านทาน​โจมตี​ประชิด​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​โจมตี​ประชิด​"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_toxic_bullets": {
+  "name": "​ท็อกซิก​บุลเล็ต​",
+  "desc": "กระสุนของคุณจะสะสมพลังซึ่งเมื่อครบแล้ว​จะ​ทำให้​ศัตรู​<span class=\"highlight\">เลือดไหล</span>​ ส่งผลให้ศัตรู​สูญเสีย​พลังชีวิต​เป็น<span class=\"highlight\">เปอร์เซ็นต์</span>​ของ<span class=\"highlight\">​พลังชีวิตสูงสุด</span>อย่างต่อเนื่อง พร้อมทั้งลด<span class=\"highlight\">การรักษาที่ได้รับ</span>ของเป้าหมายที่กำลังเลือดไหล",
+  "labels": {
+   "DotHealthPercent": {
+    "label": "ความ​เสียหายเลือดไหล",
+    "postfix": "% DPS",
+    "postvalue": "ความ​เสียหายเลือดไหล"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "การรักษาที่ได้รับ",
+    "postfix": "%",
+    "postvalue": "การรักษาที่ได้รับ"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "การรักษาที่ได้รับ",
+    "postfix": "%",
+    "postvalue": "การรักษาที่ได้รับ"
+   }
+  }
+ },
+ "upgrade_ricochet": {
+  "name": "​ริโคเชต์​",
+  "desc": "กระสุนของคุณจะ<span class=\"highlight\">กระดอน​</span>ไปโจมตี​ศัตรู​ที่อยู่ใกล้​กับเป้าหมาย​ของคุณ <span class=\"highlight\">ส่งผล​เอฟเฟกต์​ของ​กระสุน​ทั้งหมด​</span>และ<span class=\"highlight\">สร้างความเสียหาย​เป็น​เปอร์เซ็นต์​​ของ​​ความเสียหายเดิม</span>",
+  "labels": {
+   "RicochetDamagePercent": {
+    "label": "ความเสียหาย​กระดอน",
+    "postfix": "%",
+    "postvalue": "ความเสียหาย​กระดอน"
+   },
+   "RicochetRadius": {
+    "label": "ระยะกระดอน",
+    "postfix": "ม",
+    "postvalue": "ระยะกระดอน"
+   },
+   "RicochetTargets": {
+    "label": "เป้าหมาย​การกระดอน",
+    "postvalue": "เป้าหมาย​การกระดอน"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   }
+  }
+ },
+ "upgrade_health": {
+  "name": "​เอ็กซ์ตร้า​เฮลธ์​",
+  "labels": {
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_vampire": {
+  "name": "​บุลเล็ต​ไลฟ์​สตีล​",
+  "labels": {
+   "BulletLifestealPercent": {
+    "label": "กระสุนดูดพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "กระสุนดูดพลังชีวิต"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   }
+  }
+ },
+ "upgrade_debuff_reducer": {
+  "name": "​ดีบัฟ​รีดิวเซอร์​",
+  "desc": "ลด<span class=\"highlight\">ระยะเวลา</span>ของเอฟเฟกต์เชิงลบทั้งหมดที่มีผลกับคุณ",
+  "labels": {
+   "StatusResistancePercent": {
+    "label": "ต้านทานดีบัฟ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทานดีบัฟ"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_reduce_debuff_duration": {
+  "name": "​ดิสเปล​เมจิก​",
+  "desc": "<span class=\"highlight\">ลบล้างดีบัฟที่ไม่ได้มาจากสกิลอัลติเมททั้งหมด</span>ที่กำลังส่งผลกับคุณ หากมีการลบล้างดีบัฟคุณจะ<span class=\"highlight\">รักษาตัวคุณ</span>และ<span class=\"highlight\">เพิ่มความเร็ว​การ​เคลื่อน​ที่</span>​<br><span class=\"diminish\">ไม่สามารถใช้ได้ขณะที่ถูกสตันหรือถูกทำให้หลับ</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "BuffDuration": {
+    "label": "ระยะเวลาบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาบัฟ"
+   },
+   "HealOnActivate": {
+    "label": "จำนวนการรักษา",
+    "postvalue": "จำนวนการรักษา"
+   }
+  }
+ },
+ "upgrade_tech_purge": {
+  "name": "​สปิริต​รีซิเลียนซ์​",
+  "desc": "เมื่อคุณมี<span class=\"highlight\">พลังชีวิตต่ำกว่า {s:HealthThreshold}%</span> คุณจะได้รับต้านทาน​วิญญาณเพิ่มเติม",
+  "labels": {
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   }
+  }
+ },
+ "upgrade_improved_bullet_armor": {
+  "name": "​บุลเล็ต​รีซิเลียนซ์​",
+  "desc": "เมื่อคุณมี<span class=\"highlight\">พลังชีวิตต่ำกว่า {s:HealthThreshold}%</span> คุณจะได้รับ<span class=\"highlight\">ต้านทานกระสุน</span>เพิ่มเติม",
+  "labels": {
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   }
+  }
+ },
+ "upgrade_metal_skin": {
+  "name": "​เมทัล​สกิน​",
+  "desc": "ทำให้<span class=\"highlight\">ไม่ได้รับความเสียหายจากกระสุน</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "ActiveMoveSpeedPenalty": {
+    "label": "ลดความเร็ว​การ​เคลื่อนที่ขณะใช้",
+    "postfix": "ม",
+    "postvalue": "ลดความเร็ว​การ​เคลื่อนที่ขณะใช้"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ระยะพุ่งตัว",
+    "postfix": "%",
+    "postvalue": "ระยะพุ่งตัว"
+   },
+   "GravityScale": {
+    "label": "สเกลแรงโน้มถ่วง",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "สเกลแรงโน้มถ่วง"
+   }
+  }
+ },
+ "upgrade_healing_booster": {
+  "name": "​ฮีลลิง​บูสเตอร์​",
+  "desc": "เพิ่มประสิทธิภาพ<span class=\"highlight\">การรักษา</span>ของคุณ",
+  "labels": {
+   "HealAmpCastPercent": {
+    "label": "การรักษาที่มอบ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "การรักษาที่มอบ"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   }
+  }
+ },
+ "upgrade_chonky": {
+  "name": "​ฟอร์ติจูด​",
+  "desc": "หากไม่ได้รับความเสียหายในช่วงระยะเวลาหนึ่ง จะได้รับอัตรา​ฟื้นฟู​พลังชีวิต",
+  "sections": {
+   "upgrade_chonky_desc": "หากไม่ได้รับความเสียหายในช่วงระยะเวลาหนึ่ง จะได้รับอัตรา​ฟื้นฟู​พลังชีวิต",
+   "upgrade_chonky_high_health_passive_desc": "เมื่อคุณมี<span class=\"highlight\">พลังชีวิตมากกว่า {s:HealthThreshold}%</span> คุณจะมี​<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span>เพิ่มขึ้น"
+  },
+  "labels": {
+   "RestoreDelay": {
+    "label": "ดีเลย์การฟื้นฟู",
+    "prefix": "{s:sign}",
+    "postfix": " วิ",
+    "postvalue": "ดีเลย์การฟื้นฟู"
+   },
+   "HealLifePercentOutOfCombat": {
+    "label": "อัตรา​ฟื้นฟู​พลังชีวิตสูงสุด",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "อัตรา​ฟื้นฟู​พลังชีวิตสูงสุด"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_damage_recycler": {
+  "name": "​ลีช​",
+  "desc": "ลดทอนประสิทธิภาพการ<span class=\"highlight\">ลดการรักษา</span>​โดยฝ่ายศัตรู",
+  "labels": {
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "วิญญาณ​ดูดพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "วิญญาณ​ดูดพลังชีวิต"
+   },
+   "BulletLifestealPercent": {
+    "label": "กระสุนดูดพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "กระสุนดูดพลังชีวิต"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_sprint_booster": {
+  "name": "​สปรินต์​บูตส์​",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   }
+  }
+ },
+ "upgrade_trophy_collector": {
+  "name": "​โทรฟี​คอลเล็กเตอร์​",
+  "desc": "เมื่อคุณได้รับแต้ม<span class=\"highlight\">การสังหารหรือช่วยสังหาร</span>จะได้รับ<span class=\"highlight\">​การวิ่ง</span> <span class=\"highlight\">ระยะสกิล</span> และ<span class=\"highlight\">อัตราสร้างโซลส์ติดตัว</span>เพิ่มขึ้น เอฟเฟกต์นี้ซ้อนทับได้และจะคงอยู่หลังตาย",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   },
+   "StackingBonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   },
+   "StackingTechRangeMultiplier": {
+    "label": "ระยะสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะสกิล"
+   },
+   "StackingGoldPerMinute": {
+    "label": "โซลส์ต่อนาที",
+    "postvalue": "โซลส์ต่อนาที"
+   },
+   "MaxStacks": {
+    "label": "ซ้อนทับสูงสุด",
+    "postvalue": "ซ้อนทับสูงสุด"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "ความเสียหายอาวุธต่อ NPC",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธต่อ NPC"
+   }
+  }
+ },
+ "upgrade_cardio_calibrator": {
+  "name": "​เอนดิวริง​สปีด​",
+  "desc": "ลดทอนประสิทธิภาพการลด<span class=\"highlight\">ความเร็วการเคลื่อนที่</span>​โดยฝ่ายศัตรู",
+  "labels": {
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "SlowResistancePercent": {
+    "label": "ต้านทานลดความเร็ว",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทานลดความเร็ว"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   }
+  }
+ },
+ "upgrade_superior_stamina": {
+  "name": "​สแตมินา​มาสเตอรี​",
+  "desc": "ทำให้สามารถ<span class=\"highlight\">กระโดดกลาง​อากาศ​</span>หรือ​<span class=\"highlight\">พุ่ง​กลาง​อากาศ​</span>เพิ่มได้อีกครั้งก่อนลงถึงพื้น",
+  "labels": {
+   "Stamina": {
+    "label": "สแตมินา",
+    "prefix": "{s:sign}",
+    "postvalue": "สแตมินา"
+   },
+   "StaminaCooldownReduction": {
+    "label": "การฟื้น​สแตมินา",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "การฟื้น​สแตมินา"
+   },
+   "AirMoveIncreasePercent": {
+    "label": "ระยะกระโดด/พุ่งตัวกลางอากาศ",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "ระยะกระโดด/พุ่งตัวกลางอากาศ"
+   }
+  }
+ },
+ "upgrade_rapid_rounds": {
+  "name": "​แรปิด​ราวด์​",
+  "labels": {
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   }
+  }
+ },
+ "upgrade_improved_stamina": {
+  "name": "​เอ็กซ์ตร้า​สแตมินา​",
+  "labels": {
+   "Stamina": {
+    "label": "สแตมินา",
+    "prefix": "{s:sign}",
+    "postvalue": "สแตมินา"
+   },
+   "StaminaCooldownReduction": {
+    "label": "การฟื้น​สแตมินา",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "การฟื้น​สแตมินา"
+   }
+  }
+ },
+ "upgrade_bullet_armor_reduction_aura": {
+  "name": "​ฮันเตอร์​ออรา​",
+  "desc": "ลด<span class=\"highlight\">ต้านทานกระสุนและอัตรายิง</span>ของศัตรูที่อยู่ใกล้เคียง หากมีฮีโร่ศัตรูเพียงคนเดียวอยู่ใน​บริเวณ​ใกล้เคียง​<span class=\"highlight\">​เอฟเฟกต์นี้​จะเพิ่มขึ้นเป็นสองเท่า</span>",
+  "labels": {
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "Radius": {
+    "label": "รัศมี",
+    "postfix": "ม",
+    "postvalue": "รัศมี"
+   },
+   "BulletArmorReduction": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "FireRateSlow": {
+    "label": "อัตรายิง",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   }
+  }
+ },
+ "upgrade_grit": {
+  "name": "กริต",
+  "desc": "สร้าง<span class=\"highlight\">แบร์ริเออร์​</span>ชั่วครู่",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "CombatBarrier": {
+    "label": "แบร์ริเออร์​",
+    "postvalue": "แบร์ริเออร์​"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   },
+   "BarrierDuration": {
+    "label": "ระยะเวลาแบร์ริเออร์​",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาแบร์ริเออร์​"
+   }
+  }
+ },
+ "upgrade_weapon_shielding": {
+  "name": "​เวพอน​ชีลดิง​",
+  "desc": "ได้รับ<span class=\"highlight\">แบร์ริเออร์​</span>เมื่อคุณได้รับ {g:citadel_inline_attribute:'WeaponDamage'}อย่างรุนแรงจากฮีโร่ศัตรูในช่วงเวลาสั้น ๆ",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "DamageWindow": {
+    "label": "ช่วงเวลา",
+    "postfix": "วิ",
+    "postvalue": "ช่วงเวลา"
+   },
+   "DamageThreshold": {
+    "label": "ความเสียหายขั้นต่ำ",
+    "postvalue": "ความเสียหายขั้นต่ำ"
+   },
+   "CombatBarrier": {
+    "label": "แบร์ริเออร์​",
+    "postvalue": "แบร์ริเออร์​"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   },
+   "BarrierDuration": {
+    "label": "ระยะเวลาแบร์ริเออร์​",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาแบร์ริเออร์​"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   }
+  }
+ },
+ "upgrade_spirit_bubble": {
+  "name": "​สปิริต​ชีลดิง​",
+  "desc": "ได้รับ<span class=\"highlight\">แบร์ริเออร์​</span>เมื่อคุณได้รับ {g:citadel_inline_attribute:'SpiritDamage'}อย่างรุนแรงจากฮีโร่ศัตรูในช่วงเวลาสั้น ๆ",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "DamageWindow": {
+    "label": "ช่วงเวลา",
+    "postfix": "วิ",
+    "postvalue": "ช่วงเวลา"
+   },
+   "DamageThreshold": {
+    "label": "ความเสียหายขั้นต่ำ",
+    "postvalue": "ความเสียหายขั้นต่ำ"
+   },
+   "CombatBarrier": {
+    "label": "แบร์ริเออร์​",
+    "postvalue": "แบร์ริเออร์​"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   },
+   "BarrierDuration": {
+    "label": "ระยะเวลาแบร์ริเออร์​",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาแบร์ริเออร์​"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   }
+  }
+ },
+ "upgrade_regenerating_bullet_shield": {
+  "name": "​แบตเทิล​เวสต์​",
+  "desc": "เมื่อคุณมี<span class=\"highlight\">พลังชีวิตมากกว่า {s:LifeThreshold}%</span> คุณจะสร้าง<span class=\"highlight\">{g:citadel_inline_attribute:'WeaponDamage'}</span>​และ​มี<span class=\"highlight\">{g:citadel_inline_attribute:'BonusFireRate'}</span>",
+  "labels": {
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   }
+  }
+ },
+ "upgrade_magic_shield": {
+  "name": "​เอนแชนเตอร์​เอมเบลม​",
+  "desc": "เมื่อคุณมี<span class=\"highlight\">พลังชีวิตมากกว่า {s:LifeThreshold}%</span> คุณจะได้รับ<span class=\"highlight\">{g:citadel_inline_attribute:'Spirit'}</span>​เพิ่มเติม​และ​​<span class=\"highlight\">ลดคูลดาวน์</span>",
+  "labels": {
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "CooldownReduction": {
+    "label": "ลดคูลดาวน์สกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ลดคูลดาวน์สกิล"
+   }
+  }
+ },
+ "upgrade_improved_spirit": {
+  "name": "​เอ็กซ์ตร้า​สปิริต​",
+  "labels": {
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   }
+  }
+ },
+ "upgrade_mystic_regeneration": {
+  "name": "​มิสติก​รีเจเนอเรชัน​",
+  "desc": "การสร้าง {g:citadel_inline_attribute:'SpiritDamage'} แก่ฮีโร่ศัตรูจะมอบโบนัส {g:citadel_inline_attribute:'Regen'} ให้แก่คุณ สามารถซ้อนทับได้เมื่อสร้างความเสียหายแก่ฮีโร่หลายตัว",
+  "labels": {
+   "Regeneration": {
+    "label": "การฟื้นฟู",
+    "postfix": " พลังชีวิต/วิ",
+    "postvalue": "การฟื้นฟู"
+   },
+   "RegenerationDuration": {
+    "label": "ระยะเวลาฟื้นฟู",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาฟื้นฟู"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_soaring_spirit": {
+  "name": "​อิมพรูฟด์​สปิริต​",
+  "labels": {
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   }
+  }
+ },
+ "upgrade_tech_overflow": {
+  "name": "​สปิริชวล​โอเวอร์​โฟลว์​",
+  "desc": "เพิ่ม<span class=\"highlight\">อัตรายิง</span> <span class=\"highlight\">พลังวิญญาณ</span> และ<span class=\"highlight\">วิญญาณ​ดูดพลังชีวิต</span>โดยการ<span class=\"highlight\">สะสมพลัง</span>เมื่อยิงใส่ฮีโร่",
+  "labels": {
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "วิญญาณ​ดูดพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "วิญญาณ​ดูดพลังชีวิต"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "BonusSpirit": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "BonusSpiritLifesteal": {
+    "label": "วิญญาณ​ดูดพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "วิญญาณ​ดูดพลังชีวิต"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "ระยะเวลาสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะเวลาสกิล"
+   }
+  }
+ },
+ "upgrade_return_fire": {
+  "name": "​รีเทิร์น​ไฟร์​",
+  "desc": "<span class=\"highlight\">ยิงกระสุน</span>โดยอัตโนมัติใส่ผู้ที่โจมตีสร้างความเสียหายให้คุณด้วยสกิลหรืออาวุธ",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "BulletDamageReflectedPct": {
+    "label": "สะท้อน​ความเสียหายกระสุน",
+    "postfix": "%",
+    "postvalue": "สะท้อน​ความเสียหายกระสุน"
+   },
+   "SpiritDamageReflectedPct": {
+    "label": "สะท้อน​ความเสียหายวิญญาณ",
+    "postfix": "%",
+    "postvalue": "สะท้อน​ความเสียหายวิญญาณ"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   }
+  }
+ },
+ "upgrade_tech_range": {
+  "name": "​เกรตเทอร์​เอ็กซ์แพนชัน​",
+  "desc": "เพิ่ม<span class=\"highlight\">ระยะ</span>และ<span class=\"highlight\">รัศมีเอฟเฟกต์</span>ของสกิลและไอเท็มของคุณ",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "ระยะสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะสกิล"
+   },
+   "TechRadiusMultiplier": {
+    "label": "รัศมี",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "รัศมี"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   }
+  }
+ },
+ "upgrade_magic_reach": {
+  "name": "​มิสติก​เอ็กซ์แพนชัน​",
+  "desc": "ผสานสกิลเพื่อเพิ่ม<span class=\"highlight\">ระยะ</span>และ<span class=\"highlight\">รัศมีเอฟเฟกต์</span>ของสกิล",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "ระยะสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะสกิล"
+   },
+   "TechRadiusMultiplier": {
+    "label": "รัศมี",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "รัศมี"
+   }
+  }
+ },
+ "upgrade_extra_charge": {
+  "name": "​เอ็กซ์ตร้า​ชาร์จ​",
+  "labels": {
+   "BonusAbilityCharges": {
+    "label": "เพิ่มชาร์จสกิล",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มชาร์จสกิล"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "เพิ่มพลังวิญญาณสกิลที่มีชาร์จ",
+    "prefix": "+",
+    "postvalue": "เพิ่มพลังวิญญาณสกิลสกิลที่มีชาร์จ"
+   }
+  }
+ },
+ "upgrade_health_stealing_magic": {
+  "name": "​สปิริต​ไลฟ์​สตีล​",
+  "labels": {
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "วิญญาณ​ดูดพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "วิญญาณ​ดูดพลังชีวิต"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_bullet_resist_shredder": {
+  "name": "​บุลเล็ต​รีซิสต์​เชรดเดอร์​",
+  "desc": "ลด<span class=\"highlight\">ต้านทาน​กระสุน​</span>ของศัตรูเมื่อคุณสร้าง {g:citadel_inline_attribute:'SpiritDamage'}",
+  "labels": {
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "BulletArmorReduction": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   }
+  }
+ },
+ "upgrade_mystic_reverb": {
+  "name": "​มิสติก​รีเวิร์บ​",
+  "desc": "ผสานสกิลให้<span class=\"highlight\">ดูดพลังชีวิต</span> และ<span class=\"highlight\">ลดความเร็ว</span>เป้าหมายที่โดน รวมทั้งสร้าง<span class=\"highlight\">ความเสียหายเพิ่มเติมเป็นเปอร์เซ็นต์ของ​ความเสียหาย​ที่สร้าง</span>แก่ศัตรูรอบเป้าหมายหลังจาก​ดีเลย์สั้น ๆ",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "TechDamagePercent": {
+    "postvalue": "ความเสียหาย"
+   },
+   "DelayDuration": {
+    "postvalue": "ระยะเวลาดีเลย์"
+   },
+   "Radius": {
+    "label": "รัศมี",
+    "postfix": "ม",
+    "postvalue": "รัศมี"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "วิญญาณ​ดูดพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "วิญญาณ​ดูดพลังชีวิต"
+   },
+   "ImbueAbilityLifesteal": {
+    "label": "ดูดพลังชีวิตจากการผสาน",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ดูดพลังชีวิตจากการผสาน"
+   },
+   "MovementSpeedSlow": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "MaxHealthDamage": {
+    "label": "ความเสียหายเพิ่มเติม​จาก​พลังชีวิต​ปัจจุบัน",
+    "postfix": "%",
+    "postvalue": "ความเสียหายเพิ่มเติม​จาก​พลังชีวิต​ปัจจุบัน"
+   }
+  }
+ },
+ "upgrade_magic_burst": {
+  "name": "​มิสติก​เบิร์สต์​",
+  "desc": "สะสมพลัง{g:citadel_inline_attribute:'BonusSpiritDamage'}อย่างต่อเนื่อง ส่งผลให้สกิลที่สร้างความเสียหายมากกว่า<span class=\"highlight\">{s:MinimumDamage}</span> หน่วยจะสร้างความเสียหายเพิ่มเติม",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "Damage": {
+    "label": "ความเสียหายเพิ่มเติม",
+    "postvalue": "เพิ่มความเสียหาย"
+   },
+   "AbilityChargeUpTime": {
+    "label": "เวลาชาร์จพลัง",
+    "postfix": "วิ",
+    "postvalue": "เวลาชาร์จพลัง"
+   }
+  }
+ },
+ "upgrade_magic_shock": {
+  "name": "แทงก์บัสเตอร์",
+  "desc": "สะสมพลัง{g:citadel_inline_attribute:'BonusSpiritDamage'}อย่างต่อเนื่อง ส่งผลให้สกิลที่สร้างความเสียหายมากกว่า <span class=\"highlight\">{s:MinimumDamage}</span> หน่วยจะสร้างความเสียหายเพิ่มเติม <span class=\"highlight\">ทะลุต้านทาน​วิญญาณ​</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "CurrentHealthDamage": {
+    "label": "ความเสียหายเพิ่มเติม​จาก​พลังชีวิต​ปัจจุบัน",
+    "postfix": "%",
+    "postvalue": "ความเสียหายเพิ่มเติม​จาก​พลังชีวิต​ปัจจุบัน"
+   },
+   "Damage": {
+    "label": "ความเสียหาย",
+    "postvalue": "ความเสียหาย"
+   },
+   "AbilityChargeUpTime": {
+    "label": "เวลาชาร์จพลัง",
+    "postfix": "วิ",
+    "postvalue": "เวลาชาร์จพลัง"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_magic_vulnerability": {
+  "name": "​มิสติก​วัลเนอรา​บิลิตี​",
+  "desc": "เมื่อศัตรูได้รับ {g:citadel_inline_attribute:'SpiritDamage'} {g:citadel_inline_attribute:'SpiritResist'} ของพวกเขาจะลดลง",
+  "labels": {
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   }
+  }
+ },
+ "upgrade_healbane": {
+  "name": "​ฮีลเบน​",
+  "desc": "{g:citadel_inline_attribute:'SpiritDamage'} ของคุณจะลด<span class=\"highlight\">การรักษาที่ได้รับ</span>ของศัตรู หากฮีโร่ศัตรูตายขณะได้รับผลของดีบัฟนี้ คุณจะได้รับการรักษาในปริมาณมาก",
+  "labels": {
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "การรักษาที่ได้รับ",
+    "postfix": "%",
+    "postvalue": "การรักษาที่ได้รับ"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "การรักษาที่ได้รับ",
+    "postfix": "%",
+    "postvalue": "การรักษาที่ได้รับ"
+   },
+   "HealOnKill": {
+    "label": "รักษาเมื่อสังหารฮีโร่",
+    "postvalue": "รักษาเมื่อสังหารฮีโร่"
+   }
+  }
+ },
+ "upgrade_magic_slow": {
+  "name": "มิสติกสโลว์",
+  "desc": "เมื่อเป้าหมายได้รับ {g:citadel_inline_attribute:'SpiritDamage'} พวกเขาจะถูกลด<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span>",
+  "labels": {
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "MovementSpeedSlow": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ระยะพุ่งตัว",
+    "postfix": "%",
+    "postvalue": "ระยะพุ่งตัว"
+   },
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_escalating_exposure": {
+  "name": "​เอสกาเลติง​เอ็กซ์โปเชอร์​",
+  "desc": "การสร้าง {g:citadel_inline_attribute:'SpiritDamage'} จะส่งผลให้เกิดการซ้อนทับ<span class=\"highlight\">เพิ่มอัตราวิญญาณ</span> ซึ่งจะเพิ่ม {g:citadel_inline_attribute:'SpiritDamage'} ของคุณแก่เป้าหมาย",
+  "labels": {
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "ProcCooldown": {
+    "label": "ความถี่สูงสุดต่อเป้าหมาย",
+    "postfix": "วิ",
+    "postvalue": "ความถี่สูงสุดต่อเป้าหมาย"
+   },
+   "MagicIncreasePerStack": {
+    "label": "เพิ่ม​อัตราวิญญาณ​ต่อการซ้อนทับ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "เพิ่ม​อัตราวิญญาณ​ต่อการซ้อนทับ"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "MaxStacks": {
+    "label": "ซ้อนทับสูงสุด",
+    "postvalue": "ซ้อนทับสูงสุด"
+   },
+   "TechArmorDamageReduction": {
+    "label": "ต้านทาน​วิญญาณ​เมื่อสร้าง​​ความ​เสียหาย​​วิญญาณ",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​เมื่อสร้าง​​ความ​เสียหาย​​วิญญาณ"
+   }
+  }
+ },
+ "upgrade_rapid_recharge": {
+  "name": "​แรปิด​รีชาร์จ​",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "เวลาเติมชาร์จเร็วขึ้น",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "เวลาเติมชาร์จเร็วขึ้น"
+   },
+   "BonusAbilityCharges": {
+    "label": "เพิ่มชาร์จสกิล",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มชาร์จสกิล"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "ลดคูลดาวน์สกิลที่มีชาร์จ",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "ลดคูลดาวน์สกิลที่มีชาร์จ"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "เพิ่มพลังวิญญาณสกิลที่มีชาร์จ",
+    "prefix": "+",
+    "postvalue": "เพิ่มพลังวิญญาณสกิลสกิลที่มีชาร์จ"
+   }
+  }
+ },
+ "upgrade_omnicharge_pendant": {
+  "name": "ออมนิชาร์จซิกเน็ต",
+  "desc": "ผสานสกิลที่ไม่ใช่อัลติเมทให้มี<span class=\"highlight\">ชาร์จสกิลเพิ่มขึ้น</span> สกิลที่มีชาร์จอยู่แล้วจะได้รับชาร์จเพิ่มเติม",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "เวลาเติมชาร์จเร็วขึ้น",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "เวลาเติมชาร์จเร็วขึ้น"
+   },
+   "BonusAbilityCharges": {
+    "label": "สกิล​ที่มีชาร์จ​",
+    "prefix": "{s:sign}",
+    "postvalue": "สกิล​ที่มีชาร์จ​"
+   },
+   "BonusAbilityChargesNonCharge": {
+    "label": "สกิล​ที่ไม่มีชาร์จ​",
+    "prefix": "{s:sign}",
+    "postvalue": "สกิล​ที่ไม่มีชาร์จ​"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "ลดคูลดาวน์สกิลที่มีชาร์จ",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "ลดคูลดาวน์สกิลที่มีชาร์จ"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "เพิ่มพลังวิญญาณสกิลที่มีชาร์จ",
+    "prefix": "+",
+    "postvalue": "เพิ่มพลังวิญญาณสกิลสกิลที่มีชาร์จ"
+   }
+  }
+ },
+ "upgrade_magic_tempo": {
+  "name": "​คอมเพรส​คูลดาวน์​",
+  "desc": "ผสานสกิลเพื่อลด<span class=\"highlight\">คูลดาวน์</span>ของสกิล",
+  "labels": {
+   "CooldownReduction": {
+    "label": "ลดคูลดาวน์สกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ลดคูลดาวน์สกิล"
+   }
+  }
+ },
+ "upgrade_cooldown_reduction": {
+  "name": "​ซูพีเรียร์​คูลดาวน์​",
+  "desc": "ลด<span class=\"highlight\">คูลดาวน์</span>สกิลของคุณ",
+  "labels": {
+   "CooldownReduction": {
+    "label": "ลดคูลดาวน์สกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ลดคูลดาวน์สกิล"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   }
+  }
+ },
+ "upgrade_transcendent_cooldown": {
+  "name": "​ทรานเซนเดนต์​คูลดาวน์​",
+  "desc": "ลด<span class=\"highlight\">คูลดาวน์</span>สกิลและไอเท็มของคุณ",
+  "labels": {
+   "CooldownReduction": {
+    "label": "ลดคูลดาวน์สกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ลดคูลดาวน์สกิล"
+   },
+   "ItemCooldownReduction": {
+    "label": "ลดคูลดาวน์ไอเท็ม",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ลดคูลดาวน์ไอเท็ม"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   }
+  }
+ },
+ "upgrade_containment": {
+  "name": "​สโลวิง​เฮ็กซ์​",
+  "desc": "ทำให้​ศัตรูเป้าหมาย<span class=\"highlight\">​เคลื่อนที่​ช้าลง</span>​ พร้อมทั้ง<span class=\"highlight\">ใบ้</span><span class=\"highlight\">ไอเท็มและสกิล​ที่เกี่ยวกับ​การเคลื่อนที่​ของเป้าหมาย​</span><br><span class=\"diminish\">เพิ่มแรงโน้มถ่วงของเป้าหมาย<br>ไม่ส่งผลกระทบต่อการใช้สแตมินาของเป้าหมาย</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "SlowPercent": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ระยะพุ่งตัว",
+    "postfix": "%",
+    "postvalue": "ระยะพุ่งตัว"
+   },
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   }
+  }
+ },
+ "upgrade_spirit_sap": {
+  "name": "​สปิริต​แซป​",
+  "desc": "เลือกเป้าหมายศัตรูเพื่อ<span class=\"highlight\">ลดต้านทาน​วิญญาณ​</span>​และ​<span class=\"highlight\">พลัง​วิญญาณ​</span>ของศัตรู",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "MagicResistReduction": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "TechPowerReduction": {
+    "label": "พลังวิญญาณ",
+    "postvalue": "พลังวิญญาณ"
+   }
+  }
+ },
+ "upgrade_focus_lens": {
+  "name": "​โฟกัส​เลนส์​",
+  "desc": "เลือกเป้าหมายศัตรูเพื่อ<span class=\"highlight\">ใบ้</span>ศัตรู ส่วนหนึ่งของ<span class=\"highlight\">ความเสียหาย​ที่สร้าง​ทั้งหมด​</span>ขณะ​ใบ้​จะสร้าง​เป็น​ความเสียหาย​เพิ่มเติมแก่ศัตรู",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "PercentDamage": {
+    "label": "ความเสียหายเมื่อหมดเวลา",
+    "postfix": "%",
+    "postvalue": "ความเสียหายเมื่อหมดเวลา"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "MagicResistReduction": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "TechPowerReduction": {
+    "label": "พลังวิญญาณ",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "ResistReductionDuration": {
+    "label": "ระยะเวลาลดต้านทาน​",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาลดต้านทาน​"
+   }
+  }
+ },
+ "upgrade_withering_whip": {
+  "name": "​รัสเต็ด​บาร์เรล​",
+  "desc": "เลือกเป้าหมายศัตรูเพื่อลด<span class=\"highlight\">อัตรายิง</span>และ<span class=\"highlight\">ต้านทาน​กระสุน​</span>ของศัตรู",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "Damage": {
+    "label": "ความเสียหาย",
+    "postvalue": "ความเสียหาย"
+   },
+   "FireRateSlow": {
+    "label": "อัตรายิง",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   },
+   "BulletArmorReduction": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   }
+  }
+ },
+ "upgrade_greater_withering_whip": {
+  "name": "​ดิสอาร์มมิง​เฮ็กซ์​",
+  "desc": "<span class=\"highlight\">ปลดอาวุธ</span>ศัตรูเป้าหมาย และลด<span class=\"highlight\">ต้านทานกระสุน</span>ของศัตรู",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "BulletArmorReduction": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   }
+  }
+ },
+ "upgrade_rescue_beam": {
+  "name": "​เรสคิว​บีม​",
+  "desc": "<span class=\"highlight\">รักษา</span>ฮีโร่เพื่อนร่วมทีมเป้าหมายและตัวคุณเองเป็น​เปอร์เซ็นต์​ของ​<span class=\"highlight\">พลังชีวิตสูงสุด</span> โดยระหว่างการรักษาคุณสามารถ<span class=\"highlight\">ดึง</span>เป้าหมายเข้าหา​ตัวคุณ​ได้ 1 ครั้ง สามารถร่ายใส่ตนเองได้",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityChannelTime": {
+    "label": "ระยะเวลายืนร่าย",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลายืนร่าย"
+   },
+   "HealPercentAmount": {
+    "label": "จำนวนการรักษา",
+    "postfix": "%",
+    "postvalue": "จำนวนการรักษา"
+   },
+   "HealInterval": {
+    "label": "เวลาเว้นช่วงการรักษา",
+    "postfix": "วิ",
+    "postvalue": "เวลาเว้นช่วงการรักษา"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   },
+   "SelfModifier": {
+    "postfix": "%"
+   },
+   "TechRangeMultiplier": {
+    "label": "ระยะสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะสกิล"
+   },
+   "TechRadiusMultiplier": {
+    "label": "รัศมี",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "รัศมี"
+   }
+  }
+ },
+ "upgrade_rupture": {
+  "name": "​ดีเคย์​",
+  "desc": "สร้าง<span class=\"highlight\">ความเสียหายต่อเนื่อง</span>แก่เป้าหมาย โดยจะสร้าง​ความเสียหาย​ตาม​พลังชีวิต​ที่เหลือ​อยู่​ของ​เป้าหมาย<br>ความเสียหายของ​ดีเคย์​จะไม่ทำให้ถึงตาย และไม่ส่งผลเอฟเฟกต์จากไอเท็ม",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "การรักษาที่ได้รับ",
+    "postfix": "%",
+    "postvalue": "การรักษาที่ได้รับ"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "การรักษาที่ได้รับ",
+    "postfix": "%",
+    "postvalue": "การรักษาที่ได้รับ"
+   },
+   "DotHealthPercent": {
+    "label": "ความ​เสียหายเลือดไหล",
+    "postfix": "% DPS",
+    "postvalue": "ความ​เสียหายเลือดไหล"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_discord": {
+  "name": "​สเกิร์จ​",
+  "desc": "มอบ<span class=\"highlight\">ต้านทานวิญญาณ</span> <span class=\"highlight\">ต้านทานดีบัฟ</span> และออราแก่เป้าหมายฝ่ายเดียวกัน ซึ่งจะสร้าง <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}ความเสียหาย</span>แก่ศัตรูเป็นจำนวนตามพลังชีวิตสูงสุด ดีบัฟที่มีอยู่ต่อเป้าหมายจะลดลง<br>สามารถร่ายใส่ตนเองได้",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "MaxHealthPercentAsDPS": {
+    "label": "พลังชีวิตสูงสุดต่อวินาที",
+    "postfix": "%",
+    "postvalue": "พลังชีวิตสูงสุดต่อวินาที"
+   },
+   "AuraRadius": {
+    "label": "รัศมีออรา",
+    "postfix": "ม",
+    "postvalue": "รัศมีออรา"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "CombatBarrier": {
+    "label": "แบร์ริเออร์​",
+    "postvalue": "แบร์ริเออร์​"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "StatusResistancePercent": {
+    "label": "ต้านทานดีบัฟ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทานดีบัฟ"
+   }
+  }
+ },
+ "upgrade_target_stun": {
+  "name": "​น็อกดาวน์​",
+  "desc": "<span class=\"highlight\">สตัน​</span>ศัตรูหลังจาก​<span class=\"highlight\">ดีเลย์​ {s:StunDelay}วิ</span> ระยะเวลาสตันจะเพิ่มขึ้นเมื่อใช้กับเป้าหมายที่<span class=\"highlight\">ลอย​อยู่กลางอากาศ</span><br><br><span class=\"diminish\">เพิ่มแรงโน้มถ่วงของเป้าหมายตลอดช่วงระยะเวลาการสตัน</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "StunDelay": {
+    "label": "ดีเลย์สตัน",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์สตัน"
+   },
+   "StunDuration": {
+    "label": "ระยะเวลาสตัน",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาสตัน"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "TechRangeMultiplier": {
+    "label": "ระยะสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะสกิล"
+   },
+   "TechRadiusMultiplier": {
+    "label": "รัศมี",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "รัศมี"
+   }
+  }
+ },
+ "upgrade_phantom_strike": {
+  "name": "​แฟนธอม​สไตรก์​",
+  "desc": "<span class=\"highlight\">เทเลพอร์ต</span>ไปยังเป้าหมายที่เป็นศัตรู และดึงเป้าหมายลงสู่พื้น สร้าง<span class=\"highlight\">ความเสียหาย</span> ลด<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span> และ<span class=\"highlight\">ปลดอาวุธ</span>เป้าหมาย",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "SlowPercent": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "SlowDuration": {
+    "label": "ระยะเวลาดีบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาดีบัฟ"
+   },
+   "ImpactDamage": {
+    "label": "ความเสียหายปะทะ",
+    "postvalue": "ความเสียหายปะทะ"
+   }
+  }
+ },
+ "upgrade_warp_stone": {
+  "name": "​วาร์ป​สโตน​",
+  "desc": "<span class=\"highlight\">เทเลพอร์ต</span>ไปข้างหน้า พร้อมทั้งเพิ่ม<span class=\"highlight\">ต้านทานกระสุน</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะเทเลพอร์ต",
+    "postfix": "ม",
+    "postvalue": "ระยะเทเลพอร์ต"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "CasterBuffDuration": {
+    "label": "ระยะเวลาบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาบัฟ"
+   }
+  }
+ },
+ "upgrade_aoe_root": {
+  "name": "​วอร์เท็กซ์​เว็บ​",
+  "desc": "ขว้างระเบิด <span class=\"highlight\">สุญญากาศ</span> ดึงศัตรูทั้งหมดเข้าสู่พื้นที่ขนาดเล็กและส่งผล <span class=\"highlight\">​สโลวิง​เฮ็กซ์​</span>  <span class=\"diminish\"><br><br>ร่ายอีกแบบเพื่อเลือกเป้าหมายเป็นยูนิตโดยตรง</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "CaptureRadius": {
+    "label": "รัศมีการจับ",
+    "postfix": "ม",
+    "postvalue": "รัศมีการจับ"
+   },
+   "TetherDuration": {
+    "label": "ระยะเวลาผูกรัด",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาผูกรัด"
+   },
+   "TetherRadius": {
+    "postfix": "ม"
+   },
+   "SlowPercent": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ระยะพุ่งตัว",
+    "postfix": "%",
+    "postvalue": "ระยะพุ่งตัว"
+   },
+   "TechRangeMultiplier": {
+    "label": "ระยะสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะสกิล"
+   },
+   "TechRadiusMultiplier": {
+    "label": "รัศมี",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "รัศมี"
+   },
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   }
+  }
+ },
+ "upgrade_ability_refresher": {
+  "name": "​รี​เฟรชเชอร์​",
+  "desc": "<span class=\"highlight\">รีเซ็ตคูลดาวน์</span>สกิลทั้งหมดของคุณ และ<span class=\"highlight\">เติมชาร์จทั้งหมดของคุณ</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   }
+  }
+ },
+ "upgrade_ability_power_shard": {
+  "name": "​เอคโค​ชาร์ด​",
+  "desc": "<span class=\"highlight\">รีเซ็ตคูลดาวน์</span>ของสกิลที่ผสานที่ไม่ใช่อัลติเมท<br><br>คูลดาวน์ของไอเท็มนี้จะเพิ่มขึ้นตาม<span class=\"highlight\">คูลดาวน์ของสกิล​ที่ผสาน</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "ImbuedCooldownMultiplier": {
+    "label": "คูลดาวน์สกิลที่ผสาน",
+    "postfix": "%",
+    "postvalue": "คูลดาวน์สกิลที่ผสาน"
+   }
+  }
+ },
+ "upgrade_tech_damage_pulse": {
+  "name": "​ทอร์เมนต์​พัลส์​",
+  "desc": "สร้าง {g:citadel_inline_attribute:'SpiritDamage'} เป็นระยะแก่ศัตรู 2 ตัวที่อยู่ใกล้ที่สุดในบริเวณใกล้เคียง",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "DamagePulseAmount": {
+    "label": "ความเสียหายคลื่น",
+    "postvalue": "ความเสียหาย​คลื่น"
+   },
+   "DamagePulseRadius": {
+    "label": "รัศมีคลื่น",
+    "postfix": "ม",
+    "postvalue": "รัศมีคลื่น"
+   },
+   "MeleeResistPercent": {
+    "label": "ต้านทาน​โจมตี​ประชิด​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​โจมตี​ประชิด​"
+   }
+  }
+ },
+ "upgrade_cheat_death": {
+  "name": "​ชีตเดธ​",
+  "desc": "เมื่อคุณรับความเสียหายที่จะทำให้ถึงตาย คุณจะ<span class=\"highlight\">ป้องกันความตายชั่วคราว</span>และ<span class=\"highlight\">ลบล้างดีบัฟ​ที่ไม่ใช่สตันทั้งหมด</span>แทน <br><br>ในขณะที่ป้องกันความตาย คุณจะสร้าง<span class=\"highlight\">ความเสียหายลดลง</span> และ<span class=\"highlight\">การรักษาลดลง</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "DeathImmunityDuration": {
+    "label": "ระยะเวลาป้องกัน​ความตาย",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาป้องกัน​ความตาย"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "DeathImmunityDamageReduction": {
+    "label": "ลดความเสียหาย",
+    "postfix": "%",
+    "postvalue": "ลดความเสียหาย"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "การรักษาที่ได้รับ",
+    "postfix": "%",
+    "postvalue": "การรักษาที่ได้รับ"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "การรักษาที่ได้รับ",
+    "postfix": "%",
+    "postvalue": "การรักษาที่ได้รับ"
+   }
+  }
+ },
+ "upgrade_cloaking_device_active": {
+  "name": "​แชโดว์​วีฟ​",
+  "desc": "เข้าสู่สถานะ<span class=\"highlight\">พรางตัว</span> หากคุณได้รับความเสียหายขณะอยู่ใน​สถานะพรางตัว​คุณจะถูก​เปิดเผยตัว​ชั่วคราว",
+  "sections": {
+   "upgrade_cloaking_device_active_desc": "เข้าสู่สถานะ<span class=\"highlight\">พรางตัว</span> หากคุณได้รับความเสียหายขณะอยู่ใน​สถานะพรางตัว​คุณจะถูก​เปิดเผยตัว​ชั่วคราว",
+   "upgrade_cloaking_device_active_ambush_desc": "<br>การโจมตีหรือใช้สกิลจะทำให้การพรางตัวของคุณสิ้นสุดลงและเริ่มการ<span class=\"highlight\">ลอบโจมตี</span> มอบ<span class=\"highlight\">ความเสียหายอาวุธ</span>และ<span class=\"highlight\">พลังวิญญาณ</span>เพิ่มเติมชั่วคราว"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลาพรางตัว",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาพรางตัว"
+   },
+   "InvisFadeToDuration": {
+    "label": "ดีเลย์การล่องหน",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การล่องหน"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "ความเร็ว​การวิ่งขณะล่องหน",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่งขณะล่องหน"
+   },
+   "SpottedRadius": {
+    "label": "รัศมีมองเห็น",
+    "postfix": "ม",
+    "postvalue": "รัศมีมองเห็น"
+   },
+   "AmbushDuration": {
+    "label": "ระยะเวลาลอบโจมตี",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาลอบโจมตี"
+   },
+   "AmbushBuildUpDuration": {
+    "label": "เวลาสะสมลอบโจมตีจนเต็ม",
+    "postfix": "วิ",
+    "postvalue": "เวลาสะสมลอบโจมตีจนเต็ม"
+   },
+   "AmbushBonusWeaponDamage": {
+    "label": "ความเสียหายอาวุธจากการลอบโจมตี",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธจากการลอบโจมตี"
+   },
+   "AmbushBonusTechPower": {
+    "label": "พลังวิญญาณลอบโจมตี",
+    "prefix": "+",
+    "postvalue": "พลังวิญญาณลอบโจมตี"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   },
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   }
+  }
+ },
+ "upgrade_rocket_booster": {
+  "name": "​มาเจสติก​ลีป​",
+  "desc": "<span class=\"highlight\">ส่งตัวคุณเองพุ่ง</span>ขึ้นไปในอากาศ และมอบ<span class=\"highlight\">แบร์ริเออร์​</span>ให้แก่ตัวเอง ขณะอยู่กลางอากาศ คุณสามารถกดใช้อีกครั้งเพื่อดิ่งลงพื้นเร็วขึ้น<br><br><span class=\"diminish\">หากถูกโจมตีโดยฮีโร่ฝ่ายศัตรูจะไม่สามารถกดใช้ได้เป็นเวลา {s:InterruptCooldown}วิ</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "InterruptCooldown": {
+    "label": "คูลดาวน์เมื่อถูกขัดจังหวะ",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์เมื่อถูกขัดจังหวะ"
+   },
+   "AirControlPercent": {
+    "label": "การควบคุม​กลางอากาศ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "การควบคุม​กลางอากาศ​"
+   },
+   "AirControlPercentBarrier": {
+    "label": "การควบคุม​กลางอากาศ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "การควบคุม​กลางอากาศ​"
+   },
+   "SlamDownRadius": {
+    "postfix": "ม"
+   },
+   "SlowPercent": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "SlowDuration": {
+    "label": "ระยะเวลาช้าลง",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาช้าลง"
+   },
+   "CombatBarrier": {
+    "label": "แบร์ริเออร์​",
+    "postvalue": "แบร์ริเออร์​"
+   },
+   "BarrierDuration": {
+    "label": "ระยะเวลาแบร์ริเออร์​",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาแบร์ริเออร์​"
+   }
+  }
+ },
+ "upgrade_health_nova": {
+  "name": "​ฮีลลิง​โนวา​",
+  "desc": "<span class=\"highlight\">รักษา</span>ตนเองและเพื่อนร่วมทีมใน​บริเวณ​ใกล้เคียง​",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "TotalHealthRegen": {
+    "label": "ฟื้นฟูพลังชีวิต​รวมทั้งหมด",
+    "postvalue": "ฟื้นฟูพลังชีวิต​รวมทั้งหมด"
+   },
+   "RegenDuration": {
+    "label": "ระยะเวลาฟื้นฟู",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาฟื้นฟู"
+   },
+   "AuraRadius": {
+    "label": "รัศมีออรา",
+    "postfix": "ม",
+    "postvalue": "รัศมีออรา"
+   },
+   "SpiritPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "+",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "TechRangeMultiplier": {
+    "label": "ระยะสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะสกิล"
+   },
+   "TechRadiusMultiplier": {
+    "label": "รัศมี",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "รัศมี"
+   }
+  }
+ },
+ "upgrade_restorative_locket": {
+  "name": "​รีสตอเรทีฟ​ล็อกเกต​",
+  "desc": "เมื่อศัตรูใช้สกิลในระยะใกล้คุณ {s:Radius}ม คุณจะได้รับหนึ่ง<span class=\"highlight\">ชาร์จการฟื้นฟู</span> <br><br>ใช้ชาร์จทั้งหมดเพื่อ<span class=\"highlight\">รักษาตนเอง</span>และ​เติม<span class=\"highlight\">สูงสุด {s:MaxStaminaRestore} สแตมินา</span> ตามจำนวนชาร์จที่คุณมี",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "Radius": {
+    "label": "รัศมี",
+    "postfix": "ม",
+    "postvalue": "รัศมี"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "HealPerStack": {
+    "label": "การรักษาต่อชาร์จ",
+    "postvalue": "การรักษาต่อชาร์จ"
+   },
+   "MaxStacks": {
+    "label": "ซ้อนทับสูงสุด",
+    "postvalue": "ซ้อนทับสูงสุด"
+   },
+   "MinStaminaRestore": {
+    "label": "ฟื้นฟูสแตมินาต่ำสุด",
+    "postvalue": "ฟื้นฟูสแตมินาต่ำสุด"
+   },
+   "MaxStaminaRestore": {
+    "label": "ฟื้นฟูสแตมินาสูงสุด",
+    "postvalue": "ฟื้นฟูสแตมินาสูงสุด"
+   }
+  }
+ },
+ "upgrade_health_stimpak": {
+  "name": "​ฮีลลิง​ไรต์​",
+  "desc": "มอบ<span class=\"highlight\">อัตรา​ฟื้นฟู​พลังชีวิต</span>และ<span class=\"highlight\">ความเร็ว​การวิ่ง</span>แก่เป้าหมาย บัฟนี้จะถูกลบล้างหากคุณได้รับความเสียหาย​จากผู้เล่นฝ่ายศัตรู​​หรือยูนิตที่เป็นจุดมุ่งหมายของเกม สามารถร่ายใส่ตนเองได้",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "TotalHealthRegen": {
+    "label": "ฟื้นฟูพลังชีวิต​รวมทั้งหมด",
+    "postvalue": "ฟื้นฟูพลังชีวิต​รวมทั้งหมด"
+   },
+   "RegenDuration": {
+    "label": "ระยะเวลาฟื้นฟู",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาฟื้นฟู"
+   },
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   }
+  }
+ },
+ "upgrade_shrink_ray": {
+  "name": "ชริงก์เรย์",
+  "desc": "ลด<span class=\"highlight\">ขนาดโมเดล</span>และมอบ<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span>แก่เป้าหมาย ทำให้สามารถ<span class=\"highlight\">ใช้อุโมงค์</span>ในโหมดนี้ ร่ายสกิลใส่ตัวเองได้",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "ShrinkDuration": {
+    "label": "ระยะเวลาย่อส่วน",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาย่อส่วน"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "ขนาดโมเดล",
+    "postfix": "%",
+    "postvalue": "ขนาดโมเดล"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   }
+  }
+ },
+ "upgrade_infuser": {
+  "name": "​อินฟิวเซอร์​",
+  "desc": "เพิ่ม<span class=\"highlight\">วิญญาณ​ดูดพลังชีวิต</span>และ<span class=\"highlight\">พลังวิญญาณ</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "BonusSpirit": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "วิญญาณ​ดูดพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "วิญญาณ​ดูดพลังชีวิต"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "AbilityLifestealPercentHeroPassive": {
+    "label": "วิญญาณ​ดูดพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "วิญญาณ​ดูดพลังชีวิต"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   }
+  }
+ },
+ "upgrade_guardian_ward": {
+  "name": "​การ์เดียน​วอร์ด​",
+  "desc": "มอบ<span class=\"highlight\">แบร์ริเออร์​</span>และ<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span>ชั่วคราวแก่เป้าหมาย <span class=\"diminish\"><br>สามารถร่ายใส่ตนเองได้<br>คูลดาวน์จะลดลงครึ่งหนึ่งเมื่อร่ายใส่คนอื่น</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   },
+   "BuffDuration": {
+    "label": "ระยะเวลาบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาบัฟ"
+   },
+   "GuardianWardCombatBarrier": {
+    "label": "แบร์ริเออร์​",
+    "postvalue": "แบร์ริเออร์​"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "TechRangeMultiplier": {
+    "label": "ระยะสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะสกิล"
+   },
+   "TechRadiusMultiplier": {
+    "label": "รัศมี",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "รัศมี"
+   }
+  }
+ },
+ "upgrade_divine_barrier": {
+  "name": "​ดิไวน์​แบร์ริเออร์​",
+  "desc": "<span class=\"highlight\">ลบล้างดีบัฟ​ที่ไม่ใช่สตันทั้งหมด</span>ออกจากเป้าหมาย พร้อมกับมอบ<span class=\"highlight\">แบร์ริเออร์​</span>และ<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span>แก่เป้าหมาย <span class=\"diminish\"><br>สามารถร่ายใส่ตนเองได้ คูลดาวน์จะลดลงครึ่งหนึ่งเมื่อร่ายใส่คนอื่น</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   },
+   "BuffDuration": {
+    "label": "ระยะเวลาบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาบัฟ"
+   },
+   "CombatBarrier": {
+    "label": "แบร์ริเออร์​",
+    "postvalue": "แบร์ริเออร์​"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "TechRangeMultiplier": {
+    "label": "ระยะสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะสกิล"
+   },
+   "TechRadiusMultiplier": {
+    "label": "รัศมี",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "รัศมี"
+   }
+  }
+ },
+ "upgrade_thermal_detonator": {
+  "name": "​อัลเคมิคัล​ไฟร์​",
+  "desc": "ขว้างขวดแก้วที่จะระเบิดเมื่อปะทะ กลายเป็นอาณาบริเวณที่สร้าง {g:citadel_inline_attribute:'SpiritDamage'} <span class=\"highlight\">ต่อวินาที</span>​เพิ่มขึ้นเรื่อย ๆ และลด<span class=\"highlight\">ต้านทานกระสุน</span>ของศัตรู<br><br>มีผลน้อยลงแก่ยูนิตที่ไม่ใช่ฮีโร่ {s:NonHeroReductionPercent}%",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "DPS": {
+    "label": "ความ​เสียหาย​​ต่อ​​วินาที",
+    "postvalue": "ความ​เสียหาย​​ต่อ​​วินาที"
+   },
+   "DPSMax": {
+    "label": "DPS สูงสุด",
+    "postvalue": "DPS สูงสุด"
+   },
+   "Radius": {
+    "label": "รัศมี",
+    "postfix": "ม",
+    "postvalue": "รัศมี"
+   },
+   "BulletArmorReduction": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "SpiritPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "+",
+    "postvalue": "พลังวิญญาณ"
+   }
+  }
+ },
+ "upgrade_blood_tribute": {
+  "name": "​บลัด​ทริบิวต์​",
+  "desc": "เปิด/ปิด: สละพลังชีวิตอย่างต่อเนื่องเพื่อเพิ่ม{g:citadel_inline_attribute:'FireRate'} <span class=\"highlight\">ต้านทานดีบัฟ</span> และ<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span> ",
+  "labels": {
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "HealthDrainedPerSecond": {
+    "label": "ดูดพลังชีวิต",
+    "postfix": "/วิ",
+    "postvalue": "ดูดพลังชีวิต"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "StatusResistancePercent": {
+    "label": "ต้านทานดีบัฟ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทานดีบัฟ"
+   },
+   "InnateStatusResistancePercent": {
+    "label": "ต้านทานดีบัฟ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทานดีบัฟ"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   }
+  }
+ },
+ "upgrade_fleetfoot_boots": {
+  "name": "​ฟลีต​ฟุต​",
+  "desc": "ลบล้างผลของการลดทอน<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span>ขณะยิง",
+  "sections": {
+   "upgrade_fleetfoot_boots_passive_desc": "ลบล้างผลของการลดทอน<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span>ขณะยิง",
+   "upgrade_fleetfoot_boots_active_desc": "เพิ่ม<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span>และ<span class=\"highlight\">ต้านทานลดความเร็ว</span>"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "SlideScale": {
+    "label": "ระยะสไลด์",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "ระยะสไลด์"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "SlowResistancePercent": {
+    "label": "ต้านทานลดความเร็ว",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทานลดความเร็ว"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   }
+  }
+ },
+ "upgrade_kinetic_sash": {
+  "name": "​คิเนติก​แดช​",
+  "desc": "เมื่อคุณ<span class=\"highlight\">พุ่งตัวกระโดด</span>คุณจะได้รับ<span class=\"highlight\">อัตรายิง</span>และ<span class=\"highlight\">กระสุน</span>เพิ่มเติมจนกว่าคุณจะ​เติม​กระสุนอีกครั้ง มีผลได้นานถึง {s:AbilityDuration} วินาที",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "BonusClipSize": {
+    "label": "กระสุนชั่วคราว",
+    "prefix": "{s:sign}",
+    "postvalue": "กระสุนชั่วคราว"
+   },
+   "Stamina": {
+    "label": "สแตมินา",
+    "prefix": "{s:sign}",
+    "postvalue": "สแตมินา"
+   },
+   "StaminaCooldownReduction": {
+    "label": "การฟื้น​สแตมินา",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "การฟื้น​สแตมินา"
+   }
+  }
+ },
+ "upgrade_arcane_surge": {
+  "name": "​อาร์เคน​เซิร์จ​",
+  "desc": "หลังจากคุณ<span class=\"highlight\">พุ่งตัวกระโดด</span> <span class=\"highlight\">สกิลถัดไปที่คุณใช้</span>ภายใน {s:ArcaneSurgeWindow}วิ จะมี<span class=\"highlight\">ระยะ ระยะเวลา</span> และ<span class=\"highlight\">พลังวิญญาณ</span>เพิ่มขึ้น",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ช่วงเวลาการร่าย",
+    "postfix": "วิ",
+    "postvalue": "ช่วงเวลาการร่าย"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "ระยะเวลาสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะเวลาสกิล"
+   },
+   "SpiritPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "+",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "TechRadiusMultiplierBuff": {
+    "label": "รัศมี",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "รัศมี"
+   },
+   "TechRangeMultiplierBuff": {
+    "label": "ระยะสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะสกิล"
+   },
+   "Stamina": {
+    "label": "สแตมินา",
+    "prefix": "{s:sign}",
+    "postvalue": "สแตมินา"
+   },
+   "StaminaCooldownReduction": {
+    "label": "การฟื้น​สแตมินา",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "การฟื้น​สแตมินา"
+   }
+  }
+ },
+ "upgrade_unstoppable": {
+  "name": "​อันสต็อป​เอเบิล​",
+  "desc": "ยับยั้ง<span class=\"highlight\">เอฟเฟกต์สถานะด้านลบ</span>ชั่วคราวและ<span class=\"highlight\">​ไม่ได้​รับผล​​</span>จาก​สถานะ​​<span class=\"highlight\">สตัน ใบ้ หลับ ตรึง และปลดอาวุธ</span> <br>ไม่สามารถกดใช้ในขณะที่<span class=\"highlight\">ถูกสตัน</span>หรือ<span class=\"highlight\">ถูกทำให้หลับ</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "StatusResistancePercent": {
+    "label": "ต้านทานดีบัฟ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทานดีบัฟ"
+   }
+  }
+ },
+ "upgrade_colossus": {
+  "name": "​โคลอสซัส​",
+  "desc": "<span class=\"highlight\">ตัวใหญ่ขึ้น</span> ได้รับ {g:citadel_inline_attribute:'BulletResist'} {g:citadel_inline_attribute:'SpiritResist'} และ {g:citadel_inline_attribute:'MeleeDamage'} <br><br>ศัตรูที่อยู่ใกล้เคียงถูก {g:citadel_inline_attribute:'Slow'}และมี<span class=\"highlight\">ความเร็วการพุ่งตัว</span>ลดลง",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "BonusBaseHealth": {
+    "label": "พลังชีวิตพื้นฐาน",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "พลังชีวิตพื้นฐาน"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "BuffBulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "BuffTechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "SlowPercent": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ระยะพุ่งตัว",
+    "postfix": "%",
+    "postvalue": "ระยะพุ่งตัว"
+   },
+   "Radius": {
+    "label": "รัศมี",
+    "postfix": "ม",
+    "postvalue": "รัศมี"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "ขนาดโมเดล",
+    "postfix": "%",
+    "postvalue": "ขนาดโมเดล"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "ความเสียหายประชิด",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหาย​ประชิด"
+   }
+  }
+ },
+ "upgrade_cold_front": {
+  "name": "​โคลด์​ฟรอนต์​",
+  "desc": "ปลดปล่อยพลังระเบิดน้ำแข็งออกไปซึ่งสร้าง {g:citadel_inline_attribute:'SpiritDamage'} และ<span class=\"highlight\">ลดความเร็ว​</span>เป้าหมายที่โดน",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "SpreadDuration": {
+    "postfix": "วิ"
+   },
+   "EndRadius": {
+    "label": "รัศมีสิ้นสุด",
+    "postfix": "ม",
+    "postvalue": "รัศมีสิ้นสุด"
+   },
+   "MovementSpeedSlow": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "Damage": {
+    "label": "ความเสียหาย",
+    "postvalue": "ความเสียหาย"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   }
+  }
+ },
+ "upgrade_arctic_blast": {
+  "name": "​อาร์กติก​บลาสต์​",
+  "desc": "ปลดปล่อยพลังระเบิดน้ำแข็งออกไปซึ่งสร้าง {g:citadel_inline_attribute:'SpiritDamage'} และ<span class=\"highlight\">แช่แข็ง</span> จากนั้น<span class=\"highlight\">ลดความเร็ว</span>เป้าหมายที่โดน<br><br>เป้าหมายที่ถูกลดความเร็วจะ<span class=\"highlight\">ไม่สามารถฟื้นฟูสแตมินาได้</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "SpreadDuration": {
+    "postfix": "วิ"
+   },
+   "EndRadius": {
+    "label": "รัศมีสิ้นสุด",
+    "postfix": "ม",
+    "postvalue": "รัศมีสิ้นสุด"
+   },
+   "SlowPercent": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "SlowDuration": {
+    "label": "ระยะเวลาช้าลง",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาช้าลง"
+   },
+   "Damage": {
+    "label": "ความเสียหาย",
+    "postvalue": "ความเสียหาย"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "FreezeDuration": {
+    "label": "ระยะเวลาแช่แข็ง",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาแช่แข็ง"
+   }
+  }
+ },
+ "upgrade_self_bubble": {
+  "name": "​อีเธเรียล​ชิฟต์​",
+  "desc": "เข้าสู่สภาวะว่างเปล่าทันทีและกลายเป็นอมตะเป็นช่วงระยะเวลาสั้น ๆ",
+  "sections": {
+   "upgrade_self_bubble_desc": "เข้าสู่สภาวะว่างเปล่าทันทีและกลายเป็นอมตะเป็นช่วงระยะเวลาสั้น ๆ",
+   "upgrade_self_bubble_desc2": "หลังจากนั้นจะได้รับบัฟชั่วคราวหลากหลายแบบ:"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "BuffDuration": {
+    "label": "ระยะเวลาบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาบัฟ"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "BonusSpirit": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "FloatMoveSpeed": {
+    "label": "ความเร็ว​การลอยกลางอากาศ",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การลอยกลางอากาศ"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   }
+  }
+ },
+ "upgrade_glitch": {
+  "name": "​เคิร์ส​​เรลิก​",
+  "desc": "สาปศัตรู - <span class=\"highlight\">ขัดจังหวะ ใบ้ ปลดอาวุธ</span> และ<span class=\"highlight\">หยุดยั้งการใช้ไอเท็ม</span> <span class=\"highlight\">ลบล้างบัฟที่ไม่ใช่อัลติเมทของศัตรูทั้งหมด</span><br><br>คุณจะ<span class=\"highlight\">สร้างความเสียหาย</span>ลดลงในช่วงเวลาดังกล่าว",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "AbilityCastRange": {
+    "label": "ระยะร่าย",
+    "postfix": "ม",
+    "postvalue": "ระยะร่าย"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "ลดทอนความเสียหายที่สร้าง",
+    "postfix": "%",
+    "postvalue": "ลดทอนความเสียหายที่สร้าง"
+   }
+  }
+ },
+ "upgrade_arcane_extension": {
+  "name": "​ดูเรชัน​เอ็กซ์เทน​เดอร์​",
+  "desc": "ผสานสกิลเพื่อเพิ่ม<span class=\"highlight\">ระยะเวลา</span>ของสกิล",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "ระยะเวลาสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะเวลาสกิล"
+   }
+  }
+ },
+ "upgrade_imbued_duration_extender": {
+  "name": "​ซูพีเรียร์​ดูเรชัน​",
+  "desc": "เพิ่ม<span class=\"highlight\">ระยะเวลา</span>สกิลและไอเท็มของคุณ",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "ระยะเวลาสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะเวลาสกิล"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   }
+  }
+ },
+ "upgrade_glass_cannon": {
+  "name": "​กลาส​แคนนอน​",
+  "desc": "การสังหารฮีโร่แต่ละครั้งจะมอบ<span class=\"highlight\">อัตรายิง​ถาวร</span> (สูงสุด {s:MaxStacks} ครั้ง) การตายจะทำให้สูญเสีย 1 การซ้อนทับ",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "MaxHealthLossPercent": {
+    "label": "พลังชีวิตสูงสุด",
+    "postfix": "%",
+    "postvalue": "พลังชีวิตสูงสุด"
+   },
+   "BonusClipPerKill": {
+    "label": "โบนัสกระสุนต่อการสังหาร",
+    "prefix": "{s:sign}",
+    "postvalue": "โบนัสกระสุนต่อการสังหาร"
+   },
+   "FireRatePerKill": {
+    "label": "อัตรายิงต่อการสังหาร",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "อัตรายิงต่อการสังหาร"
+   },
+   "MaxStacks": {
+    "label": "ซ้อนทับสูงสุด",
+    "postvalue": "ซ้อนทับสูงสุด"
+   },
+   "SlowPercent": {
+    "label": "กระสุน​ลด​ความเร็ว​การเคลื่อนที่",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "กระสุน​ลด​ความเร็ว​การเคลื่อนที่"
+   },
+   "SlowDuration": {
+    "label": "ระยะเวลาช้าลง",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาช้าลง"
+   }
+  }
+ },
+ "upgrade_fury_trance": {
+  "name": "​ฟิวรี​แทรนซ์​",
+  "desc": "เพิ่ม<span class=\"highlight\">อัตรายิง</span> <span class=\"highlight\">ต้านทาน​วิญญาณ​</span> และ<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span> รวมทั้งทำให้ไม่ถูกลด<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span>ขณะยิง แต่จะ<span class=\"highlight\">ใบ้</span>คุณและ​<span class=\"highlight\">ปิด​การใช้งาน​และ​ฟื้นฟู​สแตมินา</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "BulletLifestealPercent": {
+    "label": "กระสุนดูดพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "กระสุนดูดพลังชีวิต"
+   },
+   "ActiveBonusFireRate": {
+    "label": "อัตรายิง",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   }
+  }
+ },
+ "upgrade_surging_power": {
+  "name": "​แวมไพริก​เบิร์สต์​",
+  "desc": "เพิ่มการ<span class=\"highlight\">ดูดพลังชีวิต</span> <span class=\"highlight\">อัตรายิง</span> และ<span class=\"highlight\">กระสุน</span> กระสุนที่เพิ่มขึ้นนี้จะไม่ถูกจำกัดด้วยขนาดซอง​กระสุน​สูงสุด​ของคุณ",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "ActiveBonusFireRate": {
+    "label": "อัตรายิง",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "ActiveBonusLifesteal": {
+    "label": "กระสุนดูดพลังชีวิต",
+    "postfix": "%",
+    "postvalue": "กระสุนดูดพลังชีวิต"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "ActiveReloadPercent": {
+    "label": "กระสุน",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "กระสุน"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "BulletLifestealPercent": {
+    "label": "กระสุนดูดพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "กระสุนดูดพลังชีวิต"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   }
+  }
+ },
+ "upgrade_boxing_glove": {
+  "name": "​ไลฟ์​สไตรก์​",
+  "desc": "<span class=\"highlight\">การโจมตี​ประชิด</span>ของคุณจะ<span class=\"highlight\">ลดความเร็ว​การเคลื่อนที่</span>ของเป้าหมาย พร้อมทั้ง<span class=\"highlight\">รักษาคุณ</span>เป็นเปอร์เซ็นต์​ของ<span class=\"highlight\">ความเสียหาย​ประชิด</span>ที่ทำได้บวกกับจำนวนที่คงที่ <span class=\"diminish\"><br><br>การรักษานี้มีประสิทธิภาพ {s:NonHeroHealPct}% เมื่อใช้กับยูนิตที่ไม่ใช่ฮีโร่<br>คูลดาวน์จะนานขึ้น {s:LightMeleeCooldownMult} เท่าหากโจมตี​ประชิด​ธรรมดา</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "SlowPercent": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "SlowDuration": {
+    "label": "ระยะเวลาช้าลง",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาช้าลง"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "ความเสียหายประชิด",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหาย​ประชิด"
+   },
+   "LifestealHeal": {
+    "label": "รักษาเมื่อโจมตี​ประชิด",
+    "postvalue": "รักษาเมื่อโจมตี​ประชิด"
+   },
+   "LifestealHealPercent": {
+    "label": "รักษาเมื่อโจมตี​ประชิด",
+    "postfix": "%",
+    "postvalue": "รักษาเมื่อโจมตี​ประชิด"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_acolytes_glove": {
+  "name": "​สปิริต​สไตรก์​",
+  "desc": "เมื่อคุณ<span class=\"highlight\">โจมตี​ประชิด​ธรรมดาหรือโจมตี​ประชิด​รุนแรง</span>ใส่ฮีโร่ จะสร้าง {g:citadel_inline_attribute:'SpiritDamage'} เพิ่มเติมให้กับการโจมตีนั้น พร้อมทั้งลด<span class=\"highlight\">ต้านทาน​วิญญาณ</span>ของเป้าหมาย<span class=\"diminish\"><br><br>คูลดาวน์จะนานขึ้น {s:LightMeleeCooldownMult} เท่าหากโจมตี​ประชิด​ธรรมดา</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "SpiritDamage": {
+    "label": "ความ​เสียหาย​วิญญาณ",
+    "postvalue": "ความ​เสียหาย​วิญญาณ"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   }
+  }
+ },
+ "upgrade_spirit_snatch": {
+  "name": "​สปิริต​สแนตช์​",
+  "desc": "เมื่อคุณ<span class=\"highlight\">โจมตี​ประชิด​ธรรมดาหรือโจมตี​ประชิด​รุนแรง</span>ใส่ฮีโร่ การโจมตีจะสร้าง {g:citadel_inline_attribute:'SpiritDamage'} เพิ่มเติม พร้อมทั้งขโมย<span class=\"highlight\">ต้านทาน​วิญญาณ</span>และ<span class=\"highlight\">พลังวิญญาณ</span><span class=\"diminish\"><br><br>เอฟเฟกต์จะลดลง {s:LightMeleeReduction}% หากโจมตี​ประชิด​ธรรมดา</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "SpiritDamage": {
+    "label": "ความ​เสียหาย​วิญญาณ",
+    "postvalue": "ความ​เสียหาย​วิญญาณ"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "TechArmorGain": {
+    "label": "ขโมยต้านทาน​วิญญาณ",
+    "postfix": "%",
+    "postvalue": "ขโมยต้านทาน​วิญญาณ"
+   },
+   "TechPowerReduction": {
+    "label": "พลังวิญญาณ",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "TechPowerGain": {
+    "label": "ขโมยพลังวิญญาณ",
+    "postvalue": "ขโมยพลังวิญญาณ"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "ความเสียหายประชิด",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหาย​ประชิด"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_melee_charge": {
+  "name": "​เมเล​ชาร์จ​",
+  "desc": "การ<span class=\"highlight\">โจมตี​ประชิด​รุนแรง</span>ต่อศัตรูครั้งถัดไปของคุณจะ<span class=\"highlight\">สร้าง​ความเสียหาย​เพิ่มขึ้น</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "ความเสียหายประชิด",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหาย​ประชิด"
+   },
+   "MeleeDistanceScale": {
+    "label": "ระยะโจมตี​ประชิด​รุนแรง",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "ระยะโจมตี​ประชิด​รุนแรง"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "เพิ่มความเสียหายประชิด​รุนแรง",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "เพิ่มความเสียหายประชิด​รุนแรง"
+   }
+  }
+ },
+ "upgrade_crushing_fists": {
+  "name": "​ครัชชิง​ฟิสต์​",
+  "desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span>ของคุณจะ<span class=\"highlight\">ฟื้นฟูกระสุน</span> และส่งผล<span class=\"highlight\">ดีบัฟลดต้านทานกระสุนที่ซ้อนทับได้</span>แก่ศัตรู การโจมตี​ประชิด​รุนแรงจะเพิ่ม 2 การซ้อนทับ <br><br>หากเป้าหมายถึงจำนวนการซ้อนทับสูงสุด เป้าหมายจะ<span class=\"highlight\">ถูกสตัน</span>",
+  "sections": {
+   "upgrade_melee_charge_desc": "การ<span class=\"highlight\">โจมตี​ประชิด​รุนแรง</span>ต่อศัตรูครั้งถัดไปของคุณจะ<span class=\"highlight\">สร้าง​ความเสียหาย​เพิ่มขึ้น</span>",
+   "upgrade_crushing_fists_desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span>ของคุณจะ<span class=\"highlight\">ฟื้นฟูกระสุน</span> และส่งผล<span class=\"highlight\">ดีบัฟลดต้านทานกระสุนที่ซ้อนทับได้</span>แก่ศัตรู การโจมตี​ประชิด​รุนแรงจะเพิ่ม 2 การซ้อนทับ <br><br>หากเป้าหมายถึงจำนวนการซ้อนทับสูงสุด เป้าหมายจะ<span class=\"highlight\">ถูกสตัน</span>"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "ความเสียหายประชิด",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหาย​ประชิด"
+   },
+   "MeleeDistanceScale": {
+    "label": "ระยะโจมตี​ประชิด​รุนแรง",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "ระยะโจมตี​ประชิด​รุนแรง"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "เพิ่มความเสียหายประชิด​รุนแรง",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "เพิ่มความเสียหายประชิด​รุนแรง"
+   },
+   "MaxStacks": {
+    "label": "ซ้อนทับสูงสุด",
+    "postvalue": "ซ้อนทับสูงสุด"
+   },
+   "DebuffDuration": {
+    "label": "ระยะเวลาดีบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาดีบัฟ"
+   },
+   "StunDuration": {
+    "label": "ระยะเวลาสตัน",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาสตัน"
+   },
+   "LightMeleeAmmo": {
+    "label": "กระสุน",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "กระสุน"
+   },
+   "HeavyMeleeMultiplier": {
+    "label": "โบนัสโจมตี​ประชิด​รุนแรง",
+    "postfix": "x",
+    "postvalue": "โบนัสโจมตี​ประชิด​รุนแรง"
+   },
+   "BulletResistReduction": {
+    "label": "ต้านทาน​กระสุน​",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   }
+  }
+ },
+ "upgrade_diviners_kevlar": {
+  "name": "​ดิไวน์เนอร์​เคฟลาร์​",
+  "desc": "เมื่อร่าย<span class=\"highlight\">สกิลอัลติเมท</span>จะได้รับ<span class=\"highlight\">แบร์ริเออร์​</span>และ​<span class=\"highlight\">พลังวิญญาณ​</span>ชั่วคราว",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "CombatBarrier": {
+    "label": "แบร์ริเออร์​",
+    "postvalue": "แบร์ริเออร์​"
+   },
+   "BuffDuration": {
+    "label": "ระยะเวลาบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาบัฟ"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "ระยะเวลาสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะเวลาสกิล"
+   },
+   "UltimateCooldownReduction": {
+    "label": "ลดคูลดาวน์อัลติเมท",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ลดคูลดาวน์อัลติเมท"
+   }
+  }
+ },
+ "upgrade_resonant_healing": {
+  "name": "​เรเดียนต์​รีเจเนอเรชัน​",
+  "desc": "ขณะอยู่ในการต่อสู้ <span class=\"highlight\">รักษา</span>พลังชีวิตและเพิ่ม<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span>เป็นเวลาสั้น ๆ เมื่อคุณร่ายสกิล",
+  "sections": {
+   "upgrade_mystic_regeneration_desc": "การสร้าง {g:citadel_inline_attribute:'SpiritDamage'} แก่ฮีโร่ศัตรูจะมอบโบนัส {g:citadel_inline_attribute:'Regen'} ให้แก่คุณ สามารถซ้อนทับได้เมื่อสร้างความเสียหายแก่ฮีโร่หลายตัว",
+   "upgrade_resonant_healing_desc": "ขณะอยู่ในการต่อสู้ <span class=\"highlight\">รักษา</span>พลังชีวิตและเพิ่ม<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span>เป็นเวลาสั้น ๆ เมื่อคุณร่ายสกิล"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "HealingPerCast": {
+    "postvalue": "รักษาเมื่อร่ายสกิล"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "Regeneration": {
+    "label": "การฟื้นฟู",
+    "postfix": " พลังชีวิต/วิ",
+    "postvalue": "การฟื้นฟู"
+   },
+   "RegenerationDuration": {
+    "label": "ระยะเวลาฟื้นฟู",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาฟื้นฟู"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_boundless_spirit": {
+  "name": "​บาวด์เลส​สปิริต​",
+  "labels": {
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   },
+   "TechPowerPercent": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "พลังวิญญาณ"
+   }
+  }
+ },
+ "upgrade_burst_fire": {
+  "name": "​เบิร์สต์​ไฟร์​",
+  "desc": "เพิ่ม<span class=\"highlight\">อัตรายิง</span>และ<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span>ชั่วคราว​เมื่อหนึ่งในกระสุน​ของคุณ​ยิงโดน​ฮีโร่",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "ActivatedFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "SlideScale": {
+    "label": "ระยะสไลด์",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "ระยะสไลด์"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   }
+  }
+ },
+ "upgrade_endurance": {
+  "name": "​เอ็กซ์ตร้า​รีเจน​",
+  "labels": {
+   "BonusHealthRegen": {
+    "label": "อัตรา​ฟื้นฟู​พลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "อัตรา​ฟื้นฟู​พลังชีวิต"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   }
+  }
+ },
+ "upgrade_magic_storm": {
+  "name": "​เซิร์จ​ออฟ​พาวเวอร์​",
+  "desc": "ผสานสกิลด้วย<span class=\"highlight\">พลังวิญญาณถาวร</span> เมื่อใช้สกิลที่ผสานพลังจะเพิ่ม<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span> และยังรักษาความเร็วสูงสุดขณะโจมตี",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "ImbuedTechPower": {
+    "label": "พลังวิญญาณ​สกิล​ที่ผสาน​",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ​สกิล​ที่ผสาน​"
+   },
+   "FireRateBonus": {
+    "label": "เพิ่มอัตรายิง",
+    "postfix": "%",
+    "postvalue": "เพิ่มอัตรายิง"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "ระยะเวลา​เพิ่ม​ความเร็ว​​การ​เคลื่อนที่",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา​เพิ่ม​ความเร็ว​​การ​เคลื่อนที่"
+   }
+  }
+ },
+ "upgrade_suppressor": {
+  "name": "​ซัปเพรส​เซอร์​",
+  "desc": "เมื่อคุณสร้าง {g:citadel_inline_attribute:'SpiritDamage'} แก่ศัตรู คุณจะลด<span class=\"highlight\">อัตรายิง​</span>ของพวกเขาด้วย",
+  "labels": {
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "FireRateSlow": {
+    "label": "อัตรายิง",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   }
+  }
+ },
+ "upgrade_quick_silver": {
+  "name": "​ควิก​ซิลเวอร์​รีโหลด​",
+  "desc": "สกิลที่ผสานของคุณจะสะสมพลังอย่างต่อเนื่องทำให้มี{g:citadel_inline_attribute:'BonusSpiritDamage'} {g:citadel_inline_attribute:'BonusFireRate'} และ<span class=\"highlight\">เติมกระสุน</span>เมื่อใช้",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "BuffDuration": {
+    "label": "ระยะเวลาบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาบัฟ"
+   },
+   "Damage": {
+    "label": "ความเสียหาย",
+    "postvalue": "ความเสียหาย"
+   },
+   "AmmoReloadPercent": {
+    "label": "กระสุนที่เติม",
+    "postfix": "%",
+    "postvalue": "กระสุนที่เติม"
+   },
+   "AbilityChargeUpTime": {
+    "label": "เวลาชาร์จพลัง",
+    "postfix": "วิ",
+    "postvalue": "เวลาชาร์จพลัง"
+   }
+  }
+ },
+ "upgrade_ethereal_bullets": {
+  "name": "​เมอร์คิวเรียล​แม็กนัม​",
+  "desc": "สกิลที่ผสานของคุณจะสะสมพลังอย่างต่อเนื่องทำให้มี{g:citadel_inline_attribute:'BonusSpiritDamage'} {g:citadel_inline_attribute:'BonusFireRate'} และจะ<span class=\"highlight\">เติมกระสุน</span>เมื่อใช้ <span class=\"highlight\">กระสุนของคุณจะสร้าง {g:citadel_inline_attribute:'BonusSpiritDamage'}</span>ตามพลังวิญญาณของคุณจนกว่าคุณจะเติมกระสุนใหม่อีกครั้ง",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "BuffDuration": {
+    "label": "ระยะเวลาบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาบัฟ"
+   },
+   "Damage": {
+    "label": "ความเสียหาย",
+    "postvalue": "ความเสียหาย"
+   },
+   "AmmoReloadPercent": {
+    "label": "กระสุนที่เติม",
+    "postfix": "%",
+    "postvalue": "กระสุนที่เติม"
+   },
+   "AbilityChargeUpTime": {
+    "label": "เวลาชาร์จพลัง",
+    "postfix": "วิ",
+    "postvalue": "เวลาชาร์จพลัง"
+   },
+   "BulletsBonusMagicDamage": {
+    "label": "ความ​เสียหาย​กระสุน​​พื้นฐาน",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "ความ​เสียหาย​กระสุน​​พื้นฐาน"
+   },
+   "BonusClipSizePercent": {
+    "label": "กระสุนสูงสุด",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "กระสุนสูงสุด"
+   }
+  }
+ },
+ "upgrade_intensifying_clip": {
+  "name": "​อินเทน​ซิฟายอิง​แม็กกาซีน​",
+  "desc": "เพิ่ม<span class=\"highlight\">ความเสียหายอาวุธ</span>เมื่อคุณใช้อาวุธยิงอย่างต่อเนื่อง",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "กระสุนสูงสุด",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "กระสุนสูงสุด"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "ShootDurationForMax": {
+    "label": "เวลาสร้าง​ความเสียหาย​สูงสุด",
+    "postfix": "วิ",
+    "postvalue": "เวลาสร้าง​ความเสียหาย​สูงสุด"
+   },
+   "BaseAttackDamagePercentAtMaxDuration": {
+    "label": "ความเสียหายอาวุธสูงสุด",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธสูงสุด"
+   }
+  }
+ },
+ "upgrade_reinforcing_casings": {
+  "name": "​เอสกาเลติง​รีซิเลียนซ์​",
+  "desc": "มอบ<span class=\"highlight\">ต้านทานกระสุน</span>เมื่อกระสุนของคุณโดนฮีโร่ <span class=\"highlight\">แต่ละนัดจะมอบเพียงหนึ่งการซ้อนทับเท่านั้น</span>",
+  "labels": {
+   "WeaponPower": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "MaxArmorStacks": {
+    "label": "ต้านทานกระสุนสูงสุด",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​สูงสุด"
+   },
+   "BulletResistPerStack": {
+    "label": "ต้านทานกระสุนต่อการซ้อนทับ",
+    "postfix": "%",
+    "postvalue": "ต้านทานกระสุนต่อการซ้อนทับ"
+   },
+   "BulletResistDuration": {
+    "label": "ระยะเวลาซ้อนทับ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาซ้อนทับ"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "BonusClipSizePercent": {
+    "label": "กระสุนสูงสุด",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "กระสุนสูงสุด"
+   }
+  }
+ },
+ "upgrade_blitz_bullets": {
+  "name": "​สวิฟต์​สไตรเกอร์​",
+  "labels": {
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   }
+  }
+ },
+ "upgrade_veil_walker": {
+  "name": "​เวล​วอล์ก​เกอร์​",
+  "desc": "การเดินผ่าน<span class=\"highlight\">ม่านจักรวาล</span>จะทำให้คุณเข้าสู่สถานะ<span class=\"highlight\">พรางตัว</span> <span class=\"highlight\">รักษา</span>พลังชีวิต และเพิ่ม<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "InvisFadeToDuration": {
+    "label": "ดีเลย์การล่องหน",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การล่องหน"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "ความเร็ว​การวิ่งขณะล่องหน",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่งขณะล่องหน"
+   },
+   "SpottedRadius": {
+    "label": "รัศมีมองเห็น",
+    "postfix": "ม",
+    "postvalue": "รัศมีมองเห็น"
+   },
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "SpiritPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "+",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "InvisDuration": {
+    "label": "ระยะเวลาล่องหน",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาล่องหน"
+   }
+  }
+ },
+ "upgrade_vex_barrier": {
+  "name": "​รีแอกทีฟ​แบร์ริเออร์​",
+  "desc": "สร้าง<span class=\"highlight\">แบร์ริเออร์​​</span>​​เมื่อคุณ<span class=\"highlight\">ถูกสตัน ถูกล่าม ถูกตรึง ถูกทำให้หลับ หรือถูกใบ้</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "แบร์ริเออร์​",
+    "postvalue": "แบร์ริเออร์​"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   }
+  }
+ },
+ "upgrade_auto_cleanse": {
+  "name": "​อิน​ดอ​มิ​เท​เบิล​",
+  "desc": "ลบล้างสถานะ<span class=\"highlight\">สตัน ล่าม ตรึง หลับ ใบ้ หรือหวาดกลัว</span>ครั้งถัดไปโดยอัตโนมัติ เมื่อลบล้างแล้ว คุณจะได้รับ<span class=\"highlight\">แบร์ริเออร์​</span> และ<span class=\"highlight\">คูลดาวน์สกิล</span>ทั้งหมดของคุณจะลดลง {s:CooldownReductionOnProc}%",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "BulletResist": {
+    "label": "ต้านทาน​กระสุน​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "CooldownReductionOnProc": {
+    "label": "ลดคูลดาวน์",
+    "prefix": "{s:sign}",
+    "postfix": "วิ",
+    "postvalue": "ลดคูลดาวน์"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "แบร์ริเออร์​",
+    "postvalue": "แบร์ริเออร์​"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   }
+  }
+ },
+ "upgrade_medic_bullets": {
+  "name": "​รีสตอเรทีฟ​ช็อต​",
+  "desc": "กระสุนนัดถัดไปของคุณจะ<span class=\"highlight\">รักษา</span>คุณตามประเภท​เป้าหมาย​ที่คุณยิง",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "Radius": {
+    "label": "รัศมี",
+    "postfix": "ม",
+    "postvalue": "รัศมี"
+   },
+   "ProcChance": {
+    "label": "โอกาสทำงาน",
+    "postfix": "%",
+    "postvalue": "โอกาสทำงาน"
+   },
+   "HealFromHero": {
+    "label": "การรักษาจากฮีโร่",
+    "postvalue": "การรักษาจากฮีโร่"
+   },
+   "HealFromNPC": {
+    "label": "การรักษาจาก NPC / ลูกแก้ว",
+    "postvalue": "การรักษาจาก NPC / ลูกแก้ว"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   }
+  }
+ },
+ "upgrade_titan_round": {
+  "name": "​ไททานิก​แม็กกาซีน​",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "กระสุนสูงสุด",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "กระสุนสูงสุด"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   }
+  }
+ },
+ "upgrade_split_shot": {
+  "name": "​สปลิต​ช็อต​",
+  "desc": "ทำให้อาวุธของคุณ<span class=\"highlight\">ยิงกระจาย</span> <br><br> หากโจมตีโดนฮีโร่มากกว่า 1 ตัวจะ<span class=\"highlight\">เพิ่มความเสียหายอาวุธแบบซ้อนทับ</span> <br><br><span class=\"diminish\">เป้าหมายสามารถโดนโจมตีได้เพียงครั้งเดียวต่อการกระจาย</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "BonusShotsDuration": {
+    "label": "ระยะเวลาบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาบัฟ"
+   },
+   "BulletSplitShot": {
+    "label": "อาวุธยิงกระจาย",
+    "postvalue": "อาวุธยิงกระจาย"
+   },
+   "WeaponDamageBonusDuration": {
+    "label": "ระยะเวลาซ้อนทับ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาซ้อนทับ"
+   },
+   "WeaponDamagePerStack": {
+    "label": "ความเสียหายอาวุธต่อการซ้อนทับ",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธต่อการซ้อนทับ"
+   },
+   "MaxStacks": {
+    "label": "ซ้อนทับสูงสุด",
+    "postvalue": "ซ้อนทับสูงสุด"
+   }
+  }
+ },
+ "upgrade_active_reload": {
+  "name": "​แอ็กทีฟ​รีโหลด​",
+  "desc": "ขณะเติมกระสุน การกด {g:citadel_binding:'Reload'} ในแถบไฮไลต์​จะ<span class=\"highlight\">​ทำให้​การเติม​กระสุน​ของคุณ​เสร็จสิ้น​ทันที</span>​พร้อมทั้งมอบ<span class=\"highlight\">อัตรายิง</span>​ <span class=\"highlight\">กระสุนดูดพลังชีวิต</span> และ<span class=\"highlight\">ความเร็ว​การ​เคลื่อนที่</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "BulletLifestealPercent": {
+    "label": "กระสุนดูดพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "กระสุนดูดพลังชีวิต"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "BonusClipSizePercent": {
+    "label": "กระสุนสูงสุด",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "กระสุนสูงสุด"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   }
+  }
+ },
+ "upgrade_magic_carpet": {
+  "name": "​เมจิก​คาร์เพต​",
+  "desc": "อัญเชิญพรมวิเศษที่จะพาคุณ<span class=\"highlight\">บิน</span>หนีไป​​ ขณะที่บินอยู่คุณจะไม่ถูกทำให้ช้าลง และหากมีการกระทำใด ๆ จะทำให้พรมหายไป <span class=\"diminish\"><br>ขณะที่กำลังอัญเชิญพรมจะไม่สามารถใช้สกิลได้</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "SummonDuration": {
+    "label": "ระยะเวลาอัญเชิญ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาอัญเชิญ"
+   },
+   "FlyMoveSpeed": {
+    "label": "เพิ่มความเร็วการบิน",
+    "prefix": "+",
+    "postfix": "ม",
+    "postvalue": "เพิ่มความเร็วการบิน"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "ระยะเวลาสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะเวลาสกิล"
+   },
+   "AirControlPercent": {
+    "label": "การควบคุม​กลางอากาศ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "การควบคุม​กลางอากาศ​"
+   },
+   "GravityScale": {
+    "label": "สเกลแรงโน้มถ่วง",
+    "postfix": "%",
+    "postvalue": "สเกลแรงโน้มถ่วง"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_spirit_burn": {
+  "name": "​​สปิริต​​เบิร์น​",
+  "desc": "การสร้าง {g:citadel_inline_attribute:'SpiritDamage'} แก่ศัตรูอย่างรุนแรงภายในช่วง {s:DamageThresholdDuration}วิ จะทำให้เกิดการระเบิด ซึ่งจะสร้างความเสียหายและเผาไหม้ศัตรูนั้น ขณะเผาไหม้ ศัตรูจะได้รับความเสียหายต่อเนื่อง และได้รับการรักษาลดลง<br><span class=\"diminish\">คูลดาวน์แยกแต่ละศัตรู ดังนั้นศัตรูแต่ละตัวจะถูกเผาได้เพียงครั้งเดียวต่อคูลดาวน์ สร้างความเสียหายครึ่งหนึ่งเมื่อใช้กับยูนิตที่ไม่ใช่ฮีโร่</span>",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "ระยะสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะสกิล"
+   },
+   "TechRadiusMultiplier": {
+    "label": "รัศมี",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "รัศมี"
+   },
+   "DamageThreshold": {
+    "label": "ความเสียหายขั้นต่ำ",
+    "postvalue": "ความเสียหายขั้นต่ำ"
+   },
+   "ExplosionDamage": {
+    "label": "ความเสียหาย​ระเบิด",
+    "postvalue": "ความเสียหาย​ระเบิด"
+   },
+   "ExplosionRadius": {
+    "label": "รัศมีการระเบิด",
+    "postfix": "ม",
+    "postvalue": "รัศมีการระเบิด"
+   },
+   "DPS": {
+    "label": "ความ​เสียหาย​​ต่อ​​วินาที",
+    "postvalue": "ความ​เสียหาย​​ต่อ​​วินาที"
+   },
+   "DebuffDuration": {
+    "label": "ระยะเวลาดีบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาดีบัฟ"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "การรักษาที่ได้รับ",
+    "postfix": "%",
+    "postvalue": "การรักษาที่ได้รับ"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "การรักษาที่ได้รับ",
+    "postfix": "%",
+    "postvalue": "การรักษาที่ได้รับ"
+   },
+   "ImmunityDuration": {
+    "label": "ระยะเวลาป้องกัน",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาป้องกัน"
+   }
+  }
+ },
+ "upgrade_ultimate_burst": {
+  "name": "​ไลท์นิง​สโกรล​",
+  "desc": "ความเสียหายจากสกิลอัลติเมทของคุณจะ {g:citadel_inline_attribute:'Stun'} และสร้าง {g:citadel_inline_attribute:'BonusSpiritDamage'}หลังจากดีเลย์สั้น ๆ</span>",
+  "sections": {
+   "upgrade_ultimate_burst_desc": "ความเสียหายจากสกิลอัลติเมทของคุณจะ {g:citadel_inline_attribute:'Stun'} และสร้าง {g:citadel_inline_attribute:'BonusSpiritDamage'}หลังจากดีเลย์สั้น ๆ</span>",
+   "upgrade_ultimate_burst_hint": "<span class=\"diminish\">เอฟเฟกต์นี้สามารถทำงานได้ครั้งเดียวต่อสกิลอัลติเมท</span>",
+   "upgrade_ultimate_burst_upgrade": "<span class=\"highlight\">เอฟเฟกต์มิสติกสโลว์</span>"
+  },
+  "labels": {
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "Damage": {
+    "label": "ความเสียหาย",
+    "postvalue": "ความเสียหาย"
+   },
+   "SlowPercent": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "StunDuration": {
+    "label": "ระยะเวลาสตัน",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาสตัน"
+   },
+   "DelayBeforeStun": {
+    "label": "ดีเลย์ก่อนส่งผล",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์ก่อนส่งผล"
+   },
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   },
+   "MovementSpeedSlow": {
+    "label": "ความเร็ว​การ​เคลื่อนที่เมื่อสร้าง​​ความ​เสียหาย​​วิญญาณ",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่เมื่อสร้าง​​ความ​เสียหาย​​วิญญาณ"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ระยะพุ่งตัว",
+    "postfix": "%",
+    "postvalue": "ระยะพุ่งตัว"
+   }
+  }
+ },
+ "upgrade_absorbing_armor": {
+  "name": "วิตช์เมล",
+  "desc": "เมื่อได้รับ {g:citadel_inline_attribute:'SpiritDamage'}อย่างรุนแรงจากศัตรูจะลด<span class=\"highlight\">คูลดาวน์ของสกิลสุ่ม</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "CooldownReductionPerHit": {
+    "label": "ลดคูลดาวน์ต่อนัด",
+    "postfix": "วิ",
+    "postvalue": "ลดคูลดาวน์ต่อนัด"
+   },
+   "CooldownReduction": {
+    "label": "ลดคูลดาวน์สกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ลดคูลดาวน์สกิล"
+   },
+   "DamageThreshold": {
+    "label": "ความเสียหายขั้นต่ำ",
+    "postvalue": "ความเสียหายขั้นต่ำ"
+   }
+  }
+ },
+ "upgrade_healbuff": {
+  "name": "​ฮีลลิง​เทมโป​",
+  "desc": "การ {g:citadel_inline_attribute:'Heal'}ตนเองหรือเพื่อนร่วมทีมจะมอบ {g:citadel_inline_attribute:'BonusFireRate'}และ {g:citadel_inline_attribute:'BonusMoveSpeed'}ให้แก่เป้าหมาย<br><br><span class=\"diminish\">ไม่มีผลจากอัตรา​ฟื้นฟู​ประจำตัวหรือกระสุน/วิญญาณ​ดูดพลังชีวิตติดตัว</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "BuffDuration": {
+    "label": "ระยะเวลาบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาบัฟ"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "BonusHealthRegen": {
+    "label": "อัตรา​ฟื้นฟู​พลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "อัตรา​ฟื้นฟู​พลังชีวิต"
+   },
+   "HealAmpCastPercent": {
+    "label": "การรักษาที่มอบ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "การรักษาที่มอบ"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   }
+  }
+ },
+ "upgrade_aprounds": {
+  "name": "อาร์เมอร์เพียร์ซเซอร์",
+  "desc": "กระสุนของคุณมีโอกาสที่จะไม่สามารถหลบได้ ซึ่งจะ<span class=\"highlight\">ทะลุผ่าน</span>ศัตรู​และ​<span class=\"highlight\">ไม่สนค่า​ต้านทาน​กระสุน​</span>ของศัตรู",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "ความเร็วกระสุน",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเร็วกระสุน"
+   },
+   "ProcChance": {
+    "label": "โอกาสทำงาน",
+    "postfix": "%",
+    "postvalue": "โอกาสทำงาน"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   }
+  }
+ },
+ "upgrade_infinite_rounds": {
+  "name": "​อินฟินิต​ราวด์​",
+  "desc": "คุณมีกระสุน<span class=\"highlight\">ไม่จำกัด</span>",
+  "sections": {
+   "upgrade_aprounds_desc": "กระสุนของคุณมีโอกาสที่จะไม่สามารถหลบได้ ซึ่งจะ<span class=\"highlight\">ทะลุผ่าน</span>ศัตรู​และ​<span class=\"highlight\">ไม่สนค่า​ต้านทาน​กระสุน​</span>ของศัตรู",
+   "upgrade_infinite_rounds_desc": "คุณมีกระสุน<span class=\"highlight\">ไม่จำกัด</span>"
+  },
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "ความเร็วกระสุน",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเร็วกระสุน"
+   },
+   "ProcChance": {
+    "label": "โอกาสทำงาน",
+    "postfix": "%",
+    "postvalue": "โอกาสทำงาน"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   }
+  }
+ },
+ "upgrade_deflecting_armor": {
+  "name": "​เพลตเต็ด​อาร์เมอร์​​",
+  "desc": "ได้รับโอกาสเบี่ยงเบนกระสุนที่พุ่งเข้ามา ซึ่งจะป้องกัน {g:citadel_inline_attribute:'WeaponDamage'}ทั้งหมด หรือป้องกัน<span class=\"highlight\">เอฟเฟกต์การโจมตี</span>ทั้งหมดจากกระสุน",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "DeflectionPercent": {
+    "label": "เปอร์เซ็นต์เบี่ยงเบน",
+    "postfix": "%",
+    "postvalue": "เปอร์เซ็นต์เบี่ยงเบน"
+   },
+   "BulletProcDeflectionPercent": {
+    "label": "เปอร์เซ็นต์ป้องกันเอฟเฟกต์การโจมตี",
+    "postfix": "%",
+    "postvalue": "เปอร์เซ็นต์ป้องกันเอฟเฟกต์การโจมตี"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_spellbreaker": {
+  "name": "สเปล​เบรกเกอร์",
+  "desc": "{g:citadel_inline_attribute:'SpiritDamage'} จำนวนมากครั้งถัดไปที่คุณได้รับจะมีความรุนแรงลดลงอย่างมาก",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "TechResist": {
+    "label": "ต้านทาน​วิญญาณ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​วิญญาณ​"
+   },
+   "StatusResistancePercent": {
+    "label": "ต้านทานดีบัฟ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทานดีบัฟ"
+   },
+   "DamageThreshold": {
+    "label": "ความเสียหายขั้นต่ำ",
+    "postvalue": "ความเสียหายขั้นต่ำ"
+   },
+   "SpiritDamageReductionProc": {
+    "label": "ลดความเสียหายวิญญาณ",
+    "postfix": "%",
+    "postvalue": "ลดความเสียหายวิญญาณ"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_juggernaut": {
+  "name": "​จักเกอร์น็อต​",
+  "desc": "ศัตรูที่ยิงคุณจะมี<span class=\"highlight\">อัตรายิง</span>ช้าลง",
+  "labels": {
+   "MeleeResistPercent": {
+    "label": "ต้านทาน​โจมตี​ประชิด​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​โจมตี​ประชิด​"
+   },
+   "SlowResistancePercent": {
+    "label": "ต้านทานลดความเร็ว",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทานลดความเร็ว"
+   },
+   "FireRateSlow": {
+    "label": "อัตรายิง",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "BonusHealthRegen": {
+    "label": "อัตรา​ฟื้นฟู​พลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "อัตรา​ฟื้นฟู​พลังชีวิต"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "FireRateSlowDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   }
+  }
+ },
+ "upgrade_enchanted_holsters": {
+  "name": "​สเปล​สลิงเกอร์​",
+  "desc": "ขณะอยู่ในการต่อสู้ เมื่อคุณร่ายสกิลหรือใช้ไอเท็ม จะได้รับบัฟที่ซ้อนทับได้​ ซึ่งเพิ่มอัตรายิงและความเร็วการเติมกระสุน <br><span class=\"diminish\">การซ้อนทับแต่ละครั้งจะทำให้ระยะเวลาเริ่มนับใหม่</span>",
+  "labels": {
+   "CooldownReduction": {
+    "label": "ลดคูลดาวน์สกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ลดคูลดาวน์สกิล"
+   },
+   "BonusFireRate": {
+    "label": "อัตรายิง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "อัตรายิง"
+   },
+   "ReloadSpeedMultipler": {
+    "label": "เวลาเติมกระสุน",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "เวลาเติมกระสุน"
+   },
+   "BuffDuration": {
+    "label": "ระยะเวลาบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาบัฟ"
+   },
+   "MaxStacks": {
+    "label": "ซ้อนทับสูงสุด",
+    "postvalue": "ซ้อนทับสูงสุด"
+   }
+  }
+ },
+ "upgrade_weapon_backstabber": {
+  "name": "สตอล์กเกอร์",
+  "desc": "การสร้าง {g:citadel_inline_attribute:'WeaponDamage'} ในระยะใกล้จะสร้างบาดแผล และมอบ {g:citadel_inline_attribute:'BonusMoveSpeed'} ให้คุณ <br><br>ศัตรูที่มีบาดแผลจะได้รับ {g:citadel_inline_attribute:'SpiritDPS'} มี {g:citadel_inline_attribute:'BulletResist'} ลดลง และถูกเผยให้เห็น<span class=\"highlight\">ทะลุกำแพง</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "DPS": {
+    "label": "ความ​เสียหาย​​ต่อ​​วินาที",
+    "postvalue": "ความ​เสียหาย​​ต่อ​​วินาที"
+   },
+   "ProcRadius": {
+    "label": "ระยะใกล้",
+    "postfix": "ม",
+    "postvalue": "ระยะใกล้"
+   },
+   "DebuffRadius": {
+    "label": "รัศมีมอบโบนัส",
+    "postfix": "ม",
+    "postvalue": "รัศมีมอบโบนัส"
+   },
+   "BulletResistReduction": {
+    "label": "ต้านทาน​กระสุน​",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​กระสุน​"
+   },
+   "DebuffDuration": {
+    "label": "ระยะเวลาดีบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาดีบัฟ"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "ReduceFootstepSound": {
+    "label": "ระยะห่างของเสียงฝีเท้า",
+    "postfix": "%",
+    "postvalue": "ระยะห่างของเสียงฝีเท้า"
+   }
+  }
+ },
+ "upgrade_express_shot": {
+  "name": "​เอ็กซ์เพรส​ช็อต​",
+  "desc": "การโจมตีครั้งต่อไปของคุณจะยิงติดต่อกัน<span class=\"highlight\">สองครั้ง</span>อย่างรวดเร็ว ด้วย<span class=\"highlight\">ความเสียหาย</span>และความเร็วกระสุนเพิ่มขึ้น การโจมตีนี้จะใช้กระสุนเพิ่มเติม",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "ความเร็วกระสุน",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเร็วกระสุน"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "ProcAmmoConsumed": {
+    "label": "ใช้กระสุนเพิ่มเติม",
+    "postvalue": "ใช้กระสุนเพิ่มเติม"
+   },
+   "ProcBulletVelocity": {
+    "label": "ความเร็วกระสุน",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเร็วกระสุน"
+   },
+   "ProcBaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "ProcBaseAttackDamagePercentAltFire": {
+    "label": "ความเสียหายอาวุธยิงรอง",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธยิงรอง"
+   }
+  }
+ },
+ "upgrade_icarus_wings": {
+  "name": "เซราฟิมวิงส์",
+  "desc": "ขณะลอย​อยู่กลางอากาศ คุณจะสร้างความเสียหายเพิ่มขึ้น และได้รับความเสียหายลดลง สามารถพุ่งกลางอากาศและกระโดดได้อย่าง<span class=\"highlight\">ไม่จำกัด</span>",
+  "labels": {
+   "AirBonusDamageGiven": {
+    "label": "ความเสียหายกลางอากาศ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายกลางอากาศ"
+   },
+   "AirBonusDamageTaken": {
+    "label": "ความเสียหายที่ได้รับกลางอากาศ",
+    "postfix": "%",
+    "postvalue": "ความเสียหายที่ได้รับกลางอากาศ"
+   },
+   "StaminaCooldownReduction": {
+    "label": "การฟื้น​สแตมินา",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "การฟื้น​สแตมินา"
+   },
+   "GravityScale": {
+    "label": "สเกลแรงโน้มถ่วง",
+    "postfix": "%",
+    "postvalue": "สเกลแรงโน้มถ่วง"
+   },
+   "AirControlPercent": {
+    "label": "การควบคุม​กลางอากาศ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "การควบคุม​กลางอากาศ​"
+   },
+   "AirControlAccelPercent": {
+    "label": "การเร่งความเร็ว​กลางอากาศ​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "การเร่งความเร็ว​กลางอากาศ​"
+   }
+  }
+ },
+ "upgrade_mystical_piano": {
+  "name": "มิสติคัลเปียโน",
+  "desc": "หลังจากดีเลย์สั้น ๆ ศัตรูในพื้นที่เป้าหมายจะถูกสตันและสแตมินาจะลดลง หลังจากสตันศัตรูจะมึนงงชั่วคราว",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "AbilityCastDelay": {
+    "label": "ดีเลย์การร่าย",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การร่าย"
+   },
+   "StunDelay": {
+    "label": "ดีเลย์สตัน",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์สตัน"
+   },
+   "StunDuration": {
+    "label": "ระยะเวลาสตัน",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาสตัน"
+   },
+   "DazeDuration": {
+    "label": "ระยะเวลางุนงง",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลางุนงง"
+   },
+   "Radius": {
+    "label": "รัศมี",
+    "postfix": "ม",
+    "postvalue": "รัศมี"
+   }
+  }
+ },
+ "upgrade_nullification_aura": {
+  "name": "นัลลิฟิเคชันเบิร์สต์",
+  "desc": "ลบล้างบัฟเชิงบวกทั้งหมดและป้องกันไม่ให้ศัตรูใช้สแตมินาและเอฟเฟกต์การรักษา",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "SpreadDuration": {
+    "postfix": "วิ"
+   },
+   "EndRadius": {
+    "label": "รัศมีสิ้นสุด",
+    "postfix": "ม",
+    "postvalue": "รัศมีสิ้นสุด"
+   },
+   "Damage": {
+    "label": "ความเสียหาย",
+    "postvalue": "ความเสียหาย"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "StatusResistancePercent": {
+    "label": "ต้านทานดีบัฟ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทานดีบัฟ"
+   }
+  }
+ },
+ "upgrade_celestial_guidance": {
+  "name": "เซเลสเชียลเบลสซิง",
+  "desc": "ใช้พลังชำระล้างอันทรงพลังเพื่อรักษาเพื่อนร่วมทีมของคุณทั้งหมดในเกม",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "MinHeal": {
+    "label": "การรักษาขั้นต่ำ",
+    "postvalue": "การรักษาขั้นต่ำ"
+   },
+   "HealPercentAmount": {
+    "label": "จำนวนการรักษา",
+    "postfix": "%",
+    "postvalue": "จำนวนการรักษา"
+   },
+   "Radius": {
+    "label": "รัศมี",
+    "postfix": "ม",
+    "postvalue": "รัศมี"
+   },
+   "BuffDuration": {
+    "label": "ระยะเวลาบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาบัฟ"
+   },
+   "StaminaCooldownReduction": {
+    "label": "การฟื้น​สแตมินา",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "การฟื้น​สแตมินา"
+   },
+   "BuffMoveSpeedBonus": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   }
+  }
+ },
+ "upgrade_eternal_gift": {
+  "name": "อีเทอร์นัลกิฟต์",
+  "desc": "ได้รับบัฟเพิ่มค่าสถานะสุ่มถาวรเป็นระยะ",
+  "sections": {
+   "upgrade_eternal_gift_desc": "ได้รับบัฟเพิ่มค่าสถานะสุ่มถาวรเป็นระยะ",
+   "upgrade_eternal_gift_respawn_desc": "ลดระยะเวลาการเกิดใหม่หลังการตายครั้งต่อไปของคุณ"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "RespawnTime": {
+    "label": "เวลาเกิดใหม่",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "เวลาเกิดใหม่"
+   },
+   "BuffFrequency": {
+    "label": "ความถี่บัฟ",
+    "postfix": "วิ",
+    "postvalue": "ความถี่บัฟ"
+   }
+  }
+ },
+ "upgrade_patrons_blessing": {
+  "name": "มิสติกคอนดูอิต",
+  "desc": "มอบพลังวิญญาณออร่าอันทรงพลังให้กับตัวคุณเอง​และ​เพื่อนร่วมทีม โดยผลกระทบต่อเพื่อนร่วมทีมจะลดลง",
+  "sections": {
+   "upgrade_patrons_blessing_desc": "มอบพลังวิญญาณออร่าอันทรงพลังให้กับตัวคุณเอง​และ​เพื่อนร่วมทีม โดยผลกระทบต่อเพื่อนร่วมทีมจะลดลง",
+   "upgrade_patrons_blessing_proc_desc": "การสร้าง<span class=\"highlight\">ความเสียหาย</span>รุนแรงต่อฮีโร่ศัตรูภายใน {s:DamageThresholdDuration}วิ ทำให้คุณรักษาตัวคุณและเพื่อนร่วมทีมในบริเวณใกล้เคียง"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "Radius": {
+    "label": "รัศมี",
+    "postfix": "ม",
+    "postvalue": "รัศมี"
+   },
+   "TechRangeMultiplier": {
+    "label": "ระยะสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะสกิล"
+   },
+   "TechRadiusMultiplier": {
+    "label": "รัศมี",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "รัศมี"
+   },
+   "CooldownReduction": {
+    "label": "ลดคูลดาวน์สกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ลดคูลดาวน์สกิล"
+   },
+   "AllyPercentage": {
+    "label": "เปอร์เซ็นต์​เพื่อนร่วมทีม",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "เปอร์เซ็นต์​เพื่อนร่วมทีม"
+   },
+   "HealAmount": {
+    "label": "จำนวนการรักษา",
+    "postvalue": "จำนวนการรักษา"
+   },
+   "HealRadius": {
+    "label": "รัศมีการรักษา",
+    "postfix": "ม",
+    "postvalue": "รัศมีการรักษา"
+   },
+   "DamageThreshold": {
+    "label": "ความเสียหายขั้นต่ำ",
+    "postvalue": "ความเสียหายขั้นต่ำ"
+   }
+  }
+ },
+ "upgrade_eldritch_shot": {
+  "name": "​ฮอนทิง​ช็อต​",
+  "desc": "กระสุนนัดถัดไปของคุณจะส่งผลดีบัฟที่ทรงพลัง ซึ่งจะลดความเสียหายที่สร้าง การรักษา และความเร็วในการเคลื่อนที่ของศัตรู นอกจากนี้ยังสร้าง {g:citadel_inline_attribute:'BonusSpiritDamage'} ตามพลังชีวิตที่เหลืออยู่ของเป้าหมาย <br><br>กระสุนดังกล่าวใหญ่กว่าเดิมและเจาะผ่านเป้าหมายต่าง ๆ",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "Radius": {
+    "label": "รัศมี",
+    "postfix": "ม",
+    "postvalue": "รัศมี"
+   },
+   "ProcChance": {
+    "label": "โอกาสทำงาน",
+    "postfix": "%",
+    "postvalue": "โอกาสทำงาน"
+   },
+   "ProcCooldown": {
+    "label": "ความถี่สูงสุด",
+    "postfix": "วิ",
+    "postvalue": "ความถี่สูงสุด"
+   },
+   "BulletRadius": {
+    "label": "รัศมี​กระสุน​",
+    "postfix": "ม",
+    "postvalue": "รัศมี​กระสุน​"
+   },
+   "DebuffDuration": {
+    "label": "ระยะเวลาดีบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาดีบัฟ"
+   },
+   "HealthPctDamage": {
+    "label": "ความเสียหาย​จาก​พลังชีวิตที่เหลืออยู่",
+    "postfix": "%",
+    "postvalue": "ความเสียหาย​จาก​พลังชีวิตที่เหลืออยู่"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "ลดทอนความเสียหายที่สร้าง",
+    "postfix": "%",
+    "postvalue": "ลดทอนความเสียหายที่สร้าง"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "การรักษาที่ได้รับ",
+    "postfix": "%",
+    "postvalue": "การรักษาที่ได้รับ"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "การรักษาที่ได้รับ",
+    "postfix": "%",
+    "postvalue": "การรักษาที่ได้รับ"
+   },
+   "MovementSpeedSlow": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ระยะพุ่งตัว",
+    "postfix": "%",
+    "postvalue": "ระยะพุ่งตัว"
+   }
+  }
+ },
+ "upgrade_cloak_of_opportunity": {
+  "name": "โคลกออฟออปพอร์ทูนิตี",
+  "desc": "บล็อกดีบัฟครั้งถัดไปที่จะ<span class=\"highlight\">ล็อกการเคลื่อนที่ สตัน ล่าม ตรึง ทำให้หลับ หรือทำให้หวาดกลัว</span> และกลายเป็น<span class=\"highlight\">อันสต็อปเอเบิล</span> นอกจากนี้ยังได้รับ<span class=\"highlight\">แบร์ริเออร์</span> และเพิ่ม {g:citadel_inline_attribute:'MoveSpeed'}",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "CombatBarrier": {
+    "label": "แบร์ริเออร์​",
+    "postvalue": "แบร์ริเออร์​"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "BuffDuration": {
+    "label": "ระยะเวลาบัฟ",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาบัฟ"
+   },
+   "StatusImmuneDuration": {
+    "label": "ระยะเวลา​อันสต็อป​เอเบิล​",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา​อันสต็อป​เอเบิล​"
+   }
+  }
+ },
+ "upgrade_runed_gauntlets": {
+  "name": "รูนด์กอนต์เลตส์",
+  "desc": "ทุกครั้งที่คุณโจมตีประชิดรุนแรงโดนศัตรู จะลดคูลดาวน์ที่มีอยู่ของคุณ",
+  "sections": {
+   "upgrade_runed_gauntlets_parry_desc": "ทะลุผ่านการปัดป้อง",
+   "upgrade_runed_gauntlets_desc": "ทุกครั้งที่คุณโจมตีประชิดรุนแรงโดนศัตรู จะลดคูลดาวน์ที่มีอยู่ของคุณ"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "MeleeDistanceScale": {
+    "label": "ระยะโจมตี​ประชิด​รุนแรง",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "ระยะโจมตี​ประชิด​รุนแรง"
+   },
+   "MeleeResistPercent": {
+    "label": "ต้านทาน​โจมตี​ประชิด​",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ต้านทาน​โจมตี​ประชิด​"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "ความเสียหายประชิด",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหาย​ประชิด"
+   },
+   "CooldownReductionOnHitMin": {
+    "label": "ลดต่ำสุด",
+    "postfix": "วิ",
+    "postvalue": "ลดต่ำสุด"
+   },
+   "CooldownReductionOnHitPct": {
+    "label": "ลดคูลดาวน์เมื่อโดน",
+    "postfix": "%",
+    "postvalue": "ลดคูลดาวน์เมื่อโดน"
+   }
+  }
+ },
+ "upgrade_electric_slippers": {
+  "name": "อิเล็กทริกสลิปเปอร์",
+  "desc": "เมื่อสไลด์ จะหลบกระสุน เพิ่มอัตรายิง และสร้างความเสียหายแก่ศัตรูรอบตัวคุณ <span class=\"diminish\"><br><br>คูลดาวน์แยกแต่ละเป้าหมาย</span>",
+  "labels": {
+   "Radius": {
+    "label": "รัศมี",
+    "postfix": "ม",
+    "postvalue": "รัศมี"
+   },
+   "ProcCooldown": {
+    "label": "ความถี่สูงสุด",
+    "postfix": "วิ",
+    "postvalue": "ความถี่สูงสุด"
+   },
+   "Damage": {
+    "label": "ความเสียหาย",
+    "postvalue": "ความเสียหาย"
+   },
+   "SlideScale": {
+    "label": "ระยะสไลด์",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "ระยะสไลด์"
+   },
+   "EvasionWhileSliding": {
+    "label": "หลบหลีกขณะสไลด์",
+    "postfix": "%",
+    "postvalue": "หลบหลีกขณะสไลด์"
+   },
+   "Stamina": {
+    "label": "สแตมินา",
+    "prefix": "{s:sign}",
+    "postvalue": "สแตมินา"
+   },
+   "FireRateWhileSliding": {
+    "label": "อัตรายิงขณะสไลด์",
+    "postfix": "%",
+    "postvalue": "อัตรายิงขณะสไลด์"
+   }
+  }
+ },
+ "upgrade_prism_blast": {
+  "name": "ปริซึมบลาสต์",
+  "desc": "คุณเข้าสู่สภาวะว่างเปล่า และ<span class=\"highlight\">ไม่สามารถถูกเลือกเป็นเป้าหมายการโจมตีได้​และกลายเป็นอมตะ</span>เป็นช่วงระยะเวลาสั้น ๆ ในระหว่างนั้นเลเซอร์จะพุ่งออกมาและหมุนรอบตัวคุณ",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "BeamLength": {
+    "label": "ความยาวลำแสง",
+    "postfix": "ม",
+    "postvalue": "ความยาวลำแสง"
+   },
+   "BeamWidth": {
+    "label": "ความกว้างลำแสง",
+    "postfix": "ม",
+    "postvalue": "ความกว้างลำแสง"
+   },
+   "DPS": {
+    "label": "ความ​เสียหาย​​ต่อ​​วินาที",
+    "postvalue": "ความ​เสียหาย​​ต่อ​​วินาที"
+   },
+   "FloatMoveSpeed": {
+    "label": "ความเร็ว​การลอยกลางอากาศ",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การลอยกลางอากาศ"
+   }
+  }
+ },
+ "upgrade_unstable_concoction": {
+  "name": "อันสเตเบิลคอนค็อกชัน",
+  "desc": "ดื่มน้ำยาที่ทำให้คุณได้รับสถานะ<span class=\"highlight\">อันสต็อป​เอเบิล​</span> และช่วยเพิ่ม<span class=\"highlight\">ความเร็ว พลังชีวิต ความเสียหายอาวุธและวิญญาณ</span>หลังจากผ่านช่วงเวลาสั้น ๆ <span class=\"highlight\">คุณจะตายและระเบิด</span> สตันศัตรูที่อยู่ใกล้เคียงและสร้างความเสียหายตามพลังชีวิตสูงสุดของคุณ หากตายด้วยวิธีนี้จะลดเวลาเกิดใหม่ของคุณ <span class=\"highlight\">{s:RespawnTimeMod}%</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "TechPower": {
+    "label": "พลังวิญญาณ",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ"
+   },
+   "BonusMoveSpeed": {
+    "label": "ความเร็ว​การ​เคลื่อนที่",
+    "prefix": "{s:sign}",
+    "postfix": " ม",
+    "postvalue": "ความเร็ว​การ​เคลื่อนที่"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "MaxHPDamage": {
+    "label": "ความเสียหาย​จาก​พลังชีวิต​สูงสุด",
+    "postfix": "%",
+    "postvalue": "ความเสียหาย​จาก​พลังชีวิต​สูงสุด"
+   },
+   "StunDuration": {
+    "label": "ระยะเวลาสตัน",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาสตัน"
+   },
+   "Radius": {
+    "label": "รัศมี",
+    "postfix": "ม",
+    "postvalue": "รัศมี"
+   }
+  }
+ },
+ "upgrade_shivas_bracelet": {
+  "name": "ฟรอสต์ไบต์ชาร์ม",
+  "desc": "สกิลที่ได้รับการผสานจะมี<span class=\"highlight\">คูลดาวน์ลดลง</span>และได้รับ<span class=\"highlight\">พลังวิญญาณ</span>เพิ่มขึ้น เมื่อสกิลสร้างความเสียหายจะ<span class=\"highlight\">แช่แข็ง</span>เป้าหมายและสร้าง<span class=\"highlight\">ความเสียหายเพิ่มเติม</span> <span class=\"diminish\"><br><br>นับคูลดาวน์แยกตามเป้าหมาย</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "ImbuedCooldownReduction": {
+    "label": "ลดคูลดาวน์สกิลที่ผสาน",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ลดคูลดาวน์สกิลที่ผสาน"
+   },
+   "ImbuedTechPower": {
+    "label": "พลังวิญญาณ​สกิล​ที่ผสาน​",
+    "prefix": "{s:sign}",
+    "postvalue": "พลังวิญญาณ​สกิล​ที่ผสาน​"
+   },
+   "Damage": {
+    "label": "ความเสียหาย",
+    "postvalue": "ความเสียหาย"
+   },
+   "FreezeDuration": {
+    "label": "ระยะเวลาแช่แข็ง",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาแช่แข็ง"
+   }
+  }
+ },
+ "upgrade_shadow_strike": {
+  "name": "แชโดว์สไตรก์",
+  "desc": "เข้าสู่สถานะ<span class=\"highlight\">ล่องหน</span> โดย<span class=\"highlight\">ใช้สแตมินา</span>ที่ไม่มีระยะการตรวจหา <span class=\"highlight\">การโจมตีประชิด</span>ขณะล่องหนจะทำให้คุณ<span class=\"highlight\">ขโมย​กระสุน​และต้านทาน​วิญญาณ​</span>จากศัตรูและสร้าง<span class=\"highlight\">ความเสียหาย​ต่อ​เนื่อง​</span>",
+  "labels": {
+   "AbilityDuration": {
+    "label": "ระยะเวลาล่องหน",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาล่องหน"
+   },
+   "InvisFadeToDuration": {
+    "label": "ดีเลย์การล่องหน",
+    "postfix": "วิ",
+    "postvalue": "ดีเลย์การล่องหน"
+   },
+   "ResistStealAmount": {
+    "label": "ขโมยต้านทาน",
+    "postfix": "%",
+    "postvalue": "ขโมยต้านทาน"
+   },
+   "DPS": {
+    "label": "ความ​เสียหาย​​ต่อ​​วินาที",
+    "postvalue": "ความ​เสียหาย​​ต่อ​​วินาที"
+   },
+   "MaxStacks": {
+    "label": "ซ้อนทับสูงสุด",
+    "postvalue": "ซ้อนทับสูงสุด"
+   },
+   "StealDuration": {
+    "label": "ระยะเวลาขโมย",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลาขโมย"
+   },
+   "Stamina": {
+    "label": "สแตมินา",
+    "prefix": "{s:sign}",
+    "postvalue": "สแตมินา"
+   },
+   "BonusHealth": {
+    "label": "เพิ่มพลังชีวิต",
+    "prefix": "{s:sign}",
+    "postvalue": "เพิ่มพลังชีวิต"
+   }
+  }
+ },
+ "upgrade_bulletshredimbue": {
+  "name": "บัลลิสติก​เอนชานต์เมนต์",
+  "desc": "ผสานสกิลให้มี<span class=\"highlight\">ระยะ</span>เพิ่มขึ้น เมื่อใช้สกิลดังกล่าวสร้างความเสียหาย จะเพิ่ม<span class=\"highlight\">ความเสียหายอาวุธ</span>ของคุณตาม<span class=\"highlight\">จำนวนฮีโร่แตกต่างกันที่โดน</span> ส่งผลลดลงแก่ยูนิตที่ไม่ใช่ฮีโร่",
+  "labels": {
+   "AbilityDuration": {
+    "label": "ระยะเวลา",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลา"
+   },
+   "TechRangeMultiplier": {
+    "label": "ระยะสกิล",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ระยะสกิล"
+   },
+   "TechRadiusMultiplier": {
+    "label": "รัศมี",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "รัศมี"
+   },
+   "WeaponPowerPerStack": {
+    "label": "ความเสียหายอาวุธต่อการซ้อนทับ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธต่อการซ้อนทับ"
+   },
+   "WeaponPowerPerStackNonHero": {
+    "label": "ความเสียหายอาวุธที่ไม่ใช่ฮีโร่",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธที่ไม่ใช่ฮีโร่"
+   },
+   "NonHeroStackLimit": {
+    "label": "ขีดจำกัดการซ้อนทับยูนิตที่ไม่ใช่ฮีโร่",
+    "postvalue": "ขีดจำกัดการซ้อนทับยูนิตที่ไม่ใช่ฮีโร่"
+   }
+  }
+ },
+ "upgrade_rechargingbullets": {
+  "name": "รีชาร์จจิงรัช",
+  "desc": "เมื่อสร้าง {g:citadel_inline_attribute:'WeaponDamage'} รุนแรงจะเติมชาร์จให้กับ<span class=\"highlight\">สกิล​ที่มีชาร์จ​ของคุณทุกสกิล</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "คูลดาวน์",
+    "postfix": "วิ",
+    "postvalue": "คูลดาวน์"
+   },
+   "BonusClipSizePercent": {
+    "label": "กระสุนสูงสุด",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "กระสุนสูงสุด"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "ความเสียหายอาวุธ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ความเสียหายอาวุธ"
+   },
+   "DamageThreshold": {
+    "label": "ความเสียหายขั้นต่ำ",
+    "postvalue": "ความเสียหายขั้นต่ำ"
+   },
+   "DamageWindow": {
+    "label": "ช่วงเวลา",
+    "postfix": "วิ",
+    "postvalue": "ช่วงเวลา"
+   }
+  }
+ },
+ "upgrade_goose_egg": {
+  "name": "โกลเดน​กูส​เอ้ก",
+  "desc": "ฟักไข่เพื่อรับ<span class=\"highlight\">โซลส์</span>และ<span class=\"highlight\">บัฟถาวร</span><br><br>ยิ่งถือไข่ไว้นานเท่าไหร่ มูลค่าของไข่ก็จะยิ่งเพิ่มขึ้น<br><br><span class=\"diminish\">รับบัฟถาวร 1 บัฟต่อ {s:BonusBuffsPerGold} โซลส์ที่รวบรวมได้เมื่อฟักไข่",
+  "labels": {
+   "AbilityChannelTime": {
+    "label": "ระยะเวลายืนร่าย",
+    "postfix": "วิ",
+    "postvalue": "ระยะเวลายืนร่าย"
+   },
+   "BonusGoldPerMinute": {
+    "postvalue": "ค่าโซลส์ต่อนาที"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "ลดทอนความเสียหายที่สร้าง",
+    "postfix": "%",
+    "postvalue": "ลดทอนความเสียหายที่สร้าง"
+   },
+   "BonusSprintSpeed": {
+    "label": "ความเร็ว​การวิ่ง",
+    "prefix": "{s:sign}",
+    "postfix": "ม",
+    "postvalue": "ความเร็ว​การวิ่ง"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้",
+    "prefix": "{s:sign}",
+    "postvalue": "ฟื้นฟู​พลังชีวิตนอกการต่อสู้"
+   }
+  }
+ }
+}

@@ -1,0 +1,6330 @@
+{
+ "upgrade_clip_size": {
+  "name": "基礎拡張マガジン",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "最大弾数",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "最大弾数"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   }
+  }
+ },
+ "upgrade_non_player_bonus": {
+  "name": "モンスターラウンド",
+  "labels": {
+   "NonPlayerBonusWeaponPower": {
+    "label": "対NPC武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "対NPC武器ダメージ"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   },
+   "NonPlayerBulletResist": {
+    "label": "対NPC弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "対NPC弾薬耐性"
+   }
+  }
+ },
+ "upgrade_non_player_bonus_sacrifice": {
+  "name": "サクリファイス",
+  "desc": "敵NPC1体を対象にする。対象をキルして<span class=\"highlight\">{s:BonusSoulsPct}%の追加ソウル</span>を獲得し、長時間持続する強力なバフを獲得する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "対NPC武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "対NPC武器ダメージ"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   },
+   "NonPlayerBulletResist": {
+    "label": "対NPC弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "対NPC弾薬耐性"
+   },
+   "BonusSoulsPct": {
+    "label": "追加ソウル",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "追加ソウル"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "BonusAbilityCharges": {
+    "label": "アビリティ追加チャージ",
+    "prefix": "{s:sign}",
+    "postvalue": "アビリティ追加チャージ"
+   },
+   "TechRangeMultiplier": {
+    "label": "アビリティ範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ範囲"
+   },
+   "TechRadiusMultiplier": {
+    "label": "範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "範囲"
+   }
+  }
+ },
+ "upgrade_chain_lightning": {
+  "name": "テスラバレット",
+  "desc": "弾薬が一定確率で、対象に<span class=\"highlight\">感電</span>ダメージを与える。<span class=\"highlight\">感電</span>ダメージは付近にいる敵に連鎖する",
+  "labels": {
+   "ProcCooldown": {
+    "label": "最大頻度",
+    "postfix": "秒",
+    "postvalue": "最大頻度"
+   },
+   "DamagePerChain": {
+    "label": "感電ダメージ",
+    "postvalue": "感電ダメージ"
+   },
+   "BonusPerChain": {
+    "label": "連鎖時ダメージ",
+    "postvalue": "連鎖時ダメージ"
+   },
+   "ChainRadius": {
+    "label": "連鎖範囲",
+    "postfix": "m",
+    "postvalue": "連鎖範囲"
+   },
+   "ProcChance": {
+    "label": "プロック確率",
+    "postfix": "%",
+    "postvalue": "プロック確率"
+   },
+   "ChainCount": {
+    "label": "最大連鎖回数",
+    "postvalue": "最大連鎖回数"
+   }
+  }
+ },
+ "upgrade_capacitor": {
+  "name": "コンデンサー",
+  "desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}ダメージ</span>を与える発射物を射出する。発射物は時間経過で回復する強力なスロウを付与する。また、対象は<span class=\"highlight\">スタミナが使用できなくなり</span>、<span class=\"highlight\">移動に関連するアイテムやアビリティ</span>が<span class=\"highlight\">サイレンス</span>状態になる",
+  "sections": {
+   "upgrade_chain_lightning_desc": "弾薬が一定確率で、対象に<span class=\"highlight\">感電</span>ダメージを与える。<span class=\"highlight\">感電</span>ダメージは付近にいる敵に連鎖する",
+   "upgrade_capacitor_desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}ダメージ</span>を与える発射物を射出する。発射物は時間経過で回復する強力なスロウを付与する。また、対象は<span class=\"highlight\">スタミナが使用できなくなり</span>、<span class=\"highlight\">移動に関連するアイテムやアビリティ</span>が<span class=\"highlight\">サイレンス</span>状態になる"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "ProcCooldown": {
+    "label": "最大頻度",
+    "postfix": "秒",
+    "postvalue": "最大頻度"
+   },
+   "DamagePerChain": {
+    "label": "感電ダメージ",
+    "postvalue": "感電ダメージ"
+   },
+   "BonusPerChain": {
+    "label": "連鎖時ダメージ",
+    "postvalue": "連鎖時ダメージ"
+   },
+   "ChainRadius": {
+    "label": "連鎖範囲",
+    "postfix": "m",
+    "postvalue": "連鎖範囲"
+   },
+   "ProcChance": {
+    "label": "プロック確率",
+    "postfix": "%",
+    "postvalue": "プロック確率"
+   },
+   "ChainCount": {
+    "label": "最大連鎖回数",
+    "postvalue": "最大連鎖回数"
+   },
+   "Damage": {
+    "label": "ダメージ",
+    "postvalue": "ダメージ"
+   },
+   "MaxSlowPercent": {
+    "label": "最大移動速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "最大移動速度"
+   },
+   "SlowDuration": {
+    "label": "スロウ継続時間",
+    "postfix": "秒",
+    "postvalue": "スロウ継続時間"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   }
+  }
+ },
+ "upgrade_hollow_point_rounds": {
+  "name": "ホロウポイント",
+  "desc": "自身の<span class=\"highlight\">HPが{s:LifeThreshold}%を上回っている</span>間、追加<span class=\"highlight\">武器ダメージ</span>を与え、弾薬が敵の<span class=\"highlight\">弾薬耐性</span>を低下させる",
+  "labels": {
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "BulletArmorReduction": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "DebuffDuration": {
+    "label": "デバフ継続時間",
+    "postfix": "秒",
+    "postvalue": "デバフ継続時間"
+   }
+  }
+ },
+ "upgrade_pristine_emblem": {
+  "name": "オープニングラウンド",
+  "desc": "<span class=\"highlight\">HPが{s:EnemyLifeThreshold}%を上回る敵</span>に対する攻撃が追加で<span class=\"highlight\">武器ダメージ</span>を与える",
+  "labels": {
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "EnemyLifeThreshold": {
+    "postfix": "%"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "弾速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾速"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "BaseAttackDamagePercentBonus": {
+    "label": "武器ダメージ",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   }
+  }
+ },
+ "upgrade_high_velocity_mag": {
+  "name": "ハイスピードラウンド",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "弾速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾速"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   }
+  }
+ },
+ "upgrade_lifestrike_gauntlets": {
+  "name": "メレーライフスティール",
+  "desc": "次の<span class=\"highlight\">近接</span>攻撃が<span class=\"highlight\">HPを回復</span>する<span class=\"diminish\"><br><br>非ヒーローに対しては回復量が{s:NonHeroHealPct}%に低下する<br>近接弱攻撃の場合はクールダウンが{s:LightMeleeCooldownMult}倍になる</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "近接ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近接ダメージ"
+   },
+   "LifestrikeHeal": {
+    "label": "近接攻撃時の回復量",
+    "postvalue": "近接攻撃時の回復量"
+   }
+  }
+ },
+ "upgrade_melee_rebuttal": {
+  "name": "プロテスト",
+  "desc": "敵ヒーローへの<span class=\"highlight\">パリィ</span>に成功すると、パリィしたダメージ分、自身のHPを<span class=\"highlight\">回復</span>し、対象にそのダメージを与える。また、一時的に<span class=\"highlight\">ダメージ</span>が上昇する",
+  "labels": {
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "ParryCooldownReduction": {
+    "label": "パリィ クールダウン",
+    "prefix": "-",
+    "postfix": "秒",
+    "postvalue": "パリィ クールダウン"
+   },
+   "BuffDuration": {
+    "label": "バフ継続時間",
+    "postfix": "秒",
+    "postvalue": "バフ継続時間"
+   },
+   "BonusDamagePercent": {
+    "label": "追加ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "追加ダメージ"
+   },
+   "ParrySuccessHealPercentage": {
+    "label": "回復変換率",
+    "postfix": "%",
+    "postvalue": "回復変換率"
+   },
+   "MeleeResistPercent": {
+    "label": "近接攻撃耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近接攻撃耐性"
+   }
+  }
+ },
+ "upgrade_counterspell": {
+  "name": "カウンタースペル",
+  "desc": "次のパリィが<span class=\"highlight\">ダメージを防ぎ、敵のアビリティやアイテムによる効果を防ぐ</span>ようになる。スペルパリィに成功するとHPを{g:citadel_inline_attribute:'Heal'}し、{g:citadel_inline_attribute:'MoveSpeed'}と{g:citadel_inline_attribute:'Spirit'}を獲得する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "SpiritPower": {
+    "label": "スピリットパワー",
+    "prefix": "+",
+    "postvalue": "スピリットパワー"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   },
+   "BuffDuration": {
+    "label": "バフ継続時間",
+    "postfix": "秒",
+    "postvalue": "バフ継続時間"
+   },
+   "SpellParryDuration": {
+    "label": "スペルパリィ継続時間",
+    "postfix": "秒",
+    "postvalue": "スペルパリィ継続時間"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "SpiritPowerInnate": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "HealOnSuccess": {
+    "label": "回復",
+    "postvalue": "回復"
+   }
+  }
+ },
+ "upgrade_weighted_shots": {
+  "name": "ヘヴィショット",
+  "desc": "弾薬が命中した敵に<span class=\"highlight\">スロウ</span>を蓄積するようになる",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "StatusResistancePercent": {
+    "label": "デバフ耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "デバフ耐性"
+   },
+   "StaminaCooldownReduction": {
+    "label": "スタミナ回復",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スタミナ回復"
+   },
+   "SlowPercent": {
+    "label": "移動速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移動速度"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ダッシュ距離",
+    "postfix": "%",
+    "postvalue": "ダッシュ距離"
+   },
+   "SlowDuration": {
+    "label": "スロウ継続時間",
+    "postfix": "秒",
+    "postvalue": "スロウ継続時間"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   }
+  }
+ },
+ "upgrade_close_range": {
+  "name": "クローズクォーター",
+  "desc": "対象が<span class=\"highlight\">近距離</span>にいる場合、追加で<span class=\"highlight\">武器ダメージ</span>を与える",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "近距離",
+    "postfix": "m",
+    "postvalue": "近距離"
+   },
+   "MeleeResistPercent": {
+    "label": "近接攻撃耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近接攻撃耐性"
+   }
+  }
+ },
+ "upgrade_long_range": {
+  "name": "ロングレンジ",
+  "desc": "対象と<span class=\"highlight\">一定距離離れている</span>場合、追加で<span class=\"highlight\">武器ダメージ</span>を与える",
+  "labels": {
+   "LongRangeBonusWeaponPower": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "最小距離",
+    "postfix": "m",
+    "postvalue": "最小距離"
+   },
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   },
+   "BonusAttackRangePercent": {
+    "label": "武器ダメージ減衰距離",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ減衰距離"
+   }
+  }
+ },
+ "upgrade_slowing_bullets": {
+  "name": "スロウバレット",
+  "desc": "弾薬が命中した敵に<span class=\"highlight\">スロウ</span>を蓄積するようになる",
+  "labels": {
+   "SlowPercent": {
+    "label": "移動速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移動速度"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ダッシュ距離",
+    "postfix": "%",
+    "postvalue": "ダッシュ距離"
+   },
+   "SlowDuration": {
+    "label": "スロウ継続時間",
+    "postfix": "秒",
+    "postvalue": "スロウ継続時間"
+   }
+  }
+ },
+ "upgrade_inhibitor": {
+  "name": "インヒビター",
+  "desc": "弾薬が対象に<span class=\"highlight\">与えるダメージ</span>低下を蓄積させる。また、<span class=\"highlight\">回復阻害</span>を付与する",
+  "labels": {
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "DebuffDuration": {
+    "label": "デバフ継続時間",
+    "postfix": "秒",
+    "postvalue": "デバフ継続時間"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "ダメージ低下",
+    "postfix": "%",
+    "postvalue": "ダメージ低下"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "被回復量",
+    "postfix": "%",
+    "postvalue": "被回復量"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "被回復量",
+    "postfix": "%",
+    "postvalue": "被回復量"
+   }
+  }
+ },
+ "upgrade_tech_defense_shredders": {
+  "name": "スピリットシュレッダー",
+  "desc": "弾薬が対象の<span class=\"highlight\">スピリット耐性</span>を低下させるデバフを付与するようになる。自分と味方は、デバフ状態の対象に対して<span class=\"highlight\">スピリットライフスティール</span>を獲得する",
+  "labels": {
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "DebuffDuration": {
+    "label": "デバフ継続時間",
+    "postfix": "秒",
+    "postvalue": "デバフ継続時間"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "スピリットライフスティール",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリットライフスティール"
+   }
+  }
+ },
+ "upgrade_dps_aura": {
+  "name": "ヒロイックオーラ",
+  "desc": "付近にいる味方に<span class=\"highlight\">弾薬耐性</span>を付与する",
+  "sections": {
+   "upgrade_dps_aura_desc": "付近にいる味方に<span class=\"highlight\">弾薬耐性</span>を付与する",
+   "upgrade_dps_aura_active_desc": "自分自身と付近にいる味方の<span class=\"highlight\">{g:citadel_inline_attribute:'MoveSpeed'}</span>と<span class=\"highlight\">{g:citadel_inline_attribute:'FireRate'}</span>を上昇させる。<span class=\"highlight\">トルーパー</span>に対しては効果が2倍になる"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "Radius": {
+    "label": "範囲",
+    "postfix": "m",
+    "postvalue": "範囲"
+   },
+   "ActiveRadius": {
+    "label": "有効範囲",
+    "postfix": "m",
+    "postvalue": "有効範囲"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "移動速度"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   }
+  }
+ },
+ "upgrade_targeted_silence": {
+  "name": "サイレンスウェーブ",
+  "desc": "膨張する発射物を射出する。発射体は敵に着弾ダメージを与え、短い間<span class=\"highlight\">サイレンス</span>状態にする<br><br><span class=\"diminish\">サイレンス状態は詠唱アビリティを中断しない</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "Damage": {
+    "label": "ダメージ",
+    "postvalue": "ダメージ"
+   }
+  }
+ },
+ "upgrade_proc_silence": {
+  "name": "サイレンサー",
+  "desc": "弾薬が<span class=\"highlight\">サイレンス</span>を蓄積するようになる。サイレンス状態が終了した後の<span class=\"highlight\">{s:ImmunityDuration}秒間</span>、対象は蓄積の効果を受けない",
+  "sections": {
+   "upgrade_proc_silence_debuff_desc": "弾薬が命中した対象の<span class=\"highlight\">与えるスピリットダメージ</span>が低下する",
+   "upgrade_proc_silence_desc": "弾薬が<span class=\"highlight\">サイレンス</span>を蓄積するようになる。サイレンス状態が終了した後の<span class=\"highlight\">{s:ImmunityDuration}秒間</span>、対象は蓄積の効果を受けない"
+  },
+  "labels": {
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "TechDamageReduction": {
+    "label": "スピリットダメージ低下",
+    "postfix": "%",
+    "postvalue": "スピリットダメージ低下"
+   },
+   "SilenceDuration": {
+    "label": "サイレンス継続時間",
+    "postfix": "秒",
+    "postvalue": "サイレンス継続時間"
+   },
+   "DebuffDuration": {
+    "label": "デバフ継続時間",
+    "postfix": "秒",
+    "postvalue": "デバフ継続時間"
+   },
+   "ImmunityDuration": {
+    "label": "無効継続時間",
+    "postfix": "秒",
+    "postvalue": "無効継続時間"
+   }
+  }
+ },
+ "upgrade_berserker": {
+  "name": "バーサーカー",
+  "desc": "継続的にダメージを受けると<span class=\"highlight\">武器ダメージ</span>が上昇する",
+  "labels": {
+   "DamageDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "DamageToStack": {
+    "label": "スタックに必要な被ダメージ",
+    "postvalue": "スタックに必要な被ダメージ"
+   },
+   "WeaponPowerPerStack": {
+    "label": "武器ダメージ／スタック",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ／スタック"
+   },
+   "MaxStacks": {
+    "label": "最大スタック",
+    "postvalue": "最大スタック"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   }
+  }
+ },
+ "upgrade_fervor": {
+  "name": "フレンジー",
+  "desc": "自身の<span class=\"highlight\">HPが{s:LowHealthThreshold}%を下回っている</span>間、一定時間ステータスが上昇し、すでに自身に付与されているデバフが軽減される",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "LowHealthThreshold": {
+    "label": "HPしきい値",
+    "postfix": "%",
+    "postvalue": "HPしきい値"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "BulletLifestealPercent": {
+    "label": "弾薬ライフスティール",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬ライフスティール"
+   },
+   "FervorMovespeed": {
+    "label": "移動速度",
+    "postfix": " m／秒",
+    "postvalue": "移動速度"
+   },
+   "FervorFireRate": {
+    "label": "発射速度",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "FervorStatusResistancePercent": {
+    "label": "デバフ耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "デバフ耐性"
+   }
+  }
+ },
+ "upgrade_siphon_bullets": {
+  "name": "サイフォンバレット",
+  "desc": "弾薬が一時的に敵の<span class=\"highlight\">最大HPを奪う</span>。敵のHPは、デバフ効果が切れると元に戻る",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "MaxStacks": {
+    "label": "最大スタック",
+    "postvalue": "最大スタック"
+   },
+   "StealDuration": {
+    "label": "スティール継続時間",
+    "postfix": "秒",
+    "postvalue": "スティール継続時間"
+   },
+   "ProcCooldown": {
+    "label": "最大頻度",
+    "postfix": "秒",
+    "postvalue": "最大頻度"
+   },
+   "HealthStealPctHero": {
+    "label": "最大HP スティール",
+    "postfix": "%",
+    "postvalue": "最大HP スティール"
+   }
+  }
+ },
+ "upgrade_headshot_booster": {
+  "name": "ヘッドショットブースター",
+  "desc": "敵ヒーローへの次の<span class=\"highlight\">ヘッドショット</span>が、{g:citadel_inline_attribute:'BonusWeaponDamage'}を与える",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "HeadShotBonusDamage": {
+    "label": "ヘッドショット追加ダメージ",
+    "prefix": "{s:sign}",
+    "postvalue": "ヘッドショット追加ダメージ"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "ProcChance": {
+    "label": "プロック確率",
+    "postfix": "%",
+    "postvalue": "プロック確率"
+   }
+  }
+ },
+ "upgrade_headshot_booster2": {
+  "name": "イグゾーストヘッドショット",
+  "desc": "<span class=\"highlight\">ヘッドショット</span>を命中させると、その対象の<span class=\"highlight\">弾薬耐性</span>を低下させる",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "BulletResistReduction": {
+    "label": "弾薬耐性",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "DebuffDuration": {
+    "label": "デバフ継続時間",
+    "postfix": "秒",
+    "postvalue": "デバフ継続時間"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_sharpshooter": {
+  "name": "シャープシューター",
+  "desc": "対象と<span class=\"highlight\">一定距離離れている</span>場合、追加で<span class=\"highlight\">武器ダメージ</span>を与える",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "LongRangeBonusWeaponPower": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "最小距離",
+    "postfix": "m",
+    "postvalue": "最小距離"
+   },
+   "BonusAttackRangePercent": {
+    "label": "武器ダメージ減衰距離",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ減衰距離"
+   },
+   "BonusZoomPercent": {
+    "label": "武器ズーム",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ズーム"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   },
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "弾速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾速"
+   }
+  }
+ },
+ "upgrade_headhunter": {
+  "name": "ヘッドハンター",
+  "desc": "敵ヒーローへの次の<span class=\"highlight\">ヘッドショット</span>が、{g:citadel_inline_attribute:'BonusWeaponDamage'}を与え、自身を{g:citadel_inline_attribute:'Heal'}し、{g:citadel_inline_attribute:'BonusMoveSpeed'}を短時間付与する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "HeadShotBonusDamage": {
+    "label": "ヘッドショット追加ダメージ",
+    "prefix": "{s:sign}",
+    "postvalue": "ヘッドショット追加ダメージ"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "HealPercentPerHeadshot": {
+    "label": "ヘッドショット時の回復量",
+    "postfix": "%",
+    "postvalue": "ヘッドショット時の回復量"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "移動速度継続時間",
+    "postfix": "秒",
+    "postvalue": "移動速度継続時間"
+   },
+   "ProcChance": {
+    "label": "プロック確率",
+    "postfix": "%",
+    "postvalue": "プロック確率"
+   }
+  }
+ },
+ "upgrade_spellslinger_headshots": {
+  "name": "スピリットキラー",
+  "desc": "弾薬が対象の<span class=\"highlight\">スピリット耐性</span>を低下させるデバフを付与するようになる。自分と味方は、デバフ状態の対象に対して<span class=\"highlight\">スピリットライフスティール</span>を獲得する",
+  "sections": {
+   "upgrade_spellslinger_headshots_part1_desc": "弾薬が対象の<span class=\"highlight\">スピリット耐性</span>を低下させるデバフを付与するようになる。自分と味方は、デバフ状態の対象に対して<span class=\"highlight\">スピリットライフスティール</span>を獲得する",
+   "upgrade_spellslinger_headshots_part2_desc": "<span class=\"highlight\">ヘッドショット</span>時に、対象の<span class=\"highlight\">スピリット耐性</span>をさらに低下させる"
+  },
+  "labels": {
+   "ProcCooldown": {
+    "label": "最大頻度",
+    "postfix": "秒",
+    "postvalue": "最大頻度"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "MaxStacks": {
+    "label": "最大スタック",
+    "postvalue": "最大スタック"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "スピリットライフスティール",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリットライフスティール"
+   },
+   "MagicResistReduction": {
+    "label": "ヘッドショット時のスピリット耐性低下",
+    "postfix": "%",
+    "postvalue": "ヘッドショット時のスピリット耐性低下"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "DebuffDuration": {
+    "label": "デバフ継続時間",
+    "postfix": "秒",
+    "postvalue": "デバフ継続時間"
+   }
+  }
+ },
+ "upgrade_banshee_slugs": {
+  "name": "クリップリングショット",
+  "desc": "<span class=\"highlight\">ヘッドショット</span>を命中させると、その対象の<span class=\"highlight\">弾薬耐性とスピリット耐性、被回復量</span>を減少させる",
+  "labels": {
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "BulletResistReduction": {
+    "label": "弾薬耐性",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "MagicResistReduction": {
+    "label": "スピリット耐性",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "被回復量",
+    "postfix": "%",
+    "postvalue": "被回復量"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "被回復量",
+    "postfix": "%",
+    "postvalue": "被回復量"
+   },
+   "DebuffDuration": {
+    "label": "デバフ継続時間",
+    "postfix": "秒",
+    "postvalue": "デバフ継続時間"
+   }
+  }
+ },
+ "upgrade_crackshot": {
+  "name": "ミスティックショット",
+  "desc": "次の弾薬が追加{g:citadel_inline_attribute:'SpiritDamage'}を与える",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "Radius": {
+    "label": "範囲",
+    "postfix": "m",
+    "postvalue": "範囲"
+   },
+   "ProcChance": {
+    "label": "プロック確率",
+    "postfix": "%",
+    "postvalue": "プロック確率"
+   },
+   "ProcCooldown": {
+    "label": "最大頻度",
+    "postfix": "秒",
+    "postvalue": "最大頻度"
+   },
+   "ProcBonusMagicDamage": {
+    "label": "スピリットダメージ",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットダメージ"
+   },
+   "SpiritPower": {
+    "label": "スピリットパワー",
+    "prefix": "+",
+    "postvalue": "スピリットパワー"
+   }
+  }
+ },
+ "upgrade_critshot": {
+  "name": "ラッキーショット",
+  "desc": "一定確率で弾薬が強化される。強化弾薬はヒット時に<span class=\"highlight\">追加で武器ダメージ</span>を与える<br><span class=\"diminish\">追加ダメージにはクリティカルが乗らない</span>",
+  "labels": {
+   "Radius": {
+    "label": "範囲",
+    "postfix": "m",
+    "postvalue": "範囲"
+   },
+   "ProcChance": {
+    "label": "プロック確率",
+    "postfix": "%",
+    "postvalue": "プロック確率"
+   },
+   "CritDamagePercent": {
+    "label": "追加武器ダメージ",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "追加武器ダメージ"
+   },
+   "BonusClipSizePercent": {
+    "label": "最大弾数",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "最大弾数"
+   }
+  }
+ },
+ "upgrade_close_quarter_combat": {
+  "name": "ポイントブランク",
+  "desc": "対象が<span class=\"highlight\">近距離</span>にいる場合、<span class=\"highlight\">武器ダメージ</span>が上昇し、弾薬が<span class=\"highlight\">スロウ</span>を付与する",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "SlowPercent": {
+    "label": "移動速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移動速度"
+   },
+   "SlowDuration": {
+    "label": "スロウ継続時間",
+    "postfix": "秒",
+    "postvalue": "スロウ継続時間"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "近距離",
+    "postfix": "m",
+    "postvalue": "近距離"
+   },
+   "MeleeResistPercent": {
+    "label": "近接攻撃耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近接攻撃耐性"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_toxic_bullets": {
+  "name": "トキシックバレット",
+  "desc": "弾薬が敵に<span class=\"highlight\">出血</span>を蓄積するようになる。出血状態の敵は時間経過で<span class=\"highlight\">最大HP</span>の<span class=\"highlight\">一定割合</span>を失う。また、出血状態の対象の<span class=\"highlight\">被回復量</span>を減少させる",
+  "labels": {
+   "DotHealthPercent": {
+    "label": "出血ダメージ",
+    "postfix": "% DPS",
+    "postvalue": "出血ダメージ"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "被回復量",
+    "postfix": "%",
+    "postvalue": "被回復量"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "被回復量",
+    "postfix": "%",
+    "postvalue": "被回復量"
+   }
+  }
+ },
+ "upgrade_ricochet": {
+  "name": "リコシェ",
+  "desc": "対象にヒットした弾薬が、付近にいる敵に<span class=\"highlight\">跳弾</span>する。跳弾は<span class=\"highlight\">弾薬ヒット時効果を発生</span>させ、<span class=\"highlight\">元ダメージに応じたダメージを与える</span>",
+  "labels": {
+   "RicochetDamagePercent": {
+    "label": "跳弾ダメージ",
+    "postfix": "%",
+    "postvalue": "跳弾ダメージ"
+   },
+   "RicochetRadius": {
+    "label": "跳弾範囲",
+    "postfix": "m",
+    "postvalue": "跳弾範囲"
+   },
+   "RicochetTargets": {
+    "label": "跳弾対象",
+    "postvalue": "跳弾対象"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   }
+  }
+ },
+ "upgrade_health": {
+  "name": "エクストラヘルス",
+  "labels": {
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_vampire": {
+  "name": "バレットライフスティール",
+  "labels": {
+   "BulletLifestealPercent": {
+    "label": "弾薬ライフスティール",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬ライフスティール"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   }
+  }
+ },
+ "upgrade_debuff_reducer": {
+  "name": "デバフリデューサー",
+  "desc": "付与された状態異常の<span class=\"highlight\">継続時間</span>が短くなる",
+  "labels": {
+   "StatusResistancePercent": {
+    "label": "デバフ耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "デバフ耐性"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_reduce_debuff_duration": {
+  "name": "ディスペルマジック",
+  "desc": "<span class=\"highlight\">アルティメット以外で付与されたすべての状態異常を解除する</span>。何らかの状態異常を解除すると<span class=\"highlight\">HPを回復</span>し、<span class=\"highlight\">移動速度が上昇</span>する<br><span class=\"diminish\">スタン状態や睡眠状態の間は使用できない</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "移動速度"
+   },
+   "BuffDuration": {
+    "label": "バフ継続時間",
+    "postfix": "秒",
+    "postvalue": "バフ継続時間"
+   },
+   "HealOnActivate": {
+    "label": "回復量",
+    "postvalue": "回復量"
+   }
+  }
+ },
+ "upgrade_tech_purge": {
+  "name": "スピリットレジリエンス",
+  "desc": "自身の<span class=\"highlight\">HPが{s:HealthThreshold}%を下回っている</span>間、追加のスピリット耐性を獲得する",
+  "labels": {
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   }
+  }
+ },
+ "upgrade_improved_bullet_armor": {
+  "name": "バレットレジリエンス",
+  "desc": "自身の<span class=\"highlight\">HPが{s:HealthThreshold}%を下回っている</span>間、追加の<span class=\"highlight\">弾薬耐性</span>を獲得する",
+  "labels": {
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   }
+  }
+ },
+ "upgrade_metal_skin": {
+  "name": "メタルスキン",
+  "desc": "<span class=\"highlight\">弾薬を無効化</span>する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "ActiveMoveSpeedPenalty": {
+    "label": "移動速度ペナルティ",
+    "postfix": "m",
+    "postvalue": "移動速度ペナルティ"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ダッシュ距離",
+    "postfix": "%",
+    "postvalue": "ダッシュ距離"
+   },
+   "GravityScale": {
+    "label": "重力スケール",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "重力スケール"
+   }
+  }
+ },
+ "upgrade_healing_booster": {
+  "name": "ヒーリングブースター",
+  "desc": "自身の<span class=\"highlight\">回復効果</span>が上昇する",
+  "labels": {
+   "HealAmpCastPercent": {
+    "label": "与回復量",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "与回復量"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   }
+  }
+ },
+ "upgrade_chonky": {
+  "name": "フォルティチュード",
+  "desc": "一定時間ダメージを受けないと、リジェネを獲得する",
+  "sections": {
+   "upgrade_chonky_desc": "一定時間ダメージを受けないと、リジェネを獲得する",
+   "upgrade_chonky_high_health_passive_desc": "自身の<span class=\"highlight\">HPが{s:HealthThreshold}%を上回っている</span>間、<span class=\"highlight\">移動速度</span>が上昇する"
+  },
+  "labels": {
+   "RestoreDelay": {
+    "label": "復元ディレイ",
+    "prefix": "{s:sign}",
+    "postfix": " 秒",
+    "postvalue": "復元ディレイ"
+   },
+   "HealLifePercentOutOfCombat": {
+    "label": "最大HPリジェネ",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "最大HPリジェネ"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_damage_recycler": {
+  "name": "ライフドレイン",
+  "desc": "敵から付与される<span class=\"highlight\">回復阻害</span>の効果を軽減する",
+  "labels": {
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "スピリットライフスティール",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリットライフスティール"
+   },
+   "BulletLifestealPercent": {
+    "label": "弾薬ライフスティール",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬ライフスティール"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_sprint_booster": {
+  "name": "スプリントブーツ",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   }
+  }
+ },
+ "upgrade_trophy_collector": {
+  "name": "トロフィーコレクター",
+  "desc": "<span class=\"highlight\">アシストかキル</span>を獲得するたび、追加の<span class=\"highlight\">スプリント</span>、<span class=\"highlight\">アビリティ範囲</span>、<span class=\"highlight\">パッシブソウル生成</span>を獲得する。この効果はスタックし、デス後も継続する",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   },
+   "StackingBonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   },
+   "StackingTechRangeMultiplier": {
+    "label": "アビリティ範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ範囲"
+   },
+   "StackingGoldPerMinute": {
+    "label": "ソウル／分",
+    "postvalue": "ソウル／分"
+   },
+   "MaxStacks": {
+    "label": "最大スタック",
+    "postvalue": "最大スタック"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "対NPC武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "対NPC武器ダメージ"
+   }
+  }
+ },
+ "upgrade_cardio_calibrator": {
+  "name": "ウィングブーツ",
+  "desc": "敵による<span class=\"highlight\">移動速度</span>ペナルティの効果を軽減する",
+  "labels": {
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   },
+   "SlowResistancePercent": {
+    "label": "スロウ耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スロウ耐性"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   }
+  }
+ },
+ "upgrade_superior_stamina": {
+  "name": "スタミナマスタリー",
+  "desc": "着地前に<span class=\"highlight\">空中ジャンプ</span>と<span class=\"highlight\">空中ダッシュ</span>が追加で1回使用できるようになる",
+  "labels": {
+   "Stamina": {
+    "label": "スタミナ",
+    "prefix": "{s:sign}",
+    "postvalue": "スタミナ"
+   },
+   "StaminaCooldownReduction": {
+    "label": "スタミナ回復",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スタミナ回復"
+   },
+   "AirMoveIncreasePercent": {
+    "label": "空中ジャンプ／ダッシュ距離",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "空中ジャンプ／ダッシュ距離"
+   }
+  }
+ },
+ "upgrade_rapid_rounds": {
+  "name": "ラピッドラウンド",
+  "labels": {
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   }
+  }
+ },
+ "upgrade_improved_stamina": {
+  "name": "エクストラスタミナ",
+  "labels": {
+   "Stamina": {
+    "label": "スタミナ",
+    "prefix": "{s:sign}",
+    "postvalue": "スタミナ"
+   },
+   "StaminaCooldownReduction": {
+    "label": "スタミナ回復",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スタミナ回復"
+   }
+  }
+ },
+ "upgrade_bullet_armor_reduction_aura": {
+  "name": "ハンターオーラ",
+  "desc": "付近にいる敵の<span class=\"highlight\">弾薬耐性と発射速度</span>を低下させる。付近にいるのが敵ヒーロー1人だけの場合、この<span class=\"highlight\">効果量は2倍</span>になる",
+  "labels": {
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "Radius": {
+    "label": "範囲",
+    "postfix": "m",
+    "postvalue": "範囲"
+   },
+   "BulletArmorReduction": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "FireRateSlow": {
+    "label": "発射速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   }
+  }
+ },
+ "upgrade_grit": {
+  "name": "不屈の心",
+  "desc": "短時間、<span class=\"highlight\">バリア</span>を獲得する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "CombatBarrier": {
+    "label": "バリア",
+    "postvalue": "バリア"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   },
+   "BarrierDuration": {
+    "label": "バリア継続時間",
+    "postfix": "秒",
+    "postvalue": "バリア継続時間"
+   }
+  }
+ },
+ "upgrade_weapon_shielding": {
+  "name": "ウェポンシールド",
+  "desc": "短時間内に敵ヒーローから一定以上の{g:citadel_inline_attribute:'WeaponDamage'}を受けると、<span class=\"highlight\">バリア</span>を獲得する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "DamageWindow": {
+    "label": "判定時間",
+    "postfix": "秒",
+    "postvalue": "判定時間"
+   },
+   "DamageThreshold": {
+    "label": "ダメージしきい値",
+    "postvalue": "ダメージしきい値"
+   },
+   "CombatBarrier": {
+    "label": "バリア",
+    "postvalue": "バリア"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   },
+   "BarrierDuration": {
+    "label": "バリア継続時間",
+    "postfix": "秒",
+    "postvalue": "バリア継続時間"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   }
+  }
+ },
+ "upgrade_spirit_bubble": {
+  "name": "スピリットシールド",
+  "desc": "短時間内に敵ヒーローから一定以上の{g:citadel_inline_attribute:'SpiritDamage'}を受けると、<span class=\"highlight\">バリア</span>を獲得する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "DamageWindow": {
+    "label": "判定時間",
+    "postfix": "秒",
+    "postvalue": "判定時間"
+   },
+   "DamageThreshold": {
+    "label": "ダメージしきい値",
+    "postvalue": "ダメージしきい値"
+   },
+   "CombatBarrier": {
+    "label": "バリア",
+    "postvalue": "バリア"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   },
+   "BarrierDuration": {
+    "label": "バリア継続時間",
+    "postfix": "秒",
+    "postvalue": "バリア継続時間"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   }
+  }
+ },
+ "upgrade_regenerating_bullet_shield": {
+  "name": "バトルベスト",
+  "desc": "自身の<span class=\"highlight\">HPが{s:LifeThreshold}%を上回っている</span>間、<span class=\"highlight\">{g:citadel_inline_attribute:'WeaponDamage'}</span>と<span class=\"highlight\">{g:citadel_inline_attribute:'BonusFireRate'}</span>を獲得する",
+  "labels": {
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   }
+  }
+ },
+ "upgrade_magic_shield": {
+  "name": "妖術師の紋章",
+  "desc": "自身の<span class=\"highlight\">HPが{s:LifeThreshold}%を上回っている</span>間、ボーナス<span class=\"highlight\">{g:citadel_inline_attribute:'Spirit'}</span>を獲得し、<span class=\"highlight\">クールダウンが短縮</span>される",
+  "labels": {
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "CooldownReduction": {
+    "label": "アビリティ クールダウン短縮",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ クールダウン短縮"
+   }
+  }
+ },
+ "upgrade_improved_spirit": {
+  "name": "エクストラスピリット",
+  "labels": {
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   }
+  }
+ },
+ "upgrade_mystic_regeneration": {
+  "name": "ミスティックリジェネ",
+  "desc": "敵ヒーローに{g:citadel_inline_attribute:'SpiritDamage'}を与えると、ボーナス{g:citadel_inline_attribute:'Regen'}を獲得する。この効果は異なるヒーローにダメージを与えるたびにスタックする",
+  "labels": {
+   "Regeneration": {
+    "label": "リジェネ",
+    "postfix": " HP／秒",
+    "postvalue": "リジェネ"
+   },
+   "RegenerationDuration": {
+    "label": "リジェネ継続時間",
+    "postfix": "秒",
+    "postvalue": "リジェネ継続時間"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_soaring_spirit": {
+  "name": "グレータースピリット",
+  "labels": {
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   }
+  }
+ },
+ "upgrade_tech_overflow": {
+  "name": "スピリットオーバーフロー",
+  "desc": "ヒーローに弾薬を<span class=\"highlight\">ヒットさせ続ける</span>と、<span class=\"highlight\">発射速度</span>と<span class=\"highlight\">スピリットパワー</span>と<span class=\"highlight\">スピリットライフスティール</span>を獲得する",
+  "labels": {
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "スピリットライフスティール",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリットライフスティール"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "BonusSpirit": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "BonusSpiritLifesteal": {
+    "label": "スピリットライフスティール",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリットライフスティール"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "アビリティ継続時間",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ継続時間"
+   }
+  }
+ },
+ "upgrade_return_fire": {
+  "name": "リターンファイア",
+  "desc": "アビリティや武器で自身にダメージを与えた対象に、自動的に<span class=\"highlight\">弾薬を発射</span>する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "BulletDamageReflectedPct": {
+    "label": "反射弾薬ダメージ",
+    "postfix": "%",
+    "postvalue": "反射弾薬ダメージ"
+   },
+   "SpiritDamageReflectedPct": {
+    "label": "反射スピリットダメージ",
+    "postfix": "%",
+    "postvalue": "反射スピリットダメージ"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   }
+  }
+ },
+ "upgrade_tech_range": {
+  "name": "グレーターエクスパンダー",
+  "desc": "アビリティおよびアイテムの<span class=\"highlight\">範囲</span>と<span class=\"highlight\">効果範囲</span>が拡大する",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "アビリティ範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ範囲"
+   },
+   "TechRadiusMultiplier": {
+    "label": "範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "範囲"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   }
+  }
+ },
+ "upgrade_magic_reach": {
+  "name": "ミスティックエクスパンダー",
+  "desc": "エンチャントしたアビリティの<span class=\"highlight\">距離</span>と<span class=\"highlight\">効果範囲</span>を上昇させる",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "アビリティ範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ範囲"
+   },
+   "TechRadiusMultiplier": {
+    "label": "範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "範囲"
+   }
+  }
+ },
+ "upgrade_extra_charge": {
+  "name": "エクストラチャージ",
+  "labels": {
+   "BonusAbilityCharges": {
+    "label": "アビリティ追加チャージ",
+    "prefix": "{s:sign}",
+    "postvalue": "アビリティ追加チャージ"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "チャージアビリティのボーナススピリットパワー",
+    "prefix": "+",
+    "postvalue": "チャージアビリティのボーナススピリットパワー"
+   }
+  }
+ },
+ "upgrade_health_stealing_magic": {
+  "name": "スピリットライフスティール",
+  "labels": {
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "スピリットライフスティール",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリットライフスティール"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_bullet_resist_shredder": {
+  "name": "レジストシュレッダー",
+  "desc": "{g:citadel_inline_attribute:'SpiritDamage'}を与えた対象の<span class=\"highlight\">弾薬耐性</span>を低下させる",
+  "labels": {
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "BulletArmorReduction": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   }
+  }
+ },
+ "upgrade_mystic_reverb": {
+  "name": "ミスティックリバーブ",
+  "desc": "アビリティに<span class=\"highlight\">ライフスティール</span>をエンチャントする。そのアビリティはヒット時、対象に<span class=\"highlight\">スロウ</span>を付与する。また短いディレイの後、<span class=\"highlight\">与えたダメージに応じた追加ダメージ</span>を対象周囲の敵に与える",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "TechDamagePercent": {
+    "postvalue": "ダメージ"
+   },
+   "DelayDuration": {
+    "postvalue": "ディレイ継続時間"
+   },
+   "Radius": {
+    "label": "範囲",
+    "postfix": "m",
+    "postvalue": "範囲"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "スピリットライフスティール",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリットライフスティール"
+   },
+   "ImbueAbilityLifesteal": {
+    "label": "エンチャント ライフスティール",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "エンチャント ライフスティール"
+   },
+   "MovementSpeedSlow": {
+    "label": "移動速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移動速度"
+   },
+   "MaxHealthDamage": {
+    "label": "現在HPの追加割合ダメージ",
+    "postfix": "%",
+    "postvalue": "現在HPの追加割合ダメージ"
+   }
+  }
+ },
+ "upgrade_magic_burst": {
+  "name": "ミスティックバースト",
+  "desc": "時間経過で{g:citadel_inline_attribute:'BonusSpiritDamage'}をチャージする。アビリティで<span class=\"highlight\">{s:MinimumDamage}</span>を超えるダメージを与えると、追加ダメージを与える",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "Damage": {
+    "label": "追加ダメージ",
+    "postvalue": "追加ダメージ"
+   },
+   "AbilityChargeUpTime": {
+    "label": "チャージ時間",
+    "postfix": "秒",
+    "postvalue": "チャージ時間"
+   }
+  }
+ },
+ "upgrade_magic_shock": {
+  "name": "タンクバスター",
+  "desc": "時間経過で{g:citadel_inline_attribute:'BonusSpiritDamage'}をチャージする。アビリティで<span class=\"highlight\">{s:MinimumDamage}</span>を超えるダメージを与えると、追加ダメージを与える。<span class=\"highlight\">スピリット耐性を無視する</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "CurrentHealthDamage": {
+    "label": "現在HPの追加割合ダメージ",
+    "postfix": "%",
+    "postvalue": "現在HPの追加割合ダメージ"
+   },
+   "Damage": {
+    "label": "ダメージ",
+    "postvalue": "ダメージ"
+   },
+   "AbilityChargeUpTime": {
+    "label": "チャージ時間",
+    "postfix": "秒",
+    "postvalue": "チャージ時間"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_magic_vulnerability": {
+  "name": "ヴァルネラビリティ",
+  "desc": "{g:citadel_inline_attribute:'SpiritDamage'}を与えた対象の{g:citadel_inline_attribute:'SpiritResist'}を低下させる",
+  "labels": {
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   }
+  }
+ },
+ "upgrade_healbane": {
+  "name": "ヒールベイン",
+  "desc": "{g:citadel_inline_attribute:'SpiritDamage'}を与えると、その敵の<span class=\"highlight\">被回復量</span>を減少させる。この効果を受けている敵ヒーローがデスすると、自身のHPを大幅に回復する",
+  "labels": {
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "被回復量",
+    "postfix": "%",
+    "postvalue": "被回復量"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "被回復量",
+    "postfix": "%",
+    "postvalue": "被回復量"
+   },
+   "HealOnKill": {
+    "label": "ヒーローキル時の回復",
+    "postvalue": "ヒーローキル時の回復"
+   }
+  }
+ },
+ "upgrade_magic_slow": {
+  "name": "ミスティックスロウ",
+  "desc": "{g:citadel_inline_attribute:'SpiritDamage'}を与えた対象の<span class=\"highlight\">移動速度</span>を低下させる",
+  "labels": {
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "MovementSpeedSlow": {
+    "label": "移動速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移動速度"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ダッシュ距離",
+    "postfix": "%",
+    "postvalue": "ダッシュ距離"
+   },
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_escalating_exposure": {
+  "name": "エクスポージャー",
+  "desc": "{g:citadel_inline_attribute:'SpiritDamage'}を与えるとスタックする<span class=\"highlight\">スピリット増幅</span>を獲得する。この効果は対象に与える{g:citadel_inline_attribute:'SpiritDamage'}を上昇させる",
+  "labels": {
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "ProcCooldown": {
+    "label": "対象ごとの最大頻度",
+    "postfix": "秒",
+    "postvalue": "対象ごとの最大頻度"
+   },
+   "MagicIncreasePerStack": {
+    "label": "スピリット増幅／スタック",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット増幅／スタック"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "MaxStacks": {
+    "label": "最大スタック",
+    "postvalue": "最大スタック"
+   },
+   "TechArmorDamageReduction": {
+    "label": "スピリットダメージによる耐性低下",
+    "postfix": "%",
+    "postvalue": "スピリットダメージによる耐性低下"
+   }
+  }
+ },
+ "upgrade_rapid_recharge": {
+  "name": "ラピッドリチャージ",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "チャージ間隔短縮",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "チャージ間隔短縮"
+   },
+   "BonusAbilityCharges": {
+    "label": "アビリティ追加チャージ",
+    "prefix": "{s:sign}",
+    "postvalue": "アビリティ追加チャージ"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "チャージアビリティのクールダウン短縮",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "チャージアビリティのクールダウン短縮"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "チャージアビリティのボーナススピリットパワー",
+    "prefix": "+",
+    "postvalue": "チャージアビリティのボーナススピリットパワー"
+   }
+  }
+ },
+ "upgrade_omnicharge_pendant": {
+  "name": "オムニチャージ",
+  "desc": "エンチャントした任意のアビリティ（アルティメットを除く）に、<span class=\"highlight\">アビリティ追加チャージ</span>を付与する。すでにチャージを持つアビリティはさらに多くの追加チャージを獲得する",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "チャージ間隔短縮",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "チャージ間隔短縮"
+   },
+   "BonusAbilityCharges": {
+    "label": "チャージアビリティ",
+    "prefix": "{s:sign}",
+    "postvalue": "チャージアビリティ"
+   },
+   "BonusAbilityChargesNonCharge": {
+    "label": "非チャージアビリティ",
+    "prefix": "{s:sign}",
+    "postvalue": "非チャージアビリティ"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "チャージアビリティのクールダウン短縮",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "チャージアビリティのクールダウン短縮"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "チャージアビリティのボーナススピリットパワー",
+    "prefix": "+",
+    "postvalue": "チャージアビリティのボーナススピリットパワー"
+   }
+  }
+ },
+ "upgrade_magic_tempo": {
+  "name": "コンプレッサー",
+  "desc": "エンチャントしたアビリティの<span class=\"highlight\">クールダウン</span>を短縮する",
+  "labels": {
+   "CooldownReduction": {
+    "label": "アビリティ クールダウン短縮",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ クールダウン短縮"
+   }
+  }
+ },
+ "upgrade_cooldown_reduction": {
+  "name": "クールダウンブースト",
+  "desc": "アビリティの<span class=\"highlight\">クールダウン</span>を短縮する",
+  "labels": {
+   "CooldownReduction": {
+    "label": "アビリティ クールダウン短縮",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ クールダウン短縮"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   }
+  }
+ },
+ "upgrade_transcendent_cooldown": {
+  "name": "トランセンデント",
+  "desc": "アビリティおよびアイテムの<span class=\"highlight\">クールダウン</span>を短縮する",
+  "labels": {
+   "CooldownReduction": {
+    "label": "アビリティ クールダウン短縮",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ クールダウン短縮"
+   },
+   "ItemCooldownReduction": {
+    "label": "アイテム クールダウン短縮",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アイテム クールダウン短縮"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   }
+  }
+ },
+ "upgrade_containment": {
+  "name": "スロウヘックス",
+  "desc": "指定した敵を<span class=\"highlight\">スロウ</span>状態にする。また、<span class=\"highlight\">移動に関連するアイテムやアビリティ</span>に限り、対象を<span class=\"highlight\">サイレンス</span>状態にする<br><span class=\"diminish\">対象にかかる重力を増加させる<br>スタミナを消費する行動には効果がない</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "SlowPercent": {
+    "label": "移動速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移動速度"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ダッシュ距離",
+    "postfix": "%",
+    "postvalue": "ダッシュ距離"
+   },
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   }
+  }
+ },
+ "upgrade_spirit_sap": {
+  "name": "スピリットドレイン",
+  "desc": "指定した敵の<span class=\"highlight\">スピリット耐性</span>と<span class=\"highlight\">スピリットパワーを低下</span>させる",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "MagicResistReduction": {
+    "label": "スピリット耐性",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "TechPowerReduction": {
+    "label": "スピリットパワー",
+    "postvalue": "スピリットパワー"
+   }
+  }
+ },
+ "upgrade_focus_lens": {
+  "name": "フォーカスレンズ",
+  "desc": "指定した敵を<span class=\"highlight\">サイレンス</span>状態にする。サイレンス状態が終了したとき、サイレンス状態中に与えた<span class=\"highlight\">すべてのダメージ</span>に応じたダメージを対象に与える",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "PercentDamage": {
+    "label": "終了時のダメージ",
+    "postfix": "%",
+    "postvalue": "終了時のダメージ"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "MagicResistReduction": {
+    "label": "スピリット耐性",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "TechPowerReduction": {
+    "label": "スピリットパワー",
+    "postvalue": "スピリットパワー"
+   },
+   "ResistReductionDuration": {
+    "label": "耐性低下継続時間",
+    "postfix": "秒",
+    "postvalue": "耐性低下継続時間"
+   }
+  }
+ },
+ "upgrade_withering_whip": {
+  "name": "コロッシブバレル",
+  "desc": "指定した敵の<span class=\"highlight\">発射速度</span>と<span class=\"highlight\">弾薬耐性</span>を低下させる",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "Damage": {
+    "label": "ダメージ",
+    "postvalue": "ダメージ"
+   },
+   "FireRateSlow": {
+    "label": "発射速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   },
+   "BulletArmorReduction": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   }
+  }
+ },
+ "upgrade_greater_withering_whip": {
+  "name": "ディスアームヘックス",
+  "desc": "指定した敵を<span class=\"highlight\">ディスアーム</span>状態にし、<span class=\"highlight\">弾薬耐性</span>を低下させる",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "BulletArmorReduction": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   }
+  }
+ },
+ "upgrade_rescue_beam": {
+  "name": "レスキュービーム",
+  "desc": "指定した味方ヒーローと自分を<span class=\"highlight\">最大HP</span>の一定割合<span class=\"highlight\">回復</span>する。回復中、対象を自身の近くへと<span class=\"highlight\">引っ張る</span>ことができる。このアイテムはセルフキャストできる",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityChannelTime": {
+    "label": "詠唱時間",
+    "postfix": "秒",
+    "postvalue": "詠唱時間"
+   },
+   "HealPercentAmount": {
+    "label": "回復量",
+    "postfix": "%",
+    "postvalue": "回復量"
+   },
+   "HealInterval": {
+    "label": "回復インターバル",
+    "postfix": "秒",
+    "postvalue": "回復インターバル"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   },
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   },
+   "SelfModifier": {
+    "postfix": "%"
+   },
+   "TechRangeMultiplier": {
+    "label": "アビリティ範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ範囲"
+   },
+   "TechRadiusMultiplier": {
+    "label": "範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "範囲"
+   }
+  }
+ },
+ "upgrade_rupture": {
+  "name": "ディケイ",
+  "desc": "対象に<span class=\"highlight\">継続ダメージ</span>を与え、対象の現在HPに応じたダメージを与える<br>ディケイのダメージではキルできず、アイテムのプロックも発生しない",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "被回復量",
+    "postfix": "%",
+    "postvalue": "被回復量"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "被回復量",
+    "postfix": "%",
+    "postvalue": "被回復量"
+   },
+   "DotHealthPercent": {
+    "label": "出血ダメージ",
+    "postfix": "% DPS",
+    "postvalue": "出血ダメージ"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_discord": {
+  "name": "スカージ",
+  "desc": "指定した味方に<span class=\"highlight\">スピリット耐性</span>と<span class=\"highlight\">デバフ耐性</span>を付与し、最大HPに応じた<span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}ダメージ</span>を与えるオーラを付与する。対象にすでに付与されているデバフは軽減される<br>このアイテムはセルフキャストできる",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "MaxHealthPercentAsDPS": {
+    "label": "最大HP／秒",
+    "postfix": "%",
+    "postvalue": "最大HP／秒"
+   },
+   "AuraRadius": {
+    "label": "オーラ範囲",
+    "postfix": "m",
+    "postvalue": "オーラ範囲"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "CombatBarrier": {
+    "label": "バリア",
+    "postvalue": "バリア"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "StatusResistancePercent": {
+    "label": "デバフ耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "デバフ耐性"
+   }
+  }
+ },
+ "upgrade_target_stun": {
+  "name": "ノックダウン",
+  "desc": "<span class=\"highlight\">{s:StunDelay}秒</span>のディレイ後に対象を<span class=\"highlight\">スタン</span>させる。<span class=\"highlight\">空中</span>にいる対象に対してはスタン継続時間が増加する<br><br><span class=\"diminish\">スタン状態の間、対象にかかる重力を増加させる</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "StunDelay": {
+    "label": "スタンディレイ",
+    "postfix": "秒",
+    "postvalue": "スタンディレイ"
+   },
+   "StunDuration": {
+    "label": "スタン継続時間",
+    "postfix": "秒",
+    "postvalue": "スタン継続時間"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "TechRangeMultiplier": {
+    "label": "アビリティ範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ範囲"
+   },
+   "TechRadiusMultiplier": {
+    "label": "範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "範囲"
+   }
+  }
+ },
+ "upgrade_phantom_strike": {
+  "name": "ファントムストライク",
+  "desc": "指定した敵の場所まで<span class=\"highlight\">テレポート</span>し、対象を地面に引き寄せる。対象には<span class=\"highlight\">ダメージ</span>を与え、<span class=\"highlight\">移動速度</span>を低下させて<span class=\"highlight\">ディスアーム</span>状態を付与する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "SlowPercent": {
+    "label": "移動速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移動速度"
+   },
+   "SlowDuration": {
+    "label": "デバフ継続時間",
+    "postfix": "秒",
+    "postvalue": "デバフ継続時間"
+   },
+   "ImpactDamage": {
+    "label": "衝突ダメージ",
+    "postvalue": "衝突ダメージ"
+   }
+  }
+ },
+ "upgrade_warp_stone": {
+  "name": "ワープストーン",
+  "desc": "前方に<span class=\"highlight\">テレポート</span>し、<span class=\"highlight\">弾薬耐性</span>を獲得する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityCastRange": {
+    "label": "テレポート距離",
+    "postfix": "m",
+    "postvalue": "テレポート距離"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "CasterBuffDuration": {
+    "label": "バフ継続時間",
+    "postfix": "秒",
+    "postvalue": "バフ継続時間"
+   }
+  }
+ },
+ "upgrade_aoe_root": {
+  "name": "ボルテックスウェブ",
+  "desc": "<span class=\"highlight\">バキューム</span>グレネードを投げる。グレネードは小範囲へとすべての敵を引き寄せ、<span class=\"highlight\">スロウヘックス</span>を付与する<span class=\"diminish\"><br><br>オルトキャストで直接ユニットを指定する</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "CaptureRadius": {
+    "label": "捕獲範囲",
+    "postfix": "m",
+    "postvalue": "捕獲範囲"
+   },
+   "TetherDuration": {
+    "label": "テザー継続時間",
+    "postfix": "秒",
+    "postvalue": "テザー継続時間"
+   },
+   "TetherRadius": {
+    "postfix": "m"
+   },
+   "SlowPercent": {
+    "label": "移動速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移動速度"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ダッシュ距離",
+    "postfix": "%",
+    "postvalue": "ダッシュ距離"
+   },
+   "TechRangeMultiplier": {
+    "label": "アビリティ範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ範囲"
+   },
+   "TechRadiusMultiplier": {
+    "label": "範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "範囲"
+   },
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   }
+  }
+ },
+ "upgrade_ability_refresher": {
+  "name": "リフレッシャー",
+  "desc": "すべてのアビリティの<span class=\"highlight\">クールダウンをリセット</span>し、<span class=\"highlight\">すべてのチャージを回復</span>する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   }
+  }
+ },
+ "upgrade_ability_power_shard": {
+  "name": "エコーシャード",
+  "desc": "エンチャントしたアビリティ（アルティメットを除く）の<span class=\"highlight\">クールダウンをリセット</span>する<br><br>このアイテムのクールダウンは、<span class=\"highlight\">エンチャントしたアビリティのクールダウン</span>に応じて増加する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "ImbuedCooldownMultiplier": {
+    "label": "エンチャントアビリティ クールダウン",
+    "postfix": "%",
+    "postvalue": "エンチャントアビリティ クールダウン"
+   }
+  }
+ },
+ "upgrade_tech_damage_pulse": {
+  "name": "トーメントパルス",
+  "desc": "定期的に、一番近い敵2人に{g:citadel_inline_attribute:'SpiritDamage'}を与える",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "DamagePulseAmount": {
+    "label": "パルスダメージ",
+    "postvalue": "パルスダメージ"
+   },
+   "DamagePulseRadius": {
+    "label": "パルス範囲",
+    "postfix": "m",
+    "postvalue": "パルス範囲"
+   },
+   "MeleeResistPercent": {
+    "label": "近接攻撃耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近接攻撃耐性"
+   }
+  }
+ },
+ "upgrade_cheat_death": {
+  "name": "デスチーター",
+  "desc": "HPがゼロになるようなダメージを受けたとき、<span class=\"highlight\">一時的にデスを無効化</span>し、<span class=\"highlight\">スタンを除くデバフをすべて解除</span>する<br><br>デス無効状態中は<span class=\"highlight\">与えるダメージ</span>や<span class=\"highlight\">被回復量</span>が低下する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "DeathImmunityDuration": {
+    "label": "デス無効継続時間",
+    "postfix": "秒",
+    "postvalue": "デス無効継続時間"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "DeathImmunityDamageReduction": {
+    "label": "ダメージ軽減",
+    "postfix": "%",
+    "postvalue": "ダメージ軽減"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "被回復量",
+    "postfix": "%",
+    "postvalue": "被回復量"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "被回復量",
+    "postfix": "%",
+    "postvalue": "被回復量"
+   }
+  }
+ },
+ "upgrade_cloaking_device_active": {
+  "name": "シャドウウィーブ",
+  "desc": "<span class=\"highlight\">ステルス状態</span>になる。ダメージを受けるとステルス状態が一時的に解除される",
+  "sections": {
+   "upgrade_cloaking_device_active_desc": "<span class=\"highlight\">ステルス状態</span>になる。ダメージを受けるとステルス状態が一時的に解除される",
+   "upgrade_cloaking_device_active_ambush_desc": "<br>攻撃するかアビリティを使用するとステルス状態が解け、<span class=\"highlight\">奇襲</span>状態となる。奇襲状態では<span class=\"highlight\">武器ダメージ</span>と<span class=\"highlight\">スピリットパワー</span>が一時的に上昇する"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "ステルス継続時間",
+    "postfix": "秒",
+    "postvalue": "ステルス継続時間"
+   },
+   "InvisFadeToDuration": {
+    "label": "透明化時間",
+    "postfix": "秒",
+    "postvalue": "透明化時間"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "効果中スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "効果中スプリント速度"
+   },
+   "SpottedRadius": {
+    "label": "察知可能範囲",
+    "postfix": "m",
+    "postvalue": "察知可能範囲"
+   },
+   "AmbushDuration": {
+    "label": "奇襲状態継続時間",
+    "postfix": "秒",
+    "postvalue": "奇襲状態継続時間"
+   },
+   "AmbushBuildUpDuration": {
+    "label": "完全な奇襲状態になるまでの時間",
+    "postfix": "秒",
+    "postvalue": "完全な奇襲状態になるまでの時間"
+   },
+   "AmbushBonusWeaponDamage": {
+    "label": "奇襲状態の武器ダメージ",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "奇襲状態の武器ダメージ"
+   },
+   "AmbushBonusTechPower": {
+    "label": "奇襲状態のスピリットパワー",
+    "prefix": "+",
+    "postvalue": "奇襲状態のスピリットパワー"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   },
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   }
+  }
+ },
+ "upgrade_rocket_booster": {
+  "name": "マジェスティックリープ",
+  "desc": "空中高くに<span class=\"highlight\">自身を射出</span>し、<span class=\"highlight\">バリア</span>を獲得する。空中で再発動することで急降下できる<br><br><span class=\"diminish\">敵ヒーローからダメージを受けてから{s:InterruptCooldown}秒間は使用できない</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "InterruptCooldown": {
+    "label": "中断クールダウン",
+    "postfix": "秒",
+    "postvalue": "中断クールダウン"
+   },
+   "AirControlPercent": {
+    "label": "空中制御",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "空中制御"
+   },
+   "AirControlPercentBarrier": {
+    "label": "空中制御",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "空中制御"
+   },
+   "SlamDownRadius": {
+    "postfix": "m"
+   },
+   "SlowPercent": {
+    "label": "移動速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移動速度"
+   },
+   "SlowDuration": {
+    "label": "スロウ継続時間",
+    "postfix": "秒",
+    "postvalue": "スロウ継続時間"
+   },
+   "CombatBarrier": {
+    "label": "バリア",
+    "postvalue": "バリア"
+   },
+   "BarrierDuration": {
+    "label": "バリア継続時間",
+    "postfix": "秒",
+    "postvalue": "バリア継続時間"
+   }
+  }
+ },
+ "upgrade_health_nova": {
+  "name": "ヒーリングノヴァ",
+  "desc": "自分自身と付近にいる味方のHPを<span class=\"highlight\">回復</span>する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "TotalHealthRegen": {
+    "label": "合計HPリジェネ",
+    "postvalue": "合計HPリジェネ"
+   },
+   "RegenDuration": {
+    "label": "リジェネ継続時間",
+    "postfix": "秒",
+    "postvalue": "リジェネ継続時間"
+   },
+   "AuraRadius": {
+    "label": "オーラ範囲",
+    "postfix": "m",
+    "postvalue": "オーラ範囲"
+   },
+   "SpiritPower": {
+    "label": "スピリットパワー",
+    "prefix": "+",
+    "postvalue": "スピリットパワー"
+   },
+   "TechRangeMultiplier": {
+    "label": "アビリティ範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ範囲"
+   },
+   "TechRadiusMultiplier": {
+    "label": "範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "範囲"
+   }
+  }
+ },
+ "upgrade_restorative_locket": {
+  "name": "ヒーリングロケット",
+  "desc": "所有者の{s:Radius}m以内で敵がアビリティを使用するたび、<span class=\"highlight\">治癒スタック</span>を1つ獲得する<br><br>スタックすべてを消費することで<span class=\"highlight\">自身のHPを回復</span>し、スタック数に応じて<span class=\"highlight\">スタミナを最大で{s:MaxStaminaRestore}</span>回復させる",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "Radius": {
+    "label": "範囲",
+    "postfix": "m",
+    "postvalue": "範囲"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "HealPerStack": {
+    "label": "回復／スタック",
+    "postvalue": "回復／スタック"
+   },
+   "MaxStacks": {
+    "label": "最大スタック",
+    "postvalue": "最大スタック"
+   },
+   "MinStaminaRestore": {
+    "label": "スタミナ 最小回復量",
+    "postvalue": "スタミナ 最小回復量"
+   },
+   "MaxStaminaRestore": {
+    "label": "スタミナ 最大回復量",
+    "postvalue": "スタミナ 最大回復量"
+   }
+  }
+ },
+ "upgrade_health_stimpak": {
+  "name": "ヒーリングリチュアル",
+  "desc": "指定した対象に<span class=\"highlight\">リジェネ</span>と<span class=\"highlight\">スプリント速度</span>を付与する。敵プレイヤーかオブジェクトからダメージを受けると効果が切れる。このアイテムはセルフキャストできる",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "TotalHealthRegen": {
+    "label": "合計HPリジェネ",
+    "postvalue": "合計HPリジェネ"
+   },
+   "RegenDuration": {
+    "label": "リジェネ継続時間",
+    "postfix": "秒",
+    "postvalue": "リジェネ継続時間"
+   },
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   }
+  }
+ },
+ "upgrade_shrink_ray": {
+  "name": "シュリンクレイ",
+  "desc": "対象の<span class=\"highlight\">モデルサイズ</span>を縮小させ、<span class=\"highlight\">移動速度</span>を上昇させる。このモードでは<span class=\"highlight\">トンネルを使用</span>できる。セルフキャストが可能",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "ShrinkDuration": {
+    "label": "シュリンク継続時間",
+    "postfix": "秒",
+    "postvalue": "シュリンク継続時間"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "モデルスケール",
+    "postfix": "%",
+    "postvalue": "モデルスケール"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   }
+  }
+ },
+ "upgrade_infuser": {
+  "name": "インフューザー",
+  "desc": "<span class=\"highlight\">スピリットライフスティール</span>と<span class=\"highlight\">スピリットパワー</span>を獲得する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "BonusSpirit": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "スピリットライフスティール",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリットライフスティール"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "AbilityLifestealPercentHeroPassive": {
+    "label": "スピリットライフスティール",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリットライフスティール"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   }
+  }
+ },
+ "upgrade_guardian_ward": {
+  "name": "ガーディアンワード",
+  "desc": "指定した対象に<span class=\"highlight\">バリア</span>を付与し、一時的に<span class=\"highlight\">移動速度</span>を上昇させる<span class=\"diminish\"><br>このアイテムはセルフキャストできる<br>自分以外に使用すると、クールダウンが半減する</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   },
+   "BuffDuration": {
+    "label": "バフ継続時間",
+    "postfix": "秒",
+    "postvalue": "バフ継続時間"
+   },
+   "GuardianWardCombatBarrier": {
+    "label": "バリア",
+    "postvalue": "バリア"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   },
+   "TechRangeMultiplier": {
+    "label": "アビリティ範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ範囲"
+   },
+   "TechRadiusMultiplier": {
+    "label": "範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "範囲"
+   }
+  }
+ },
+ "upgrade_divine_barrier": {
+  "name": "ディバインバリア",
+  "desc": "指定した対象に付与された<span class=\"highlight\">スタンを除くデバフをすべて解除</span>する。また、対象に<span class=\"highlight\">バリア</span>と<span class=\"highlight\">移動速度</span>を付与する<span class=\"diminish\"><br>このアイテムはセルフキャストできる。自分以外に使用すると、クールダウンが半減する</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   },
+   "BuffDuration": {
+    "label": "バフ継続時間",
+    "postfix": "秒",
+    "postvalue": "バフ継続時間"
+   },
+   "CombatBarrier": {
+    "label": "バリア",
+    "postvalue": "バリア"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   },
+   "TechRangeMultiplier": {
+    "label": "アビリティ範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ範囲"
+   },
+   "TechRadiusMultiplier": {
+    "label": "範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "範囲"
+   }
+  }
+ },
+ "upgrade_thermal_detonator": {
+  "name": "アルケミカルファイア",
+  "desc": "接触時に爆発する瓶を投げる。生成されたエリア内にいる敵には増加する{g:citadel_inline_attribute:'SpiritDamage'}を<span class=\"highlight\">毎秒</span>与え続け、<span class=\"highlight\">弾薬耐性</span>を低下させる<br><br>非ヒーローには効果が{s:NonHeroReductionPercent}%減少する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "DPS": {
+    "label": "ダメージ／秒",
+    "postvalue": "ダメージ／秒"
+   },
+   "DPSMax": {
+    "label": "最大DPS",
+    "postvalue": "最大DPS"
+   },
+   "Radius": {
+    "label": "範囲",
+    "postfix": "m",
+    "postvalue": "範囲"
+   },
+   "BulletArmorReduction": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "SpiritPower": {
+    "label": "スピリットパワー",
+    "prefix": "+",
+    "postvalue": "スピリットパワー"
+   }
+  }
+ },
+ "upgrade_blood_tribute": {
+  "name": "ブラッドトリビュート",
+  "desc": "切り替え：継続的にHPを捧げることで、{g:citadel_inline_attribute:'FireRate'}と<span class=\"highlight\">デバフ耐性</span>、<span class=\"highlight\">移動速度</span>が上昇する",
+  "labels": {
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "HealthDrainedPerSecond": {
+    "label": "HP吸収",
+    "postfix": "／秒",
+    "postvalue": "HP吸収"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "StatusResistancePercent": {
+    "label": "デバフ耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "デバフ耐性"
+   },
+   "InnateStatusResistancePercent": {
+    "label": "デバフ耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "デバフ耐性"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   }
+  }
+ },
+ "upgrade_fleetfoot_boots": {
+  "name": "フリートフット",
+  "desc": "射撃中の<span class=\"highlight\">移動速度</span>ペナルティを受けなくなる",
+  "sections": {
+   "upgrade_fleetfoot_boots_passive_desc": "射撃中の<span class=\"highlight\">移動速度</span>ペナルティを受けなくなる",
+   "upgrade_fleetfoot_boots_active_desc": "<span class=\"highlight\">移動速度</span>と<span class=\"highlight\">スロウ耐性</span>が上昇する"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "移動速度"
+   },
+   "SlideScale": {
+    "label": "スライディング距離",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "スライディング距離"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "SlowResistancePercent": {
+    "label": "スロウ耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スロウ耐性"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   }
+  }
+ },
+ "upgrade_kinetic_sash": {
+  "name": "キネティックダッシュ",
+  "desc": "<span class=\"highlight\">ダッシュジャンプ</span>時に<span class=\"highlight\">発射速度</span>が上昇し、追加<span class=\"highlight\">弾数</span>を獲得する。この効果は次にリロードするまで、最大で{s:AbilityDuration}秒間継続する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "BonusClipSize": {
+    "label": "一時弾数",
+    "prefix": "{s:sign}",
+    "postvalue": "一時弾数"
+   },
+   "Stamina": {
+    "label": "スタミナ",
+    "prefix": "{s:sign}",
+    "postvalue": "スタミナ"
+   },
+   "StaminaCooldownReduction": {
+    "label": "スタミナ回復",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スタミナ回復"
+   }
+  }
+ },
+ "upgrade_arcane_surge": {
+  "name": "アーケインサージ",
+  "desc": "<span class=\"highlight\">ダッシュジャンプ</span>後の{s:ArcaneSurgeWindow}秒間、<span class=\"highlight\">次に使用するアビリティ</span>の<span class=\"highlight\">範囲と継続時間</span>、<span class=\"highlight\">スピリットパワー</span>が強化される",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "強化時間",
+    "postfix": "秒",
+    "postvalue": "強化時間"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "アビリティ継続時間",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ継続時間"
+   },
+   "SpiritPower": {
+    "label": "スピリットパワー",
+    "prefix": "+",
+    "postvalue": "スピリットパワー"
+   },
+   "TechRadiusMultiplierBuff": {
+    "label": "範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "範囲"
+   },
+   "TechRangeMultiplierBuff": {
+    "label": "アビリティ範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ範囲"
+   },
+   "Stamina": {
+    "label": "スタミナ",
+    "prefix": "{s:sign}",
+    "postvalue": "スタミナ"
+   },
+   "StaminaCooldownReduction": {
+    "label": "スタミナ回復",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スタミナ回復"
+   }
+  }
+ },
+ "upgrade_unstoppable": {
+  "name": "アンストッパブル",
+  "desc": "<span class=\"highlight\">状態異常</span>を一時的に抑制し、<span class=\"highlight\">スタン、サイレンス、睡眠、移動不能、ディスアーム</span>を<span class=\"highlight\">無効化</span>する<br><span class=\"highlight\">スタン状態</span>や<span class=\"highlight\">睡眠状態</span>の間は使用できない",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "StatusResistancePercent": {
+    "label": "デバフ耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "デバフ耐性"
+   }
+  }
+ },
+ "upgrade_colossus": {
+  "name": "コロッサス",
+  "desc": "<span class=\"highlight\">サイズが大きく</span>なり、{g:citadel_inline_attribute:'BulletResist'}、{g:citadel_inline_attribute:'SpiritResist'}、{g:citadel_inline_attribute:'MeleeDamage'}を獲得する<br><br>付近にいる敵は{g:citadel_inline_attribute:'Slow'}状態になり、<span class=\"highlight\">ダッシュ速度</span>が低下する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "BonusBaseHealth": {
+    "label": "基礎HP",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "基礎HP"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "BuffBulletResist": {
+    "label": "弾薬耐性",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "BuffTechResist": {
+    "label": "スピリット耐性",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "SlowPercent": {
+    "label": "移動速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移動速度"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ダッシュ距離",
+    "postfix": "%",
+    "postvalue": "ダッシュ距離"
+   },
+   "Radius": {
+    "label": "範囲",
+    "postfix": "m",
+    "postvalue": "範囲"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "モデルスケール",
+    "postfix": "%",
+    "postvalue": "モデルスケール"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "近接ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近接ダメージ"
+   }
+  }
+ },
+ "upgrade_cold_front": {
+  "name": "コールドフロント",
+  "desc": "氷の衝撃波を発生させる。衝撃波はヒット時に{g:citadel_inline_attribute:'SpiritDamage'}を与え、対象に<span class=\"highlight\">スロウ</span>を付与する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "SpreadDuration": {
+    "postfix": "秒"
+   },
+   "EndRadius": {
+    "label": "末端範囲",
+    "postfix": "m",
+    "postvalue": "末端範囲"
+   },
+   "MovementSpeedSlow": {
+    "label": "移動速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移動速度"
+   },
+   "Damage": {
+    "label": "ダメージ",
+    "postvalue": "ダメージ"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   }
+  }
+ },
+ "upgrade_arctic_blast": {
+  "name": "アークティックブラスト",
+  "desc": "膨張する氷の波動を放つ。波動は命中した対象に{g:citadel_inline_attribute:'SpiritDamage'}を与えて<span class=\"highlight\">凍結</span>させ、その後<span class=\"highlight\">スロウ</span>状態を付与する<br><br>スロウ状態の対象は<span class=\"highlight\">スタミナリジェネが凍結する</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "SpreadDuration": {
+    "postfix": "秒"
+   },
+   "EndRadius": {
+    "label": "末端範囲",
+    "postfix": "m",
+    "postvalue": "末端範囲"
+   },
+   "SlowPercent": {
+    "label": "移動速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移動速度"
+   },
+   "SlowDuration": {
+    "label": "スロウ継続時間",
+    "postfix": "秒",
+    "postvalue": "スロウ継続時間"
+   },
+   "Damage": {
+    "label": "ダメージ",
+    "postvalue": "ダメージ"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "FreezeDuration": {
+    "label": "凍結継続時間",
+    "postfix": "秒",
+    "postvalue": "凍結継続時間"
+   }
+  }
+ },
+ "upgrade_self_bubble": {
+  "name": "エーテリアルシフト",
+  "desc": "即座にヴォイド状態となって短時間無敵状態になる。",
+  "sections": {
+   "upgrade_self_bubble_desc": "即座にヴォイド状態となって短時間無敵状態になる。",
+   "upgrade_self_bubble_desc2": "その後、複数のバフを一時的に獲得する："
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "BuffDuration": {
+    "label": "バフ継続時間",
+    "postfix": "秒",
+    "postvalue": "バフ継続時間"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "BonusSpirit": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "FloatMoveSpeed": {
+    "label": "浮遊速度",
+    "postfix": " m",
+    "postvalue": "浮遊速度"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   }
+  }
+ },
+ "upgrade_glitch": {
+  "name": "呪いの遺物",
+  "desc": "敵1人を呪うことで<span class=\"highlight\">行動を中断させ、サイレンス状態とディスアーム状態</span>を付与し、<span class=\"highlight\">アイテムを使用できなくする</span>。<span class=\"highlight\">非アルティメットのバフすべてを解除する</span><br><br>効果の継続時間中、自身が<span class=\"highlight\">与えるダメージ</span>は減少する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "AbilityCastRange": {
+    "label": "キャスト範囲",
+    "postfix": "m",
+    "postvalue": "キャスト範囲"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "ダメージ低下",
+    "postfix": "%",
+    "postvalue": "ダメージ低下"
+   }
+  }
+ },
+ "upgrade_arcane_extension": {
+  "name": "エクステンダー",
+  "desc": "エンチャントしたアビリティの<span class=\"highlight\">継続時間</span>を増加させる",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "アビリティ継続時間",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ継続時間"
+   }
+  }
+ },
+ "upgrade_imbued_duration_extender": {
+  "name": "スーパーエクステンダー",
+  "desc": "アビリティおよびアイテムの<span class=\"highlight\">継続時間</span>が長くなる",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "アビリティ継続時間",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ継続時間"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   }
+  }
+ },
+ "upgrade_glass_cannon": {
+  "name": "グラスキャノン",
+  "desc": "ヒーローをキルするたび、<span class=\"highlight\">永続的に発射速度</span>が上昇する（最大{s:MaxStacks}スタック）。デスするとスタックを1つ失う",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "MaxHealthLossPercent": {
+    "label": "最大HP",
+    "postfix": "%",
+    "postvalue": "最大HP"
+   },
+   "BonusClipPerKill": {
+    "label": "追加弾数／キル",
+    "prefix": "{s:sign}",
+    "postvalue": "追加弾数／キル"
+   },
+   "FireRatePerKill": {
+    "label": "発射速度／キル",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "発射速度／キル"
+   },
+   "MaxStacks": {
+    "label": "最大スタック",
+    "postvalue": "最大スタック"
+   },
+   "SlowPercent": {
+    "label": "弾薬スロウプロック",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "弾薬スロウプロック"
+   },
+   "SlowDuration": {
+    "label": "スロウ継続時間",
+    "postfix": "秒",
+    "postvalue": "スロウ継続時間"
+   }
+  }
+ },
+ "upgrade_fury_trance": {
+  "name": "フューリートランス",
+  "desc": "<span class=\"highlight\">発射速度</span>と<span class=\"highlight\">スピリット耐性</span>、<span class=\"highlight\">移動速度</span>を獲得する。また、射撃中の<span class=\"highlight\">移動速度</span>ペナルティを受けなくなる。ただし、自身は<span class=\"highlight\">サイレンス</span>状態となり、<span class=\"highlight\">スタミナが使用できず回復しなくなる</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "BulletLifestealPercent": {
+    "label": "弾薬ライフスティール",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬ライフスティール"
+   },
+   "ActiveBonusFireRate": {
+    "label": "発射速度",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "移動速度"
+   }
+  }
+ },
+ "upgrade_surging_power": {
+  "name": "ヴァンパイアバースト",
+  "desc": "<span class=\"highlight\">ライフスティール</span>、<span class=\"highlight\">発射速度</span>、<span class=\"highlight\">弾数</span>を獲得する。この追加弾数はマガジンの最大容量を超過できる",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "ActiveBonusFireRate": {
+    "label": "発射速度",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "ActiveBonusLifesteal": {
+    "label": "弾薬ライフスティール",
+    "postfix": "%",
+    "postvalue": "弾薬ライフスティール"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "ActiveReloadPercent": {
+    "label": "弾数",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "弾数"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "BulletLifestealPercent": {
+    "label": "弾薬ライフスティール",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬ライフスティール"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   }
+  }
+ },
+ "upgrade_boxing_glove": {
+  "name": "ライフストライク",
+  "desc": "<span class=\"highlight\">近接</span>攻撃時、対象に<span class=\"highlight\">スロウ</span>を付与し、与えた<span class=\"highlight\">近接ダメージ</span>の一定割合に固定値を加えた分のHPを<span class=\"highlight\">回復</span>する<span class=\"diminish\"><br><br>非ヒーローに対しては総回復量が{s:NonHeroHealPct}%に低下する<br>近接弱攻撃の場合はクールダウンが{s:LightMeleeCooldownMult}倍になる</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "SlowPercent": {
+    "label": "移動速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移動速度"
+   },
+   "SlowDuration": {
+    "label": "スロウ継続時間",
+    "postfix": "秒",
+    "postvalue": "スロウ継続時間"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "近接ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近接ダメージ"
+   },
+   "LifestealHeal": {
+    "label": "近接攻撃時の回復量",
+    "postvalue": "近接攻撃時の回復量"
+   },
+   "LifestealHealPercent": {
+    "label": "近接攻撃時の回復",
+    "postfix": "%",
+    "postvalue": "近接攻撃時の回復"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_acolytes_glove": {
+  "name": "スピリットストライク",
+  "desc": "ヒーローに対して<span class=\"highlight\">近接弱攻撃か近接強攻撃</span>を行うと、追加で{g:citadel_inline_attribute:'SpiritDamage'}を与え、対象の<span class=\"highlight\">スピリット耐性</span>を低下させる<span class=\"diminish\"><br><br>近接弱攻撃の場合はクールダウンが{s:LightMeleeCooldownMult}倍になる</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "SpiritDamage": {
+    "label": "スピリットダメージ",
+    "postvalue": "スピリットダメージ"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   }
+  }
+ },
+ "upgrade_spirit_snatch": {
+  "name": "スピリットスナッチ",
+  "desc": "ヒーローに対して<span class=\"highlight\">近接弱攻撃か近接強攻撃</span>を行うと、追加で{g:citadel_inline_attribute:'SpiritDamage'}を与え、対象の<span class=\"highlight\">スピリット耐性</span>と<span class=\"highlight\">スピリットパワー</span>を吸収する<span class=\"diminish\"><br><br>近接弱攻撃の場合は効果量が{s:LightMeleeReduction}%減少する</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "SpiritDamage": {
+    "label": "スピリットダメージ",
+    "postvalue": "スピリットダメージ"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "TechArmorGain": {
+    "label": "スピリット耐性の吸収量",
+    "postfix": "%",
+    "postvalue": "スピリット耐性の吸収量"
+   },
+   "TechPowerReduction": {
+    "label": "スピリットパワー",
+    "postvalue": "スピリットパワー"
+   },
+   "TechPowerGain": {
+    "label": "スピリットパワーの吸収量",
+    "postvalue": "スピリットパワーの吸収量"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "近接ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近接ダメージ"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_melee_charge": {
+  "name": "メレーチャージ",
+  "desc": "次の<span class=\"highlight\">近接強攻撃</span>で敵に与える<span class=\"highlight\">ダメージが上昇</span>する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "近接ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近接ダメージ"
+   },
+   "MeleeDistanceScale": {
+    "label": "近接強攻撃距離",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "近接強攻撃距離"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "近接強攻撃追加ダメージ",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "近接強攻撃追加ダメージ"
+   }
+  }
+ },
+ "upgrade_crushing_fists": {
+  "name": "クラッシュフィスト",
+  "desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span>を与えると<span class=\"highlight\">弾数を回復</span>し、<span class=\"highlight\">スタックする弾薬耐性デバフ</span>を1つ付与する。近接強攻撃は2スタック付与する<br><br>スタックが最大数に達すると、対象は<span class=\"highlight\">スタン</span>状態になる",
+  "sections": {
+   "upgrade_melee_charge_desc": "次の<span class=\"highlight\">近接強攻撃</span>で敵に与える<span class=\"highlight\">ダメージが上昇</span>する",
+   "upgrade_crushing_fists_desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span>を与えると<span class=\"highlight\">弾数を回復</span>し、<span class=\"highlight\">スタックする弾薬耐性デバフ</span>を1つ付与する。近接強攻撃は2スタック付与する<br><br>スタックが最大数に達すると、対象は<span class=\"highlight\">スタン</span>状態になる"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "近接ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近接ダメージ"
+   },
+   "MeleeDistanceScale": {
+    "label": "近接強攻撃距離",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "近接強攻撃距離"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "近接強攻撃追加ダメージ",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "近接強攻撃追加ダメージ"
+   },
+   "MaxStacks": {
+    "label": "最大スタック",
+    "postvalue": "最大スタック"
+   },
+   "DebuffDuration": {
+    "label": "デバフ継続時間",
+    "postfix": "秒",
+    "postvalue": "デバフ継続時間"
+   },
+   "StunDuration": {
+    "label": "スタン継続時間",
+    "postfix": "秒",
+    "postvalue": "スタン継続時間"
+   },
+   "LightMeleeAmmo": {
+    "label": "弾数",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "弾数"
+   },
+   "HeavyMeleeMultiplier": {
+    "label": "近接強攻撃ボーナス",
+    "postfix": "x",
+    "postvalue": "近接強攻撃ボーナス"
+   },
+   "BulletResistReduction": {
+    "label": "弾薬耐性",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   }
+  }
+ },
+ "upgrade_diviners_kevlar": {
+  "name": "ディバイナーズケブラー",
+  "desc": "<span class=\"highlight\">アルティメットアビリティ</span>の発動時、<span class=\"highlight\">バリア</span>と一時的な<span class=\"highlight\">スピリットパワー</span>を獲得する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "CombatBarrier": {
+    "label": "バリア",
+    "postvalue": "バリア"
+   },
+   "BuffDuration": {
+    "label": "バフ継続時間",
+    "postfix": "秒",
+    "postvalue": "バフ継続時間"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "アビリティ継続時間",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ継続時間"
+   },
+   "UltimateCooldownReduction": {
+    "label": "アルティメット クールダウン短縮",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アルティメット クールダウン短縮"
+   }
+  }
+ },
+ "upgrade_resonant_healing": {
+  "name": "レディアントリジェネ",
+  "desc": "戦闘中にアビリティを発動するとHPが回復し、<span class=\"highlight\">移動速度</span>が短時間上昇する",
+  "sections": {
+   "upgrade_mystic_regeneration_desc": "敵ヒーローに{g:citadel_inline_attribute:'SpiritDamage'}を与えると、ボーナス{g:citadel_inline_attribute:'Regen'}を獲得する。この効果は異なるヒーローにダメージを与えるたびにスタックする",
+   "upgrade_resonant_healing_desc": "戦闘中にアビリティを発動するとHPが回復し、<span class=\"highlight\">移動速度</span>が短時間上昇する"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "HealingPerCast": {
+    "postvalue": "アビリティ発動時の回復量"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   },
+   "Regeneration": {
+    "label": "リジェネ",
+    "postfix": " HP／秒",
+    "postvalue": "リジェネ"
+   },
+   "RegenerationDuration": {
+    "label": "リジェネ継続時間",
+    "postfix": "秒",
+    "postvalue": "リジェネ継続時間"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_boundless_spirit": {
+  "name": "バウンドレススピリット",
+  "labels": {
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   },
+   "TechPowerPercent": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリットパワー"
+   }
+  }
+ },
+ "upgrade_burst_fire": {
+  "name": "バーストファイア",
+  "desc": "弾薬がヒーローにヒットすると、<span class=\"highlight\">発射速度</span>と<span class=\"highlight\">移動速度</span>が一時的に上昇する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "ActivatedFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "SlideScale": {
+    "label": "スライディング距離",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "スライディング距離"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   }
+  }
+ },
+ "upgrade_endurance": {
+  "name": "エクストラリジェネ",
+  "labels": {
+   "BonusHealthRegen": {
+    "label": "HPリジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "HPリジェネ"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   }
+  }
+ },
+ "upgrade_magic_storm": {
+  "name": "パワーサージ",
+  "desc": "このアイテムをエンチャントしたアビリティは<span class=\"highlight\">永続的にスピリットパワー</span>が上昇する。エンチャントアビリティを使用すると、<span class=\"highlight\">移動速度</span>が上昇し、射撃中の移動速度ペナルティを受けなくなる",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "ImbuedTechPower": {
+    "label": "エンチャントアビリティ スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "エンチャントアビリティ スピリットパワー"
+   },
+   "FireRateBonus": {
+    "label": "発射速度ボーナス",
+    "postfix": "%",
+    "postvalue": "発射速度ボーナス"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "移動速度継続時間",
+    "postfix": "秒",
+    "postvalue": "移動速度継続時間"
+   }
+  }
+ },
+ "upgrade_suppressor": {
+  "name": "サプレッサー",
+  "desc": "{g:citadel_inline_attribute:'SpiritDamage'}を与えると、その敵の<span class=\"highlight\">発射速度</span>を低下させる",
+  "labels": {
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "FireRateSlow": {
+    "label": "発射速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   }
+  }
+ },
+ "upgrade_quick_silver": {
+  "name": "クイックシルバーリロード",
+  "desc": "エンチャントしたアビリティを時間経過でチャージする。チャージ状態のアビリティは使用時に{g:citadel_inline_attribute:'BonusSpiritDamage'}を与え、{g:citadel_inline_attribute:'BonusFireRate'}を獲得して<span class=\"highlight\">弾数をリロード</span>する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "BuffDuration": {
+    "label": "バフ継続時間",
+    "postfix": "秒",
+    "postvalue": "バフ継続時間"
+   },
+   "Damage": {
+    "label": "ダメージ",
+    "postvalue": "ダメージ"
+   },
+   "AmmoReloadPercent": {
+    "label": "リロードした弾薬",
+    "postfix": "%",
+    "postvalue": "リロードした弾薬"
+   },
+   "AbilityChargeUpTime": {
+    "label": "チャージ時間",
+    "postfix": "秒",
+    "postvalue": "チャージ時間"
+   }
+  }
+ },
+ "upgrade_ethereal_bullets": {
+  "name": "マーキュリーマグナム",
+  "desc": "エンチャントしたアビリティを時間経過でチャージする。チャージ状態のアビリティは使用時に{g:citadel_inline_attribute:'BonusSpiritDamage'}を与え、{g:citadel_inline_attribute:'BonusFireRate'}を獲得して<span class=\"highlight\">弾数をリロード</span>する。また、次にリロードするまで、スピリットパワーに応じた<span class=\"highlight\">{g:citadel_inline_attribute:'BonusSpiritDamage'}を弾薬が与える</span>ようになる",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "BuffDuration": {
+    "label": "バフ継続時間",
+    "postfix": "秒",
+    "postvalue": "バフ継続時間"
+   },
+   "Damage": {
+    "label": "ダメージ",
+    "postvalue": "ダメージ"
+   },
+   "AmmoReloadPercent": {
+    "label": "リロードした弾薬",
+    "postfix": "%",
+    "postvalue": "リロードした弾薬"
+   },
+   "AbilityChargeUpTime": {
+    "label": "チャージ時間",
+    "postfix": "秒",
+    "postvalue": "チャージ時間"
+   },
+   "BulletsBonusMagicDamage": {
+    "label": "基礎弾薬ダメージ",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "基礎弾薬ダメージ"
+   },
+   "BonusClipSizePercent": {
+    "label": "最大弾数",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "最大弾数"
+   }
+  }
+ },
+ "upgrade_intensifying_clip": {
+  "name": "連射強化マガジン",
+  "desc": "武器を連続で発射し続けることで<span class=\"highlight\">武器ダメージ</span>が上昇する",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "最大弾数",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "最大弾数"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "ShootDurationForMax": {
+    "label": "最大ダメージまでの時間",
+    "postfix": "秒",
+    "postvalue": "最大ダメージまでの時間"
+   },
+   "BaseAttackDamagePercentAtMaxDuration": {
+    "label": "最大武器ダメージ",
+    "postfix": "%",
+    "postvalue": "最大武器ダメージ"
+   }
+  }
+ },
+ "upgrade_reinforcing_casings": {
+  "name": "エスカレートレジリエンス",
+  "desc": "弾薬がヒーローにヒットすると、<span class=\"highlight\">弾薬耐性</span>を獲得する。<span class=\"highlight\">1回の射撃で複数ヒットしても1スタックしか獲得しない</span>",
+  "labels": {
+   "WeaponPower": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "MaxArmorStacks": {
+    "label": "最大弾薬耐性",
+    "postfix": "%",
+    "postvalue": "最大弾薬耐性"
+   },
+   "BulletResistPerStack": {
+    "label": "弾薬耐性／スタック",
+    "postfix": "%",
+    "postvalue": "弾薬耐性／スタック"
+   },
+   "BulletResistDuration": {
+    "label": "スタック継続時間",
+    "postfix": "秒",
+    "postvalue": "スタック継続時間"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "BonusClipSizePercent": {
+    "label": "最大弾数",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "最大弾数"
+   }
+  }
+ },
+ "upgrade_blitz_bullets": {
+  "name": "スイフトストライカー",
+  "labels": {
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   }
+  }
+ },
+ "upgrade_veil_walker": {
+  "name": "ベールウォーカー",
+  "desc": "<span class=\"highlight\">コズミックベール</span>を通過すると<span class=\"highlight\">ステルス状態</span>になる。また、<span class=\"highlight\">HPを回復</span>し、<span class=\"highlight\">移動速度</span>が上昇する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "InvisFadeToDuration": {
+    "label": "透明化時間",
+    "postfix": "秒",
+    "postvalue": "透明化時間"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "効果中スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "効果中スプリント速度"
+   },
+   "SpottedRadius": {
+    "label": "察知可能範囲",
+    "postfix": "m",
+    "postvalue": "察知可能範囲"
+   },
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "SpiritPower": {
+    "label": "スピリットパワー",
+    "prefix": "+",
+    "postvalue": "スピリットパワー"
+   },
+   "InvisDuration": {
+    "label": "インビジブル継続時間",
+    "postfix": "秒",
+    "postvalue": "インビジブル継続時間"
+   }
+  }
+ },
+ "upgrade_vex_barrier": {
+  "name": "リアクティブバリア",
+  "desc": "<span class=\"highlight\">スタン、束縛、移動不能、睡眠、サイレンス</span>状態になると、<span class=\"highlight\">バリア</span>を獲得する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "バリア",
+    "postvalue": "バリア"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   }
+  }
+ },
+ "upgrade_auto_cleanse": {
+  "name": "インドミタブル",
+  "desc": "次に付与される<span class=\"highlight\">スタン、束縛、移動不能、睡眠、サイレンス、恐慌</span>を自動的に浄化する。この効果が発動すると<span class=\"highlight\">バリア</span>を獲得し、すべての<span class=\"highlight\">アビリティのクールダウン</span>が{s:CooldownReductionOnProc}%短縮される",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "BulletResist": {
+    "label": "弾薬耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "CooldownReductionOnProc": {
+    "label": "クールダウン短縮",
+    "prefix": "{s:sign}",
+    "postfix": "秒",
+    "postvalue": "クールダウン短縮"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "バリア",
+    "postvalue": "バリア"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   }
+  }
+ },
+ "upgrade_medic_bullets": {
+  "name": "ヒーリングショット",
+  "desc": "次の弾薬が<span class=\"highlight\">HPを回復</span>する。回復量はヒットした対象に応じて変化する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "Radius": {
+    "label": "範囲",
+    "postfix": "m",
+    "postvalue": "範囲"
+   },
+   "ProcChance": {
+    "label": "プロック確率",
+    "postfix": "%",
+    "postvalue": "プロック確率"
+   },
+   "HealFromHero": {
+    "label": "対ヒーロー回復量",
+    "postvalue": "対ヒーロー回復量"
+   },
+   "HealFromNPC": {
+    "label": "対NPC／オーブ回復量",
+    "postvalue": "対NPC／オーブ回復量"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   }
+  }
+ },
+ "upgrade_titan_round": {
+  "name": "巨大拡張マガジン",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "最大弾数",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "最大弾数"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   }
+  }
+ },
+ "upgrade_split_shot": {
+  "name": "スプリットショット",
+  "desc": "武器が<span class=\"highlight\">マルチショット</span>するようになる<br><br>2人以上のヒーローに命中させると、<span class=\"highlight\">スタックする武器ダメージボーナス</span>を獲得する<br><br><span class=\"diminish\">同じ対象に複数回命中することはない</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "BonusShotsDuration": {
+    "label": "バフ継続時間",
+    "postfix": "秒",
+    "postvalue": "バフ継続時間"
+   },
+   "BulletSplitShot": {
+    "label": "武器マルチショット",
+    "postvalue": "武器マルチショット"
+   },
+   "WeaponDamageBonusDuration": {
+    "label": "スタック継続時間",
+    "postfix": "秒",
+    "postvalue": "スタック継続時間"
+   },
+   "WeaponDamagePerStack": {
+    "label": "武器ダメージ／スタック",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "武器ダメージ／スタック"
+   },
+   "MaxStacks": {
+    "label": "最大スタック",
+    "postvalue": "最大スタック"
+   }
+  }
+ },
+ "upgrade_active_reload": {
+  "name": "アクティブリロード",
+  "desc": "リロード中にハイライト部分で{g:citadel_binding:'Reload'}を押すと<span class=\"highlight\">リロードが一瞬で完了</span>する。また、効果発動時に<span class=\"highlight\">発射速度</span>と<span class=\"highlight\">移動速度</span>が上昇し、<span class=\"highlight\">弾薬ライフスティール</span>を獲得する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "BulletLifestealPercent": {
+    "label": "弾薬ライフスティール",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾薬ライフスティール"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "BonusClipSizePercent": {
+    "label": "最大弾数",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "最大弾数"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   }
+  }
+ },
+ "upgrade_magic_carpet": {
+  "name": "マジックカーペット",
+  "desc": "乗ることで<span class=\"highlight\">飛行</span>が可能なマジックカーペットを召喚する。飛行中はスロウを無効化し、いずれかのアクションを実行するとカーペットが消失する<span class=\"diminish\"><br>カーペット召喚中はアビリティを使用できない</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "SummonDuration": {
+    "label": "召喚継続時間",
+    "postfix": "秒",
+    "postvalue": "召喚継続時間"
+   },
+   "FlyMoveSpeed": {
+    "label": "増加飛行速度",
+    "prefix": "+",
+    "postfix": "m",
+    "postvalue": "増加飛行速度"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "アビリティ継続時間",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ継続時間"
+   },
+   "AirControlPercent": {
+    "label": "空中制御",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "空中制御"
+   },
+   "GravityScale": {
+    "label": "重力スケール",
+    "postfix": "%",
+    "postvalue": "重力スケール"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_spirit_burn": {
+  "name": "スピリットバーン",
+  "desc": "敵に対して{s:DamageThresholdDuration}秒以内に一定以上の{g:citadel_inline_attribute:'SpiritDamage'}を与えると、ダメージを与える爆発を発生させ、その敵に燃焼を付与する。燃焼状態の敵は継続ダメージを受け、被回復量が低下する<br><span class=\"diminish\">燃焼付与のクールダウンは対象ごとに適用される。非ヒーローに対しては与えるダメージが半減する</span>",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "アビリティ範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ範囲"
+   },
+   "TechRadiusMultiplier": {
+    "label": "範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "範囲"
+   },
+   "DamageThreshold": {
+    "label": "ダメージしきい値",
+    "postvalue": "ダメージしきい値"
+   },
+   "ExplosionDamage": {
+    "label": "爆発ダメージ",
+    "postvalue": "爆発ダメージ"
+   },
+   "ExplosionRadius": {
+    "label": "爆発範囲",
+    "postfix": "m",
+    "postvalue": "爆発範囲"
+   },
+   "DPS": {
+    "label": "ダメージ／秒",
+    "postvalue": "ダメージ／秒"
+   },
+   "DebuffDuration": {
+    "label": "デバフ継続時間",
+    "postfix": "秒",
+    "postvalue": "デバフ継続時間"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "被回復量",
+    "postfix": "%",
+    "postvalue": "被回復量"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "被回復量",
+    "postfix": "%",
+    "postvalue": "被回復量"
+   },
+   "ImmunityDuration": {
+    "label": "無効継続時間",
+    "postfix": "秒",
+    "postvalue": "無効継続時間"
+   }
+  }
+ },
+ "upgrade_ultimate_burst": {
+  "name": "ライトニングスクロール",
+  "desc": "アルティメットでダメージを与えると、短いディレイ後に{g:citadel_inline_attribute:'Stun'}を付与し、{g:citadel_inline_attribute:'BonusSpiritDamage'}を与える</span>",
+  "sections": {
+   "upgrade_ultimate_burst_desc": "アルティメットでダメージを与えると、短いディレイ後に{g:citadel_inline_attribute:'Stun'}を付与し、{g:citadel_inline_attribute:'BonusSpiritDamage'}を与える</span>",
+   "upgrade_ultimate_burst_hint": "<span class=\"diminish\">この効果は1度のアルティメットにつき、対象ごとに1度のみ発生する</span>",
+   "upgrade_ultimate_burst_upgrade": "<span class=\"highlight\">ミスティックスロウ 効果</span>"
+  },
+  "labels": {
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "Damage": {
+    "label": "ダメージ",
+    "postvalue": "ダメージ"
+   },
+   "SlowPercent": {
+    "label": "移動速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移動速度"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "StunDuration": {
+    "label": "スタン継続時間",
+    "postfix": "秒",
+    "postvalue": "スタン継続時間"
+   },
+   "DelayBeforeStun": {
+    "label": "効果発生までのディレイ時間",
+    "postfix": "秒",
+    "postvalue": "効果発生までのディレイ時間"
+   },
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   },
+   "MovementSpeedSlow": {
+    "label": "スピリットダメージ時の移動速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "スピリットダメージ時の移動速度"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ダッシュ距離",
+    "postfix": "%",
+    "postvalue": "ダッシュ距離"
+   }
+  }
+ },
+ "upgrade_absorbing_armor": {
+  "name": "ウィッチメイル",
+  "desc": "敵から大きな{g:citadel_inline_attribute:'SpiritDamage'}を受けると、<span class=\"highlight\">ランダムなアビリティのクールダウン</span>を短縮する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "CooldownReductionPerHit": {
+    "label": "クールダウン短縮／ヒット",
+    "postfix": "秒",
+    "postvalue": "クールダウン短縮／ヒット"
+   },
+   "CooldownReduction": {
+    "label": "アビリティ クールダウン短縮",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ クールダウン短縮"
+   },
+   "DamageThreshold": {
+    "label": "ダメージしきい値",
+    "postvalue": "ダメージしきい値"
+   }
+  }
+ },
+ "upgrade_healbuff": {
+  "name": "ヒーリングテンポ",
+  "desc": "自分自身か味方のHPを{g:citadel_inline_attribute:'Heal'}すると、その対象に{g:citadel_inline_attribute:'BonusFireRate'}と{g:citadel_inline_attribute:'BonusMoveSpeed'}を付与する<br><br><span class=\"diminish\">ヒーローが元から有しているリジェネやパッシブの弾薬／スピリットライフスティールには適用されない</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "BuffDuration": {
+    "label": "バフ継続時間",
+    "postfix": "秒",
+    "postvalue": "バフ継続時間"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "BonusHealthRegen": {
+    "label": "HPリジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "HPリジェネ"
+   },
+   "HealAmpCastPercent": {
+    "label": "与回復量",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "与回復量"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   }
+  }
+ },
+ "upgrade_aprounds": {
+  "name": "アーマーピアサー",
+  "desc": "一定確率で弾薬が強化される。強化された弾薬は回避できず、<span class=\"highlight\">敵を貫通</span>して<span class=\"highlight\">弾薬耐性を無視</span>する",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "弾速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾速"
+   },
+   "ProcChance": {
+    "label": "プロック確率",
+    "postfix": "%",
+    "postvalue": "プロック確率"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   }
+  }
+ },
+ "upgrade_infinite_rounds": {
+  "name": "インフィニットラウンド",
+  "desc": "<span class=\"highlight\">弾数が無限</span>になる",
+  "sections": {
+   "upgrade_aprounds_desc": "一定確率で弾薬が強化される。強化された弾薬は回避できず、<span class=\"highlight\">敵を貫通</span>して<span class=\"highlight\">弾薬耐性を無視</span>する",
+   "upgrade_infinite_rounds_desc": "<span class=\"highlight\">弾数が無限</span>になる"
+  },
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "弾速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾速"
+   },
+   "ProcChance": {
+    "label": "プロック確率",
+    "postfix": "%",
+    "postvalue": "プロック確率"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   }
+  }
+ },
+ "upgrade_deflecting_armor": {
+  "name": "プレートアーマー",
+  "desc": "一定確率で弾薬による攻撃を逸らす。弾薬を逸らした場合、{g:citadel_inline_attribute:'WeaponDamage'}をすべて無効化するか、その弾薬による<span class=\"highlight\">ヒット時効果</span>をすべて無効化する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "DeflectionPercent": {
+    "label": "無効確率",
+    "postfix": "%",
+    "postvalue": "無効確率"
+   },
+   "BulletProcDeflectionPercent": {
+    "label": "ヒット時効果無効確率",
+    "postfix": "%",
+    "postvalue": "ヒット時効果無効確率"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_spellbreaker": {
+  "name": "スペルブレイカー",
+  "desc": "次に受ける{g:citadel_inline_attribute:'SpiritDamage'}が一定量を超える場合、そのダメージを大幅に軽減する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "TechResist": {
+    "label": "スピリット耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スピリット耐性"
+   },
+   "StatusResistancePercent": {
+    "label": "デバフ耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "デバフ耐性"
+   },
+   "DamageThreshold": {
+    "label": "ダメージしきい値",
+    "postvalue": "ダメージしきい値"
+   },
+   "SpiritDamageReductionProc": {
+    "label": "スピリットダメージ低下",
+    "postfix": "%",
+    "postvalue": "スピリットダメージ低下"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_juggernaut": {
+  "name": "ジャガーノート",
+  "desc": "アイテム所有者を射撃した敵の<span class=\"highlight\">発射速度</span>を低下させる",
+  "labels": {
+   "MeleeResistPercent": {
+    "label": "近接攻撃耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近接攻撃耐性"
+   },
+   "SlowResistancePercent": {
+    "label": "スロウ耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スロウ耐性"
+   },
+   "FireRateSlow": {
+    "label": "発射速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "BonusHealthRegen": {
+    "label": "HPリジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "HPリジェネ"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   },
+   "FireRateSlowDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   }
+  }
+ },
+ "upgrade_enchanted_holsters": {
+  "name": "スペルスリンガー",
+  "desc": "戦闘中にアビリティやアイテムを発動するたび、発射速度とリロード速度を上昇させるスタック性のバフを1つ獲得する<br><span class=\"diminish\">スタックを獲得するたびに継続時間が更新される</span>",
+  "labels": {
+   "CooldownReduction": {
+    "label": "アビリティ クールダウン短縮",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ クールダウン短縮"
+   },
+   "BonusFireRate": {
+    "label": "発射速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "発射速度"
+   },
+   "ReloadSpeedMultipler": {
+    "label": "リロード時間",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "リロード時間"
+   },
+   "BuffDuration": {
+    "label": "バフ継続時間",
+    "postfix": "秒",
+    "postvalue": "バフ継続時間"
+   },
+   "MaxStacks": {
+    "label": "最大スタック",
+    "postvalue": "最大スタック"
+   }
+  }
+ },
+ "upgrade_weapon_backstabber": {
+  "name": "ストーカー",
+  "desc": "近距離で{g:citadel_inline_attribute:'WeaponDamage'}を与えると傷を付与し、{g:citadel_inline_attribute:'BonusMoveSpeed'}を獲得する<br><br>傷状態の敵は{g:citadel_inline_attribute:'SpiritDPS'}を受け、{g:citadel_inline_attribute:'BulletResist'}が低下する。また、<span class=\"highlight\">壁越し</span>にその姿を視認できる",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "DPS": {
+    "label": "ダメージ／秒",
+    "postvalue": "ダメージ／秒"
+   },
+   "ProcRadius": {
+    "label": "近距離",
+    "postfix": "m",
+    "postvalue": "近距離"
+   },
+   "DebuffRadius": {
+    "label": "ボーナス効果範囲",
+    "postfix": "m",
+    "postvalue": "ボーナス効果範囲"
+   },
+   "BulletResistReduction": {
+    "label": "弾薬耐性",
+    "postfix": "%",
+    "postvalue": "弾薬耐性"
+   },
+   "DebuffDuration": {
+    "label": "デバフ継続時間",
+    "postfix": "秒",
+    "postvalue": "デバフ継続時間"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   },
+   "ReduceFootstepSound": {
+    "label": "足音可聴距離",
+    "postfix": "%",
+    "postvalue": "足音可聴距離"
+   }
+  }
+ },
+ "upgrade_express_shot": {
+  "name": "エクスプレスショット",
+  "desc": "次の攻撃時に素早く<span class=\"highlight\">2回連続</span>で射撃し、<span class=\"highlight\">ダメージ</span>と弾速が上昇する。この攻撃は追加で弾薬を消費する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "弾速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾速"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "ProcAmmoConsumed": {
+    "label": "消費する追加弾数",
+    "postvalue": "消費する追加弾数"
+   },
+   "ProcBulletVelocity": {
+    "label": "弾速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "弾速"
+   },
+   "ProcBaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "ProcBaseAttackDamagePercentAltFire": {
+    "label": "サブ射撃 武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "サブ射撃 武器ダメージ"
+   }
+  }
+ },
+ "upgrade_icarus_wings": {
+  "name": "セラフィムウィング",
+  "desc": "空中にいる間、与ダメージは増加し、被ダメージは減少する。空中ダッシュと空中ジャンプが<span class=\"highlight\">無制限に</span>使用できるようになる",
+  "labels": {
+   "AirBonusDamageGiven": {
+    "label": "空中ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "空中ダメージ"
+   },
+   "AirBonusDamageTaken": {
+    "label": "空中被ダメージ",
+    "postfix": "%",
+    "postvalue": "空中被ダメージ"
+   },
+   "StaminaCooldownReduction": {
+    "label": "スタミナ回復",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スタミナ回復"
+   },
+   "GravityScale": {
+    "label": "重力スケール",
+    "postfix": "%",
+    "postvalue": "重力スケール"
+   },
+   "AirControlPercent": {
+    "label": "空中制御",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "空中制御"
+   },
+   "AirControlAccelPercent": {
+    "label": "空中加速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "空中加速"
+   }
+  }
+ },
+ "upgrade_mystical_piano": {
+  "name": "ミスティカルピアノ",
+  "desc": "短いディレイ後に、対象のエリア内にいる敵をスタン状態にし、スタミナを消耗させる。スタンした敵はスタン終了後、一時的に目眩状態になる",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "AbilityCastDelay": {
+    "label": "キャストディレイ",
+    "postfix": "秒",
+    "postvalue": "キャストディレイ"
+   },
+   "StunDelay": {
+    "label": "スタンディレイ",
+    "postfix": "秒",
+    "postvalue": "スタンディレイ"
+   },
+   "StunDuration": {
+    "label": "スタン継続時間",
+    "postfix": "秒",
+    "postvalue": "スタン継続時間"
+   },
+   "DazeDuration": {
+    "label": "目眩継続時間",
+    "postfix": "秒",
+    "postvalue": "目眩継続時間"
+   },
+   "Radius": {
+    "label": "範囲",
+    "postfix": "m",
+    "postvalue": "範囲"
+   }
+  }
+ },
+ "upgrade_nullification_aura": {
+  "name": "虚無の波動",
+  "desc": "敵に付与されている有利なバフを全て解除し、スタミナの使用と回復効果を無効化する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "SpreadDuration": {
+    "postfix": "秒"
+   },
+   "EndRadius": {
+    "label": "末端範囲",
+    "postfix": "m",
+    "postvalue": "末端範囲"
+   },
+   "Damage": {
+    "label": "ダメージ",
+    "postvalue": "ダメージ"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "StatusResistancePercent": {
+    "label": "デバフ耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "デバフ耐性"
+   }
+  }
+ },
+ "upgrade_celestial_guidance": {
+  "name": "天の祝福",
+  "desc": "非常に強力な浄化を付与し、味方全体を回復させる",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "MinHeal": {
+    "label": "最小回復量",
+    "postvalue": "最小回復量"
+   },
+   "HealPercentAmount": {
+    "label": "回復量",
+    "postfix": "%",
+    "postvalue": "回復量"
+   },
+   "Radius": {
+    "label": "範囲",
+    "postfix": "m",
+    "postvalue": "範囲"
+   },
+   "BuffDuration": {
+    "label": "バフ継続時間",
+    "postfix": "秒",
+    "postvalue": "バフ継続時間"
+   },
+   "StaminaCooldownReduction": {
+    "label": "スタミナ回復",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "スタミナ回復"
+   },
+   "BuffMoveSpeedBonus": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "移動速度"
+   }
+  }
+ },
+ "upgrade_eternal_gift": {
+  "name": "エターナルギフト",
+  "desc": "定期的にランダムな永続ステータスバフを獲得する",
+  "sections": {
+   "upgrade_eternal_gift_desc": "定期的にランダムな永続ステータスバフを獲得する",
+   "upgrade_eternal_gift_respawn_desc": "次のデス時のリスポーン時間を短縮する"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "RespawnTime": {
+    "label": "リスポーン時間",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "リスポーン時間"
+   },
+   "BuffFrequency": {
+    "label": "バフ頻度",
+    "postfix": "秒",
+    "postvalue": "バフ頻度"
+   }
+  }
+ },
+ "upgrade_patrons_blessing": {
+  "name": "ミスティックコンジット",
+  "desc": "自身と味方に強力なスピリット特化のオーラを付与する。味方への効果は低下する",
+  "sections": {
+   "upgrade_patrons_blessing_desc": "自身と味方に強力なスピリット特化のオーラを付与する。味方への効果は低下する",
+   "upgrade_patrons_blessing_proc_desc": "{s:DamageThresholdDuration}秒以内に敵ヒーローに一定以上の<span class=\"highlight\">ダメージ</span>を与えると、自身と付近にいる味方を回復する"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "Radius": {
+    "label": "範囲",
+    "postfix": "m",
+    "postvalue": "範囲"
+   },
+   "TechRangeMultiplier": {
+    "label": "アビリティ範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ範囲"
+   },
+   "TechRadiusMultiplier": {
+    "label": "範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "範囲"
+   },
+   "CooldownReduction": {
+    "label": "アビリティ クールダウン短縮",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ クールダウン短縮"
+   },
+   "AllyPercentage": {
+    "label": "味方への効果割合",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "味方への効果割合"
+   },
+   "HealAmount": {
+    "label": "回復量",
+    "postvalue": "回復量"
+   },
+   "HealRadius": {
+    "label": "回復範囲",
+    "postfix": "m",
+    "postvalue": "回復範囲"
+   },
+   "DamageThreshold": {
+    "label": "ダメージしきい値",
+    "postvalue": "ダメージしきい値"
+   }
+  }
+ },
+ "upgrade_eldritch_shot": {
+  "name": "ホーンテッドショット",
+  "desc": "次に放たれる弾薬が、敵の与ダメージ、回復効果、移動速度を低下させる強力なデバフを付与する。さらに、対象の現在のHPに応じた{g:citadel_inline_attribute:'BonusSpiritDamage'}も与える<br><br>この弾薬はサイズが大きく、対象を貫通する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "Radius": {
+    "label": "範囲",
+    "postfix": "m",
+    "postvalue": "範囲"
+   },
+   "ProcChance": {
+    "label": "プロック確率",
+    "postfix": "%",
+    "postvalue": "プロック確率"
+   },
+   "ProcCooldown": {
+    "label": "最大頻度",
+    "postfix": "秒",
+    "postvalue": "最大頻度"
+   },
+   "BulletRadius": {
+    "label": "弾薬サイズ",
+    "postfix": "m",
+    "postvalue": "弾薬サイズ"
+   },
+   "DebuffDuration": {
+    "label": "デバフ継続時間",
+    "postfix": "秒",
+    "postvalue": "デバフ継続時間"
+   },
+   "HealthPctDamage": {
+    "label": "現在HPの割合ダメージ",
+    "postfix": "%",
+    "postvalue": "現在HPの割合ダメージ"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "ダメージ低下",
+    "postfix": "%",
+    "postvalue": "ダメージ低下"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "被回復量",
+    "postfix": "%",
+    "postvalue": "被回復量"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "被回復量",
+    "postfix": "%",
+    "postvalue": "被回復量"
+   },
+   "MovementSpeedSlow": {
+    "label": "移動速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移動速度"
+   },
+   "GroundDashReductionPercent": {
+    "label": "ダッシュ距離",
+    "postfix": "%",
+    "postvalue": "ダッシュ距離"
+   }
+  }
+ },
+ "upgrade_cloak_of_opportunity": {
+  "name": "加護のマント",
+  "desc": "次に付与される<span class=\"highlight\">スタン、束縛、移動不能、睡眠、恐慌</span>のいずれかのデバフを無効化し、<span class=\"highlight\">アンストッパブル</span>状態になる。さらに、<span class=\"highlight\">バリア</span>と{g:citadel_inline_attribute:'MoveSpeed'}ボーナスを獲得する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "CombatBarrier": {
+    "label": "バリア",
+    "postvalue": "バリア"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   },
+   "BuffDuration": {
+    "label": "バフ継続時間",
+    "postfix": "秒",
+    "postvalue": "バフ継続時間"
+   },
+   "StatusImmuneDuration": {
+    "label": "アンストッパブル継続時間",
+    "postfix": "秒",
+    "postvalue": "アンストッパブル継続時間"
+   }
+  }
+ },
+ "upgrade_runed_gauntlets": {
+  "name": "ルーンガントレット",
+  "desc": "近接強攻撃を命中させるたびに、クールダウンが短縮される",
+  "sections": {
+   "upgrade_runed_gauntlets_parry_desc": "パリィを貫通する",
+   "upgrade_runed_gauntlets_desc": "近接強攻撃を命中させるたびに、クールダウンが短縮される"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "MeleeDistanceScale": {
+    "label": "近接強攻撃距離",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "近接強攻撃距離"
+   },
+   "MeleeResistPercent": {
+    "label": "近接攻撃耐性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近接攻撃耐性"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "近接ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近接ダメージ"
+   },
+   "CooldownReductionOnHitMin": {
+    "label": "最小軽減量",
+    "postfix": "秒",
+    "postvalue": "最小軽減量"
+   },
+   "CooldownReductionOnHitPct": {
+    "label": "ヒット時のクールダウン短縮",
+    "postfix": "%",
+    "postvalue": "ヒット時のクールダウン短縮"
+   }
+  }
+ },
+ "upgrade_electric_slippers": {
+  "name": "エレクトリックブーツ",
+  "desc": "スライディング中、弾薬を回避し、発射速度が上昇し、付近にいる敵にダメージを与える<span class=\"diminish\"><br><br>クールダウンは対象ごとに適用される</span>",
+  "labels": {
+   "Radius": {
+    "label": "範囲",
+    "postfix": "m",
+    "postvalue": "範囲"
+   },
+   "ProcCooldown": {
+    "label": "最大頻度",
+    "postfix": "秒",
+    "postvalue": "最大頻度"
+   },
+   "Damage": {
+    "label": "ダメージ",
+    "postvalue": "ダメージ"
+   },
+   "SlideScale": {
+    "label": "スライディング距離",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "スライディング距離"
+   },
+   "EvasionWhileSliding": {
+    "label": "スライディング中の回避",
+    "postfix": "%",
+    "postvalue": "スライディング中の回避"
+   },
+   "Stamina": {
+    "label": "スタミナ",
+    "prefix": "{s:sign}",
+    "postvalue": "スタミナ"
+   },
+   "FireRateWhileSliding": {
+    "label": "スライディング中の発射速度",
+    "postfix": "%",
+    "postvalue": "スライディング中の発射速度"
+   }
+  }
+ },
+ "upgrade_prism_blast": {
+  "name": "プリズムブラスト",
+  "desc": "短時間ヴォイド状態になり、<span class=\"highlight\">対象指定不可かつ無敵</span>状態になる。この間、自身の周囲を回転するレーザーを放つ",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "BeamLength": {
+    "label": "ビーム長さ",
+    "postfix": "m",
+    "postvalue": "ビーム長さ"
+   },
+   "BeamWidth": {
+    "label": "ビーム幅",
+    "postfix": "m",
+    "postvalue": "ビーム幅"
+   },
+   "DPS": {
+    "label": "ダメージ／秒",
+    "postvalue": "ダメージ／秒"
+   },
+   "FloatMoveSpeed": {
+    "label": "浮遊速度",
+    "postfix": " m",
+    "postvalue": "浮遊速度"
+   }
+  }
+ },
+ "upgrade_unstable_concoction": {
+  "name": "不安定な調合薬",
+  "desc": "<span class=\"highlight\">アンストッパブル</span>を獲得し、<span class=\"highlight\">速度、HP、スピリット、武器ダメージ</span>が増加する調合薬を飲む。短時間後に、<span class=\"highlight\">自身はデスして爆発</span>し、周辺の敵をスタンさせ、最大HPに応じたダメージを与える。この効果でデスした場合、リスポーン時間が<span class=\"highlight\">{s:RespawnTimeMod}%</span>短縮される",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "TechPower": {
+    "label": "スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "スピリットパワー"
+   },
+   "BonusMoveSpeed": {
+    "label": "移動速度",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "移動速度"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "MaxHPDamage": {
+    "label": "最大HPダメージ",
+    "postfix": "%",
+    "postvalue": "最大HPダメージ"
+   },
+   "StunDuration": {
+    "label": "スタン継続時間",
+    "postfix": "秒",
+    "postvalue": "スタン継続時間"
+   },
+   "Radius": {
+    "label": "範囲",
+    "postfix": "m",
+    "postvalue": "範囲"
+   }
+  }
+ },
+ "upgrade_shivas_bracelet": {
+  "name": "凍傷のチャーム",
+  "desc": "エンチャントしたアビリティの<span class=\"highlight\">クールダウンが短縮</span>され、<span class=\"highlight\">スピリットパワー</span>を獲得する。そのアビリティがダメージを与えると、対象を<span class=\"highlight\">凍結</span>させ、<span class=\"highlight\">追加ダメージ</span>を与える<span class=\"diminish\"><br><br>クールダウンは対象ごとに適用される</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "ImbuedCooldownReduction": {
+    "label": "エンチャントアビリティ クールダウン短縮",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "エンチャントアビリティ クールダウン短縮"
+   },
+   "ImbuedTechPower": {
+    "label": "エンチャントアビリティ スピリットパワー",
+    "prefix": "{s:sign}",
+    "postvalue": "エンチャントアビリティ スピリットパワー"
+   },
+   "Damage": {
+    "label": "ダメージ",
+    "postvalue": "ダメージ"
+   },
+   "FreezeDuration": {
+    "label": "凍結継続時間",
+    "postfix": "秒",
+    "postvalue": "凍結継続時間"
+   }
+  }
+ },
+ "upgrade_shadow_strike": {
+  "name": "シャドウストライク",
+  "desc": "<span class=\"highlight\">スタミナを使用</span>すると、検知範囲なしで<span class=\"highlight\">インビジブル</span>状態になる。インビジブル状態時に、<span class=\"highlight\">近接攻撃</span>を行うと、敵から<span class=\"highlight\">弾薬耐性とスピリット耐性を奪い</span>、さらに<span class=\"highlight\">継続ダメージ</span>を与える",
+  "labels": {
+   "AbilityDuration": {
+    "label": "インビジブル継続時間",
+    "postfix": "秒",
+    "postvalue": "インビジブル継続時間"
+   },
+   "InvisFadeToDuration": {
+    "label": "透明化時間",
+    "postfix": "秒",
+    "postvalue": "透明化時間"
+   },
+   "ResistStealAmount": {
+    "label": "奪った耐性",
+    "postfix": "%",
+    "postvalue": "奪った耐性"
+   },
+   "DPS": {
+    "label": "ダメージ／秒",
+    "postvalue": "ダメージ／秒"
+   },
+   "MaxStacks": {
+    "label": "最大スタック",
+    "postvalue": "最大スタック"
+   },
+   "StealDuration": {
+    "label": "スティール継続時間",
+    "postfix": "秒",
+    "postvalue": "スティール継続時間"
+   },
+   "Stamina": {
+    "label": "スタミナ",
+    "prefix": "{s:sign}",
+    "postvalue": "スタミナ"
+   },
+   "BonusHealth": {
+    "label": "HP増加",
+    "prefix": "{s:sign}",
+    "postvalue": "HP増加"
+   }
+  }
+ },
+ "upgrade_bulletshredimbue": {
+  "name": "バリスティックエンチャント",
+  "desc": "アビリティに<span class=\"highlight\">射程増加</span>効果を付与する。そのアビリティでダメージを与えると、<span class=\"highlight\">異なるヒーローに命中</span>するたびに<span class=\"highlight\">武器ダメージ</span>が増加する。非ヒーローに対する効果は減少する",
+  "labels": {
+   "AbilityDuration": {
+    "label": "継続時間",
+    "postfix": "秒",
+    "postvalue": "継続時間"
+   },
+   "TechRangeMultiplier": {
+    "label": "アビリティ範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "アビリティ範囲"
+   },
+   "TechRadiusMultiplier": {
+    "label": "範囲",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "範囲"
+   },
+   "WeaponPowerPerStack": {
+    "label": "武器ダメージ／スタック",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ／スタック"
+   },
+   "WeaponPowerPerStackNonHero": {
+    "label": "武器ダメージ（非ヒーロー）",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ（非ヒーロー）"
+   },
+   "NonHeroStackLimit": {
+    "label": "スタック上限（非ヒーロー）",
+    "postvalue": "スタック上限（非ヒーロー）"
+   }
+  }
+ },
+ "upgrade_rechargingbullets": {
+  "name": "リチャージラッシュ",
+  "desc": "一定以上の{g:citadel_inline_attribute:'WeaponDamage'}を与えると、<span class=\"highlight\">チャージを持つアビリティそれぞれ</span>の使用回数が1回分回復する",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "クールダウン",
+    "postfix": "秒",
+    "postvalue": "クールダウン"
+   },
+   "BonusClipSizePercent": {
+    "label": "最大弾数",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "最大弾数"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器ダメージ",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器ダメージ"
+   },
+   "DamageThreshold": {
+    "label": "ダメージしきい値",
+    "postvalue": "ダメージしきい値"
+   },
+   "DamageWindow": {
+    "label": "判定時間",
+    "postfix": "秒",
+    "postvalue": "判定時間"
+   }
+  }
+ },
+ "upgrade_goose_egg": {
+  "name": "ガチョウの黄金の卵",
+  "desc": "卵をふ化させ、<span class=\"highlight\">ソウル</span>と<span class=\"highlight\">永続バフ</span>を獲得する<br><br>卵を所有している時間が長いほど、卵の価値は高くなる<br><br><span class=\"diminish\">ふ化させた時に蓄積していたソウル{s:BonusBuffsPerGold}につき、1つ永続バフを獲得する",
+  "labels": {
+   "AbilityChannelTime": {
+    "label": "詠唱時間",
+    "postfix": "秒",
+    "postvalue": "詠唱時間"
+   },
+   "BonusGoldPerMinute": {
+    "postvalue": "ソウル量／分"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "ダメージ低下",
+    "postfix": "%",
+    "postvalue": "ダメージ低下"
+   },
+   "BonusSprintSpeed": {
+    "label": "スプリント速度",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "スプリント速度"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "非戦闘時リジェネ",
+    "prefix": "{s:sign}",
+    "postvalue": "非戦闘時リジェネ"
+   }
+  }
+ }
+}

@@ -1,0 +1,6330 @@
+{
+ "upgrade_clip_size": {
+  "name": "Genişletilmiş Şarjör",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Maks. Cephane",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Maksimum Cephane"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   }
+  }
+ },
+ "upgrade_non_player_bonus": {
+  "name": "Anticanavar Mermileri",
+  "labels": {
+   "NonPlayerBonusWeaponPower": {
+    "label": "NPC'lere Karşı Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "NPC'lere Karşı Silah Hasarı"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   },
+   "NonPlayerBulletResist": {
+    "label": "NPC'lere Karşı Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "NPC'lere Karşı Mermi Direnci"
+   }
+  }
+ },
+ "upgrade_non_player_bonus_sacrifice": {
+  "name": "Kült Kurbanı",
+  "desc": "Bir düşman NPC'yi hedef alarak onu <span class=\"highlight\">%{s:BonusSoulsPct} bonus ruh</span> karşılığında tüketin ve uzun süren bir güçlendirme kazanın.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "NPC'lere Karşı Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "NPC'lere Karşı Silah Hasarı"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   },
+   "NonPlayerBulletResist": {
+    "label": "NPC'lere Karşı Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "NPC'lere Karşı Mermi Direnci"
+   },
+   "BonusSoulsPct": {
+    "label": "Bonus Ruh",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Bonus Ruh"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "BonusAbilityCharges": {
+    "label": "Bonus Yetenek Şarjı",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Yetenek Şarjı"
+   },
+   "TechRangeMultiplier": {
+    "label": "Yetenek Menzili",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Menzili"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Yarıçap",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yarıçap"
+   }
+  }
+ },
+ "upgrade_chain_lightning": {
+  "name": "Tesla Mermileri",
+  "desc": "Mermilerinizin hedefinize <span class=\"highlight\">elektrik çarpma</span> şansı vardır. <span class=\"highlight\">Elektrik çarpması</span> yakındaki bir düşmana seker.",
+  "labels": {
+   "ProcCooldown": {
+    "label": "Maksimum Sıklık",
+    "postfix": " sn.",
+    "postvalue": "Maksimum Sıklık"
+   },
+   "DamagePerChain": {
+    "label": "Elektrik Hasarı",
+    "postvalue": "Elektrik Hasarı"
+   },
+   "BonusPerChain": {
+    "label": "Atlama Hasarı",
+    "postvalue": "Atlama Hasarı"
+   },
+   "ChainRadius": {
+    "label": "Atlama Yarıçapı",
+    "postfix": " m",
+    "postvalue": "Atlama Yarıçapı"
+   },
+   "ProcChance": {
+    "label": "Etkinleşme Şansı",
+    "postfix": "%",
+    "postvalue": "Etkinleşme Şansı"
+   },
+   "ChainCount": {
+    "label": "Maksimum Atlama",
+    "postvalue": "Maksimum Atlama"
+   }
+  }
+ },
+ "upgrade_capacitor": {
+  "name": "Kondansatör",
+  "desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'} hasarı</span> veren, zamanla geçen güçlü bir yavaşlatma uygulayan, <span class=\"highlight\">Kuvvet kullanımını engelleyen</span> ve <span class=\"highlight\">hareketle ilgili eşyaları ve yetenekleri</span> <span class=\"highlight\">Susturan</span> bir top fırlatın.",
+  "sections": {
+   "upgrade_chain_lightning_desc": "Mermilerinizin hedefinize <span class=\"highlight\">elektrik çarpma</span> şansı vardır. <span class=\"highlight\">Elektrik çarpması</span> yakındaki bir düşmana seker.",
+   "upgrade_capacitor_desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'} hasarı</span> veren, zamanla geçen güçlü bir yavaşlatma uygulayan, <span class=\"highlight\">Kuvvet kullanımını engelleyen</span> ve <span class=\"highlight\">hareketle ilgili eşyaları ve yetenekleri</span> <span class=\"highlight\">Susturan</span> bir top fırlatın."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "ProcCooldown": {
+    "label": "Maksimum Sıklık",
+    "postfix": " sn.",
+    "postvalue": "Maksimum Sıklık"
+   },
+   "DamagePerChain": {
+    "label": "Elektrik Hasarı",
+    "postvalue": "Elektrik Hasarı"
+   },
+   "BonusPerChain": {
+    "label": "Atlama Hasarı",
+    "postvalue": "Atlama Hasarı"
+   },
+   "ChainRadius": {
+    "label": "Atlama Yarıçapı",
+    "postfix": " m",
+    "postvalue": "Atlama Yarıçapı"
+   },
+   "ProcChance": {
+    "label": "Etkinleşme Şansı",
+    "postfix": "%",
+    "postvalue": "Etkinleşme Şansı"
+   },
+   "ChainCount": {
+    "label": "Maksimum Atlama",
+    "postvalue": "Maksimum Atlama"
+   },
+   "Damage": {
+    "label": "Hasar",
+    "postvalue": "Hasar"
+   },
+   "MaxSlowPercent": {
+    "label": "Maksimum Hareket Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Maksimum Hareket Hızı"
+   },
+   "SlowDuration": {
+    "label": "Yavaşlatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Yavaşlatma Süresi"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   }
+  }
+ },
+ "upgrade_hollow_point_rounds": {
+  "name": "Oyuklu Mermi",
+  "desc": "<span class=\"highlight\">%{s:LifeThreshold} sağlığın üzerindeyken</span> ilave <span class=\"highlight\">silah hasarı</span> verirsiniz ve mermileriniz düşmanın <span class=\"highlight\">mermi direncini</span> azaltır.",
+  "labels": {
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "BulletArmorReduction": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "DebuffDuration": {
+    "label": "Zayıflatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Zayıflatma Süresi"
+   }
+  }
+ },
+ "upgrade_pristine_emblem": {
+  "name": "Deşici Mermiler",
+  "desc": "Saldırılarınız <span class=\"highlight\">%{s:EnemyLifeThreshold} üzerinde sağlığa sahip düşmanlara</span> karşı ilave <span class=\"highlight\">silah hasarı</span> verir.",
+  "labels": {
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "EnemyLifeThreshold": {
+    "postfix": "%"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Mermi Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Hızı"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "BaseAttackDamagePercentBonus": {
+    "label": "Silah Hasarı",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   }
+  }
+ },
+ "upgrade_high_velocity_mag": {
+  "name": "Yüksek Hızlı Mermiler",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Mermi Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Hızı"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   }
+  }
+ },
+ "upgrade_lifestrike_gauntlets": {
+  "name": "Vampir Yumruklar",
+  "desc": "Bir sonraki <span class=\"highlight\">yakın dövüş</span> saldırınız sizi <span class=\"highlight\">iyileştirir</span>. <span class=\"diminish\"><br><br>İyileştirme, kahraman olmayan birimlere karşı %{s:NonHeroHealPct} etkilidir. <br>Hafif yakın dövüş saldırılarında dolum süresi {s:LightMeleeCooldownMult} kat fazladır.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Yakın Dövüş Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yakın Dövüş Hasarı"
+   },
+   "LifestrikeHeal": {
+    "label": "Yakın Dövüş Saldırısıyla İyileşme",
+    "postvalue": "Yakın Dövüş Saldırısıyla İyileşme"
+   }
+  }
+ },
+ "upgrade_melee_rebuttal": {
+  "name": "Karşı Saldırı",
+  "desc": "Bir düşman kahramana karşı başarılı bir <span class=\"highlight\">savuşturma</span> yaptığınızda, savuşturduğunuz hasar kadar kendinizi <span class=\"highlight\">iyileştirirsiniz</span> ve bu hasarı hedefe geri gönderirsiniz, ayrıca geçici olarak artırılmış <span class=\"highlight\">hasar</span> kazanırsınız.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "ParryCooldownReduction": {
+    "label": "Savuşturma Dolum Süresi",
+    "prefix": "-",
+    "postfix": " sn.",
+    "postvalue": "Savuşturma Dolum Süresi"
+   },
+   "BuffDuration": {
+    "label": "Güçlendirme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Güçlendirme Süresi"
+   },
+   "BonusDamagePercent": {
+    "label": "Bonus Hasar",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bonus Hasar"
+   },
+   "ParrySuccessHealPercentage": {
+    "label": "Savuşturmadan Gelen İyileştirme",
+    "postfix": "%",
+    "postvalue": "Savuşturmadan Gelen İyileştirme"
+   },
+   "MeleeResistPercent": {
+    "label": "Yakın Dövüş Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yakın Dövüş Direnci"
+   }
+  }
+ },
+ "upgrade_counterspell": {
+  "name": "Karşı Büyü",
+  "desc": "Bir sonraki savuşturmanız <span class=\"highlight\">sizi düşmanların yetenek ve eşyalarından gelen hasar ve etkilere karşı korur</span>. Bir büyüyü başarılı olarak savuşturduğunuzda {g:citadel_inline_attribute:'Heal'}, {g:citadel_inline_attribute:'MoveSpeed'} ve {g:citadel_inline_attribute:'Spirit'} kazanırsınız.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "SpiritPower": {
+    "label": "Büyü Gücü",
+    "prefix": "+",
+    "postvalue": "Büyü Gücü"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "BuffDuration": {
+    "label": "Güçlendirme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Güçlendirme Süresi"
+   },
+   "SpellParryDuration": {
+    "label": "Büyü Savuşturma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Büyü Savuşturma Süresi"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "SpiritPowerInnate": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "HealOnSuccess": {
+    "label": "İyileştirme",
+    "postvalue": "İyileştirme"
+   }
+  }
+ },
+ "upgrade_weighted_shots": {
+  "name": "Ağırlıklı Atışlar",
+  "desc": "Mermileriniz düşmanlara <span class=\"highlight\">hareket yavaşlatması</span> uygular.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "StatusResistancePercent": {
+    "label": "Zayıflatma Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Zayıflatma Direnci"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Kuvvet Yenilenmesi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kuvvet Yenileme"
+   },
+   "SlowPercent": {
+    "label": "Hareket Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Hareket Hızı"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Atılma Mesafesi",
+    "postfix": "%",
+    "postvalue": "Atılma Mesafesi"
+   },
+   "SlowDuration": {
+    "label": "Yavaşlatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Yavaşlatma Süresi"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   }
+  }
+ },
+ "upgrade_close_range": {
+  "name": "Yakın Mesafe",
+  "desc": "Hedefinizle aranızda <span class=\"highlight\">kısa menzil</span> varken ilave <span class=\"highlight\">silah hasarı</span> verin.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Kısa Menzil",
+    "postfix": " m",
+    "postvalue": "Kısa Menzil"
+   },
+   "MeleeResistPercent": {
+    "label": "Yakın Dövüş Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yakın Dövüş Direnci"
+   }
+  }
+ },
+ "upgrade_long_range": {
+  "name": "Uzun Menzil",
+  "desc": "Hedefinizle aranızdaki mesafe <span class=\"highlight\">minimum mesafeden daha fazlaysa</span>, hedefinize ilave <span class=\"highlight\">silah hasarı</span> verirsiniz.",
+  "labels": {
+   "LongRangeBonusWeaponPower": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "Minimum Mesafe",
+    "postfix": " m",
+    "postvalue": "Minimum Mesafe"
+   },
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   },
+   "BonusAttackRangePercent": {
+    "label": "Silah Hasarının Azalma Menzili",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarının Azalma Menzili"
+   }
+  }
+ },
+ "upgrade_slowing_bullets": {
+  "name": "Yavaşlatan Mermiler",
+  "desc": "Mermileriniz düşmanlara <span class=\"highlight\">hareket yavaşlatması</span> uygular.",
+  "labels": {
+   "SlowPercent": {
+    "label": "Hareket Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Hareket Hızı"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Atılma Mesafesi",
+    "postfix": "%",
+    "postvalue": "Atılma Mesafesi"
+   },
+   "SlowDuration": {
+    "label": "Yavaşlatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Yavaşlatma Süresi"
+   }
+  }
+ },
+ "upgrade_inhibitor": {
+  "name": "Köstek",
+  "desc": "Mermileriniz birikerek hedefin <span class=\"highlight\">verdiği hasarı</span> azaltır ve <span class=\"highlight\">iyileştirme azaltması</span> uygular.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "DebuffDuration": {
+    "label": "Zayıflatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Zayıflatma Süresi"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Hasar Cezası",
+    "postfix": "%",
+    "postvalue": "Hasar Cezası"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Alınan İyileştirme",
+    "postfix": "%",
+    "postvalue": "Alınan İyileştirme"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Alınan İyileştirme",
+    "postfix": "%",
+    "postvalue": "Alınan İyileştirme"
+   }
+  }
+ },
+ "upgrade_tech_defense_shredders": {
+  "name": "Büyü Parçalayan Mermiler",
+  "desc": "Mermileriniz, hedefin <span class=\"highlight\">büyü direncini</span> azaltan bir zayıflatma uygular ve hem size hem de dostlarınıza ona karşı <span class=\"highlight\">büyü can çalması</span> verir.",
+  "labels": {
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "DebuffDuration": {
+    "label": "Zayıflatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Zayıflatma Süresi"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Büyü Can Çalması",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Can Çalması"
+   }
+  }
+ },
+ "upgrade_dps_aura": {
+  "name": "Kahramanlık Aurası",
+  "desc": "Yakındaki dost birimlere <span class=\"highlight\">mermi direnci</span> sağlar.",
+  "sections": {
+   "upgrade_dps_aura_desc": "Yakındaki dost birimlere <span class=\"highlight\">mermi direnci</span> sağlar.",
+   "upgrade_dps_aura_active_desc": "Size ve yakındaki dostlara <span class=\"highlight\">{g:citadel_inline_attribute:'MoveSpeed'}</span> ve <span class=\"highlight\">{g:citadel_inline_attribute:'FireRate'}</span> verir. <span class=\"highlight\">Kahramanların birimleri</span> iki kat daha fazlasını alır."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "Radius": {
+    "label": "Yarıçap",
+    "postfix": " m",
+    "postvalue": "Yarıçap"
+   },
+   "ActiveRadius": {
+    "label": "Aktif Etki Yarıçapı",
+    "postfix": " m",
+    "postvalue": "Aktif Etki Yarıçapı"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   }
+  }
+ },
+ "upgrade_targeted_silence": {
+  "name": "Susturma Dalgası",
+  "desc": "Düşmanları kısa bir süreliğine <span class=\"highlight\">Susturan</span>, çarpma hasarı veren ve gittikçe genişleyen bir atış yapın. <br><br><span class=\"diminish\">Susturma, yönlendirmeli yetenekleri durdurmaz.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "Damage": {
+    "label": "Hasar",
+    "postvalue": "Hasar"
+   }
+  }
+ },
+ "upgrade_proc_silence": {
+  "name": "Susturucu",
+  "desc": "Mermileriniz <span class=\"highlight\">susturma</span> uygular. Kurbanlar, susturma sona erdikten sonra <span class=\"highlight\">{s:ImmunityDuration} saniye</span> boyunca bu etkiye karşı bağışıklık kazanır.",
+  "sections": {
+   "upgrade_proc_silence_debuff_desc": "Mermileriniz hedefin <span class=\"highlight\">verdiği büyü hasarını</span> azaltır.",
+   "upgrade_proc_silence_desc": "Mermileriniz <span class=\"highlight\">susturma</span> uygular. Kurbanlar, susturma sona erdikten sonra <span class=\"highlight\">{s:ImmunityDuration} saniye</span> boyunca bu etkiye karşı bağışıklık kazanır."
+  },
+  "labels": {
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "TechDamageReduction": {
+    "label": "Büyü Hasarı Azaltması",
+    "postfix": "%",
+    "postvalue": "Büyü Hasarı Azaltması"
+   },
+   "SilenceDuration": {
+    "label": "Susturma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Susturma Süresi"
+   },
+   "DebuffDuration": {
+    "label": "Zayıflatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Zayıflatma Süresi"
+   },
+   "ImmunityDuration": {
+    "label": "Bağışıklık Süresi",
+    "postfix": " sn.",
+    "postvalue": "Bağışıklık Süresi"
+   }
+  }
+ },
+ "upgrade_berserker": {
+  "name": "Cinnetkâr",
+  "desc": "Sürekli hasar aldıkça <span class=\"highlight\">silah hasarınız</span> artar.",
+  "labels": {
+   "DamageDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "DamageToStack": {
+    "label": "İstif Artışı için Alınması Gereken Hasar",
+    "postvalue": "İstif Artışı için Alınması Gereken Hasar"
+   },
+   "WeaponPowerPerStack": {
+    "label": "İstif Başına Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "İstif Başına Silah Hasarı"
+   },
+   "MaxStacks": {
+    "label": "Maksimum İstif",
+    "postvalue": "Maksimum İstif"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   }
+  }
+ },
+ "upgrade_fervor": {
+  "name": "Savaş Çılgınlığı",
+  "desc": "<span class=\"highlight\">%{s:LowHealthThreshold} sağlığın altındayken</span> bir süre boyunca özellik bonusları kazanırsınız ve mevcut zayıflatmaların etkisi azalır.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "LowHealthThreshold": {
+    "label": "Sağlık Eşiği",
+    "postfix": "%",
+    "postvalue": "Sağlık Eşiği"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "BulletLifestealPercent": {
+    "label": "Mermi Can Çalması",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Can Çalması"
+   },
+   "FervorMovespeed": {
+    "label": "Hareket Hızı",
+    "postfix": " m/sn",
+    "postvalue": "Hareket Hızı"
+   },
+   "FervorFireRate": {
+    "label": "Atış Hızı",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "FervorStatusResistancePercent": {
+    "label": "Zayıflatma Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Zayıflatma Direnci"
+   }
+  }
+ },
+ "upgrade_siphon_bullets": {
+  "name": "Can Çalma Mermileri",
+  "desc": "Mermileriniz geçici olarak düşmanların <span class=\"highlight\">maksimum sağlığını çalar</span>. Zayıflatma sona erdikten sonra düşman çalınan sağlığını geri kazanır.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "MaxStacks": {
+    "label": "Maksimum İstif",
+    "postvalue": "Maksimum İstif"
+   },
+   "StealDuration": {
+    "label": "Çalma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Çalma Süresi"
+   },
+   "ProcCooldown": {
+    "label": "Maksimum Sıklık",
+    "postfix": " sn.",
+    "postvalue": "Maksimum Sıklık"
+   },
+   "HealthStealPctHero": {
+    "label": "Maks. Sağlık Çalma",
+    "postfix": "%",
+    "postvalue": "Maks. Sağlık Çalma"
+   }
+  }
+ },
+ "upgrade_headshot_booster": {
+  "name": "Kafadan Vuruş Güçlendiricisi",
+  "desc": "Bir düşman kahramana yapacağınız bir sonraki <span class=\"highlight\">kafadan vuruşunuz</span> {g:citadel_inline_attribute:'BonusWeaponDamage'} hasar verecek.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Kafadan Vuruş Bonus Hasarı",
+    "prefix": "{s:sign}",
+    "postvalue": "Kafadan Vuruş Bonus Hasarı"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "ProcChance": {
+    "label": "Etkinleşme Şansı",
+    "postfix": "%",
+    "postvalue": "Etkinleşme Şansı"
+   }
+  }
+ },
+ "upgrade_headshot_booster2": {
+  "name": "Zayıflatan Kafadan Vuruş",
+  "desc": "<span class=\"highlight\">Kafadan vuruş</span> yapmak, hedefin <span class=\"highlight\">mermi direncini</span> azaltır.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "BulletResistReduction": {
+    "label": "Mermi Direnci",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "DebuffDuration": {
+    "label": "Zayıflatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Zayıflatma Süresi"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_sharpshooter": {
+  "name": "Keskin Nişancı",
+  "desc": "Hedefinizle aranızdaki mesafe <span class=\"highlight\">minimum mesafeden daha fazlaysa</span>, hedefinize ilave <span class=\"highlight\">silah hasarı</span> verirsiniz.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "LongRangeBonusWeaponPower": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "Minimum Mesafe",
+    "postfix": " m",
+    "postvalue": "Minimum Mesafe"
+   },
+   "BonusAttackRangePercent": {
+    "label": "Silah Hasarının Azalma Menzili",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarının Azalma Menzili"
+   },
+   "BonusZoomPercent": {
+    "label": "Silah Yakınlaştırması",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Yakınlaştırması"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Mermi Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Hızı"
+   }
+  }
+ },
+ "upgrade_headhunter": {
+  "name": "Kelle Avcısı",
+  "desc": "Bir düşman kahramana yapacağınız bir sonraki <span class=\"highlight\">kafadan vuruşunuz;</span> ona {g:citadel_inline_attribute:'BonusWeaponDamage'}, size {g:citadel_inline_attribute:'Heal'} verecek ve kısa süreliğine {g:citadel_inline_attribute:'BonusMoveSpeed'} sağlayacak.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Kafadan Vuruş Bonus Hasarı",
+    "prefix": "{s:sign}",
+    "postvalue": "Kafadan Vuruş Bonus Hasarı"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "HealPercentPerHeadshot": {
+    "label": "Kafadan Vuruş Başına İyileşme",
+    "postfix": "%",
+    "postvalue": "Kafadan Vuruş Başına İyileşme"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Hareket Hızı Süresi",
+    "postfix": " sn.",
+    "postvalue": "Hareket Hızı Süresi"
+   },
+   "ProcChance": {
+    "label": "Etkinleşme Şansı",
+    "postfix": "%",
+    "postvalue": "Etkinleşme Şansı"
+   }
+  }
+ },
+ "upgrade_spellslinger_headshots": {
+  "name": "Büyü Parçalama",
+  "desc": "Mermileriniz, hedefin <span class=\"highlight\">büyü direncini</span> azaltan bir zayıflatma uygular ve hem size hem de dostlarınıza ona karşı <span class=\"highlight\">büyü can çalması</span> verir.",
+  "sections": {
+   "upgrade_spellslinger_headshots_part1_desc": "Mermileriniz, hedefin <span class=\"highlight\">büyü direncini</span> azaltan bir zayıflatma uygular ve hem size hem de dostlarınıza ona karşı <span class=\"highlight\">büyü can çalması</span> verir.",
+   "upgrade_spellslinger_headshots_part2_desc": "Hedefe isabet edecek daha fazla <span class=\"highlight\">kafadan vuruş</span> hedefin <span class=\"highlight\">büyü direncini</span> daha fazla azaltır."
+  },
+  "labels": {
+   "ProcCooldown": {
+    "label": "Maksimum Sıklık",
+    "postfix": " sn.",
+    "postvalue": "Maksimum Sıklık"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "MaxStacks": {
+    "label": "Maksimum İstif",
+    "postvalue": "Maksimum İstif"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Büyü Can Çalması",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Can Çalması"
+   },
+   "MagicResistReduction": {
+    "label": "Kafadan Vuruş Başına Büyü Direnci",
+    "postfix": "%",
+    "postvalue": "Kafadan Vuruş Başına Büyü Direnci"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "DebuffDuration": {
+    "label": "Zayıflatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Zayıflatma Süresi"
+   }
+  }
+ },
+ "upgrade_banshee_slugs": {
+  "name": "Sakatlayan Kafadan Vuruş",
+  "desc": "<span class=\"highlight\">Kafadan vuruş yapmak</span>, hedefin <span class=\"highlight\">Mermi, Büyü Direnci ve Alınan İyileştirmesini</span> azaltır.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "BulletResistReduction": {
+    "label": "Mermi Direnci",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "MagicResistReduction": {
+    "label": "Büyü Direnci",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Alınan İyileştirme",
+    "postfix": "%",
+    "postvalue": "Alınan İyileştirme"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Alınan İyileştirme",
+    "postfix": "%",
+    "postvalue": "Alınan İyileştirme"
+   },
+   "DebuffDuration": {
+    "label": "Zayıflatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Zayıflatma Süresi"
+   }
+  }
+ },
+ "upgrade_crackshot": {
+  "name": "Mistik Atış",
+  "desc": "Bir sonraki merminiz bonus {g:citadel_inline_attribute:'SpiritDamage'} verir.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "Radius": {
+    "label": "Yarıçap",
+    "postfix": " m",
+    "postvalue": "Yarıçap"
+   },
+   "ProcChance": {
+    "label": "Etkinleşme Şansı",
+    "postfix": "%",
+    "postvalue": "Etkinleşme Şansı"
+   },
+   "ProcCooldown": {
+    "label": "Maksimum Sıklık",
+    "postfix": " sn.",
+    "postvalue": "Maksimum Sıklık"
+   },
+   "ProcBonusMagicDamage": {
+    "label": "Büyü Hasarı",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Hasarı"
+   },
+   "SpiritPower": {
+    "label": "Büyü Gücü",
+    "prefix": "+",
+    "postvalue": "Büyü Gücü"
+   }
+  }
+ },
+ "upgrade_critshot": {
+  "name": "Şanslı Atış",
+  "desc": "Mermilerinizin güçlenme şansı vardır. İsabet eden güçlenmiş mermiler <span class=\"highlight\">bonus silah hasarı</span> verir.<br><span class=\"diminish\">Bonus hasar kritik hasar vermez.</span>",
+  "labels": {
+   "Radius": {
+    "label": "Yarıçap",
+    "postfix": " m",
+    "postvalue": "Yarıçap"
+   },
+   "ProcChance": {
+    "label": "Etkinleşme Şansı",
+    "postfix": "%",
+    "postvalue": "Etkinleşme Şansı"
+   },
+   "CritDamagePercent": {
+    "label": "Bonus Silah Hasarı",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Bonus Silah Hasarı"
+   },
+   "BonusClipSizePercent": {
+    "label": "Maks. Cephane",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Maksimum Cephane"
+   }
+  }
+ },
+ "upgrade_close_quarter_combat": {
+  "name": "Yakından Vuruş",
+  "desc": "Hedefinizle <span class=\"highlight\">yakın menzildeyken</span> <span class=\"highlight\">silah hasarı</span> kazanırsınız ve mermileriniz <span class=\"highlight\">hareket yavaşlatması</span> uygular.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "SlowPercent": {
+    "label": "Hareket Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Hareket Hızı"
+   },
+   "SlowDuration": {
+    "label": "Yavaşlatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Yavaşlatma Süresi"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Kısa Menzil",
+    "postfix": " m",
+    "postvalue": "Kısa Menzil"
+   },
+   "MeleeResistPercent": {
+    "label": "Yakın Dövüş Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yakın Dövüş Direnci"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_toxic_bullets": {
+  "name": "Toksik Mermiler",
+  "desc": "Mermileriniz düşmanlar üzerinde <span class=\"highlight\">Kanama</span> biriktirerek <span class=\"highlight\">Maksimum Sağlıklarının</span> <span class=\"highlight\">belirli bir yüzdesini</span> zamanla kaybetmelerine neden olur. Ayrıca kanayan hedefin <span class=\"highlight\">Aldığı İyileştirmeyi</span> de azaltır.",
+  "labels": {
+   "DotHealthPercent": {
+    "label": "Kanama Hasarı",
+    "postfix": "SBH %",
+    "postvalue": "Kanama Hasarı"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Alınan İyileştirme",
+    "postfix": "%",
+    "postvalue": "Alınan İyileştirme"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Alınan İyileştirme",
+    "postfix": "%",
+    "postvalue": "Alınan İyileştirme"
+   }
+  }
+ },
+ "upgrade_ricochet": {
+  "name": "Mermi Sekmesi",
+  "desc": "Mermileriniz, hedefinizin yakınındaki düşmanlar arasında <span class=\"highlight\">sekerek</span> <span class=\"highlight\">mevcut her türlü mermi etkinleşmesini uygular</span> ve <span class=\"highlight\">ilk hasarın bir oranını verir</span>.",
+  "labels": {
+   "RicochetDamagePercent": {
+    "label": "Sekme Hasarı",
+    "postfix": "%",
+    "postvalue": "Sekme Hasarı"
+   },
+   "RicochetRadius": {
+    "label": "Sekme Menzili",
+    "postfix": " m",
+    "postvalue": "Sekme Menzili"
+   },
+   "RicochetTargets": {
+    "label": "Sekme Hedefi",
+    "postvalue": "Sekme Hedefi"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   }
+  }
+ },
+ "upgrade_health": {
+  "name": "Ekstra Sağlık",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_vampire": {
+  "name": "Mermi Can Çalması",
+  "labels": {
+   "BulletLifestealPercent": {
+    "label": "Mermi Can Çalması",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Can Çalması"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   }
+  }
+ },
+ "upgrade_debuff_reducer": {
+  "name": "Zayıflatma Azaltıcı",
+  "desc": "Size uygulanan tüm olumsuz etkilerin <span class=\"highlight\">süresini</span> azaltır.",
+  "labels": {
+   "StatusResistancePercent": {
+    "label": "Zayıflatma Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Zayıflatma Direnci"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_reduce_debuff_duration": {
+  "name": "Etki Geçirme Büyüsü",
+  "desc": "Kendinizi üzerinizdeki <span class=\"highlight\">son yetenek hariç diğer tüm olumsuz etkilerden arındırın</span>. Bir etkiden arındığınızda <span class=\"highlight\">kendinizi iyileştirip</span> <span class=\"highlight\">bonus hareket hızı</span> kazanırsınız.<br><span class=\"diminish\">Sersemletilmiş veya uyutulmuşken</span> kullanılamaz.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "BuffDuration": {
+    "label": "Güçlendirme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Güçlendirme Süresi"
+   },
+   "HealOnActivate": {
+    "label": "İyileştirme Miktarı",
+    "postvalue": "İyileştirme Miktarı"
+   }
+  }
+ },
+ "upgrade_tech_purge": {
+  "name": "Büyü Dayanıklılığı",
+  "desc": "<span class=\"highlight\">%{s:HealthThreshold} sağlığın</span> altındayken ilave büyü direnci kazanırsınız.",
+  "labels": {
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   }
+  }
+ },
+ "upgrade_improved_bullet_armor": {
+  "name": "Mermi Dayanıklılığı",
+  "desc": "<span class=\"highlight\">%{s:HealthThreshold} sağlığın</span> altındayken ilave <span class=\"highlight\">mermi direnci</span> kazanırsınız.",
+  "labels": {
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   }
+  }
+ },
+ "upgrade_metal_skin": {
+  "name": "Metal Deri",
+  "desc": "<span class=\"highlight\">Mermilere karşı bağışıklık</span> kazanın.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "ActiveMoveSpeedPenalty": {
+    "label": "Aktif Hareket Hızı Cezası",
+    "postfix": " m",
+    "postvalue": "Aktif Hareket Hızı Cezası"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Atılma Mesafesi",
+    "postfix": "%",
+    "postvalue": "Atılma Mesafesi"
+   },
+   "GravityScale": {
+    "label": "Yer Çekimi Ölçeği",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Yer Çekimi Ölçeği"
+   }
+  }
+ },
+ "upgrade_healing_booster": {
+  "name": "İyileştirme Güçlendirici",
+  "desc": "<span class=\"highlight\">İyileştirmenizin</span> etkisini artırır.",
+  "labels": {
+   "HealAmpCastPercent": {
+    "label": "Verilen İyileştirme",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Verilen İyileştirme"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   }
+  }
+ },
+ "upgrade_chonky": {
+  "name": "Metanet",
+  "desc": "Bir süre hasar almadığınızda sağlık yenilenmesi kazanırsınız.",
+  "sections": {
+   "upgrade_chonky_desc": "Bir süre hasar almadığınızda sağlık yenilenmesi kazanırsınız.",
+   "upgrade_chonky_high_health_passive_desc": "<span class=\"highlight\">%{s:HealthThreshold} sağlığın üstündeyken</span>, bonus <span class=\"highlight\">hareket hızı</span> kazanırsınız."
+  },
+  "labels": {
+   "RestoreDelay": {
+    "label": "Yenileme Gecikmesi",
+    "prefix": "{s:sign}",
+    "postfix": " sn.",
+    "postvalue": "Yenileme Gecikmesi"
+   },
+   "HealLifePercentOutOfCombat": {
+    "label": "Maks. Sağlık Yenilenmesi",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Maksimum Sağlık Yenileme"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_damage_recycler": {
+  "name": "Sülük",
+  "desc": "Düşmanların uyguladığı <span class=\"highlight\">iyileştirme azaltmalarının</span> etkisini azaltır.",
+  "labels": {
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Büyü Can Çalması",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Can Çalması"
+   },
+   "BulletLifestealPercent": {
+    "label": "Mermi Can Çalması",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Can Çalması"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_sprint_booster": {
+  "name": "Hızlı Koşma Botları",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   }
+  }
+ },
+ "upgrade_trophy_collector": {
+  "name": "Ganimet Avcısı",
+  "desc": "Bir <span class=\"highlight\">asist veya leş</span> yaptığınızda fazladan <span class=\"highlight\">koşu</span>, <span class=\"highlight\">yetenek menzili</span> ve <span class=\"highlight\">pasif ruh oluşturma</span> kazanırsınız. Bu etki istiflenir ve öldükten sonra da devam eder.",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   },
+   "StackingBonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   },
+   "StackingTechRangeMultiplier": {
+    "label": "Yetenek Menzili",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Menzili"
+   },
+   "StackingGoldPerMinute": {
+    "label": "Dakika Başına Ruh",
+    "postvalue": "Dakika Başına Ruh"
+   },
+   "MaxStacks": {
+    "label": "Maksimum İstif",
+    "postvalue": "Maksimum İstif"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "NPC'lere Karşı Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "NPC'lere Karşı Silah Hasarı"
+   }
+  }
+ },
+ "upgrade_cardio_calibrator": {
+  "name": "Kalıcı Hız",
+  "desc": "Düşmanların olumsuz <span class=\"highlight\">hareket hızı</span> etkilerini azaltır.",
+  "labels": {
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "SlowResistancePercent": {
+    "label": "Yavaşlatma Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yavaşlatma Direnci"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   }
+  }
+ },
+ "upgrade_superior_stamina": {
+  "name": "Kuvvet Ustalığı",
+  "desc": "İnmeden önce ilave olarak bir defa <span class=\"highlight\">havada zıplama</span> veya <span class=\"highlight\">zıplayarak atılma</span> olanağı verir.",
+  "labels": {
+   "Stamina": {
+    "label": "Kuvvet",
+    "prefix": "{s:sign}",
+    "postvalue": "Kuvvet"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Kuvvet Yenilenmesi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kuvvet Yenileme"
+   },
+   "AirMoveIncreasePercent": {
+    "label": "Havada Zıplama/Atılma Mesafesi",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Havada Zıplama/Atılma Mesafesi"
+   }
+  }
+ },
+ "upgrade_rapid_rounds": {
+  "name": "Seri Atış",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   }
+  }
+ },
+ "upgrade_improved_stamina": {
+  "name": "Ekstra Kuvvet",
+  "labels": {
+   "Stamina": {
+    "label": "Kuvvet",
+    "prefix": "{s:sign}",
+    "postvalue": "Kuvvet"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Kuvvet Yenilenmesi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kuvvet Yenileme"
+   }
+  }
+ },
+ "upgrade_bullet_armor_reduction_aura": {
+  "name": "Avcı Aurası",
+  "desc": "Yakındaki düşmanların <span class=\"highlight\">mermi direnci ve atış hızını</span> azaltır. Yakında sadece tek bir düşman kahraman varsa, bu <span class=\"highlight\">etki ikiye katlanır</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "Radius": {
+    "label": "Yarıçap",
+    "postfix": " m",
+    "postvalue": "Yarıçap"
+   },
+   "BulletArmorReduction": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "FireRateSlow": {
+    "label": "Atış Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   }
+  }
+ },
+ "upgrade_grit": {
+  "name": "Azim",
+  "desc": "Kısa süreliğine <span class=\"highlight\">bariyer</span> kazanın.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "CombatBarrier": {
+    "label": "Bariyer",
+    "postvalue": "Bariyer"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   },
+   "BarrierDuration": {
+    "label": "Bariyer Süresi",
+    "postfix": " sn.",
+    "postvalue": "Bariyer Süresi"
+   }
+  }
+ },
+ "upgrade_weapon_shielding": {
+  "name": "Silah Kalkanı",
+  "desc": "Bir düşman kahramandan çok kısa bir süre zarfında çok yüksek {g:citadel_inline_attribute:'WeaponDamage'} aldığınızda <span class=\"highlight\">bariyer</span> kazanın.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "DamageWindow": {
+    "label": "Süre Zarfı",
+    "postfix": " sn.",
+    "postvalue": "Süre Zarfı"
+   },
+   "DamageThreshold": {
+    "label": "Hasar Eşiği",
+    "postvalue": "Hasar Eşiği"
+   },
+   "CombatBarrier": {
+    "label": "Bariyer",
+    "postvalue": "Bariyer"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   },
+   "BarrierDuration": {
+    "label": "Bariyer Süresi",
+    "postfix": " sn.",
+    "postvalue": "Bariyer Süresi"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   }
+  }
+ },
+ "upgrade_spirit_bubble": {
+  "name": "Büyü Kalkanı",
+  "desc": "Bir düşman kahramandan çok kısa bir süre zarfında çok yüksek {g:citadel_inline_attribute:'SpiritDamage'} aldığınızda <span class=\"highlight\">bariyer</span> kazanın.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "DamageWindow": {
+    "label": "Süre Zarfı",
+    "postfix": " sn.",
+    "postvalue": "Süre Zarfı"
+   },
+   "DamageThreshold": {
+    "label": "Hasar Eşiği",
+    "postvalue": "Hasar Eşiği"
+   },
+   "CombatBarrier": {
+    "label": "Bariyer",
+    "postvalue": "Bariyer"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   },
+   "BarrierDuration": {
+    "label": "Bariyer Süresi",
+    "postfix": " sn.",
+    "postvalue": "Bariyer Süresi"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   }
+  }
+ },
+ "upgrade_regenerating_bullet_shield": {
+  "name": "Savaş Yeleği",
+  "desc": "<span class=\"highlight\">%{s:LifeThreshold} sağlığın üzerindeyken</span> <span class=\"highlight\">{g:citadel_inline_attribute:'WeaponDamage'}</span> ve <span class=\"highlight\">{g:citadel_inline_attribute:'BonusFireRate'}</span> kazanın.",
+  "labels": {
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   }
+  }
+ },
+ "upgrade_magic_shield": {
+  "name": "Büyücü Amblemi",
+  "desc": "<span class=\"highlight\">%{s:LifeThreshold} sağlığın üzerindeyken</span> bonus <span class=\"highlight\">{g:citadel_inline_attribute:'Spirit'}</span> ve <span class=\"highlight\">dolum süresi azaltması</span> kazanın.",
+  "labels": {
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "CooldownReduction": {
+    "label": "Yetenek Dolum Süresi Azaltma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Dolum Süresi Azaltma"
+   }
+  }
+ },
+ "upgrade_improved_spirit": {
+  "name": "Ekstra Büyü",
+  "labels": {
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   }
+  }
+ },
+ "upgrade_mystic_regeneration": {
+  "name": "Mistik Yenilenme",
+  "desc": "Düşman kahramanlara {g:citadel_inline_attribute:'SpiritDamage'} vermek size bonus {g:citadel_inline_attribute:'Regen'} sağlar. Farklı kahramanlara hasar verince istif sayısı artar.",
+  "labels": {
+   "Regeneration": {
+    "label": "Yenilenme",
+    "postfix": " SP/sn",
+    "postvalue": "Yenilenme"
+   },
+   "RegenerationDuration": {
+    "label": "Yenilenme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Yenilenme Süresi"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_soaring_spirit": {
+  "name": "Geliştirilmiş Büyü",
+  "labels": {
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   }
+  }
+ },
+ "upgrade_tech_overflow": {
+  "name": "Büyülü Coşkunluk",
+  "desc": "Kahramanlara ateş ederken <span class=\"highlight\">şarj olarak</span> bonus <span class=\"highlight\">Atış Hızı</span>, <span class=\"highlight\">Büyü Gücü</span> ve <span class=\"highlight\">Büyü Can Çalması</span> kazandırır.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Büyü Can Çalması",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Can Çalması"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "BonusSpirit": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "BonusSpiritLifesteal": {
+    "label": "Büyü Can Çalması",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Can Çalması"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Yetenek Süresi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Süresi"
+   }
+  }
+ },
+ "upgrade_return_fire": {
+  "name": "İade-i Ateş",
+  "desc": "Size yetenek veya silahıyla hasar veren bir saldırgana otomatik olarak <span class=\"highlight\">bir mermi atar</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "BulletDamageReflectedPct": {
+    "label": "İade Edilen Mermi Hasarı",
+    "postfix": "%",
+    "postvalue": "İade Edilen Mermi Hasarı"
+   },
+   "SpiritDamageReflectedPct": {
+    "label": "İade Edilen Büyü Hasarı",
+    "postfix": "%",
+    "postvalue": "İade Edilen Büyü Hasarı"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   }
+  }
+ },
+ "upgrade_tech_range": {
+  "name": "Büyük Genişleme",
+  "desc": "Yeteneklerinizin ve eşyalarınızın <span class=\"highlight\">menzilini</span> ve <span class=\"highlight\">etki yarıçapını</span> artırır.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Yetenek Menzili",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Menzili"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Yarıçap",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yarıçap"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   }
+  }
+ },
+ "upgrade_magic_reach": {
+  "name": "Mistik Genişleme",
+  "desc": "<span class=\"highlight\">Menzilini</span> ve <span class=\"highlight\">etki yarıçapını</span> artırmak için bir yeteneği güçlendirin.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Yetenek Menzili",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Menzili"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Yarıçap",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yarıçap"
+   }
+  }
+ },
+ "upgrade_extra_charge": {
+  "name": "Ekstra Şarj",
+  "labels": {
+   "BonusAbilityCharges": {
+    "label": "Bonus Yetenek Şarjı",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Yetenek Şarjı"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Şarjlı Yetenekler için Bonus Büyü Gücü",
+    "prefix": "+",
+    "postvalue": "Şarjlı Yetenekler için Bonus Büyü Gücü"
+   }
+  }
+ },
+ "upgrade_health_stealing_magic": {
+  "name": "Büyü Can Çalması",
+  "labels": {
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Büyü Can Çalması",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Can Çalması"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_bullet_resist_shredder": {
+  "name": "Mermi Direnci Kırıcı",
+  "desc": "{g:citadel_inline_attribute:'SpiritDamage'} verdiğiniz düşmanların <span class=\"highlight\">mermi direncini</span> azaltır.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "BulletArmorReduction": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   }
+  }
+ },
+ "upgrade_mystic_reverb": {
+  "name": "Mistik Titreşimler",
+  "desc": "Vurulan hedefe <span class=\"highlight\">yavaşlatma</span> uygulamak ve kısa bir gecikme sonrasında <span class=\"highlight\">verilmiş hasarın bir bölümünü ilave olarak</span> hedefin etrafındaki düşmanlara vermek için bir yeteneği <span class=\"highlight\">can çalma</span> ile güçlendirin.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "TechDamagePercent": {
+    "postvalue": "Hasar"
+   },
+   "DelayDuration": {
+    "postvalue": "Gecikme Süresi"
+   },
+   "Radius": {
+    "label": "Yarıçap",
+    "postfix": " m",
+    "postvalue": "Yarıçap"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Büyü Can Çalması",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Can Çalması"
+   },
+   "ImbueAbilityLifesteal": {
+    "label": "Güçlendirilmiş Can Çalma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Güçlendirilmiş Can Çalma"
+   },
+   "MovementSpeedSlow": {
+    "label": "Hareket Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Hareket Hızı"
+   },
+   "MaxHealthDamage": {
+    "label": "Mevcut Sağlık Bonus Hasarı",
+    "postfix": "%",
+    "postvalue": "Mevcut Sağlık Bonus Hasarı"
+   }
+  }
+ },
+ "upgrade_magic_burst": {
+  "name": "Mistik Patlama",
+  "desc": "Zamanla {g:citadel_inline_attribute:'BonusSpiritDamage'} ile dolar ve <span class=\"highlight\">{s:MinimumDamage}</span> değerinden fazla hasar veren yeteneklerin ek hasar vermesini sağlar.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "Damage": {
+    "label": "Bonus Hasar",
+    "postvalue": "Bonus Hasar"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Şarj Süresi",
+    "postfix": " sn.",
+    "postvalue": "Şarj Süresi"
+   }
+  }
+ },
+ "upgrade_magic_shock": {
+  "name": "Tank Patlatan",
+  "desc": "Zamanla {g:citadel_inline_attribute:'BonusSpiritDamage'} ile dolar ve <span class=\"highlight\">{s:MinimumDamage}</span> değerinden fazla hasar veren yeteneklerin ek hasar vermesini sağlar. <span class=\"highlight\">Büyü direncinden etkilenmez.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "CurrentHealthDamage": {
+    "label": "Mevcut Sağlık Bonus Hasarı",
+    "postfix": "%",
+    "postvalue": "Mevcut Sağlık Bonus Hasarı"
+   },
+   "Damage": {
+    "label": "Hasar",
+    "postvalue": "Hasar"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Şarj Süresi",
+    "postfix": " sn.",
+    "postvalue": "Şarj Süresi"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_magic_vulnerability": {
+  "name": "Mistik Hassasiyet",
+  "desc": "Bir düşman {g:citadel_inline_attribute:'SpiritDamage'} aldığında {g:citadel_inline_attribute:'SpiritResist'} azalır.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   }
+  }
+ },
+ "upgrade_healbane": {
+  "name": "Şifakıran",
+  "desc": "Verdiğiniz {g:citadel_inline_attribute:'SpiritDamage'} düşmanın <span class=\"highlight\">Aldığı İyileştirmeyi</span> azaltır. Bir düşman kahraman bu etki altındayken ölürse yüksek miktarda iyileştirme alırsınız.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Alınan İyileştirme",
+    "postfix": "%",
+    "postvalue": "Alınan İyileştirme"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Alınan İyileştirme",
+    "postfix": "%",
+    "postvalue": "Alınan İyileştirme"
+   },
+   "HealOnKill": {
+    "label": "Kahraman Öldürme İyileştirmesi",
+    "postvalue": "Kahraman Öldürme İyileştirmesi"
+   }
+  }
+ },
+ "upgrade_magic_slow": {
+  "name": "Mistik Yavaşlatma",
+  "desc": "Hedef {g:citadel_inline_attribute:'SpiritDamage'} aldığında <span class=\"highlight\">hareket hızı</span> azalır.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "MovementSpeedSlow": {
+    "label": "Hareket Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Hareket Hızı"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Atılma Mesafesi",
+    "postfix": "%",
+    "postvalue": "Atılma Mesafesi"
+   },
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_escalating_exposure": {
+  "name": "Artan Hassasiyet",
+  "desc": "Hedefe {g:citadel_inline_attribute:'SpiritDamage'} vermek, hedefe daha fazla {g:citadel_inline_attribute:'SpiritDamage'} vermenizi sağlayan ve istiflenen bir <span class=\"highlight\">büyü artırımı</span> uygular.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "ProcCooldown": {
+    "label": "Hedef Başına Maksimum Sıklık",
+    "postfix": " sn.",
+    "postvalue": "Hedef Başına Maksimum Sıklık"
+   },
+   "MagicIncreasePerStack": {
+    "label": "İstif Başına Büyü Artırımı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "İstif Başına Büyü Artırımı"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "MaxStacks": {
+    "label": "Maksimum İstif",
+    "postvalue": "Maksimum İstif"
+   },
+   "TechArmorDamageReduction": {
+    "label": "Büyü Hasarı Alınca Büyü Direnci",
+    "postfix": "%",
+    "postvalue": "Büyü Hasarı Alınca Büyü Direnci"
+   }
+  }
+ },
+ "upgrade_rapid_recharge": {
+  "name": "Hızlı Şarj",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Şarjlar Arasında Daha Kısa Gecikme",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Şarjlar Arasında Daha Kısa Gecikme"
+   },
+   "BonusAbilityCharges": {
+    "label": "Bonus Yetenek Şarjı",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Yetenek Şarjı"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Şarjlı Yetenekler için Dolum Süresi Azaltma",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Şarjlı Yetenekler için Dolum Süresi Azaltma"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Şarjlı Yetenekler için Bonus Büyü Gücü",
+    "prefix": "+",
+    "postvalue": "Şarjlı Yetenekler için Bonus Büyü Gücü"
+   }
+  }
+ },
+ "upgrade_omnicharge_pendant": {
+  "name": "Bol Şarj Mührü",
+  "desc": "Son yetenek olmayan herhangi bir etkin yeteneği <span class=\"highlight\">bonus yetenek şarjı</span> ile güçlendirin. Zaten şarj edilmiş yetenekler daha fazla bonus şarj elde eder.",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Şarjlar Arasında Daha Kısa Gecikme",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Şarjlar Arasında Daha Kısa Gecikme"
+   },
+   "BonusAbilityCharges": {
+    "label": "Şarjlı Yetenek",
+    "prefix": "{s:sign}",
+    "postvalue": "Şarjlı Yetenek"
+   },
+   "BonusAbilityChargesNonCharge": {
+    "label": "Şarjlı Olmayan Yetenek",
+    "prefix": "{s:sign}",
+    "postvalue": "Şarjlı Olmayan Yetenek"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Şarjlı Yetenekler için Dolum Süresi Azaltma",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Şarjlı Yetenekler için Dolum Süresi Azaltma"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Şarjlı Yetenekler için Bonus Büyü Gücü",
+    "prefix": "+",
+    "postvalue": "Şarjlı Yetenekler için Bonus Büyü Gücü"
+   }
+  }
+ },
+ "upgrade_magic_tempo": {
+  "name": "Kısa Dolum Süresi",
+  "desc": "<span class=\"highlight\">Dolum süresini</span> azaltmak için bir yeteneği güçlendirin.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Yetenek Dolum Süresi Azaltma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Dolum Süresi Azaltma"
+   }
+  }
+ },
+ "upgrade_cooldown_reduction": {
+  "name": "Üstün Dolum Süresi",
+  "desc": "Yeteneklerinizin <span class=\"highlight\">dolum süresini</span> azaltır.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Yetenek Dolum Süresi Azaltma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Dolum Süresi Azaltma"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   }
+  }
+ },
+ "upgrade_transcendent_cooldown": {
+  "name": "Muazzam Dolum Süresi",
+  "desc": "Yeteneklerinizin ve eşyalarınızın <span class=\"highlight\">dolum süresini</span> azaltır.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Yetenek Dolum Süresi Azaltma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Dolum Süresi Azaltma"
+   },
+   "ItemCooldownReduction": {
+    "label": "Eşya Dolum Süresi Azaltma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Eşya Dolum Süresi Azaltma"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   }
+  }
+ },
+ "upgrade_containment": {
+  "name": "Yavaşlatma Büyüsü",
+  "desc": "Hedeflenen düşmanın <span class=\"highlight\">hareket hızını yavaşlatır</span>. Ayrıca, <span class=\"highlight\">hareket tabanlı eşyaları ve yetenekleri</span> de <span class=\"highlight\">susturur</span>.<br><span class=\"diminish\">Hedefin yer çekimini artırır.<br>Hedefin kuvvet kullanımını etkilemez.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "SlowPercent": {
+    "label": "Hareket Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Hareket Hızı"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Atılma Mesafesi",
+    "postfix": "%",
+    "postvalue": "Atılma Mesafesi"
+   },
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   }
+  }
+ },
+ "upgrade_spirit_sap": {
+  "name": "Büyü Zayıflatma",
+  "desc": "<span class=\"highlight\">Büyü direncini</span> ve <span class=\"highlight\">büyü gücünü</span> azaltmak için bir düşmanı hedef alın.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "MagicResistReduction": {
+    "label": "Büyü Direnci",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "TechPowerReduction": {
+    "label": "Büyü Gücü",
+    "postvalue": "Büyü Gücü"
+   }
+  }
+ },
+ "upgrade_focus_lens": {
+  "name": "Odaklı Mercek",
+  "desc": "Bir düşmanı <span class=\"highlight\">susturmak</span> için hedef alın. Susturma sırasında verilen tüm hasarın <span class=\"highlight\">bir kısmı</span> susturma sona erdikten sonra hedefe uygulanır.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "PercentDamage": {
+    "label": "Sona Erdiğinde Verilen Hasar",
+    "postfix": "%",
+    "postvalue": "Sona Erdiğinde Verilen Hasar"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "MagicResistReduction": {
+    "label": "Büyü Direnci",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "TechPowerReduction": {
+    "label": "Büyü Gücü",
+    "postvalue": "Büyü Gücü"
+   },
+   "ResistReductionDuration": {
+    "label": "Direnç Azaltma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Direnç Azaltma Süresi"
+   }
+  }
+ },
+ "upgrade_withering_whip": {
+  "name": "Paslı Namlu",
+  "desc": "Bir düşmanı hedef alarak <span class=\"highlight\">atış hızını</span> ve <span class=\"highlight\">mermi direncini</span> azaltın.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "Damage": {
+    "label": "Hasar",
+    "postvalue": "Hasar"
+   },
+   "FireRateSlow": {
+    "label": "Atış Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   },
+   "BulletArmorReduction": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   }
+  }
+ },
+ "upgrade_greater_withering_whip": {
+  "name": "Etkisizleştirme Büyüsü",
+  "desc": "Bir düşman hedefi <span class=\"highlight\">etkisizleştirir</span> ve <span class=\"highlight\">mermi direncini</span> azaltır.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "BulletArmorReduction": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   }
+  }
+ },
+ "upgrade_rescue_beam": {
+  "name": "Kurtarma Işını",
+  "desc": "Hedef bir dost kahramanı ve sizi <span class=\"highlight\">Maksimum Sağlığınızın</span> belirli bir yüzdesi kadar <span class=\"highlight\">iyileştirir</span>. İyileştirme sırasında bir kez hedefi kendinize doğru <span class=\"highlight\">çekebilirsiniz</span>. Kendi üzerinizde kullanabilirsiniz.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityChannelTime": {
+    "label": "Yönlendirme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Yönlendirme Süresi"
+   },
+   "HealPercentAmount": {
+    "label": "İyileştirme Miktarı",
+    "postfix": "%",
+    "postvalue": "İyileştirme Miktarı"
+   },
+   "HealInterval": {
+    "label": "İyileşme Aralığı",
+    "postfix": " sn.",
+    "postvalue": "İyileşme Aralığı"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   },
+   "SelfModifier": {
+    "postfix": "%"
+   },
+   "TechRangeMultiplier": {
+    "label": "Yetenek Menzili",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Menzili"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Yarıçap",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yarıçap"
+   }
+  }
+ },
+ "upgrade_rupture": {
+  "name": "Çürüme",
+  "desc": "Bir hedefe <span class=\"highlight\">zamanla hasar verin</span>. Verilen hasar hedefin mevcut sağlığına göre belirlenir.<br>Çürüme'nin hasarı öldürmez ve eşya etkinleşmelerini tetiklemez.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Alınan İyileştirme",
+    "postfix": "%",
+    "postvalue": "Alınan İyileştirme"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Alınan İyileştirme",
+    "postfix": "%",
+    "postvalue": "Alınan İyileştirme"
+   },
+   "DotHealthPercent": {
+    "label": "Kanama Hasarı",
+    "postfix": "SBH %",
+    "postvalue": "Kanama Hasarı"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_discord": {
+  "name": "Bela",
+  "desc": "Dost bir hedefe <span class=\"highlight\">Büyü Direnci</span>, <span class=\"highlight\">Zayıflatma Direnci</span> ve düşmanlara maksimum sağlıklarıyla orantılı olarak <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}hasarı</span> veren bir aura uygulayın. Hedef üzerindeki mevcut zayıflatmalar azaltılır.<br>Kendi üzerinizde kullanabilirsiniz.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "MaxHealthPercentAsDPS": {
+    "label": "Saniye Başına Maks. Sağlık",
+    "postfix": "%",
+    "postvalue": "Saniye Başına Maks. Sağlık"
+   },
+   "AuraRadius": {
+    "label": "Aura Yarıçapı",
+    "postfix": " m",
+    "postvalue": "Aura Yarıçapı"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "CombatBarrier": {
+    "label": "Bariyer",
+    "postvalue": "Bariyer"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "StatusResistancePercent": {
+    "label": "Zayıflatma Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Zayıflatma Direnci"
+   }
+  }
+ },
+ "upgrade_target_stun": {
+  "name": "Nakavt",
+  "desc": "<span class=\"highlight\">{s:StunDelay} saniye</span> sonra <span class=\"highlight\">sersemletme</span> uygular. <span class=\"highlight\">Havadaki</span> hedeflere artırılmış sersemletme süresi uygulanır.<br><br><span class=\"diminish\">Sersemletme süresi boyunca hedefin yer çekimini artırır.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "StunDelay": {
+    "label": "Sersemletme Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Sersemletme Gecikmesi"
+   },
+   "StunDuration": {
+    "label": "Sersemletme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Sersemletme Süresi"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "TechRangeMultiplier": {
+    "label": "Yetenek Menzili",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Menzili"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Yarıçap",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yarıçap"
+   }
+  }
+ },
+ "upgrade_phantom_strike": {
+  "name": "Hayalet Saldırı",
+  "desc": "Bir düşman hedefe <span class=\"highlight\">ışınlanıp</span> ardından onu yere çalarak <span class=\"highlight\">hasar verin</span>, <span class=\"highlight\">hareket hızını</span> azaltın ve <span class=\"highlight\">etkisizleştirin</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "SlowPercent": {
+    "label": "Hareket Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Hareket Hızı"
+   },
+   "SlowDuration": {
+    "label": "Zayıflatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Zayıflatma Süresi"
+   },
+   "ImpactDamage": {
+    "label": "Çarpma Hasarı",
+    "postvalue": "Çarpma Hasarı"
+   }
+  }
+ },
+ "upgrade_warp_stone": {
+  "name": "Işınlanma Taşı",
+  "desc": "Dümdüz ileri <span class=\"highlight\">ışınlanın</span> ve <span class=\"highlight\">mermi direnci</span> kazanın.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityCastRange": {
+    "label": "Işınlanma Menzili",
+    "postfix": " m",
+    "postvalue": "Işınlanma Menzili"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "CasterBuffDuration": {
+    "label": "Güçlendirme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Güçlendirme Süresi"
+   }
+  }
+ },
+ "upgrade_aoe_root": {
+  "name": "Girdap Ağı",
+  "desc": "<span class=\"highlight\">Vakum</span> bombası atarak tüm düşmanları küçük bir alana çeker ve onlara <span class=\"highlight\">Yavaşlatma Büyüsü</span> uygularsınız.  <span class=\"diminish\"><br><br>Alternatif kullanımla bir birimi doğrudan hedefleyin.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "CaptureRadius": {
+    "label": "Yakalama Yarıçapı",
+    "postfix": " m",
+    "postvalue": "Yakalama Yarıçapı"
+   },
+   "TetherDuration": {
+    "label": "Bağlama Süresi",
+    "postfix": " sn.",
+    "postvalue": "Bağlama Süresi"
+   },
+   "TetherRadius": {
+    "postfix": " m"
+   },
+   "SlowPercent": {
+    "label": "Hareket Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Hareket Hızı"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Atılma Mesafesi",
+    "postfix": "%",
+    "postvalue": "Atılma Mesafesi"
+   },
+   "TechRangeMultiplier": {
+    "label": "Yetenek Menzili",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Menzili"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Yarıçap",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yarıçap"
+   },
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   }
+  }
+ },
+ "upgrade_ability_refresher": {
+  "name": "Yenileyici",
+  "desc": "Tüm yeteneklerinizin <span class=\"highlight\">dolum süresini sıfırlayın</span> ve <span class=\"highlight\">tüm şarjlarınızı doldurun</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   }
+  }
+ },
+ "upgrade_ability_power_shard": {
+  "name": "Yankı Parçası",
+  "desc": "Son yetenek olmayan güçlendirilmiş yeteneğin <span class=\"highlight\">dolum süresini sıfırlar</span>.<br><br>Bu eşyanın dolum süresi <span class=\"highlight\">güçlendirilen yeteneğin dolum süresi kadar</span> artar.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "ImbuedCooldownMultiplier": {
+    "label": "Güçlendirilen Yetenek Dolum Süresi",
+    "postfix": "%",
+    "postvalue": "Güçlendirilen Yetenek Dolum Süresi"
+   }
+  }
+ },
+ "upgrade_tech_damage_pulse": {
+  "name": "Yayılan İşkence",
+  "desc": "Düzenli aralıklarla en yakın iki düşmana {g:citadel_inline_attribute:'SpiritDamage'} verir.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "DamagePulseAmount": {
+    "label": "Darbe Hasarı",
+    "postvalue": "Darbe Hasarı"
+   },
+   "DamagePulseRadius": {
+    "label": "Darbe Yarıçapı",
+    "postfix": " m",
+    "postvalue": "Darbe Yarıçapı"
+   },
+   "MeleeResistPercent": {
+    "label": "Yakın Dövüş Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yakın Dövüş Direnci"
+   }
+  }
+ },
+ "upgrade_cheat_death": {
+  "name": "Kefen Yırtan",
+  "desc": "Öldürücü hasar aldığınızda ölmek yerine <span class=\"highlight\">geçici olarak ölümsüz</span> olursunuz ve <span class=\"highlight\">sersemletme dışındaki tüm zayıflatmalar kaldırılır</span>. <br><br>Ölümsüzken <span class=\"highlight\">azaltılmış hasar</span> verirsiniz ve <span class=\"highlight\">iyileştirme miktarınız azalır</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "DeathImmunityDuration": {
+    "label": "Ölümsüzlük Süresi",
+    "postfix": " sn.",
+    "postvalue": "Ölümsüzlük Süresi"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "DeathImmunityDamageReduction": {
+    "label": "Hasar Azaltma",
+    "postfix": "%",
+    "postvalue": "Hasar Azaltma"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Alınan İyileştirme",
+    "postfix": "%",
+    "postvalue": "Alınan İyileştirme"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Alınan İyileştirme",
+    "postfix": "%",
+    "postvalue": "Alınan İyileştirme"
+   }
+  }
+ },
+ "upgrade_cloaking_device_active": {
+  "name": "Gölge Pelerin",
+  "desc": "<span class=\"highlight\">Gizlenin</span>. Gizliyken hasar aldığınızda kısa süreliğine açığa çıkarsınız.",
+  "sections": {
+   "upgrade_cloaking_device_active_desc": "<span class=\"highlight\">Gizlenin</span>. Gizliyken hasar aldığınızda kısa süreliğine açığa çıkarsınız.",
+   "upgrade_cloaking_device_active_ambush_desc": "<br>Saldırmak veya yetenek kullanmak gizliliğinizi sonlandırır ve bir <span class=\"highlight\">pusu başlatarak</span> geçici olarak size bonus <span class=\"highlight\">Silah Hasarı</span> ve <span class=\"highlight\">Büyü Gücü</span> sağlar."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Gizlenme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Gizlenme Süresi"
+   },
+   "InvisFadeToDuration": {
+    "label": "Gözden Kaybolma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Gözden Kaybolma Süresi"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Görünmezken Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Görünmezken Koşu Hızı"
+   },
+   "SpottedRadius": {
+    "label": "Görülebilme Yarıçapı",
+    "postfix": " m",
+    "postvalue": "Görülebilme Yarıçapı"
+   },
+   "AmbushDuration": {
+    "label": "Pusu Süresi",
+    "postfix": " sn.",
+    "postvalue": "Pusu Süresi"
+   },
+   "AmbushBuildUpDuration": {
+    "label": "Pusuya Yatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Pusuya Yatma Süresi"
+   },
+   "AmbushBonusWeaponDamage": {
+    "label": "Pusu Silah Hasarı",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Pusu Silah Hasarı"
+   },
+   "AmbushBonusTechPower": {
+    "label": "Pusu Büyü Gücü",
+    "prefix": "+",
+    "postvalue": "Pusu Büyü Gücü"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   },
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   }
+  }
+ },
+ "upgrade_rocket_booster": {
+  "name": "Görkemli Sıçrama",
+  "desc": "<span class=\"highlight\">Kendinizi havaya fırlatın</span> ve <span class=\"highlight\">bariyer</span> kazanın. Havadayken tekrar kullanarak yere daha hızlı inebilirsiniz.<br><br><span class=\"diminish\">Düşman bir kahraman saldırısından sonra {s:InterruptCooldown} saniye boyunca kullanılamaz.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "InterruptCooldown": {
+    "label": "Kesinti Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Kesinti Dolum Süresi"
+   },
+   "AirControlPercent": {
+    "label": "Hava Kontrolü",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Hava Kontrolü"
+   },
+   "AirControlPercentBarrier": {
+    "label": "Hava Kontrolü",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Hava Kontrolü"
+   },
+   "SlamDownRadius": {
+    "postfix": " m"
+   },
+   "SlowPercent": {
+    "label": "Hareket Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Hareket Hızı"
+   },
+   "SlowDuration": {
+    "label": "Yavaşlatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Yavaşlatma Süresi"
+   },
+   "CombatBarrier": {
+    "label": "Bariyer",
+    "postvalue": "Bariyer"
+   },
+   "BarrierDuration": {
+    "label": "Bariyer Süresi",
+    "postfix": " sn.",
+    "postvalue": "Bariyer Süresi"
+   }
+  }
+ },
+ "upgrade_health_nova": {
+  "name": "İyileştirme Dalgası",
+  "desc": "Kendinizi ve etrafınızdaki dostları <span class=\"highlight\">iyileştirin</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "TotalHealthRegen": {
+    "label": "Toplam SP Yenilenmesi",
+    "postvalue": "Toplam SP Yenilenmesi"
+   },
+   "RegenDuration": {
+    "label": "Yenilenme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Yenilenme Süresi"
+   },
+   "AuraRadius": {
+    "label": "Aura Yarıçapı",
+    "postfix": " m",
+    "postvalue": "Aura Yarıçapı"
+   },
+   "SpiritPower": {
+    "label": "Büyü Gücü",
+    "prefix": "+",
+    "postvalue": "Büyü Gücü"
+   },
+   "TechRangeMultiplier": {
+    "label": "Yetenek Menzili",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Menzili"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Yarıçap",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yarıçap"
+   }
+  }
+ },
+ "upgrade_restorative_locket": {
+  "name": "Şifalı Madalyon",
+  "desc": "Bir düşman {s:Radius} m menzilinizde bir yetenek kullanırsa bir <span class=\"highlight\">şifa istifi</span> depolarsınız.<br><br><span class=\"highlight\">Kendinizi iyileştirmek</span> ve sahip olduğunuz istif sayısına göre <span class=\"highlight\">{s:MaxStaminaRestore} değerine kadar kuvvet</span> yenilemek için tüm istifleri tüketin.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "Radius": {
+    "label": "Yarıçap",
+    "postfix": " m",
+    "postvalue": "Yarıçap"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "HealPerStack": {
+    "label": "İstif Başına İyileştirme",
+    "postvalue": "İstif Başına İyileştirme"
+   },
+   "MaxStacks": {
+    "label": "Maksimum İstif",
+    "postvalue": "Maksimum İstif"
+   },
+   "MinStaminaRestore": {
+    "label": "Minimum Kuvvet Yenileme",
+    "postvalue": "Minimum Kuvvet Yenileme"
+   },
+   "MaxStaminaRestore": {
+    "label": "Maksimum Kuvvet Yenileme",
+    "postvalue": "Maksimum Kuvvet Yenileme"
+   }
+  }
+ },
+ "upgrade_health_stimpak": {
+  "name": "İyileştirme Ayini",
+  "desc": "Hedefe <span class=\"highlight\">yenilenme</span> ve <span class=\"highlight\">koşu hızı</span> verir. Düşman oyunculardan veya hedeflerden hasar alırsanız geçer. Kendi üzerinizde kullanabilirsiniz.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "TotalHealthRegen": {
+    "label": "Toplam SP Yenilenmesi",
+    "postvalue": "Toplam SP Yenilenmesi"
+   },
+   "RegenDuration": {
+    "label": "Yenilenme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Yenilenme Süresi"
+   },
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   }
+  }
+ },
+ "upgrade_shrink_ray": {
+  "name": "Küçültme Işını",
+  "desc": "<span class=\"highlight\">Model boyutunu</span> küçültür ve hedefe <span class=\"highlight\">hareket hızı</span> sağlar. <span class=\"highlight\">Tünellerin kullanımına</span> bu modda izin verilir. Kendi üzerinde kullanılabilir.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "ShrinkDuration": {
+    "label": "Küçültme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Küçültme Süresi"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Model Boyutu",
+    "postfix": "%",
+    "postvalue": "Model Boyutu"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   }
+  }
+ },
+ "upgrade_infuser": {
+  "name": "Aşılayıcı",
+  "desc": "<span class=\"highlight\">Büyü can çalması</span> ve <span class=\"highlight\">büyü gücü</span> kazanın.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "BonusSpirit": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Büyü Can Çalması",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Can Çalması"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "AbilityLifestealPercentHeroPassive": {
+    "label": "Büyü Can Çalması",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Can Çalması"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   }
+  }
+ },
+ "upgrade_guardian_ward": {
+  "name": "Koruyucu Bariyer",
+  "desc": "Hedefe <span class=\"highlight\">bariyer</span> ve geçici <span class=\"highlight\">hareket hızı</span> sağlar.<span class=\"diminish\"><br>Kendi üzerinizde kullanabilirsiniz.<br>Başka biri üzerinde kullanıldığında dolum süresi yarıya iner.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   },
+   "BuffDuration": {
+    "label": "Güçlendirme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Güçlendirme Süresi"
+   },
+   "GuardianWardCombatBarrier": {
+    "label": "Bariyer",
+    "postvalue": "Bariyer"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "TechRangeMultiplier": {
+    "label": "Yetenek Menzili",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Menzili"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Yarıçap",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yarıçap"
+   }
+  }
+ },
+ "upgrade_divine_barrier": {
+  "name": "İlahi Bariyer",
+  "desc": "<span class=\"highlight\">Sersemletme harici tüm zayıflatmaları</span> hedeften kaldırır, ayrıca hedefe <span class=\"highlight\">bariyer</span> ve geçici <span class=\"highlight\">hareket hızı</span> sağlar.<span class=\"diminish\"><br>Kendi üzerinizde kullanabilirsiniz. Başka biri üzerinde kullanıldığında dolum süresi yarıya iner.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   },
+   "BuffDuration": {
+    "label": "Güçlendirme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Güçlendirme Süresi"
+   },
+   "CombatBarrier": {
+    "label": "Bariyer",
+    "postvalue": "Bariyer"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "TechRangeMultiplier": {
+    "label": "Yetenek Menzili",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Menzili"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Yarıçap",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yarıçap"
+   }
+  }
+ },
+ "upgrade_thermal_detonator": {
+  "name": "Simya Alevi",
+  "desc": "Temas ettiğinde patlayan bir şişe atın. Patladığı yerde zaman geçtikçe <span class=\"highlight\">saniye başına</span> {g:citadel_inline_attribute:'SpiritDamage'} artan ve düşmanların <span class=\"highlight\">mermi direncini</span> azaltan bir alan oluşturur.<br><br>Kahraman olmayan birimlere karşı %{s:NonHeroReductionPercent} daha az etkilidir.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "DPS": {
+    "label": "Saniye Başına Hasar",
+    "postvalue": "Saniye Başına Hasar"
+   },
+   "DPSMax": {
+    "label": "Maksimum SBH",
+    "postvalue": "Maksimum SBH"
+   },
+   "Radius": {
+    "label": "Yarıçap",
+    "postfix": " m",
+    "postvalue": "Yarıçap"
+   },
+   "BulletArmorReduction": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "SpiritPower": {
+    "label": "Büyü Gücü",
+    "prefix": "+",
+    "postvalue": "Büyü Gücü"
+   }
+  }
+ },
+ "upgrade_blood_tribute": {
+  "name": "Kanlı Haraç",
+  "desc": "Aktif: {g:citadel_inline_attribute:'FireRate'}, <span class=\"highlight\">zayıflatma direnci</span> ve <span class=\"highlight\">hareket hızını</span> geliştirmek için sürekli olarak sağlık tüketir. ",
+  "labels": {
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "HealthDrainedPerSecond": {
+    "label": "Sağlık Çekme",
+    "postfix": "/sn",
+    "postvalue": "Sağlık Çekme"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "StatusResistancePercent": {
+    "label": "Zayıflatma Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Zayıflatma Direnci"
+   },
+   "InnateStatusResistancePercent": {
+    "label": "Zayıflatma Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Zayıflatma Direnci"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   }
+  }
+ },
+ "upgrade_fleetfoot_boots": {
+  "name": "Hızlı Adımlar",
+  "desc": "Ateş ederken uygulanan <span class=\"highlight\">hareket hızı cezasını</span> kaldırır.",
+  "sections": {
+   "upgrade_fleetfoot_boots_passive_desc": "Ateş ederken uygulanan <span class=\"highlight\">hareket hızı cezasını</span> kaldırır.",
+   "upgrade_fleetfoot_boots_active_desc": "Bonus <span class=\"highlight\">hareket hızı</span> ve <span class=\"highlight\">yavaşlatma direnci</span> kazanın."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "SlideScale": {
+    "label": "Kayma Mesafesi",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Kayma Mesafesi"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "SlowResistancePercent": {
+    "label": "Yavaşlatma Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yavaşlatma Direnci"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   }
+  }
+ },
+ "upgrade_kinetic_sash": {
+  "name": "Kinetik Atılma",
+  "desc": "<span class=\"highlight\">Zıplayarak atıldığınızda</span> tekrar şarjör değiştirene kadar <span class=\"highlight\">atış hızı</span> ve bonus <span class=\"highlight\">cephane</span> kazanırsınız. En fazla {s:AbilityDuration} saniye sürer.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "BonusClipSize": {
+    "label": "Geçici Cephane",
+    "prefix": "{s:sign}",
+    "postvalue": "Geçici Cephane"
+   },
+   "Stamina": {
+    "label": "Kuvvet",
+    "prefix": "{s:sign}",
+    "postvalue": "Kuvvet"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Kuvvet Yenilenmesi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kuvvet Yenileme"
+   }
+  }
+ },
+ "upgrade_arcane_surge": {
+  "name": "Gizemli Dalgalanma",
+  "desc": "<span class=\"highlight\">Zıplayarak atıldıktan</span> <span class=\"highlight\">sonra {s:ArcaneSurgeWindow} saniye içinde kullanacağınız yetenek</span> bonus <span class=\"highlight\">menzile, süreye</span> ve <span class=\"highlight\">büyü gücüne</span> sahip olur.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Kullanma Aralığı",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Aralığı"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Yetenek Süresi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Süresi"
+   },
+   "SpiritPower": {
+    "label": "Büyü Gücü",
+    "prefix": "+",
+    "postvalue": "Büyü Gücü"
+   },
+   "TechRadiusMultiplierBuff": {
+    "label": "Yarıçap",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yarıçap"
+   },
+   "TechRangeMultiplierBuff": {
+    "label": "Yetenek Menzili",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Menzili"
+   },
+   "Stamina": {
+    "label": "Kuvvet",
+    "prefix": "{s:sign}",
+    "postvalue": "Kuvvet"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Kuvvet Yenilenmesi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kuvvet Yenileme"
+   }
+  }
+ },
+ "upgrade_unstoppable": {
+  "name": "Durdurulamaz",
+  "desc": "<span class=\"highlight\">Olumsuz durum etkilerini</span> geçici olarak baskılarsınız ve <span class=\"highlight\">sersemletme, susturma, uyutma, bağlama ve etkisizleştirmeye</span> karşı <span class=\"highlight\">bağışıklığınız</span> olur.<br> <span class=\"highlight\">Sersemlemişken</span> ve <span class=\"highlight\">uyutulmuşken</span> kullanılamaz.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "StatusResistancePercent": {
+    "label": "Zayıflatma Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Zayıflatma Direnci"
+   }
+  }
+ },
+ "upgrade_colossus": {
+  "name": "Dev",
+  "desc": "<span class=\"highlight\">Büyüyerek</span> {g:citadel_inline_attribute:'BulletResist'}, {g:citadel_inline_attribute:'SpiritResist'} ve {g:citadel_inline_attribute:'MeleeDamage'} elde edersiniz. <br><br>Yakındaki düşmanlara {g:citadel_inline_attribute:'Slow'} uygulanır ve <span class=\"highlight\">atılma hızları</span> azalır.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "BonusBaseHealth": {
+    "label": "Temel Sağlık",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Temel Sağlık"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "BuffBulletResist": {
+    "label": "Mermi Direnci",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "BuffTechResist": {
+    "label": "Büyü Direnci",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "SlowPercent": {
+    "label": "Hareket Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Hareket Hızı"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Atılma Mesafesi",
+    "postfix": "%",
+    "postvalue": "Atılma Mesafesi"
+   },
+   "Radius": {
+    "label": "Yarıçap",
+    "postfix": " m",
+    "postvalue": "Yarıçap"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Model Boyutu",
+    "postfix": "%",
+    "postvalue": "Model Boyutu"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Yakın Dövüş Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yakın Dövüş Hasarı"
+   }
+  }
+ },
+ "upgrade_cold_front": {
+  "name": "Soğuk Dalga",
+  "desc": "Vurduğu hedeflere {g:citadel_inline_attribute:'SpiritDamage'} veren ve <span class=\"highlight\">yavaşlatma</span> uygulayan, genişleyen bir buz patlamasına neden olun.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "SpreadDuration": {
+    "postfix": " sn."
+   },
+   "EndRadius": {
+    "label": "Bitiş Yarıçapı",
+    "postfix": " m",
+    "postvalue": "Bitiş Yarıçapı"
+   },
+   "MovementSpeedSlow": {
+    "label": "Hareket Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Hareket Hızı"
+   },
+   "Damage": {
+    "label": "Hasar",
+    "postvalue": "Hasar"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   }
+  }
+ },
+ "upgrade_arctic_blast": {
+  "name": "Kutup Patlaması",
+  "desc": "Vurduğu hedeflere {g:citadel_inline_attribute:'SpiritDamage'} veren, onları <span class=\"highlight\">donduran</span> ve ardından <span class=\"highlight\">yavaşlatan</span> genişleyen bir buz patlamasına neden olun.<br><br>Yavaşlatılan hedeflerin <span class=\"highlight\">kuvvet yenilenmesi dondurulur</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "SpreadDuration": {
+    "postfix": " sn."
+   },
+   "EndRadius": {
+    "label": "Bitiş Yarıçapı",
+    "postfix": " m",
+    "postvalue": "Bitiş Yarıçapı"
+   },
+   "SlowPercent": {
+    "label": "Hareket Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Hareket Hızı"
+   },
+   "SlowDuration": {
+    "label": "Yavaşlatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Yavaşlatma Süresi"
+   },
+   "Damage": {
+    "label": "Hasar",
+    "postvalue": "Hasar"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "FreezeDuration": {
+    "label": "Donma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Donma Süresi"
+   }
+  }
+ },
+ "upgrade_self_bubble": {
+  "name": "Ruhani Değişim",
+  "desc": "Anında hiçlik durumuna girin ve kısa bir süreliğine Hasar Verilemez olun.",
+  "sections": {
+   "upgrade_self_bubble_desc": "Anında hiçlik durumuna girin ve kısa bir süreliğine Hasar Verilemez olun.",
+   "upgrade_self_bubble_desc2": "Sonrasında çeşitli geçici güçlendirmeleri kazanın:"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "BuffDuration": {
+    "label": "Güçlendirme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Güçlendirme Süresi"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "BonusSpirit": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "FloatMoveSpeed": {
+    "label": "Havada İlerleme Hızı",
+    "postfix": " m",
+    "postvalue": "Havada İlerleme Hızı"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   }
+  }
+ },
+ "upgrade_glitch": {
+  "name": "Lanetli Yadigâr",
+  "desc": "Bir düşmanı lanetleyerek <span class=\"highlight\">kesintiye uğratır, Susturur ve Etkisizleştirir</span>, ayrıca <span class=\"highlight\">eşya kullanımını engeller</span>. <span class=\"highlight\">Son yetenek olmayan tüm güçlendirmeleri kaldırır</span>.<br><br>Verdiğiniz <span class=\"highlight\">Hasar</span> bu esnada azalır.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "AbilityCastRange": {
+    "label": "Kullanma Menzili",
+    "postfix": " m",
+    "postvalue": "Kullanma Menzili"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Hasar Cezası",
+    "postfix": "%",
+    "postvalue": "Hasar Cezası"
+   }
+  }
+ },
+ "upgrade_arcane_extension": {
+  "name": "Süre Uzatıcı",
+  "desc": "<span class=\"highlight\">Süresini</span> artırmak için bir yeteneği güçlendirin.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Yetenek Süresi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Süresi"
+   }
+  }
+ },
+ "upgrade_imbued_duration_extender": {
+  "name": "Üstün Süre Uzatıcı",
+  "desc": "Yeteneklerinizin ve eşyalarınızın <span class=\"highlight\">süresini</span> uzatır.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Yetenek Süresi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Süresi"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   }
+  }
+ },
+ "upgrade_glass_cannon": {
+  "name": "Kırılgan Kudret",
+  "desc": "Her kahraman leşi en fazla {s:MaxStacks} defa olacak şekilde <span class=\"highlight\">kalıcı atış hızı</span> sağlar. Ölünce 1 istif kaybolur.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "MaxHealthLossPercent": {
+    "label": "Maksimum Sağlık",
+    "postfix": "%",
+    "postvalue": "Maksimum Sağlık"
+   },
+   "BonusClipPerKill": {
+    "label": "Leş Başına Bonus Mermi",
+    "prefix": "{s:sign}",
+    "postvalue": "Leş Başına Bonus Mermi"
+   },
+   "FireRatePerKill": {
+    "label": "Leş Başına Atış Hızı",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Leş Başına Atış Hızı"
+   },
+   "MaxStacks": {
+    "label": "Maksimum İstif",
+    "postvalue": "Maksimum İstif"
+   },
+   "SlowPercent": {
+    "label": "Mermi Yavaşlatma Etkinleşmesi",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Mermi Yavaşlatma Etkinleşmesi"
+   },
+   "SlowDuration": {
+    "label": "Yavaşlatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Yavaşlatma Süresi"
+   }
+  }
+ },
+ "upgrade_fury_trance": {
+  "name": "Öfke Transı",
+  "desc": "<span class=\"highlight\">Atış Hızı</span>, <span class=\"highlight\">Büyü Direnci</span> ve <span class=\"highlight\">Hareket Hızı</span> sağlar ve ateş ederken alınan <span class=\"highlight\">Hareket Hızı</span> cezasını kaldırır ancak sizi <span class=\"highlight\">Susturur</span> ve <span class=\"highlight\">kuvvet kullanımını ve yenilenmesini devre dışı bırakır</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "BulletLifestealPercent": {
+    "label": "Mermi Can Çalması",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Can Çalması"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Atış Hızı",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   }
+  }
+ },
+ "upgrade_surging_power": {
+  "name": "Vampir Coşkusu",
+  "desc": "<span class=\"highlight\">Can çalma</span>, <span class=\"highlight\">atış hızı</span> ve <span class=\"highlight\">cephane</span> verir. Eklenen bu cephane, maksimum şarjör kapasitenizle sınırlı değildir.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Atış Hızı",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "ActiveBonusLifesteal": {
+    "label": "Mermi Can Çalması",
+    "postfix": "%",
+    "postvalue": "Mermi Can Çalması"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "ActiveReloadPercent": {
+    "label": "Cephane",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Cephane"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "BulletLifestealPercent": {
+    "label": "Mermi Can Çalması",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Can Çalması"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   }
+  }
+ },
+ "upgrade_boxing_glove": {
+  "name": "İyileştiren Yumruk",
+  "desc": "<span class=\"highlight\">Yakın dövüş</span> saldırılarınız <span class=\"highlight\">hareket yavaşlatması</span> uygular ve sizi, verdiğiniz <span class=\"highlight\">yakın dövüş</span> hasarının bir yüzdesi ve belirli bir miktar <span class=\"highlight\">iyileştirir</span>. <span class=\"diminish\"><br><br>Bu iyileştirme kahraman olmayan birimlere karşı %{s:NonHeroHealPct} etkilidir. <br>Hafif yakın dövüş saldırılarında dolum süresi {s:LightMeleeCooldownMult} kat fazladır.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "SlowPercent": {
+    "label": "Hareket Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Hareket Hızı"
+   },
+   "SlowDuration": {
+    "label": "Yavaşlatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Yavaşlatma Süresi"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Yakın Dövüş Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yakın Dövüş Hasarı"
+   },
+   "LifestealHeal": {
+    "label": "Yakın Dövüş Saldırısıyla İyileşme",
+    "postvalue": "Yakın Dövüş Saldırısıyla İyileşme"
+   },
+   "LifestealHealPercent": {
+    "label": "Yakın Dövüş Vuruşuyla İyileşme",
+    "postfix": "%",
+    "postvalue": "Yakın Dövüş Vuruşuyla İyileşme"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_acolytes_glove": {
+  "name": "Büyülü Yumruk",
+  "desc": "Bir kahramana karşı <span class=\"highlight\">hafif veya ağır yakın dövüş</span> saldırısı yaptığınızda ekstra {g:citadel_inline_attribute:'SpiritDamage'} verirsiniz ve hedefin <span class=\"highlight\">büyü direncini</span> azaltırsınız.<span class=\"diminish\"><br><br>Hafif yakın dövüş saldırılarında dolum süresi {s:LightMeleeCooldownMult} kat fazladır.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "SpiritDamage": {
+    "label": "Büyü Hasarı",
+    "postvalue": "Büyü Hasarı"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   }
+  }
+ },
+ "upgrade_spirit_snatch": {
+  "name": "Büyü Kapma",
+  "desc": "Bir kahramana karşı <span class=\"highlight\">hafif veya ağır yakın dövüş</span> saldırısı yaptığınızda ekstra {g:citadel_inline_attribute:'SpiritDamage'} verip <span class=\"highlight\">büyü direnci</span> ve <span class=\"highlight\">büyü gücü</span> çalarsınız.<span class=\"diminish\"><br><br>Hafif yakın dövüş saldırılarında etki %{s:LightMeleeReduction} düşürülür.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "SpiritDamage": {
+    "label": "Büyü Hasarı",
+    "postvalue": "Büyü Hasarı"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "TechArmorGain": {
+    "label": "Büyü Direnci Çalma",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci Çalma"
+   },
+   "TechPowerReduction": {
+    "label": "Büyü Gücü",
+    "postvalue": "Büyü Gücü"
+   },
+   "TechPowerGain": {
+    "label": "Büyü Gücü Çalma",
+    "postvalue": "Büyü Gücü Çalma"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Yakın Dövüş Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yakın Dövüş Hasarı"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_melee_charge": {
+  "name": "Yakın Dövüş Hücumu",
+  "desc": "Bir düşmana karşı yapacağınız bir sonraki <span class=\"highlight\">ağır yakın dövüş</span> saldırınız <span class=\"highlight\">artırılmış hasar verecek</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Yakın Dövüş Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yakın Dövüş Hasarı"
+   },
+   "MeleeDistanceScale": {
+    "label": "Ağır Yakın Dövüş Mesafesi",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Ağır Yakın Dövüş Mesafesi"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Bonus Ağır Hasar",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Bonus Ağır Hasar"
+   }
+  }
+ },
+ "upgrade_crushing_fists": {
+  "name": "Ezici Yumruklar",
+  "desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span> <span class=\"highlight\">cephane yeniler</span> ve düşmanlara <span class=\"highlight\">istiflenen mermi direnci zayıflatması</span> uygular. Ağır yakın dövüş saldırıları 2 istif uygular. <br><br>Hedef maksimum istife ulaşırsa, <span class=\"highlight\">sersemler</span>.",
+  "sections": {
+   "upgrade_melee_charge_desc": "Bir düşmana karşı yapacağınız bir sonraki <span class=\"highlight\">ağır yakın dövüş</span> saldırınız <span class=\"highlight\">artırılmış hasar verecek</span>.",
+   "upgrade_crushing_fists_desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span> <span class=\"highlight\">cephane yeniler</span> ve düşmanlara <span class=\"highlight\">istiflenen mermi direnci zayıflatması</span> uygular. Ağır yakın dövüş saldırıları 2 istif uygular. <br><br>Hedef maksimum istife ulaşırsa, <span class=\"highlight\">sersemler</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Yakın Dövüş Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yakın Dövüş Hasarı"
+   },
+   "MeleeDistanceScale": {
+    "label": "Ağır Yakın Dövüş Mesafesi",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Ağır Yakın Dövüş Mesafesi"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Bonus Ağır Hasar",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Bonus Ağır Hasar"
+   },
+   "MaxStacks": {
+    "label": "Maksimum İstif",
+    "postvalue": "Maksimum İstif"
+   },
+   "DebuffDuration": {
+    "label": "Zayıflatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Zayıflatma Süresi"
+   },
+   "StunDuration": {
+    "label": "Sersemletme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Sersemletme Süresi"
+   },
+   "LightMeleeAmmo": {
+    "label": "Cephane",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Cephane"
+   },
+   "HeavyMeleeMultiplier": {
+    "label": "Ağır Yakın Dövüş Bonusu",
+    "postfix": "x",
+    "postvalue": "Ağır Yakın Dövüş Bonusu"
+   },
+   "BulletResistReduction": {
+    "label": "Mermi Direnci",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   }
+  }
+ },
+ "upgrade_diviners_kevlar": {
+  "name": "Kâhin Zırhı",
+  "desc": "<span class=\"highlight\">Son yeteneğinizi</span> kullandığınızda bir <span class=\"highlight\">bariyer</span> ve geçici <span class=\"highlight\">büyü gücü</span> kazanırsınız.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "CombatBarrier": {
+    "label": "Bariyer",
+    "postvalue": "Bariyer"
+   },
+   "BuffDuration": {
+    "label": "Güçlendirme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Güçlendirme Süresi"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Yetenek Süresi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Süresi"
+   },
+   "UltimateCooldownReduction": {
+    "label": "Son Yetenek Dolum Süresi Azaltma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Son Yetenek Dolum Süresi Azaltma"
+   }
+  }
+ },
+ "upgrade_resonant_healing": {
+  "name": "Parlak Yenilenme",
+  "desc": "Savaştayken yetenek kullandığınızda kısa süreliğine <span class=\"highlight\">iyileşir</span> ve bonus <span class=\"highlight\">Hareket Hızı</span> kazanırsınız.",
+  "sections": {
+   "upgrade_mystic_regeneration_desc": "Düşman kahramanlara {g:citadel_inline_attribute:'SpiritDamage'} vermek size bonus {g:citadel_inline_attribute:'Regen'} sağlar. Farklı kahramanlara hasar verince istif sayısı artar.",
+   "upgrade_resonant_healing_desc": "Savaştayken yetenek kullandığınızda kısa süreliğine <span class=\"highlight\">iyileşir</span> ve bonus <span class=\"highlight\">Hareket Hızı</span> kazanırsınız."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "HealingPerCast": {
+    "postvalue": "Yetenek Kullanımından Gelen İyileşme"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "Regeneration": {
+    "label": "Yenilenme",
+    "postfix": " SP/sn",
+    "postvalue": "Yenilenme"
+   },
+   "RegenerationDuration": {
+    "label": "Yenilenme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Yenilenme Süresi"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_boundless_spirit": {
+  "name": "Sınırsız Büyü",
+  "labels": {
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   },
+   "TechPowerPercent": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Gücü"
+   }
+  }
+ },
+ "upgrade_burst_fire": {
+  "name": "Hızlı Atış",
+  "desc": "Mermilerinizden biri bir kahramana isabet ettiğinde kısa süreliğine <span class=\"highlight\">Atış Hızı</span> ve <span class=\"highlight\">Hareket Hızı</span> kazanırsınız.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "ActivatedFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "SlideScale": {
+    "label": "Kayma Mesafesi",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Kayma Mesafesi"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   }
+  }
+ },
+ "upgrade_endurance": {
+  "name": "Ekstra Yenilenme",
+  "labels": {
+   "BonusHealthRegen": {
+    "label": "Sağlık Yenilenmesi",
+    "prefix": "{s:sign}",
+    "postvalue": "Sağlık Yenilenmesi"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   }
+  }
+ },
+ "upgrade_magic_storm": {
+  "name": "Güç Artışı",
+  "desc": "Bir yeteneği <span class=\"highlight\">kalıcı büyü gücüyle</span> güçlendirin. Güçlendirilmiş yetenek kullanıldığında bonus <span class=\"highlight\">hareket hızı</span> kazanırsınız ve saldırırken tam hızınızı korursunuz.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "ImbuedTechPower": {
+    "label": "Güçlendirilmiş Yetenek Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Güçlendirilmiş Yetenek Büyü Gücü"
+   },
+   "FireRateBonus": {
+    "label": "Atış Hızı Bonusu",
+    "postfix": "%",
+    "postvalue": "Atış Hızı Bonusu"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Hareket Hızı Süresi",
+    "postfix": " sn.",
+    "postvalue": "Hareket Hızı Süresi"
+   }
+  }
+ },
+ "upgrade_suppressor": {
+  "name": "Baskılayıcı",
+  "desc": "Düşmanlara {g:citadel_inline_attribute:'SpiritDamage'} verdiğinizde aynı zamanda onların <span class=\"highlight\">atış hızını</span> da azaltırsınız.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "FireRateSlow": {
+    "label": "Atış Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   }
+  }
+ },
+ "upgrade_quick_silver": {
+  "name": "Hızlı Şarjör Değiştirme",
+  "desc": "Güçlendirilmiş yeteneğiniz zamanla {g:citadel_inline_attribute:'BonusSpiritDamage'} ve {g:citadel_inline_attribute:'BonusFireRate'} ile dolar ve kullanıldığında <span class=\"highlight\">mermileri yeniler</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "BuffDuration": {
+    "label": "Güçlendirme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Güçlendirme Süresi"
+   },
+   "Damage": {
+    "label": "Hasar",
+    "postvalue": "Hasar"
+   },
+   "AmmoReloadPercent": {
+    "label": "Yeniden Doldurulan Mermi",
+    "postfix": "%",
+    "postvalue": "Yeniden Doldurulan Mermi"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Şarj Süresi",
+    "postfix": " sn.",
+    "postvalue": "Şarj Süresi"
+   }
+  }
+ },
+ "upgrade_ethereal_bullets": {
+  "name": "Merkür Magnum",
+  "desc": "Güçlendirilmiş yeteneğiniz zamanla şarj olarak, kullanıldığında {g:citadel_inline_attribute:'BonusSpiritDamage'} ve {g:citadel_inline_attribute:'BonusFireRate'} sağlar ve <span class=\"highlight\">şarjör değiştirir</span>. Şarjör değiştirene kadar sahip olduğunuz büyü gücüne oranla <span class=\"highlight\">mermileriniz {g:citadel_inline_attribute:'BonusSpiritDamage'} verir</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "BuffDuration": {
+    "label": "Güçlendirme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Güçlendirme Süresi"
+   },
+   "Damage": {
+    "label": "Hasar",
+    "postvalue": "Hasar"
+   },
+   "AmmoReloadPercent": {
+    "label": "Yeniden Doldurulan Mermi",
+    "postfix": "%",
+    "postvalue": "Yeniden Doldurulan Mermi"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Şarj Süresi",
+    "postfix": " sn.",
+    "postvalue": "Şarj Süresi"
+   },
+   "BulletsBonusMagicDamage": {
+    "label": "Temel Mermi Hasarı",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Temel Mermi Hasarı"
+   },
+   "BonusClipSizePercent": {
+    "label": "Maks. Cephane",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Maksimum Cephane"
+   }
+  }
+ },
+ "upgrade_intensifying_clip": {
+  "name": "Şiddetlenen Şarjör",
+  "desc": "Silahınızı ateşledikçe <span class=\"highlight\">silah hasarınızı</span> artırır.",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Maks. Cephane",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Maksimum Cephane"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "ShootDurationForMax": {
+    "label": "Maksimum Hasara Ulaşma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Maksimum Hasara Ulaşma Süresi"
+   },
+   "BaseAttackDamagePercentAtMaxDuration": {
+    "label": "Maks. Silah Hasarı",
+    "postfix": "%",
+    "postvalue": "Maks. Silah Hasarı"
+   }
+  }
+ },
+ "upgrade_reinforcing_casings": {
+  "name": "Artan Direnç",
+  "desc": "Mermileriniz bir kahramana isabet ettiğinde <span class=\"highlight\">Mermi Direnci</span> sağlar. <span class=\"highlight\">Her atış en fazla bir istif kazandırabilir.</span>",
+  "labels": {
+   "WeaponPower": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "MaxArmorStacks": {
+    "label": "Maksimum Mermi Direnci",
+    "postfix": "%",
+    "postvalue": "Maksimum Mermi Direnci"
+   },
+   "BulletResistPerStack": {
+    "label": "İstif Başına Mermi Direnci",
+    "postfix": "%",
+    "postvalue": "İstif Başına Mermi Direnci"
+   },
+   "BulletResistDuration": {
+    "label": "İstif Süresi",
+    "postfix": " sn.",
+    "postvalue": "İstif Süresi"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "BonusClipSizePercent": {
+    "label": "Maks. Cephane",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Maksimum Cephane"
+   }
+  }
+ },
+ "upgrade_blitz_bullets": {
+  "name": "Tempolu Atış",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   }
+  }
+ },
+ "upgrade_veil_walker": {
+  "name": "Kozmik Seyahat",
+  "desc": "<span class=\"highlight\">Kozmik bir düzlemde</span> seyahat edersiniz. Bu esnada <span class=\"highlight\">gizlenir</span>, <span class=\"highlight\">iyileşir</span> ve artırılmış <span class=\"highlight\">hareket hızı</span> kazanırsınız.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "InvisFadeToDuration": {
+    "label": "Gözden Kaybolma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Gözden Kaybolma Süresi"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Görünmezken Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Görünmezken Koşu Hızı"
+   },
+   "SpottedRadius": {
+    "label": "Görülebilme Yarıçapı",
+    "postfix": " m",
+    "postvalue": "Görülebilme Yarıçapı"
+   },
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "SpiritPower": {
+    "label": "Büyü Gücü",
+    "prefix": "+",
+    "postvalue": "Büyü Gücü"
+   },
+   "InvisDuration": {
+    "label": "Görünmezlik Süresi",
+    "postfix": " sn.",
+    "postvalue": "Görünmezlik Süresi"
+   }
+  }
+ },
+ "upgrade_vex_barrier": {
+  "name": "Reaktif Bariyer",
+  "desc": "<span class=\"highlight\">Sersemletme, zincirleme, hareketsizleştirme, uyutma veya susturma</span> etkisindeyken bir <span class=\"highlight\">bariyer</span> kazanın.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Bariyer",
+    "postvalue": "Bariyer"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   }
+  }
+ },
+ "upgrade_auto_cleanse": {
+  "name": "Boyun Eğmez",
+  "desc": "Bir sonraki <span class=\"highlight\">Sersemletme, Zincirleme, Hareketsizleştirme, Uyutma, Susturma veya Korkutma</span> otomatik olarak arındırılır. Bu gerçekleştiğinde bir <span class=\"highlight\">bariyer</span> kazanırsınız ve tüm <span class=\"highlight\">yeteneklerinizin dolum süresi</span> %{s:CooldownReductionOnProc} azalır.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "BulletResist": {
+    "label": "Mermi Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "CooldownReductionOnProc": {
+    "label": "Dolum Süresi Azaltma",
+    "prefix": "{s:sign}",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi Azaltma"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Bariyer",
+    "postvalue": "Bariyer"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   }
+  }
+ },
+ "upgrade_medic_bullets": {
+  "name": "Şifalı Atış",
+  "desc": "Bir sonraki atışınız, vurduğunuz hedefe göre sizi <span class=\"highlight\">iyileştirir</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "Radius": {
+    "label": "Yarıçap",
+    "postfix": " m",
+    "postvalue": "Yarıçap"
+   },
+   "ProcChance": {
+    "label": "Etkinleşme Şansı",
+    "postfix": "%",
+    "postvalue": "Etkinleşme Şansı"
+   },
+   "HealFromHero": {
+    "label": "Kahramanlardan Gelen İyileştirme",
+    "postvalue": "Kahramanlardan Gelen İyileştirme"
+   },
+   "HealFromNPC": {
+    "label": "NPC'lerden/Kürelerden Gelen İyileştirme",
+    "postvalue": "NPC'lerden/Kürelerden Gelen İyileştirme"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   }
+  }
+ },
+ "upgrade_titan_round": {
+  "name": "Devasa Şarjör",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Maks. Cephane",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Maksimum Cephane"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   }
+  }
+ },
+ "upgrade_split_shot": {
+  "name": "Parçalı Atış",
+  "desc": "Silahınızın <span class=\"highlight\">çoklu atış</span> yapmasını sağlar.<br><br>Saldırı başına birden fazla kahramana vurmak <span class=\"highlight\">istiflenen bonus silah hasarı</span> verir.<br><br><span class=\"diminish\">Hedefler, çoklu atış başına sadece bir defa vurulabilir.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "BonusShotsDuration": {
+    "label": "Güçlendirme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Güçlendirme Süresi"
+   },
+   "BulletSplitShot": {
+    "label": "Çoklu Atış",
+    "postvalue": "Çoklu Atış"
+   },
+   "WeaponDamageBonusDuration": {
+    "label": "İstif Süresi",
+    "postfix": " sn.",
+    "postvalue": "İstif Süresi"
+   },
+   "WeaponDamagePerStack": {
+    "label": "İstif Başına Silah Hasarı",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "İstif Başına Silah Hasarı"
+   },
+   "MaxStacks": {
+    "label": "Maksimum İstif",
+    "postvalue": "Maksimum İstif"
+   }
+  }
+ },
+ "upgrade_active_reload": {
+  "name": "Aktif Şarjör Değiştirme",
+  "desc": "Şarjör değiştirirken çıkan göstergedeki işaret yeşil alana geldiğinde {g:citadel_binding:'Reload'} tuşuna basarsanız <span class=\"highlight\">şarjör değiştirme anında tamamlanır</span> ve <span class=\"highlight\">atış hızı</span>, <span class=\"highlight\">mermi can çalması</span> ve <span class=\"highlight\">hareket hızı</span> kazanırsınız.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "BulletLifestealPercent": {
+    "label": "Mermi Can Çalması",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Can Çalması"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "BonusClipSizePercent": {
+    "label": "Maks. Cephane",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Maksimum Cephane"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   }
+  }
+ },
+ "upgrade_magic_carpet": {
+  "name": "Sihirli Halı",
+  "desc": "Sizi <span class=\"highlight\">uçuran</span> bir Sihirli Halı çağırır. Uçarken yavaşlatmalara karşı bağışıklık kazanırsınız. Uçarken yapacağınız herhangi bir eylem halının kaybolmasına neden olur. <span class=\"diminish\"><br>Halıyı çağırırken yetenek kullanamazsınız.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "SummonDuration": {
+    "label": "Çağırma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Çağırma Süresi"
+   },
+   "FlyMoveSpeed": {
+    "label": "Bonus Uçuş Hızı",
+    "prefix": "+",
+    "postfix": " m",
+    "postvalue": "Bonus Uçuş Hızı"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Yetenek Süresi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Süresi"
+   },
+   "AirControlPercent": {
+    "label": "Hava Kontrolü",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Hava Kontrolü"
+   },
+   "GravityScale": {
+    "label": "Yer Çekimi Ölçeği",
+    "postfix": "%",
+    "postvalue": "Yer Çekimi Ölçeği"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_spirit_burn": {
+  "name": "Yakıcı Büyü",
+  "desc": "{s:DamageThresholdDuration}sn içinde bir düşmana yüksek {g:citadel_inline_attribute:'SpiritDamage'} vermek, hasar veren ve bu düşmanı yakan bir patlamaya sebep olur. Düşmanlar yanarken zamanla hasar alır ve aldıkları iyileşme miktarı azalır.<br><span class=\"diminish\"> Her düşman için dolum süresi farklı olduğu için her hedef dolum süresi başına yalnızca bir kez yakılabilir. Kahraman dışı birimlere normal hasarın yarısı kadar hasar verir.</span>",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Yetenek Menzili",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Menzili"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Yarıçap",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yarıçap"
+   },
+   "DamageThreshold": {
+    "label": "Hasar Eşiği",
+    "postvalue": "Hasar Eşiği"
+   },
+   "ExplosionDamage": {
+    "label": "Patlama Hasarı",
+    "postvalue": "Patlama Hasarı"
+   },
+   "ExplosionRadius": {
+    "label": "Patlama Yarıçapı",
+    "postfix": " m",
+    "postvalue": "Patlama Yarıçapı"
+   },
+   "DPS": {
+    "label": "Saniye Başına Hasar",
+    "postvalue": "Saniye Başına Hasar"
+   },
+   "DebuffDuration": {
+    "label": "Zayıflatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Zayıflatma Süresi"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Alınan İyileştirme",
+    "postfix": "%",
+    "postvalue": "Alınan İyileştirme"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Alınan İyileştirme",
+    "postfix": "%",
+    "postvalue": "Alınan İyileştirme"
+   },
+   "ImmunityDuration": {
+    "label": "Bağışıklık Süresi",
+    "postfix": " sn.",
+    "postvalue": "Bağışıklık Süresi"
+   }
+  }
+ },
+ "upgrade_ultimate_burst": {
+  "name": "Yıldırım Parşömeni",
+  "desc": "Son yeteneğinizin hasarı kısa bir gecikmeden sonra bir {g:citadel_inline_attribute:'Stun'} uygular ve {g:citadel_inline_attribute:'BonusSpiritDamage'} verir.</span>",
+  "sections": {
+   "upgrade_ultimate_burst_desc": "Son yeteneğinizin hasarı kısa bir gecikmeden sonra bir {g:citadel_inline_attribute:'Stun'} uygular ve {g:citadel_inline_attribute:'BonusSpiritDamage'} verir.</span>",
+   "upgrade_ultimate_burst_hint": "<span class=\"diminish\">Bu etki, her son yetenek kullanımında hedef başına yalnızca bir defa tetiklenebilir.</span>",
+   "upgrade_ultimate_burst_upgrade": "<span class=\"highlight\">Mistik Yavaşlatma etkileri</span>"
+  },
+  "labels": {
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "Damage": {
+    "label": "Hasar",
+    "postvalue": "Hasar"
+   },
+   "SlowPercent": {
+    "label": "Hareket Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Hareket Hızı"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "StunDuration": {
+    "label": "Sersemletme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Sersemletme Süresi"
+   },
+   "DelayBeforeStun": {
+    "label": "Etki Öncesi Gecikme",
+    "postfix": " sn.",
+    "postvalue": "Etki Öncesi Gecikme"
+   },
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   },
+   "MovementSpeedSlow": {
+    "label": "Büyü Hasarında Hareket Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Büyü Hasarında Hareket Hızı"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Atılma Mesafesi",
+    "postfix": "%",
+    "postvalue": "Atılma Mesafesi"
+   }
+  }
+ },
+ "upgrade_absorbing_armor": {
+  "name": "Cadı Zırhı",
+  "desc": "Bir düşmandan yüksek miktarda {g:citadel_inline_attribute:'SpiritDamage'} almak <span class=\"highlight\">rastgele bir yeteneğin dolum süresini</span> azaltır.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "CooldownReductionPerHit": {
+    "label": "İsabet Başına Dolum Süresi Azaltma",
+    "postfix": " sn.",
+    "postvalue": "İsabet Başına Dolum Süresi Azaltma"
+   },
+   "CooldownReduction": {
+    "label": "Yetenek Dolum Süresi Azaltma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Dolum Süresi Azaltma"
+   },
+   "DamageThreshold": {
+    "label": "Hasar Eşiği",
+    "postvalue": "Hasar Eşiği"
+   }
+  }
+ },
+ "upgrade_healbuff": {
+  "name": "İyileştirici Tempo",
+  "desc": "Kendinize veya bir dosta {g:citadel_inline_attribute:'Heal'} uygulamak hedefe {g:citadel_inline_attribute:'BonusFireRate'} ve {g:citadel_inline_attribute:'BonusMoveSpeed'} sağlar.<br><br><span class=\"diminish\">Doğal Sağlık Yenilenmesi veya pasif Mermi/Büyü Can Çalması'nda uygulanmaz.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "BuffDuration": {
+    "label": "Güçlendirme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Güçlendirme Süresi"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "BonusHealthRegen": {
+    "label": "Sağlık Yenilenmesi",
+    "prefix": "{s:sign}",
+    "postvalue": "Sağlık Yenilenmesi"
+   },
+   "HealAmpCastPercent": {
+    "label": "Verilen İyileştirme",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Verilen İyileştirme"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   }
+  }
+ },
+ "upgrade_aprounds": {
+  "name": "Zırh Delen",
+  "desc": "Mermileriniz belirli bir ihtimalle önlenemez olur. Önlenemez mermiler düşmanların <span class=\"highlight\">Mermi Direnci'ni yok sayarak</span> onları <span class=\"highlight\">delip geçer</span>.",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Mermi Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Hızı"
+   },
+   "ProcChance": {
+    "label": "Etkinleşme Şansı",
+    "postfix": "%",
+    "postvalue": "Etkinleşme Şansı"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   }
+  }
+ },
+ "upgrade_infinite_rounds": {
+  "name": "Sonsuz Cephane",
+  "desc": "<span class=\"highlight\">Sonsuz</span> cephaneye sahipsiniz.",
+  "sections": {
+   "upgrade_aprounds_desc": "Mermileriniz belirli bir ihtimalle önlenemez olur. Önlenemez mermiler düşmanların <span class=\"highlight\">Mermi Direnci'ni yok sayarak</span> onları <span class=\"highlight\">delip geçer</span>.",
+   "upgrade_infinite_rounds_desc": "<span class=\"highlight\">Sonsuz</span> cephaneye sahipsiniz."
+  },
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Mermi Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Hızı"
+   },
+   "ProcChance": {
+    "label": "Etkinleşme Şansı",
+    "postfix": "%",
+    "postvalue": "Etkinleşme Şansı"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   }
+  }
+ },
+ "upgrade_deflecting_armor": {
+  "name": "Kaplamalı Zırh",
+  "desc": "Gelen mermileri saptırarak {g:citadel_inline_attribute:'WeaponDamage'} engelleme veya mermilerin uyguladığı tüm <span class=\"highlight\">vuruş etkilerini</span> engelleme şansı kazanın.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "DeflectionPercent": {
+    "label": "Saptırma Oranı",
+    "postfix": "%",
+    "postvalue": "Saptırma Oranı"
+   },
+   "BulletProcDeflectionPercent": {
+    "label": "Vuruş Etkilerini Engelleme Oranı",
+    "postfix": "%",
+    "postvalue": "Vuruş Etkilerini Engelleme Oranı"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_spellbreaker": {
+  "name": "Büyü Bozan",
+  "desc": "Bir dahaki sefere alacağınız yüksek {g:citadel_inline_attribute:'SpiritDamage'} büyük oranda azalır.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "TechResist": {
+    "label": "Büyü Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Büyü Direnci"
+   },
+   "StatusResistancePercent": {
+    "label": "Zayıflatma Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Zayıflatma Direnci"
+   },
+   "DamageThreshold": {
+    "label": "Hasar Eşiği",
+    "postvalue": "Hasar Eşiği"
+   },
+   "SpiritDamageReductionProc": {
+    "label": "Büyü Hasarı Azaltması",
+    "postfix": "%",
+    "postvalue": "Büyü Hasarı Azaltması"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_juggernaut": {
+  "name": "Yıkıcı Güç",
+  "desc": "Size ateş eden düşmanların <span class=\"highlight\">atış hızı</span> yavaşlar.",
+  "labels": {
+   "MeleeResistPercent": {
+    "label": "Yakın Dövüş Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yakın Dövüş Direnci"
+   },
+   "SlowResistancePercent": {
+    "label": "Yavaşlatma Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yavaşlatma Direnci"
+   },
+   "FireRateSlow": {
+    "label": "Atış Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "BonusHealthRegen": {
+    "label": "Sağlık Yenilenmesi",
+    "prefix": "{s:sign}",
+    "postvalue": "Sağlık Yenilenmesi"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "FireRateSlowDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   }
+  }
+ },
+ "upgrade_enchanted_holsters": {
+  "name": "Büyü Silahşoru",
+  "desc": "Savaş sırasında bir yetenek veya eşyayı kullandığınızda, atış hızınızı ve şarjör değiştirme hızınızı iyileştiren istiflenen bir güçlendirme kazanırsınız.<br><span class=\"diminish\">Her istif, güçlendirmenin süresini yeniler.</span>",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Yetenek Dolum Süresi Azaltma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Dolum Süresi Azaltma"
+   },
+   "BonusFireRate": {
+    "label": "Atış Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Atış Hızı"
+   },
+   "ReloadSpeedMultipler": {
+    "label": "Şarjör Değiştirme Süresi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Şarjör Değiştirme Süresi"
+   },
+   "BuffDuration": {
+    "label": "Güçlendirme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Güçlendirme Süresi"
+   },
+   "MaxStacks": {
+    "label": "Maksimum İstif",
+    "postvalue": "Maksimum İstif"
+   }
+  }
+ },
+ "upgrade_weapon_backstabber": {
+  "name": "İz Sürücü",
+  "desc": "Yakın mesafeden {g:citadel_inline_attribute:'WeaponDamage'} vermek bir yara açar ve size {g:citadel_inline_attribute:'BonusMoveSpeed'} kazandırır. <br><br>Yaralı düşmanlar {g:citadel_inline_attribute:'SpiritDPS'} alır, {g:citadel_inline_attribute:'BulletResist'} azalır ve <span class=\"highlight\">duvarların arkasından</span> görünür hâle gelir.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "DPS": {
+    "label": "Saniye Başına Hasar",
+    "postvalue": "Saniye Başına Hasar"
+   },
+   "ProcRadius": {
+    "label": "Kısa Menzil",
+    "postfix": " m",
+    "postvalue": "Kısa Menzil"
+   },
+   "DebuffRadius": {
+    "label": "Bonus Yarıçap",
+    "postfix": " m",
+    "postvalue": "Bonus Yarıçap"
+   },
+   "BulletResistReduction": {
+    "label": "Mermi Direnci",
+    "postfix": "%",
+    "postvalue": "Mermi Direnci"
+   },
+   "DebuffDuration": {
+    "label": "Zayıflatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Zayıflatma Süresi"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "ReduceFootstepSound": {
+    "label": "Ayak Sesi Mesafesi",
+    "postfix": "%",
+    "postvalue": "Ayak Sesi Mesafesi"
+   }
+  }
+ },
+ "upgrade_express_shot": {
+  "name": "Ekspres Atış",
+  "desc": "Bir sonraki saldırınız <span class=\"highlight\">artırılmış hasar</span> ve mermi hızına sahip bir şekilde arka arkaya <span class=\"highlight\">iki defa tetiklenir</span>. Bu saldırı fazladan cephane tüketir.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Mermi Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Hızı"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "ProcAmmoConsumed": {
+    "label": "Fazladan Tüketilen Cephane",
+    "postvalue": "Fazladan Tüketilen Cephane"
+   },
+   "ProcBulletVelocity": {
+    "label": "Mermi Hızı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Mermi Hızı"
+   },
+   "ProcBaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "ProcBaseAttackDamagePercentAltFire": {
+    "label": "İkincil Atış Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "İkincil Atış Silah Hasarı"
+   }
+  }
+ },
+ "upgrade_icarus_wings": {
+  "name": "Seraf Kanatları",
+  "desc": "Havadayken, daha fazla hasar verir ve daha az hasar alırsınız. <span class=\"highlight\">Sınırsız</span> zıplama ve zıplayarak atılma verir.",
+  "labels": {
+   "AirBonusDamageGiven": {
+    "label": "Havadaki Hasar",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Havadaki Hasar"
+   },
+   "AirBonusDamageTaken": {
+    "label": "Havada Alınan Hasar",
+    "postfix": "%",
+    "postvalue": "Havada Alınan Hasar"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Kuvvet Yenilenmesi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kuvvet Yenileme"
+   },
+   "GravityScale": {
+    "label": "Yer Çekimi Ölçeği",
+    "postfix": "%",
+    "postvalue": "Yer Çekimi Ölçeği"
+   },
+   "AirControlPercent": {
+    "label": "Hava Kontrolü",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Hava Kontrolü"
+   },
+   "AirControlAccelPercent": {
+    "label": "Havada Hızlanma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Havada Hızlanma"
+   }
+  }
+ },
+ "upgrade_mystical_piano": {
+  "name": "Mistik Piyano",
+  "desc": "Kısa bir gecikmeden sonra, hedef alandaki düşmanlar sersemletilir ve kuvvetleri tükenir. Sersemletme sonrası geçici olarak afallarlar.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "AbilityCastDelay": {
+    "label": "Kullanma Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Kullanma Gecikmesi"
+   },
+   "StunDelay": {
+    "label": "Sersemletme Gecikmesi",
+    "postfix": " sn.",
+    "postvalue": "Sersemletme Gecikmesi"
+   },
+   "StunDuration": {
+    "label": "Sersemletme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Sersemletme Süresi"
+   },
+   "DazeDuration": {
+    "label": "Afallama Süresi",
+    "postfix": " sn.",
+    "postvalue": "Afallama Süresi"
+   },
+   "Radius": {
+    "label": "Yarıçap",
+    "postfix": " m",
+    "postvalue": "Yarıçap"
+   }
+  }
+ },
+ "upgrade_nullification_aura": {
+  "name": "Etkisizleştirme Patlaması",
+  "desc": "Düşmanlar üzerindeki her türlü olumlu güçlendirmeyi kaldırır, kuvvet kullanımını ve iyileştirmeyi engeller.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "SpreadDuration": {
+    "postfix": " sn."
+   },
+   "EndRadius": {
+    "label": "Bitiş Yarıçapı",
+    "postfix": " m",
+    "postvalue": "Bitiş Yarıçapı"
+   },
+   "Damage": {
+    "label": "Hasar",
+    "postvalue": "Hasar"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "StatusResistancePercent": {
+    "label": "Zayıflatma Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Zayıflatma Direnci"
+   }
+  }
+ },
+ "upgrade_celestial_guidance": {
+  "name": "Göksel Lütuf",
+  "desc": "Bütün haritadaki dostlara son derece güçlü bir arındırma uygular.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "MinHeal": {
+    "label": "Min. İyileşme",
+    "postvalue": "Min. İyileşme"
+   },
+   "HealPercentAmount": {
+    "label": "İyileştirme Miktarı",
+    "postfix": "%",
+    "postvalue": "İyileştirme Miktarı"
+   },
+   "Radius": {
+    "label": "Yarıçap",
+    "postfix": " m",
+    "postvalue": "Yarıçap"
+   },
+   "BuffDuration": {
+    "label": "Güçlendirme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Güçlendirme Süresi"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Kuvvet Yenilenmesi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kuvvet Yenileme"
+   },
+   "BuffMoveSpeedBonus": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   }
+  }
+ },
+ "upgrade_eternal_gift": {
+  "name": "Ebedi Hediye",
+  "desc": "Düzenli aralıklarla, rastgele belirlenen kalıcı bir özellik güçlendirmesi kazanın.",
+  "sections": {
+   "upgrade_eternal_gift_desc": "Düzenli aralıklarla, rastgele belirlenen kalıcı bir özellik güçlendirmesi kazanın.",
+   "upgrade_eternal_gift_respawn_desc": "Bir sonraki ölümünüzün canlanma süresini azaltır."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "RespawnTime": {
+    "label": "Canlanma Süresi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Canlanma Süresi"
+   },
+   "BuffFrequency": {
+    "label": "Güçlendirme Sıklığı",
+    "postfix": " sn.",
+    "postvalue": "Güçlendirme Sıklığı"
+   }
+  }
+ },
+ "upgrade_patrons_blessing": {
+  "name": "Mistik Kanal",
+  "desc": "Size ve dostlarınıza büyü odaklı güçlü bir aura sağlar. Dostlar üzerindeki etkisi azaltılır.",
+  "sections": {
+   "upgrade_patrons_blessing_desc": "Size ve dostlarınıza büyü odaklı güçlü bir aura sağlar. Dostlar üzerindeki etkisi azaltılır.",
+   "upgrade_patrons_blessing_proc_desc": "Bir düşman kahramanına {s:DamageThresholdDuration} sn. içerisinde önemli miktarda <span class=\"highlight\">Hasar</span> verdiğinizde kendinizi ve yakındaki dostları iyileştirirsiniz."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "Radius": {
+    "label": "Yarıçap",
+    "postfix": " m",
+    "postvalue": "Yarıçap"
+   },
+   "TechRangeMultiplier": {
+    "label": "Yetenek Menzili",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Menzili"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Yarıçap",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yarıçap"
+   },
+   "CooldownReduction": {
+    "label": "Yetenek Dolum Süresi Azaltma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Dolum Süresi Azaltma"
+   },
+   "AllyPercentage": {
+    "label": "Dost Yüzdesi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Dost Yüzdesi"
+   },
+   "HealAmount": {
+    "label": "İyileştirme Miktarı",
+    "postvalue": "İyileştirme Miktarı"
+   },
+   "HealRadius": {
+    "label": "İyileştirme Yarıçapı",
+    "postfix": " m",
+    "postvalue": "İyileştirme Yarıçapı"
+   },
+   "DamageThreshold": {
+    "label": "Hasar Eşiği",
+    "postvalue": "Hasar Eşiği"
+   }
+  }
+ },
+ "upgrade_eldritch_shot": {
+  "name": "Ürpertici Atış",
+  "desc": "Bir sonraki merminiz güçlü bir zayıflatma uygulayarak düşmanın hasarını, iyileştirmesini ve hareket hızını azaltır. Ayrıca hedefin mevcut Sağlığına bağlı olarak {g:citadel_inline_attribute:'BonusSpiritDamage'} verir. <br><br>Bu mermi diğerlerinden daha büyüktür ve hedeflerin içinden geçer.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "Radius": {
+    "label": "Yarıçap",
+    "postfix": " m",
+    "postvalue": "Yarıçap"
+   },
+   "ProcChance": {
+    "label": "Etkinleşme Şansı",
+    "postfix": "%",
+    "postvalue": "Etkinleşme Şansı"
+   },
+   "ProcCooldown": {
+    "label": "Maksimum Sıklık",
+    "postfix": " sn.",
+    "postvalue": "Maksimum Sıklık"
+   },
+   "BulletRadius": {
+    "label": "Mermi Yarıçapı",
+    "postfix": " m",
+    "postvalue": "Mermi Yarıçapı"
+   },
+   "DebuffDuration": {
+    "label": "Zayıflatma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Zayıflatma Süresi"
+   },
+   "HealthPctDamage": {
+    "label": "Mevcut Sağlık Hasarı",
+    "postfix": "%",
+    "postvalue": "Mevcut Sağlık Hasarı"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Hasar Cezası",
+    "postfix": "%",
+    "postvalue": "Hasar Cezası"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Alınan İyileştirme",
+    "postfix": "%",
+    "postvalue": "Alınan İyileştirme"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Alınan İyileştirme",
+    "postfix": "%",
+    "postvalue": "Alınan İyileştirme"
+   },
+   "MovementSpeedSlow": {
+    "label": "Hareket Hızı",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Hareket Hızı"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Atılma Mesafesi",
+    "postfix": "%",
+    "postvalue": "Atılma Mesafesi"
+   }
+  }
+ },
+ "upgrade_cloak_of_opportunity": {
+  "name": "Fırsat Pelerini",
+  "desc": "Size <span class=\"highlight\">Sabitleme, Sersemletme, Zincirlenme, Hareketsizleştirme, Uyutma veya Korkutma</span> uygulayabilecek bir sonraki zayıflatmayı engellerseniz <span class=\"highlight\">Durdurulamaz</span> olursunuz. Ayrıca bir <span class=\"highlight\">Bariyer</span> ve ilave {g:citadel_inline_attribute:'MoveSpeed'} kazanırsınız.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "CombatBarrier": {
+    "label": "Bariyer",
+    "postvalue": "Bariyer"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "BuffDuration": {
+    "label": "Güçlendirme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Güçlendirme Süresi"
+   },
+   "StatusImmuneDuration": {
+    "label": "Durdurulamaz Olma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Durdurulamaz Olma Süresi"
+   }
+  }
+ },
+ "upgrade_runed_gauntlets": {
+  "name": "Rünlü Eldivenler",
+  "desc": "Ağır yakın dövüş saldırısıyla yaptığınız her vuruş mevcut dolum sürenizi azaltır.",
+  "sections": {
+   "upgrade_runed_gauntlets_parry_desc": "Savuşturmayı yok sayar.",
+   "upgrade_runed_gauntlets_desc": "Ağır yakın dövüş saldırısıyla yaptığınız her vuruş mevcut dolum sürenizi azaltır."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "MeleeDistanceScale": {
+    "label": "Ağır Yakın Dövüş Mesafesi",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Ağır Yakın Dövüş Mesafesi"
+   },
+   "MeleeResistPercent": {
+    "label": "Yakın Dövüş Direnci",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yakın Dövüş Direnci"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Yakın Dövüş Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yakın Dövüş Hasarı"
+   },
+   "CooldownReductionOnHitMin": {
+    "label": "Min. Azaltma",
+    "postfix": " sn.",
+    "postvalue": "Min. Azaltma"
+   },
+   "CooldownReductionOnHitPct": {
+    "label": "İsabet Sonrası Dolum Süresi Azaltma",
+    "postfix": "%",
+    "postvalue": "İsabet Sonrası Dolum Süresi Azaltma"
+   }
+  }
+ },
+ "upgrade_electric_slippers": {
+  "name": "Elektrikli Terlikler",
+  "desc": "Kayarken, mermilerden kaçının, atış hızı kazanın ve etrafınızdaki düşmanlara hasar verin. <span class=\"diminish\"><br><br>Her hedef için dolum süresi ayrıdır.</span>",
+  "labels": {
+   "Radius": {
+    "label": "Yarıçap",
+    "postfix": " m",
+    "postvalue": "Yarıçap"
+   },
+   "ProcCooldown": {
+    "label": "Maksimum Sıklık",
+    "postfix": " sn.",
+    "postvalue": "Maksimum Sıklık"
+   },
+   "Damage": {
+    "label": "Hasar",
+    "postvalue": "Hasar"
+   },
+   "SlideScale": {
+    "label": "Kayma Mesafesi",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Kayma Mesafesi"
+   },
+   "EvasionWhileSliding": {
+    "label": "Kayarken Kaçınma",
+    "postfix": "%",
+    "postvalue": "Kayarken Kaçınma"
+   },
+   "Stamina": {
+    "label": "Kuvvet",
+    "prefix": "{s:sign}",
+    "postvalue": "Kuvvet"
+   },
+   "FireRateWhileSliding": {
+    "label": "Kayarken Atış Hızı",
+    "postfix": "%",
+    "postvalue": "Kayarken Atış Hızı"
+   }
+  }
+ },
+ "upgrade_prism_blast": {
+  "name": "Prizma Patlaması",
+  "desc": "Hiçlik durumuna girerek kısa süreliğine <span class=\"highlight\">hedeflenemez ve dokunulmaz</span> olursunuz. Bu süre zarfında etrafınıza dönen lazer ışınları yayılır.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "BeamLength": {
+    "label": "Işın Uzunluğu",
+    "postfix": " m",
+    "postvalue": "Işın Uzunluğu"
+   },
+   "BeamWidth": {
+    "label": "Işın Genişliği",
+    "postfix": " m",
+    "postvalue": "Işın Genişliği"
+   },
+   "DPS": {
+    "label": "Saniye Başına Hasar",
+    "postvalue": "Saniye Başına Hasar"
+   },
+   "FloatMoveSpeed": {
+    "label": "Havada İlerleme Hızı",
+    "postfix": " m",
+    "postvalue": "Havada İlerleme Hızı"
+   }
+  }
+ },
+ "upgrade_unstable_concoction": {
+  "name": "Kararsız Karışım",
+  "desc": "<span class=\"highlight\">Durdurulamaz</span> olmanızı ve <span class=\"highlight\">hızınızı, sağlığınızı, büyü hasarınızı ve silah hasarınızı</span> artıran bir karışım tüketin. Kısa bir süre sonra <span class=\"highlight\">ölüp patlayarak</span> yakındaki düşmanları sersemletirsiniz ve maksimum sağlığınıza bağlı olarak hasar verirsiniz. Bu şekilde ölmek, yeniden canlanma sürenizi <span class=\"highlight\">%{s:RespawnTimeMod}</span> azaltır.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "TechPower": {
+    "label": "Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Büyü Gücü"
+   },
+   "BonusMoveSpeed": {
+    "label": "Hareket Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Hareket Hızı"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "MaxHPDamage": {
+    "label": "Maks. Sağlık Hasarı",
+    "postfix": "%",
+    "postvalue": "Maks. Sağlık Hasarı"
+   },
+   "StunDuration": {
+    "label": "Sersemletme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Sersemletme Süresi"
+   },
+   "Radius": {
+    "label": "Yarıçap",
+    "postfix": " m",
+    "postvalue": "Yarıçap"
+   }
+  }
+ },
+ "upgrade_shivas_bracelet": {
+  "name": "Buz Tılsımı",
+  "desc": "Güçlendirilmiş yeteneğin <span class=\"highlight\">dolum süresi azaltılır</span> ve <span class=\"highlight\">büyü gücü</span> kazanır. Yetenek hasar verdiğinde hedefi <span class=\"highlight\">dondurur</span> ve <span class=\"highlight\">fazladan hasar</span> verir. <span class=\"diminish\"><br><br>Her hedef için dolum süresi ayrıdır.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "ImbuedCooldownReduction": {
+    "label": "Güçlendirilmiş Yetenek Dolum Süresi Azaltması",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Güçlendirilmiş Yetenek Dolum Süresi Azaltması"
+   },
+   "ImbuedTechPower": {
+    "label": "Güçlendirilmiş Yetenek Büyü Gücü",
+    "prefix": "{s:sign}",
+    "postvalue": "Güçlendirilmiş Yetenek Büyü Gücü"
+   },
+   "Damage": {
+    "label": "Hasar",
+    "postvalue": "Hasar"
+   },
+   "FreezeDuration": {
+    "label": "Donma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Donma Süresi"
+   }
+  }
+ },
+ "upgrade_shadow_strike": {
+  "name": "Gölge Saldırı",
+  "desc": "<span class=\"highlight\">Kuvvet kullanımında</span> algılanma menzili olmadan <span class=\"highlight\">görünmez</span> olun. Görünmezken <span class=\"highlight\">yakın dövüş saldırısı</span> yapmak hedeften <span class=\"highlight\">mermi ve büyü direnci çalar</span> ve <span class=\"highlight\">zamanla hasar verir</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Görünmezlik Süresi",
+    "postfix": " sn.",
+    "postvalue": "Görünmezlik Süresi"
+   },
+   "InvisFadeToDuration": {
+    "label": "Gözden Kaybolma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Gözden Kaybolma Süresi"
+   },
+   "ResistStealAmount": {
+    "label": "Çalınan Direnç",
+    "postfix": "%",
+    "postvalue": "Çalınan Direnç"
+   },
+   "DPS": {
+    "label": "Saniye Başına Hasar",
+    "postvalue": "Saniye Başına Hasar"
+   },
+   "MaxStacks": {
+    "label": "Maksimum İstif",
+    "postvalue": "Maksimum İstif"
+   },
+   "StealDuration": {
+    "label": "Çalma Süresi",
+    "postfix": " sn.",
+    "postvalue": "Çalma Süresi"
+   },
+   "Stamina": {
+    "label": "Kuvvet",
+    "prefix": "{s:sign}",
+    "postvalue": "Kuvvet"
+   },
+   "BonusHealth": {
+    "label": "Bonus Sağlık",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Sağlık"
+   }
+  }
+ },
+ "upgrade_bulletshredimbue": {
+  "name": "Balistik Sihir",
+  "desc": "Bir yeteneği, artırılmış <span class=\"highlight\">menzil</span> ile güçlendirin. Bu yetenek ile hasar vermek, <span class=\"highlight\">vurulan her farklı kahraman</span> için <span class=\"highlight\">silah hasarınızı</span> artırır. Kahraman dışı birimler üzerindeki etkisi daha azdır.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Süre",
+    "postfix": " sn.",
+    "postvalue": "Süre"
+   },
+   "TechRangeMultiplier": {
+    "label": "Yetenek Menzili",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yetenek Menzili"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Yarıçap",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Yarıçap"
+   },
+   "WeaponPowerPerStack": {
+    "label": "İstif Başına Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "İstif Başına Silah Hasarı"
+   },
+   "WeaponPowerPerStackNonHero": {
+    "label": "Kahraman Dışı Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kahraman Dışı Silah Hasarı"
+   },
+   "NonHeroStackLimit": {
+    "label": "Kahraman Dışı İstif Sınırı",
+    "postvalue": "Kahraman Dışı İstif Sınırı"
+   }
+  }
+ },
+ "upgrade_rechargingbullets": {
+  "name": "Şarj Edici Mermiler",
+  "desc": "Önemli derecede {g:citadel_inline_attribute:'WeaponDamage'} vermek <span class=\"highlight\">şarjlı yeteneklerinizin her biri için</span> bir şarj yeniler.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Dolum Süresi",
+    "postfix": " sn.",
+    "postvalue": "Dolum Süresi"
+   },
+   "BonusClipSizePercent": {
+    "label": "Maks. Cephane",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Maksimum Cephane"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Silah Hasarı",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Silah Hasarı"
+   },
+   "DamageThreshold": {
+    "label": "Hasar Eşiği",
+    "postvalue": "Hasar Eşiği"
+   },
+   "DamageWindow": {
+    "label": "Süre Zarfı",
+    "postfix": " sn.",
+    "postvalue": "Süre Zarfı"
+   }
+  }
+ },
+ "upgrade_goose_egg": {
+  "name": "Altın Kaz Yumurtası",
+  "desc": "Yumurta açıldıktan sonra <span class=\"highlight\">ruh</span> ve <span class=\"highlight\">kalıcı güçlendirme</span> kazanın.<br><br>Yumurtanın değeri elinizde tuttuğunuz süre boyunca artar.<br><br><span class=\"diminish\">Yumurta açıldığında biriktirdiğiniz her {s:BonusBuffsPerGold} ruh başına kalıcı güçlendirme kazanırsınız.",
+  "labels": {
+   "AbilityChannelTime": {
+    "label": "Yönlendirme Süresi",
+    "postfix": " sn.",
+    "postvalue": "Yönlendirme Süresi"
+   },
+   "BonusGoldPerMinute": {
+    "postvalue": "Dakika Başına Ruh Değeri"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Hasar Cezası",
+    "postfix": "%",
+    "postvalue": "Hasar Cezası"
+   },
+   "BonusSprintSpeed": {
+    "label": "Koşu Hızı",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Koşu Hızı"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Savaş Dışı Yenileme",
+    "prefix": "{s:sign}",
+    "postvalue": "Savaş Dışı Yenileme"
+   }
+  }
+ }
+}

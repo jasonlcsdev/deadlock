@@ -1,0 +1,6330 @@
+{
+ "upgrade_clip_size": {
+  "name": "Rozszerzony Magazynek",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Maksymalna amunicja",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "maks. sztuk amunicji"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   }
+  }
+ },
+ "upgrade_non_player_bonus": {
+  "name": "Potworne Kule",
+  "labels": {
+   "NonPlayerBonusWeaponPower": {
+    "label": "Obrażenia od broni przeciwko NPC",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni przeciwko NPC"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   },
+   "NonPlayerBulletResist": {
+    "label": "Odporność na naboje przeciwko NPC",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje przeciwko NPC"
+   }
+  }
+ },
+ "upgrade_non_player_bonus_sacrifice": {
+  "name": "Ofiara Kultysty",
+  "desc": "Obierz za cel wrogiego NPC i pożryj go, otrzymując o <span class=\"highlight\">{s:BonusSoulsPct}% więcej dusz</span> oraz długotrwałą premię.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "Obrażenia od broni przeciwko NPC",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni przeciwko NPC"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   },
+   "NonPlayerBulletResist": {
+    "label": "Odporność na naboje przeciwko NPC",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje przeciwko NPC"
+   },
+   "BonusSoulsPct": {
+    "label": "Dodatkowe dusze",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "dodatkowych dusz"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "BonusAbilityCharges": {
+    "label": "Dodatkowe ładunki zdolności",
+    "prefix": "{s:sign}",
+    "postvalue": "do liczby ładunków zdolności"
+   },
+   "TechRangeMultiplier": {
+    "label": "Zasięg zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zasięgu zdolności"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Promień",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "promienia"
+   }
+  }
+ },
+ "upgrade_chain_lightning": {
+  "name": "Naboje Tesli",
+  "desc": "Twoje naboje mają szansę na <span class=\"highlight\">zadanie porażenia elektrycznego</span> twojemu celowi. <span class=\"highlight\">Porażenie</span> przeskakuje na pobliskiego wroga.",
+  "labels": {
+   "ProcCooldown": {
+    "label": "Maksymalna częstotliwość",
+    "postfix": " s",
+    "postvalue": "maksymalnej częstotliwości"
+   },
+   "DamagePerChain": {
+    "label": "Obrażenia od porażenia",
+    "postvalue": "pkt. obrażeń od porażenia"
+   },
+   "BonusPerChain": {
+    "label": "Obrażenia od skoku",
+    "postvalue": "pkt. obrażeń od skoku"
+   },
+   "ChainRadius": {
+    "label": "Promień skoku",
+    "postfix": " m",
+    "postvalue": "promienia skoku"
+   },
+   "ProcChance": {
+    "label": "Szansa na aktywację",
+    "postfix": "%",
+    "postvalue": "szansy na aktywację"
+   },
+   "ChainCount": {
+    "label": "Maksymalna liczba skoków",
+    "postvalue": "maks. skoków"
+   }
+  }
+ },
+ "upgrade_capacitor": {
+  "name": "Kondensator",
+  "desc": "Wystrzel pocisk, który zadaje <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}obrażenia</span>, nakłada silne spowolnienie, które zanika z upływem czasu, <span class=\"highlight\">zapobiega użyciu wytrzymałości</span> oraz <span class=\"highlight\">ucisza przedmioty i zdolności oparte na ruchu</span>.",
+  "sections": {
+   "upgrade_chain_lightning_desc": "Twoje naboje mają szansę na <span class=\"highlight\">zadanie porażenia elektrycznego</span> twojemu celowi. <span class=\"highlight\">Porażenie</span> przeskakuje na pobliskiego wroga.",
+   "upgrade_capacitor_desc": "Wystrzel pocisk, który zadaje <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}obrażenia</span>, nakłada silne spowolnienie, które zanika z upływem czasu, <span class=\"highlight\">zapobiega użyciu wytrzymałości</span> oraz <span class=\"highlight\">ucisza przedmioty i zdolności oparte na ruchu</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "ProcCooldown": {
+    "label": "Maksymalna częstotliwość",
+    "postfix": " s",
+    "postvalue": "maksymalnej częstotliwości"
+   },
+   "DamagePerChain": {
+    "label": "Obrażenia od porażenia",
+    "postvalue": "pkt. obrażeń od porażenia"
+   },
+   "BonusPerChain": {
+    "label": "Obrażenia od skoku",
+    "postvalue": "pkt. obrażeń od skoku"
+   },
+   "ChainRadius": {
+    "label": "Promień skoku",
+    "postfix": " m",
+    "postvalue": "promienia skoku"
+   },
+   "ProcChance": {
+    "label": "Szansa na aktywację",
+    "postfix": "%",
+    "postvalue": "szansy na aktywację"
+   },
+   "ChainCount": {
+    "label": "Maksymalna liczba skoków",
+    "postvalue": "maks. skoków"
+   },
+   "Damage": {
+    "label": "Obrażenia",
+    "postvalue": "pkt. obrażeń"
+   },
+   "MaxSlowPercent": {
+    "label": "Maks. szybkość ruchu",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "maks. szybkości ruchu"
+   },
+   "SlowDuration": {
+    "label": "Czas trwania spowolnienia",
+    "postfix": " s",
+    "postvalue": "spowolnienia"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   }
+  }
+ },
+ "upgrade_hollow_point_rounds": {
+  "name": "Amunicja Grzybkująca",
+  "desc": "Gdy masz <span class=\"highlight\">więcej niż {s:LifeThreshold}% zdrowia</span>, zyskujesz premię do <span class=\"highlight\">obrażeń od broni</span>, a twoje naboje redukują <span class=\"highlight\">odporność na naboje</span>.",
+  "labels": {
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "BulletArmorReduction": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "DebuffDuration": {
+    "label": "Czas trwania osłabienia",
+    "postfix": " s",
+    "postvalue": "osłabienia"
+   }
+  }
+ },
+ "upgrade_pristine_emblem": {
+  "name": "Otwierające Kule",
+  "desc": "Zadajesz dodatkowe <span class=\"highlight\">obrażenia od broni</span> przeciwko <span class=\"highlight\">wrogom mającym więcej niż {s:EnemyLifeThreshold}% zdrowia</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "EnemyLifeThreshold": {
+    "postfix": "%"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Prędkość nabojów",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "prędkości nabojów"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "BaseAttackDamagePercentBonus": {
+    "label": "Obrażenia od broni",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   }
+  }
+ },
+ "upgrade_high_velocity_mag": {
+  "name": "Szybkie Kule",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Prędkość nabojów",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "prędkości nabojów"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   }
+  }
+ },
+ "upgrade_lifestrike_gauntlets": {
+  "name": "Wampiryczne Pięści",
+  "desc": "Twój kolejny <span class=\"highlight\">atak wręcz uleczy cię</span>.<span class=\"diminish\"><br><br>Leczenie wynosi {s:NonHeroHealPct}% dla cełów innych niż bohaterowie.<br>Czas odnowienia jest {s:LightMeleeCooldownMult}× dłuższy w przypadku lekkich ataków wręcz.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Obrażenia wręcz",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń wręcz"
+   },
+   "LifestrikeHeal": {
+    "label": "Leczenie po ataku wręcz",
+    "postvalue": "pkt. leczenia po ataku wręcz"
+   }
+  }
+ },
+ "upgrade_melee_rebuttal": {
+  "name": "Odparcie",
+  "desc": "Po udanym <span class=\"highlight\">sparowaniu</span> ataku wrogiego bohatera <span class=\"highlight\">ulecz się</span> o wartość sparowanych obrażeń i zwróć te obrażenia celowi, a także zyskaj tymczasową premię do <span class=\"highlight\">obrażeń</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "ParryCooldownReduction": {
+    "label": "Odnowienie parowania",
+    "prefix": "-",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia parowania"
+   },
+   "BuffDuration": {
+    "label": "Czas trwania wzmocnienia",
+    "postfix": " s",
+    "postvalue": "wzmocnienia"
+   },
+   "BonusDamagePercent": {
+    "label": "Premia do obrażeń",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "premii do obrażeń"
+   },
+   "ParrySuccessHealPercentage": {
+    "label": "Sparowane obrażenia jako leczenie",
+    "postfix": "%",
+    "postvalue": "pkt. sparowanych obrażeń jako leczenie"
+   },
+   "MeleeResistPercent": {
+    "label": "Odporność na atak wręcz",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na atak wręcz"
+   }
+  }
+ },
+ "upgrade_counterspell": {
+  "name": "Kontrczar",
+  "desc": "Twoje kolejne sparowanie <span class=\"highlight\">ochroni cię przed obrażeniami oraz efektami wrogich zdolności i przedmiotów</span>. Przy udanym sparowaniu czaru {g:citadel_inline_attribute:'Heal'} oraz zyskaj {g:citadel_inline_attribute:'MoveSpeed'} i <panel class=\"InlineAttributeIcon Spirit\" replacechar=\"_\"><span class=\"InlineAttributeName Spirit\">moc duchową</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "SpiritPower": {
+    "label": "Moc duchowa",
+    "prefix": "+",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "BuffDuration": {
+    "label": "Czas trwania wzmocnienia",
+    "postfix": " s",
+    "postvalue": "wzmocnienia"
+   },
+   "SpellParryDuration": {
+    "label": "Czas trwania duchowego parowania",
+    "postfix": " s",
+    "postvalue": "duchowego odparowania"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "SpiritPowerInnate": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "HealOnSuccess": {
+    "label": "Leczenie",
+    "postvalue": "pkt. leczenia"
+   }
+  }
+ },
+ "upgrade_weighted_shots": {
+  "name": "Ciężki Kaliber",
+  "desc": "Twoje naboje nakładają na wrogów kumulujące się <span class=\"highlight\">spowolnienie ruchu</span>.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "StatusResistancePercent": {
+    "label": "Odporność na osłabienia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na osłabienia"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Regeneracja wytrzymałości",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "regeneracji wytrzymałości"
+   },
+   "SlowPercent": {
+    "label": "Szybkość ruchu",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkości ruchu"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Odległość zrywu",
+    "postfix": "%",
+    "postvalue": "odległości zrywu"
+   },
+   "SlowDuration": {
+    "label": "Czas trwania spowolnienia",
+    "postfix": " s",
+    "postvalue": "spowolnienia"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   }
+  }
+ },
+ "upgrade_close_range": {
+  "name": "Walka w Zwarciu",
+  "desc": "Zadawaj dodatkowe <span class=\"highlight\">obrażenia od broni</span>, gdy znajdujesz się w <span class=\"highlight\">bliskiej odległości</span> od swojego celu.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Bliski zasięg",
+    "postfix": " m",
+    "postvalue": "bliskiego zasięgu"
+   },
+   "MeleeResistPercent": {
+    "label": "Odporność na atak wręcz",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na atak wręcz"
+   }
+  }
+ },
+ "upgrade_long_range": {
+  "name": "Daleki Zasięg",
+  "desc": "Zadawaj dodatkowe <span class=\"highlight\">obrażenia od broni</span>, gdy znajdujesz się <span class=\"highlight\">poza minimalną odległością</span> od swojego celu.",
+  "labels": {
+   "LongRangeBonusWeaponPower": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "Minimalna odległość",
+    "postfix": " m",
+    "postvalue": "minimalnej odległości"
+   },
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   },
+   "BonusAttackRangePercent": {
+    "label": "Zasięg spadku obrażeń broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zasięgu spadku obrażeń broni"
+   }
+  }
+ },
+ "upgrade_slowing_bullets": {
+  "name": "Naboje Spowalniające",
+  "desc": "Twoje naboje nakładają na wrogów kumulujące się <span class=\"highlight\">spowolnienie ruchu</span>.",
+  "labels": {
+   "SlowPercent": {
+    "label": "Szybkość ruchu",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkości ruchu"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Odległość zrywu",
+    "postfix": "%",
+    "postvalue": "odległości zrywu"
+   },
+   "SlowDuration": {
+    "label": "Czas trwania spowolnienia",
+    "postfix": " s",
+    "postvalue": "spowolnienia"
+   }
+  }
+ },
+ "upgrade_inhibitor": {
+  "name": "Inhibitor",
+  "desc": "Twoje naboje kumulują efekt, który po aktywacji zmniejsza <span class=\"highlight\">obrażenia zadawane przez cel</span> i nakłada <span class=\"highlight\">redukcję leczenia</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "DebuffDuration": {
+    "label": "Czas trwania osłabienia",
+    "postfix": " s",
+    "postvalue": "osłabienia"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Kara do obrażeń",
+    "postfix": "%",
+    "postvalue": "kary do obrażeń"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Otrzymywane leczenie",
+    "postfix": "%",
+    "postvalue": "otrzymywanego leczenia"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Otrzymywane leczenie",
+    "postfix": "%",
+    "postvalue": "otrzymywanego leczenia"
+   }
+  }
+ },
+ "upgrade_tech_defense_shredders": {
+  "name": "Amunicja Antyduchowa",
+  "desc": "Twoje naboje nakładają osłabienie, które zmniejsza <span class=\"highlight\">odporność duchową</span> celu i przyznaje tobie i twoim sojusznikom <span class=\"highlight\">duchową kradzież życia</span> przeciwko niemu.",
+  "labels": {
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "DebuffDuration": {
+    "label": "Czas trwania osłabienia",
+    "postfix": " s",
+    "postvalue": "osłabienia"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Duchowa kradzież życia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "duchowej kradzieży życia"
+   }
+  }
+ },
+ "upgrade_dps_aura": {
+  "name": "Heroiczna Aura",
+  "desc": "Zapewnia <span class=\"highlight\">odporność na naboje</span> pobliskim sojuszniczym jednostkom.",
+  "sections": {
+   "upgrade_dps_aura_desc": "Zapewnia <span class=\"highlight\">odporność na naboje</span> pobliskim sojuszniczym jednostkom.",
+   "upgrade_dps_aura_active_desc": "Zapewnia <span class=\"highlight\">{g:citadel_inline_attribute:'MoveSpeed'}</span> i <span class=\"highlight\">{g:citadel_inline_attribute:'FireRate'}</span> tobie i pobliskim sojusznikom. <span class=\"highlight\">Żołnierze</span> otrzymują podwójną wartość."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "Radius": {
+    "label": "Promień",
+    "postfix": " m",
+    "postvalue": "promienia"
+   },
+   "ActiveRadius": {
+    "label": "Promień po aktywacji",
+    "postfix": " m",
+    "postvalue": "promienia po aktywacji"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   }
+  }
+ },
+ "upgrade_targeted_silence": {
+  "name": "Fala Ciszy",
+  "desc": "Wystrzel rozszerzający się pocisk, który <span class=\"highlight\">ucisza</span> wrogów na krótki czas oraz zadaje obrażenia.<br><br><span class=\"diminish\">Uciszenie nie przerywa inkantacji zdolności.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "Damage": {
+    "label": "Obrażenia",
+    "postvalue": "pkt. obrażeń"
+   }
+  }
+ },
+ "upgrade_proc_silence": {
+  "name": "Uciszacz",
+  "desc": "Twoje naboje kumulują <span class=\"highlight\">uciszenie</span>. Ofiary są odporne na kumulację przez <span class=\"highlight\">{s:ImmunityDuration} s</span> po wygaśnięciu efektu.",
+  "sections": {
+   "upgrade_proc_silence_debuff_desc": "Twoje naboje zmniejszają <span class=\"highlight\">obrażenia duchowe zadawane przez cel</span>.",
+   "upgrade_proc_silence_desc": "Twoje naboje kumulują <span class=\"highlight\">uciszenie</span>. Ofiary są odporne na kumulację przez <span class=\"highlight\">{s:ImmunityDuration} s</span> po wygaśnięciu efektu."
+  },
+  "labels": {
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "TechDamageReduction": {
+    "label": "Redukcja obrażeń duchowych",
+    "postfix": "%",
+    "postvalue": "redukcji obrażeń duchowych"
+   },
+   "SilenceDuration": {
+    "label": "Czas trwania uciszenia",
+    "postfix": " s",
+    "postvalue": "uciszenia"
+   },
+   "DebuffDuration": {
+    "label": "Czas trwania osłabienia",
+    "postfix": " s",
+    "postvalue": "osłabienia"
+   },
+   "ImmunityDuration": {
+    "label": "Czas trwania niewrażliwości",
+    "postfix": " s",
+    "postvalue": "niewrażliwości"
+   }
+  }
+ },
+ "upgrade_berserker": {
+  "name": "Berserker",
+  "desc": "Twoje <span class=\"highlight\">obrażenia od broni</span> rosną w miarę otrzymywania ciągłych obrażeń.",
+  "labels": {
+   "DamageDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "DamageToStack": {
+    "label": "Obrażenia do otrzymania kumulacji",
+    "postvalue": "pkt. obrażeń do otrzymania kumulacji"
+   },
+   "WeaponPowerPerStack": {
+    "label": "Obrażenia od broni za kumulację",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni na kumulację"
+   },
+   "MaxStacks": {
+    "label": "Maks. kumulacji",
+    "postvalue": "maks. kumulacji"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   }
+  }
+ },
+ "upgrade_fervor": {
+  "name": "Szał Bitewny",
+  "desc": "Gdy masz <span class=\"highlight\">mniej niż {s:LowHealthThreshold}% zdrowia</span>, zyskujesz premie do statystyk na pewien czas, a istniejące na tobie osłabienia zostają zmniejszone.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "LowHealthThreshold": {
+    "label": "Próg zdrowia",
+    "postfix": "%",
+    "postvalue": "progu zdrowia"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "BulletLifestealPercent": {
+    "label": "Kradzież życia z nabojów",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "kradzieży życia z nabojów"
+   },
+   "FervorMovespeed": {
+    "label": "Szybkość ruchu",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "FervorFireRate": {
+    "label": "Szybkostrzelność",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "FervorStatusResistancePercent": {
+    "label": "Odporność na osłabienia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na osłabienia"
+   }
+  }
+ },
+ "upgrade_siphon_bullets": {
+  "name": "Naboje Wysysające",
+  "desc": "Twoje naboje tymczasowo <span class=\"highlight\">kradną maksymalne zdrowie</span> przeciwnikom. Wrogowie odzyskują skradzione zdrowie po wygaśnięciu osłabienia.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "MaxStacks": {
+    "label": "Maks. kumulacji",
+    "postvalue": "maks. kumulacji"
+   },
+   "StealDuration": {
+    "label": "Czas trwania kradzieży",
+    "postfix": " s",
+    "postvalue": "czasu trwania kradzieży"
+   },
+   "ProcCooldown": {
+    "label": "Maksymalna częstotliwość",
+    "postfix": " s",
+    "postvalue": "maksymalnej częstotliwości"
+   },
+   "HealthStealPctHero": {
+    "label": "Kradzione maksymalne zdrowie",
+    "postfix": "%",
+    "postvalue": "kradzionego maks. zdrowia"
+   }
+  }
+ },
+ "upgrade_headshot_booster": {
+  "name": "Wzmacniacz Strzałów w Głowę",
+  "desc": "Twoje następne <span class=\"highlight\">trafienie w głowę</span> wrogiego bohatera zada {g:citadel_inline_attribute:'BonusWeaponDamage'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Dodatkowe obrażenia za trafienie w głowę",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowych obrażeń za trafienie w głowę"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "ProcChance": {
+    "label": "Szansa na aktywację",
+    "postfix": "%",
+    "postvalue": "szansy na aktywację"
+   }
+  }
+ },
+ "upgrade_headshot_booster2": {
+  "name": "Osłabiający Strzał w Głowę",
+  "desc": "Trafienie <span class=\"highlight\">w głowę</span> celu zmniejsza jego <span class=\"highlight\">odporność na naboje</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "BulletResistReduction": {
+    "label": "Odporność na naboje",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "DebuffDuration": {
+    "label": "Czas trwania osłabienia",
+    "postfix": " s",
+    "postvalue": "osłabienia"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_sharpshooter": {
+  "name": "Strzelec Wyborowy",
+  "desc": "Zadawaj dodatkowe <span class=\"highlight\">obrażenia od broni</span>, gdy znajdujesz się <span class=\"highlight\">poza minimalną odległością</span> od swojego celu.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "LongRangeBonusWeaponPower": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "Minimalna odległość",
+    "postfix": " m",
+    "postvalue": "minimalnej odległości"
+   },
+   "BonusAttackRangePercent": {
+    "label": "Zasięg spadku obrażeń broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zasięgu spadku obrażeń broni"
+   },
+   "BonusZoomPercent": {
+    "label": "Zbliżenie broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zbliżenia broni"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Prędkość nabojów",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "prędkości nabojów"
+   }
+  }
+ },
+ "upgrade_headhunter": {
+  "name": "Łowca Głów",
+  "desc": "Twoje następne <span class=\"highlight\">trafienie w głowę</span> wrogiego bohatera zada {g:citadel_inline_attribute:'BonusWeaponDamage'} i przyznaje {g:citadel_inline_attribute:'BonusMoveSpeed'}. Dodatkowo {g:citadel_inline_attribute:'Heal'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Dodatkowe obrażenia za trafienie w głowę",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowych obrażeń za trafienie w głowę"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "HealPercentPerHeadshot": {
+    "label": "Leczenie na strzał w głowę",
+    "postfix": "%",
+    "postvalue": "leczenia za strzał w głowę"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Czas trwania szybkości ruchu",
+    "postfix": " s",
+    "postvalue": "premii do szybkości ruchu"
+   },
+   "ProcChance": {
+    "label": "Szansa na aktywację",
+    "postfix": "%",
+    "postvalue": "szansy na aktywację"
+   }
+  }
+ },
+ "upgrade_spellslinger_headshots": {
+  "name": "Duchowe Rozdarcie",
+  "desc": "Twoje naboje nakładają osłabienie, które zmniejsza <span class=\"highlight\">odporność duchową</span> celu i przyznaje tobie i twoim sojusznikom <span class=\"highlight\">duchową kradzież życia</span> przeciwko niemu.",
+  "sections": {
+   "upgrade_spellslinger_headshots_part1_desc": "Twoje naboje nakładają osłabienie, które zmniejsza <span class=\"highlight\">odporność duchową</span> celu i przyznaje tobie i twoim sojusznikom <span class=\"highlight\">duchową kradzież życia</span> przeciwko niemu.",
+   "upgrade_spellslinger_headshots_part2_desc": "Trafienie <span class=\"highlight\">w głowę</span> celu dodatkowo zmniejsza jego <span class=\"highlight\">odporność duchową</span>."
+  },
+  "labels": {
+   "ProcCooldown": {
+    "label": "Maksymalna częstotliwość",
+    "postfix": " s",
+    "postvalue": "maksymalnej częstotliwości"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "MaxStacks": {
+    "label": "Maks. kumulacji",
+    "postvalue": "maks. kumulacji"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Duchowa kradzież życia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "duchowej kradzieży życia"
+   },
+   "MagicResistReduction": {
+    "label": "Odporność duchowa na strzał w głowę",
+    "postfix": "%",
+    "postvalue": "odporności duchowej na strzał w głowę"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "DebuffDuration": {
+    "label": "Czas trwania osłabienia",
+    "postfix": " s",
+    "postvalue": "osłabienia"
+   }
+  }
+ },
+ "upgrade_banshee_slugs": {
+  "name": "Okaleczający Strzał w Głowę",
+  "desc": "Trafienie <span class=\"highlight\">strzałem w głowę</span> zmniejsza celowi <span class=\"highlight\">odporność na naboje, odporność duchową i otrzymywane leczenie</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "BulletResistReduction": {
+    "label": "Odporność na naboje",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "MagicResistReduction": {
+    "label": "Odporność duchowa",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Otrzymywane leczenie",
+    "postfix": "%",
+    "postvalue": "otrzymywanego leczenia"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Otrzymywane leczenie",
+    "postfix": "%",
+    "postvalue": "otrzymywanego leczenia"
+   },
+   "DebuffDuration": {
+    "label": "Czas trwania osłabienia",
+    "postfix": " s",
+    "postvalue": "osłabienia"
+   }
+  }
+ },
+ "upgrade_crackshot": {
+  "name": "Mistyczny Strzał",
+  "desc": "Twój następny nabój zadaje dodatkowe {g:citadel_inline_attribute:'SpiritDamage'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "Radius": {
+    "label": "Promień",
+    "postfix": " m",
+    "postvalue": "promienia"
+   },
+   "ProcChance": {
+    "label": "Szansa na aktywację",
+    "postfix": "%",
+    "postvalue": "szansy na aktywację"
+   },
+   "ProcCooldown": {
+    "label": "Maksymalna częstotliwość",
+    "postfix": " s",
+    "postvalue": "maksymalnej częstotliwości"
+   },
+   "ProcBonusMagicDamage": {
+    "label": "Obrażenia duchowe",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. obrażeń duchowych"
+   },
+   "SpiritPower": {
+    "label": "Moc duchowa",
+    "prefix": "+",
+    "postvalue": "pkt. mocy duchowej"
+   }
+  }
+ },
+ "upgrade_critshot": {
+  "name": "Szczęśliwy Strzał",
+  "desc": "Twoje naboje mają szansę na wzmocnienie powodujące, że zadają <span class=\"highlight\">dodatkowe obrażenia od broni</span> przy trafieniu.<br><span class=\"diminish\">Dodatkowe obrażenia nie mogą być krytyczne.</span>",
+  "labels": {
+   "Radius": {
+    "label": "Promień",
+    "postfix": " m",
+    "postvalue": "promienia"
+   },
+   "ProcChance": {
+    "label": "Szansa na aktywację",
+    "postfix": "%",
+    "postvalue": "szansy na aktywację"
+   },
+   "CritDamagePercent": {
+    "label": "Dodatkowe obrażenia od broni",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "dodatkowych obrażeń od broni"
+   },
+   "BonusClipSizePercent": {
+    "label": "Maksymalna amunicja",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "maks. sztuk amunicji"
+   }
+  }
+ },
+ "upgrade_close_quarter_combat": {
+  "name": "Bezpośredniość",
+  "desc": "W <span class=\"highlight\">bliskiej odległości</span> od swojego celu zyskujesz <span class=\"highlight\">obrażenia od broni</span>, a twoje naboje nakładają <span class=\"highlight\">spowolnienie ruchu</span>.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "SlowPercent": {
+    "label": "Szybkość ruchu",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkości ruchu"
+   },
+   "SlowDuration": {
+    "label": "Czas trwania spowolnienia",
+    "postfix": " s",
+    "postvalue": "spowolnienia"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Bliski zasięg",
+    "postfix": " m",
+    "postvalue": "bliskiego zasięgu"
+   },
+   "MeleeResistPercent": {
+    "label": "Odporność na atak wręcz",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na atak wręcz"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_toxic_bullets": {
+  "name": "Toksyczne Naboje",
+  "desc": "Twoje naboje kumulują <span class=\"highlight\">efekt krwawienia</span> na wrogach, powodując okresową utratę <span class=\"highlight\">pewnego procenta</span> ich <span class=\"highlight\">maksymalnego zdrowia</span>. Nakłada również <span class=\"highlight\">redukcję leczenia</span> na krwawiący cel.",
+  "labels": {
+   "DotHealthPercent": {
+    "label": "Obrażenia od krwawienia",
+    "postfix": "% obr./s",
+    "postvalue": "obrażeń od krwawienia"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Otrzymywane leczenie",
+    "postfix": "%",
+    "postvalue": "otrzymywanego leczenia"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Otrzymywane leczenie",
+    "postfix": "%",
+    "postvalue": "otrzymywanego leczenia"
+   }
+  }
+ },
+ "upgrade_ricochet": {
+  "name": "Rykoszet",
+  "desc": "Twoje naboje będą <span class=\"highlight\">rykoszetować</span> w kierunku wrogów blisko twojego celu, <span class=\"highlight\">nakładając wszelkie efekty losowe od nabojów</span> oraz <span class=\"highlight\">zadając pewien procent pierwotnych obrażeń</span>.",
+  "labels": {
+   "RicochetDamagePercent": {
+    "label": "Obrażenia od rykoszetu",
+    "postfix": "%",
+    "postvalue": "obrażeń od rykoszetu"
+   },
+   "RicochetRadius": {
+    "label": "Zasięg rykoszetu",
+    "postfix": " m",
+    "postvalue": "zasięgu rykoszetu"
+   },
+   "RicochetTargets": {
+    "label": "Cele rykoszetu",
+    "postvalue": "cele rykoszetu"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   }
+  }
+ },
+ "upgrade_health": {
+  "name": "Dodatkowe Zdrowie",
+  "labels": {
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_vampire": {
+  "name": "Wampiryczne Naboje",
+  "labels": {
+   "BulletLifestealPercent": {
+    "label": "Kradzież życia z nabojów",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "kradzieży życia z nabojów"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   }
+  }
+ },
+ "upgrade_debuff_reducer": {
+  "name": "Reduktor Osłabień",
+  "desc": "Skraca <span class=\"highlight\">czas trwania</span> wszystkich nałożonych na ciebie negatywnych efektów.",
+  "labels": {
+   "StatusResistancePercent": {
+    "label": "Odporność na osłabienia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na osłabienia"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_reduce_debuff_duration": {
+  "name": "Rozproszenie Magii",
+  "desc": "<span class=\"highlight\">Oczyść się ze wszystkich negatywnych efektów ze zdolności innych niż ostateczne</span>, które są obecnie na ciebie nałożone. Jeśli zostały usunięte jakiekolwiek efekty, <span class=\"highlight\">ulecz się</span> i zyskaj <span class=\"highlight\">premię do szybkości ruchu</span>. <br><span class=\"diminish\">Nie można użyć w stanie ogłuszenia ani uśpienia</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "BuffDuration": {
+    "label": "Czas trwania wzmocnienia",
+    "postfix": " s",
+    "postvalue": "wzmocnienia"
+   },
+   "HealOnActivate": {
+    "label": "Leczenie",
+    "postvalue": "pkt. leczenia"
+   }
+  }
+ },
+ "upgrade_tech_purge": {
+  "name": "Niezłomność Duchowa",
+  "desc": "Gdy masz mniej niż <span class=\"highlight\">{s:HealthThreshold}% zdrowia</span>, zyskujesz dodatkową odporność duchową.",
+  "labels": {
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   }
+  }
+ },
+ "upgrade_improved_bullet_armor": {
+  "name": "Niezłomność Balistyczna",
+  "desc": "Gdy masz mniej niż <span class=\"highlight\">{s:HealthThreshold}% zdrowia</span>, zyskujesz dodatkową <span class=\"highlight\">odporność na naboje</span>.",
+  "labels": {
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   }
+  }
+ },
+ "upgrade_metal_skin": {
+  "name": "Metalowa Skóra",
+  "desc": "Zdobądź <span class=\"highlight\">niewrażliwość na naboje</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "ActiveMoveSpeedPenalty": {
+    "label": "Kara do szybkości ruchu po aktywacji",
+    "postfix": " m/s",
+    "postvalue": "kary do szybkości ruchu po aktywacji"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Odległość zrywu",
+    "postfix": "%",
+    "postvalue": "odległości zrywu"
+   },
+   "GravityScale": {
+    "label": "Skala grawitacji",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "skali grawitacji"
+   }
+  }
+ },
+ "upgrade_healing_booster": {
+  "name": "Wzmacniacz Uzdrowienia",
+  "desc": "Zwiększa skuteczność twojego <span class=\"highlight\">leczenia</span>.",
+  "labels": {
+   "HealAmpCastPercent": {
+    "label": "Zapewniane leczenie",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zapewnianego leczenia"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   }
+  }
+ },
+ "upgrade_chonky": {
+  "name": "Zawziętość",
+  "desc": "Gdy nie otrzymasz obrażeń przez pewien czas, zyskujesz regenerację zdrowia.",
+  "sections": {
+   "upgrade_chonky_desc": "Gdy nie otrzymasz obrażeń przez pewien czas, zyskujesz regenerację zdrowia.",
+   "upgrade_chonky_high_health_passive_desc": "Gdy masz <span class=\"highlight\">więcej niż {s:HealthThreshold}% zdrowia</span>, otrzymujesz premię do <span class=\"highlight\">szybkości ruchu</span>."
+  },
+  "labels": {
+   "RestoreDelay": {
+    "label": "Opóźnienie regeneracji",
+    "prefix": "{s:sign}",
+    "postfix": " s",
+    "postvalue": "opóźnienia regeneracji"
+   },
+   "HealLifePercentOutOfCombat": {
+    "label": "Maksymalna regeneracja zdrowia",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "maks. regeneracji zdrowia"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_damage_recycler": {
+  "name": "Pijawka",
+  "desc": "Zmniejsza działanie nałożonej przez wroga <span class=\"highlight\">redukcji leczenia</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Duchowa kradzież życia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "duchowej kradzieży życia"
+   },
+   "BulletLifestealPercent": {
+    "label": "Kradzież życia z nabojów",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "kradzieży życia z nabojów"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_sprint_booster": {
+  "name": "Sprinterskie Buty",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   }
+  }
+ },
+ "upgrade_trophy_collector": {
+  "name": "Kolekcjoner Trofeów",
+  "desc": "Przy każdej <span class=\"highlight\">asyście i zabójstwie</span> zyskujesz dodatkowy <span class=\"highlight\">sprint</span>, <span class=\"highlight\">zasięg zdolności</span> oraz <span class=\"highlight\">pasywną generację dusz</span>. Efekt ten kumuluje się i nie znika po śmierci.",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   },
+   "StackingBonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   },
+   "StackingTechRangeMultiplier": {
+    "label": "Zasięg zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zasięgu zdolności"
+   },
+   "StackingGoldPerMinute": {
+    "label": "Dusze na minutę",
+    "postvalue": "dusze na minutę"
+   },
+   "MaxStacks": {
+    "label": "Maks. kumulacji",
+    "postvalue": "maks. kumulacji"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "Obrażenia od broni przeciwko NPC",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni przeciwko NPC"
+   }
+  }
+ },
+ "upgrade_cardio_calibrator": {
+  "name": "Wytrwała Szybkość",
+  "desc": "Zmniejsza działanie nałożonego przez wroga <span class=\"highlight\">spowolnienia ruchu</span>.",
+  "labels": {
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "SlowResistancePercent": {
+    "label": "Odporność na spowolnienie",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na spowolnienie"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   }
+  }
+ },
+ "upgrade_superior_stamina": {
+  "name": "Mistrzowska Wytrzymałość",
+  "desc": "Pozwala na wykonanie dodatkowego <span class=\"highlight\">skoku w powietrzu</span> lub <span class=\"highlight\">powietrznego zrywu</span> przed lądowaniem.",
+  "labels": {
+   "Stamina": {
+    "label": "Wytrzymałość",
+    "prefix": "{s:sign}",
+    "postvalue": "wytrzymałości"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Regeneracja wytrzymałości",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "regeneracji wytrzymałości"
+   },
+   "AirMoveIncreasePercent": {
+    "label": "Dystans powietrznego skoku/zrywu",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "dystansu powietrznego skoku/zrywu"
+   }
+  }
+ },
+ "upgrade_rapid_rounds": {
+  "name": "Błyskawiczne Kule",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   }
+  }
+ },
+ "upgrade_improved_stamina": {
+  "name": "Dodatkowa Wytrzymałość",
+  "labels": {
+   "Stamina": {
+    "label": "Wytrzymałość",
+    "prefix": "{s:sign}",
+    "postvalue": "wytrzymałości"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Regeneracja wytrzymałości",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "regeneracji wytrzymałości"
+   }
+  }
+ },
+ "upgrade_bullet_armor_reduction_aura": {
+  "name": "Aura Łowcy",
+  "desc": "Zmniejsza <span class=\"highlight\">odporność na naboje i szybkostrzelność</span> pobliskich wrogów. Jeżeli w pobliżu znajduje się tylko jeden bohater, ten efekt <span class=\"highlight\">ma podwójną siłę</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "Radius": {
+    "label": "Promień",
+    "postfix": " m",
+    "postvalue": "promienia"
+   },
+   "BulletArmorReduction": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "FireRateSlow": {
+    "label": "Szybkostrzelność",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   }
+  }
+ },
+ "upgrade_grit": {
+  "name": "Zaciekłość",
+  "desc": "Zyskaj <span class=\"highlight\">barierę</span> na krótki czas.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "CombatBarrier": {
+    "label": "Bariera",
+    "postvalue": "pkt. bariery"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   },
+   "BarrierDuration": {
+    "label": "Czas trwania bariery",
+    "postfix": " s",
+    "postvalue": "czasu trwania bariery"
+   }
+  }
+ },
+ "upgrade_weapon_shielding": {
+  "name": "Osłona Balistyczna",
+  "desc": "Zyskaj <span class=\"highlight\">barierę</span> za każdym razem, gdy otrzymasz znaczne {g:citadel_inline_attribute:'WeaponDamage'} od wrogich bohaterów w krótkim odstępie czasu.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "DamageWindow": {
+    "label": "Przedział czasowy",
+    "postfix": " s",
+    "postvalue": "przedziału"
+   },
+   "DamageThreshold": {
+    "label": "Próg obrażeń",
+    "postvalue": "pkt. obr. do aktywacji"
+   },
+   "CombatBarrier": {
+    "label": "Bariera",
+    "postvalue": "pkt. bariery"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   },
+   "BarrierDuration": {
+    "label": "Czas trwania bariery",
+    "postfix": " s",
+    "postvalue": "czasu trwania bariery"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   }
+  }
+ },
+ "upgrade_spirit_bubble": {
+  "name": "Osłona Duchowa",
+  "desc": "Zyskaj <span class=\"highlight\">barierę</span> za każdym razem, gdy otrzymasz znaczne {g:citadel_inline_attribute:'SpiritDamage'} od wrogich bohaterów w krótkim odstępie czasu.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "DamageWindow": {
+    "label": "Przedział czasowy",
+    "postfix": " s",
+    "postvalue": "przedziału"
+   },
+   "DamageThreshold": {
+    "label": "Próg obrażeń",
+    "postvalue": "pkt. obr. do aktywacji"
+   },
+   "CombatBarrier": {
+    "label": "Bariera",
+    "postvalue": "pkt. bariery"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   },
+   "BarrierDuration": {
+    "label": "Czas trwania bariery",
+    "postfix": " s",
+    "postvalue": "czasu trwania bariery"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   }
+  }
+ },
+ "upgrade_regenerating_bullet_shield": {
+  "name": "Kamizelka Bojowa",
+  "desc": "Gdy masz <span class=\"highlight\">więcej niż {s:LifeThreshold}% zdrowia</span>, otrzymujesz <span class=\"highlight\">{g:citadel_inline_attribute:'WeaponDamage'}</span> oraz <span class=\"highlight\">{g:citadel_inline_attribute:'BonusFireRate'}</span>.",
+  "labels": {
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   }
+  }
+ },
+ "upgrade_magic_shield": {
+  "name": "Emblemat Czarownika",
+  "desc": "Gdy masz <span class=\"highlight\">więcej niż {s:LifeThreshold}% zdrowia</span>, otrzymujesz dodatkową <panel class=\"InlineAttributeIcon Spirit\" replacechar=\"_\"><span class=\"InlineAttributeName Spirit\">moc duchową</span> oraz <span class=\"highlight\">redukcję odnowienia</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "CooldownReduction": {
+    "label": "Skrócenie odnowienia zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "skrócenia odnowienia zdolności"
+   }
+  }
+ },
+ "upgrade_improved_spirit": {
+  "name": "Dodatkowy Duch",
+  "labels": {
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   }
+  }
+ },
+ "upgrade_mystic_regeneration": {
+  "name": "Mistyczna Regeneracja",
+  "desc": "Zadawanie <panel class=\"InlineAttributeIcon SpiritDamage replacechar=\"_\"><span class=\"InlineAttributeName SpiritDamage\">obrażeń duchowych</span> wrogim bohaterom zapewnia ci dodatkową <panel class=\"InlineAttributeIcon Regen replacechar=\"_\"><span class=\"InlineAttributeName Regen\">regenerację</span>. Kumuluje się podczas zadawania obrażeń różnym bohaterom.",
+  "labels": {
+   "Regeneration": {
+    "label": "Regeneracja",
+    "postfix": " pkt. zdr./s",
+    "postvalue": "regeneracji"
+   },
+   "RegenerationDuration": {
+    "label": "Czas trwania regeneracji",
+    "postfix": " s",
+    "postvalue": "regeneracji"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_soaring_spirit": {
+  "name": "Ulepszony Duch",
+  "labels": {
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   }
+  }
+ },
+ "upgrade_tech_overflow": {
+  "name": "Duchowe Przepełnienie",
+  "desc": "Zyskaj dodatkową <span class=\"highlight\">szybkostrzelność</span>, <span class=\"highlight\">moc duchową</span> oraz <span class=\"highlight\">duchową kradzież życia</span> przez <span class=\"highlight\">naładowanie</span>, gdy strzelasz do bohaterów.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Duchowa kradzież życia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "duchowej kradzieży życia"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "BonusSpirit": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "BonusSpiritLifesteal": {
+    "label": "Duchowa kradzież życia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "duchowej kradzieży życia"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Czas trwania zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "czasu trwania zdolności"
+   }
+  }
+ },
+ "upgrade_return_fire": {
+  "name": "Ogień Zwrotny",
+  "desc": "Automatycznie <span class=\"highlight\">wystrzeliwuje nabój</span> w kierunku każdego napastnika, który zada ci obrażenia swoimi zdolnościami lub bronią.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "BulletDamageReflectedPct": {
+    "label": "Zwracane obrażenia od nabojów",
+    "postfix": "%",
+    "postvalue": "zwracanych obrażeń od nabojów"
+   },
+   "SpiritDamageReflectedPct": {
+    "label": "Zwracane obrażenia duchowe",
+    "postfix": "%",
+    "postvalue": "zwracanych obrażeń duchowych"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   }
+  }
+ },
+ "upgrade_tech_range": {
+  "name": "Większa Ekspansja",
+  "desc": "Zwiększa <span class=\"highlight\">zasięg</span> oraz <span class=\"highlight\">promień działania</span> twoich zdolności i przedmiotów.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Zasięg zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zasięgu zdolności"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Promień",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "promienia"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   }
+  }
+ },
+ "upgrade_magic_reach": {
+  "name": "Mistyczna Ekspansja",
+  "desc": "Nasyć zdolność, zwiększając jej <span class=\"highlight\">zasięg</span> oraz <span class=\"highlight\">promień efektu</span>.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Zasięg zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zasięgu zdolności"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Promień",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "promienia"
+   }
+  }
+ },
+ "upgrade_extra_charge": {
+  "name": "Dodatkowy Ładunek",
+  "labels": {
+   "BonusAbilityCharges": {
+    "label": "Dodatkowe ładunki zdolności",
+    "prefix": "{s:sign}",
+    "postvalue": "do liczby ładunków zdolności"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Dodatkowa moc duchowa dla zdolności z ładunkami",
+    "prefix": "+",
+    "postvalue": "pkt. mocy duchowej dla zdolności z ładunkami"
+   }
+  }
+ },
+ "upgrade_health_stealing_magic": {
+  "name": "Wampiryczny Duch",
+  "labels": {
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Duchowa kradzież życia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "duchowej kradzieży życia"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_bullet_resist_shredder": {
+  "name": "Rozdzieracz Kuloodporności",
+  "desc": "Redukuje <span class=\"highlight\">odporność na naboje</span> wrogów, gdy zadajesz {g:citadel_inline_attribute:'SpiritDamage'}.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "BulletArmorReduction": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   }
+  }
+ },
+ "upgrade_mystic_reverb": {
+  "name": "Mistyczny Pogłos",
+  "desc": "Nasyć zdolność <span class=\"highlight\">kradzieżą życia</span> oraz by nakładać <span class=\"highlight\">spowolnienie</span> na trafiony cel oraz zadawać <span class=\"highlight\">dodatkowy procent zadanych obrażeń</span> wrogom wokół celu po krótkim opóźnieniu.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "TechDamagePercent": {
+    "postvalue": "obrażeń"
+   },
+   "DelayDuration": {
+    "postvalue": "czasu trwania opóźnienia"
+   },
+   "Radius": {
+    "label": "Promień",
+    "postfix": " m",
+    "postvalue": "promienia"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Duchowa kradzież życia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "duchowej kradzieży życia"
+   },
+   "ImbueAbilityLifesteal": {
+    "label": "Nasycona kradzież życia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "nasyconej kradzieży życia"
+   },
+   "MovementSpeedSlow": {
+    "label": "Szybkość ruchu",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkości ruchu"
+   },
+   "MaxHealthDamage": {
+    "label": "Dodatkowe obrażenia względem obecnego zdrowia",
+    "postfix": "%",
+    "postvalue": "dodatkowych obrażeń względem obecnego zdrowia"
+   }
+  }
+ },
+ "upgrade_magic_burst": {
+  "name": "Mistyczny Wybuch",
+  "desc": "Sprawia, że zdolności zadające ponad <span class=\"highlight\">{s:MinimumDamage}</span> pkt. obrażeń zadają {g:citadel_inline_attribute:'BonusSpiritDamage'}. Premia skaluje się wraz z upływem czasu i osiąga maksymalny efekt po zakończeniu czasu odnowienia.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "Damage": {
+    "label": "Premia do obrażeń",
+    "postvalue": "pkt. premii do obrażeń"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Czas naładowania",
+    "postfix": " s",
+    "postvalue": "czasu naładowania"
+   }
+  }
+ },
+ "upgrade_magic_shock": {
+  "name": "Niszczyciel Obrońców",
+  "desc": "Sprawia, że zdolności zadające ponad <span class=\"highlight\">{s:MinimumDamage}</span> pkt. obrażeń zadają {g:citadel_inline_attribute:'BonusSpiritDamage'}. Premia skaluje się wraz z upływem czasu i osiąga maksymalny efekt po zakończeniu czasu odnowienia. <span class=\"highlight\">Ignoruje odporność duchową.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "CurrentHealthDamage": {
+    "label": "Dodatkowe obrażenia względem obecnego zdrowia",
+    "postfix": "%",
+    "postvalue": "dodatkowych obrażeń względem obecnego zdrowia"
+   },
+   "Damage": {
+    "label": "Obrażenia",
+    "postvalue": "pkt. obrażeń"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Czas naładowania",
+    "postfix": " s",
+    "postvalue": "czasu naładowania"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_magic_vulnerability": {
+  "name": "Mistyczna Wrażliwość",
+  "desc": "Gdy wróg otrzyma {g:citadel_inline_attribute:'SpiritDamage'}, jego {g:citadel_inline_attribute:'SpiritResist'} zostanie zmniejszona.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   }
+  }
+ },
+ "upgrade_healbane": {
+  "name": "Zguba Uzdrawiacza",
+  "desc": "Twoje {g:citadel_inline_attribute:'SpiritDamage'} zmniejszają <span class=\"highlight\">otrzymywane leczenie</span> u wroga. Jeśli wrogi bohater zginie pod wpływem tego efektu, otrzymujesz znaczne leczenie.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Otrzymywane leczenie",
+    "postfix": "%",
+    "postvalue": "otrzymywanego leczenia"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Otrzymywane leczenie",
+    "postfix": "%",
+    "postvalue": "otrzymywanego leczenia"
+   },
+   "HealOnKill": {
+    "label": "Leczenie po zabójstwie bohatera",
+    "postvalue": "pkt. leczenia po zabójstwie bohatera"
+   }
+  }
+ },
+ "upgrade_magic_slow": {
+  "name": "Mistyczne Spowolnienie",
+  "desc": "Gdy cel otrzyma {g:citadel_inline_attribute:'SpiritDamage'}, jego <span class=\"highlight\">szybkość ruchu</span> zostanie zmniejszona.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "MovementSpeedSlow": {
+    "label": "Szybkość ruchu",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkości ruchu"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Odległość zrywu",
+    "postfix": "%",
+    "postvalue": "odległości zrywu"
+   },
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_escalating_exposure": {
+  "name": "Rosnąca Podatność",
+  "desc": "Zadawanie <panel class=\"InlineAttributeIcon SpiritDamage replacechar=\"_\"><span class=\"InlineAttributeName SpiritDamage\">obrażeń duchowych</span> nakłada kumulujący się <span class=\"highlight\">przyrost duchowy</span>, który zwiększa {g:citadel_inline_attribute:'SpiritDamage'} zadawane celowi.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "ProcCooldown": {
+    "label": "Maksymalna częstotliwość na cel",
+    "postfix": " s",
+    "postvalue": "maksymalnej częstotliwości na cel"
+   },
+   "MagicIncreasePerStack": {
+    "label": "Przyrost duchowy za kumulację",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "przyrostu duchowego za kumulację"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "MaxStacks": {
+    "label": "Maks. kumulacji",
+    "postvalue": "maks. kumulacji"
+   },
+   "TechArmorDamageReduction": {
+    "label": "Odporność duchowa po zadaniu obrażeń duchowych",
+    "postfix": "%",
+    "postvalue": "odporności duchowej po zadaniu obrażeń duchowych"
+   }
+  }
+ },
+ "upgrade_rapid_recharge": {
+  "name": "Błyskawiczne Doładowanie",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Krótszy czas między ładunkami",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "krótszego czasu między ładunkami"
+   },
+   "BonusAbilityCharges": {
+    "label": "Dodatkowe ładunki zdolności",
+    "prefix": "{s:sign}",
+    "postvalue": "do liczby ładunków zdolności"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Redukcja odnowienia zdolności z ładunkami",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "redukcji odnowienia zdolności z ładunkami"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Dodatkowa moc duchowa dla zdolności z ładunkami",
+    "prefix": "+",
+    "postvalue": "pkt. mocy duchowej dla zdolności z ładunkami"
+   }
+  }
+ },
+ "upgrade_omnicharge_pendant": {
+  "name": "Sygnet Wszechmagii",
+  "desc": "Nasyć dowolną aktywną zdolność (oprócz ostatecznej), przyznając jej <span class=\"highlight\">dodatkowe ładunki</span>. Zdolności mające ładunki zyskują ich jeszcze więcej.",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Krótszy czas między ładunkami",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "krótszego czasu między ładunkami"
+   },
+   "BonusAbilityCharges": {
+    "label": "Zdolność z ładunkami",
+    "prefix": "{s:sign}",
+    "postvalue": "do liczby ładunków"
+   },
+   "BonusAbilityChargesNonCharge": {
+    "label": "Zdolność bez ładunków",
+    "prefix": "{s:sign}",
+    "postvalue": "do zdolności bez ładunków"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Redukcja odnowienia zdolności z ładunkami",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "redukcji odnowienia zdolności z ładunkami"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Dodatkowa moc duchowa dla zdolności z ładunkami",
+    "prefix": "+",
+    "postvalue": "pkt. mocy duchowej dla zdolności z ładunkami"
+   }
+  }
+ },
+ "upgrade_magic_tempo": {
+  "name": "Kompresja Odnowienia",
+  "desc": "Nasyć zdolność, skracając jej <span class=\"highlight\">czas odnowienia</span>.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Skrócenie odnowienia zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "skrócenia odnowienia zdolności"
+   }
+  }
+ },
+ "upgrade_cooldown_reduction": {
+  "name": "Doskonałe Odnowienie",
+  "desc": "Skraca <span class=\"highlight\">czas odnowienia</span> twoich zdolności.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Skrócenie odnowienia zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "skrócenia odnowienia zdolności"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   }
+  }
+ },
+ "upgrade_transcendent_cooldown": {
+  "name": "Transcendentne Odnowienie",
+  "desc": "Skraca <span class=\"highlight\">czas odnowienia</span> twoich zdolności i przedmiotów.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Skrócenie odnowienia zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "skrócenia odnowienia zdolności"
+   },
+   "ItemCooldownReduction": {
+    "label": "Skrócenie odnowienia przedmiotów",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "skrócenia odnowienia przedmiotów"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   }
+  }
+ },
+ "upgrade_containment": {
+  "name": "Spowalniający Urok",
+  "desc": "<span class=\"highlight\">Spowalnia ruch</span> wrogiego celu. <span class=\"highlight\">Ucisza też jego zdolności i przedmioty oparte na ruchu.</span><br><span class=\"diminish\">Zwiększa grawitację celu.<br>Nie ma wpływu na używanie wytrzymałości przez cel.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "SlowPercent": {
+    "label": "Szybkość ruchu",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkości ruchu"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Odległość zrywu",
+    "postfix": "%",
+    "postvalue": "odległości zrywu"
+   },
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   }
+  }
+ },
+ "upgrade_spirit_sap": {
+  "name": "Duchowy Drenaż",
+  "desc": "Obierz za cel wroga, by <span class=\"highlight\">zmniejszyć jego odporność duchową</span> oraz <span class=\"highlight\">moc duchową</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "MagicResistReduction": {
+    "label": "Odporność duchowa",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "TechPowerReduction": {
+    "label": "Moc duchowa",
+    "postvalue": "pkt. mocy duchowej"
+   }
+  }
+ },
+ "upgrade_focus_lens": {
+  "name": "Soczewka Skupiająca",
+  "desc": "Obierz za cel wroga, by go <span class=\"highlight\">uciszyć</span>. Część z <span class=\"highlight\">wszystkich zadanych obrażeń</span> podczas uciszenia zostaje nałożona na cel po zakończeniu uciszenia.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "PercentDamage": {
+    "label": "Obrażenia po wygaśnięciu",
+    "postfix": "%",
+    "postvalue": "obrażeń po wygaśnięciu"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "MagicResistReduction": {
+    "label": "Odporność duchowa",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "TechPowerReduction": {
+    "label": "Moc duchowa",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "ResistReductionDuration": {
+    "label": "Czas trwania osłabienia",
+    "postfix": " s",
+    "postvalue": "czasu trwania osłabienia"
+   }
+  }
+ },
+ "upgrade_withering_whip": {
+  "name": "Zardzewiała Lufa",
+  "desc": "Obierz za cel wroga, by zmniejszyć jego <span class=\"highlight\">szybkostrzelność</span> oraz <span class=\"highlight\">odporność na naboje</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "Damage": {
+    "label": "Obrażenia",
+    "postvalue": "pkt. obrażeń"
+   },
+   "FireRateSlow": {
+    "label": "Szybkostrzelność",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   },
+   "BulletArmorReduction": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   }
+  }
+ },
+ "upgrade_greater_withering_whip": {
+  "name": "Rozbrajający Urok",
+  "desc": "<span class=\"highlight\">Rozbraja</span> wrogi cel i zmniejsza jego <span class=\"highlight\">odporność na naboje</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "BulletArmorReduction": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   }
+  }
+ },
+ "upgrade_rescue_beam": {
+  "name": "Promień Ratunkowy",
+  "desc": "<span class=\"highlight\">Leczy</span> wskazanego sojuszniczego bohatera oraz ciebie o pewien procent <span class=\"highlight\">maksymalnego zdrowia</span>. Podczas leczenia możesz <span class=\"highlight\">przyciągnąć</span> sojusznika do ciebie. Można rzucić na siebie.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityChannelTime": {
+    "label": "Czas trwania inkantacji",
+    "postfix": " s",
+    "postvalue": "czasu trwania inkantacji"
+   },
+   "HealPercentAmount": {
+    "label": "Wartość leczenia",
+    "postfix": "%",
+    "postvalue": "leczenia"
+   },
+   "HealInterval": {
+    "label": "Odstęp leczenia",
+    "postfix": " s",
+    "postvalue": "odstępu leczenia"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   },
+   "SelfModifier": {
+    "postfix": "%"
+   },
+   "TechRangeMultiplier": {
+    "label": "Zasięg zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zasięgu zdolności"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Promień",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "promienia"
+   }
+  }
+ },
+ "upgrade_rupture": {
+  "name": "Rozkład",
+  "desc": "Zadaj celowi <span class=\"highlight\">obrażenia okresowe</span>. Obrażenia są zależne od jego aktualnego poziomu zdrowia.<br>Obrażenia od rozkładu nie są śmiertelne i nie aktywują efektów przedmiotów.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Otrzymywane leczenie",
+    "postfix": "%",
+    "postvalue": "otrzymywanego leczenia"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Otrzymywane leczenie",
+    "postfix": "%",
+    "postvalue": "otrzymywanego leczenia"
+   },
+   "DotHealthPercent": {
+    "label": "Obrażenia od krwawienia",
+    "postfix": "% obr./s",
+    "postvalue": "obrażeń od krwawienia"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_discord": {
+  "name": "Plaga",
+  "desc": "Nałóż na sojusznika <span class=\"highlight\">odporność duchową</span>, <span class=\"highlight\">odporność na osłabienia</span> oraz aurę, która zadaje wrogom <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}obrażenia</span> proporcjonalnie do ich maksymalnego zdrowia. Osłabienia obecne na celu zostają zredukowane.<br>Można rzucić na siebie.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "MaxHealthPercentAsDPS": {
+    "label": "Maksymalne zdrowie na sekundę",
+    "postfix": "%",
+    "postvalue": "maks. zdrowia na sekundę"
+   },
+   "AuraRadius": {
+    "label": "Promień aury",
+    "postfix": " m",
+    "postvalue": "promienia aury"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "CombatBarrier": {
+    "label": "Bariera",
+    "postvalue": "pkt. bariery"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "StatusResistancePercent": {
+    "label": "Odporność na osłabienia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na osłabienia"
+   }
+  }
+ },
+ "upgrade_target_stun": {
+  "name": "Powalenie",
+  "desc": "Nałóż <span class=\"highlight\">ogłuszenie</span> po <span class=\"highlight\">{s:StunDelay} s</span>. Czas trwania ogłuszenia jest zwiększony w przypadku <span class=\"highlight\">celów w powietrzu</span>.<br><br><span class=\"diminish\">Zwiększa grawitację celu, gdy jest on ogłuszony.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "StunDelay": {
+    "label": "Opóźnienie ogłuszenia",
+    "postfix": " s",
+    "postvalue": "opóźnienia ogłuszenia"
+   },
+   "StunDuration": {
+    "label": "Czas trwania ogłuszenia",
+    "postfix": " s",
+    "postvalue": "ogłuszenia"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "TechRangeMultiplier": {
+    "label": "Zasięg zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zasięgu zdolności"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Promień",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "promienia"
+   }
+  }
+ },
+ "upgrade_phantom_strike": {
+  "name": "Widmowe Uderzenie",
+  "desc": "<span class=\"highlight\">Teleportuj się</span> do wrogiego celu i przyciągnij go na ziemię, <span class=\"highlight\">zadając obrażenia</span>, <span class=\"highlight\">spowalniając ruch</span> oraz <span class=\"highlight\">rozbrajając go</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "SlowPercent": {
+    "label": "Szybkość ruchu",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkości ruchu"
+   },
+   "SlowDuration": {
+    "label": "Czas trwania osłabienia",
+    "postfix": " s",
+    "postvalue": "osłabienia"
+   },
+   "ImpactDamage": {
+    "label": "Obrażenia od uderzenia",
+    "postvalue": "pkt. obrażeń od uderzenia"
+   }
+  }
+ },
+ "upgrade_warp_stone": {
+  "name": "Kamień Teleportacji",
+  "desc": "<span class=\"highlight\">Teleportuj się</span> na wprost, zyskując <span class=\"highlight\">odporność na naboje</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg teleportacji",
+    "postfix": " m",
+    "postvalue": "zasięgu teleportacji"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "CasterBuffDuration": {
+    "label": "Czas trwania wzmocnienia",
+    "postfix": " s",
+    "postvalue": "wzmocnienia"
+   }
+  }
+ },
+ "upgrade_aoe_root": {
+  "name": "Wirowa Sieć",
+  "desc": "Rzuć granatem <span class=\"highlight\">próżniowym</span> wciągającym wszystkich wrogów na mały obszar, nakładając <span class=\"highlight\">Spowalniający Urok</span>.<br><br><span class=\"diminish\">Rzuć alternatywnie, by wskazać jednostkę do obrania za cel.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "CaptureRadius": {
+    "label": "Promień schwytania",
+    "postfix": " m",
+    "postvalue": "promienia schwytania"
+   },
+   "TetherDuration": {
+    "label": "Czas trwania więzi",
+    "postfix": " s",
+    "postvalue": "czasu trwania więzi"
+   },
+   "TetherRadius": {
+    "postfix": " m"
+   },
+   "SlowPercent": {
+    "label": "Szybkość ruchu",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkości ruchu"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Odległość zrywu",
+    "postfix": "%",
+    "postvalue": "odległości zrywu"
+   },
+   "TechRangeMultiplier": {
+    "label": "Zasięg zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zasięgu zdolności"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Promień",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "promienia"
+   },
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   }
+  }
+ },
+ "upgrade_ability_refresher": {
+  "name": "Orzeźwiacz",
+  "desc": "<span class=\"highlight\">Zresetuj czas odnowienia</span> wszystkich twoich zdolności oraz <span class=\"highlight\">przywróć wszystkie swoje ładunki</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   }
+  }
+ },
+ "upgrade_ability_power_shard": {
+  "name": "Odłamek Echa",
+  "desc": "<span class=\"highlight\">Resetuje czas odnowienia</span> nasyconej zdolności innej niż ostateczna.<br><br>Czas odnowienia tego przedmiotu zostaje wydłużony o <span class=\"highlight\">czas odnowienia nasyconej zdolności</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "ImbuedCooldownMultiplier": {
+    "label": "Odnowienie nasyconej zdolności",
+    "postfix": "%",
+    "postvalue": "odnowienia nasyconej zdolności"
+   }
+  }
+ },
+ "upgrade_tech_damage_pulse": {
+  "name": "Impuls Męki",
+  "desc": "Okresowo zadaje {g:citadel_inline_attribute:'SpiritDamage'} dwóm najbliższym wrogom.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "DamagePulseAmount": {
+    "label": "Obrażenia pulsacyjne",
+    "postvalue": "pkt. obrażeń od impulsu"
+   },
+   "DamagePulseRadius": {
+    "label": "Promień impulsu",
+    "postfix": " m",
+    "postvalue": "promienia impulsu"
+   },
+   "MeleeResistPercent": {
+    "label": "Odporność na atak wręcz",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na atak wręcz"
+   }
+  }
+ },
+ "upgrade_cheat_death": {
+  "name": "Oszukanie Śmierci",
+  "desc": "Kiedy otrzymasz obrażenia, które byłyby śmiercionośne, to zamiast umrzeć, stań się <span class=\"highlight\">tymczasowo niewrażliwy na śmierć</span> oraz <span class=\"highlight\">oczyść się ze wszystkich osłabień poza ogłuszeniem</span>.<br><br>W trakcie niewrażliwości na śmierć zadajesz <span class=\"highlight\">mniejsze obrażenia</span> i otrzymujesz <span class=\"highlight\">mniejsze leczenie</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "DeathImmunityDuration": {
+    "label": "Czas trwania niewrażliwości na śmierć",
+    "postfix": " s",
+    "postvalue": "niewrażliwości\nna śmierć"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "DeathImmunityDamageReduction": {
+    "label": "Redukcja obrażeń",
+    "postfix": "%",
+    "postvalue": "redukcji obrażeń"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Otrzymywane leczenie",
+    "postfix": "%",
+    "postvalue": "otrzymywanego leczenia"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Otrzymywane leczenie",
+    "postfix": "%",
+    "postvalue": "otrzymywanego leczenia"
+   }
+  }
+ },
+ "upgrade_cloaking_device_active": {
+  "name": "Cienisty Splot",
+  "desc": "Przyznaj sobie <span class=\"highlight\">niewidzialność</span>. Za każdym razem, gdy otrzymasz obrażenia w stanie niewidzialności, zostaniesz na krótko ujawniony.",
+  "sections": {
+   "upgrade_cloaking_device_active_desc": "Przyznaj sobie <span class=\"highlight\">niewidzialność</span>. Za każdym razem, gdy otrzymasz obrażenia w stanie niewidzialności, zostaniesz na krótko ujawniony.",
+   "upgrade_cloaking_device_active_ambush_desc": "<br>Wykonanie ataku lub użycie zdolności zakończy twoją niewidzialność i rozpocznie <span class=\"highlight\">zasadzkę</span>, tymczasowo przyznając ci dodatkowe <span class=\"highlight\">obrażenia od broni</span> oraz <span class=\"highlight\">moc duchową</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania niewidzialności",
+    "postfix": " s",
+    "postvalue": "niewidzialności"
+   },
+   "InvisFadeToDuration": {
+    "label": "Czas zanikania",
+    "postfix": " s",
+    "postvalue": "czasu zanikania"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Szybkość sprintu po użyciu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu po użyciu"
+   },
+   "SpottedRadius": {
+    "label": "Promień dostrzeżenia",
+    "postfix": " m",
+    "postvalue": "promienia dostrzeżenia"
+   },
+   "AmbushDuration": {
+    "label": "Czas trwania zasadzki",
+    "postfix": " s",
+    "postvalue": "czasu trwania zasadzki"
+   },
+   "AmbushBuildUpDuration": {
+    "label": "Czas do pełnej mocy zasadzki",
+    "postfix": " s",
+    "postvalue": "do pełnej mocy zasadzki"
+   },
+   "AmbushBonusWeaponDamage": {
+    "label": "Obrażenia od broni z zasadzki",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni z zasadzki"
+   },
+   "AmbushBonusTechPower": {
+    "label": "Moc duchowa z zasadzki",
+    "prefix": "+",
+    "postvalue": "pkt. mocy duchowej z zasadzki"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   },
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   }
+  }
+ },
+ "upgrade_rocket_booster": {
+  "name": "Majestatyczny Skok",
+  "desc": "<span class=\"highlight\">Wybij się</span> wysoko w powietrze i zyskaj <span class=\"highlight\">barierę</span>. W powietrzu możesz ponownie użyć przedmiotu, by szybciej spaść na ziemię.<br><br><span class=\"diminish\">Nie można używać przez {s:InterruptCooldown} s po ataku ze strony wrogiego bohatera.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "InterruptCooldown": {
+    "label": "Czas blokady",
+    "postfix": " s",
+    "postvalue": "blokady użycia"
+   },
+   "AirControlPercent": {
+    "label": "Kontrola w powietrzu",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "kontroli w powietrzu"
+   },
+   "AirControlPercentBarrier": {
+    "label": "Kontrola w powietrzu",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "kontroli w powietrzu"
+   },
+   "SlamDownRadius": {
+    "postfix": " m"
+   },
+   "SlowPercent": {
+    "label": "Szybkość ruchu",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkości ruchu"
+   },
+   "SlowDuration": {
+    "label": "Czas trwania spowolnienia",
+    "postfix": " s",
+    "postvalue": "spowolnienia"
+   },
+   "CombatBarrier": {
+    "label": "Bariera",
+    "postvalue": "pkt. bariery"
+   },
+   "BarrierDuration": {
+    "label": "Czas trwania bariery",
+    "postfix": " s",
+    "postvalue": "czasu trwania bariery"
+   }
+  }
+ },
+ "upgrade_health_nova": {
+  "name": "Uzdrawiająca Nowa",
+  "desc": "<span class=\"highlight\">Ulecz</span> siebie i pobliskich sojuszników.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "TotalHealthRegen": {
+    "label": "Łączna regeneracja zdrowia",
+    "postvalue": "pkt. łącznej regeneracji zdrowia"
+   },
+   "RegenDuration": {
+    "label": "Czas trwania regeneracji",
+    "postfix": " s",
+    "postvalue": "regeneracji"
+   },
+   "AuraRadius": {
+    "label": "Promień aury",
+    "postfix": " m",
+    "postvalue": "promienia aury"
+   },
+   "SpiritPower": {
+    "label": "Moc duchowa",
+    "prefix": "+",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "TechRangeMultiplier": {
+    "label": "Zasięg zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zasięgu zdolności"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Promień",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "promienia"
+   }
+  }
+ },
+ "upgrade_restorative_locket": {
+  "name": "Amulet Pokrzepienia",
+  "desc": "Gdy wróg użyje zdolności w zasięgu {s:Radius} m od ciebie, zachowujesz 1 <span class=\"highlight\">kumulację odnowienia</span>. <br><br>Zużyj wszystkie kumulacje, by <span class=\"highlight\">uleczyć siebie</span> oraz uzupełnić <span class=\"highlight\">maks. {s:MaxStaminaRestore} paski wytrzymałości</span>, w zależności od liczby kumulacji.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "Radius": {
+    "label": "Promień",
+    "postfix": " m",
+    "postvalue": "promienia"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "HealPerStack": {
+    "label": "Leczenie za kumulację",
+    "postvalue": "pkt. leczenia na kumulację"
+   },
+   "MaxStacks": {
+    "label": "Maks. kumulacji",
+    "postvalue": "maks. kumulacji"
+   },
+   "MinStaminaRestore": {
+    "label": "Min. przywracana wytrzymałość",
+    "postvalue": "min. przywracanej wytrzymałości"
+   },
+   "MaxStaminaRestore": {
+    "label": "Maks. przywracana wytrzymałość",
+    "postvalue": "maks. przywracanej wytrzymałości"
+   }
+  }
+ },
+ "upgrade_health_stimpak": {
+  "name": "Seans Uzdrowienia",
+  "desc": "Przyznaj celowi <span class=\"highlight\">regenerację</span> i premię do <span class=\"highlight\">szybkości sprintu</span>. Ulega rozproszeniu, jeśli otrzymasz obrażenia od wrogich bohaterów lub celów. Można rzucić na siebie.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "TotalHealthRegen": {
+    "label": "Łączna regeneracja zdrowia",
+    "postvalue": "pkt. łącznej regeneracji zdrowia"
+   },
+   "RegenDuration": {
+    "label": "Czas trwania regeneracji",
+    "postfix": " s",
+    "postvalue": "regeneracji"
+   },
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   }
+  }
+ },
+ "upgrade_shrink_ray": {
+  "name": "Promień Zmniejszający",
+  "desc": "Zmniejsza <span class=\"highlight\">rozmiar modelu</span> i zapewnia celowi <span class=\"highlight\">szybkość ruchu</span>. W tym trybie pozwala na <span class=\"highlight\">użycie tuneli</span>. Można rzucić na siebie.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "ShrinkDuration": {
+    "label": "Czas trwania zmniejszenia",
+    "postfix": " s",
+    "postvalue": "czasu trwania zmniejszenia"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Skala modelu",
+    "postfix": "%",
+    "postvalue": "skali modelu"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   }
+  }
+ },
+ "upgrade_infuser": {
+  "name": "Infuzor",
+  "desc": "Zyskaj <span class=\"highlight\">duchową kradzież życia</span> oraz <span class=\"highlight\">moc duchową</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "BonusSpirit": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Duchowa kradzież życia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "duchowej kradzieży życia"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "AbilityLifestealPercentHeroPassive": {
+    "label": "Duchowa kradzież życia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "duchowej kradzieży życia"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   }
+  }
+ },
+ "upgrade_guardian_ward": {
+  "name": "Obronny Stróż",
+  "desc": "Zapewnij celowi <span class=\"highlight\">barierę</span> i tymczasową <span class=\"highlight\">szybkość ruchu</span>. <span class=\"diminish\"><br>Można rzucić na siebie. Czas odnowienia jest skracany o połowę przy rzucie na kogoś innego.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   },
+   "BuffDuration": {
+    "label": "Czas trwania wzmocnienia",
+    "postfix": " s",
+    "postvalue": "wzmocnienia"
+   },
+   "GuardianWardCombatBarrier": {
+    "label": "Bariera",
+    "postvalue": "pkt. bariery"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "TechRangeMultiplier": {
+    "label": "Zasięg zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zasięgu zdolności"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Promień",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "promienia"
+   }
+  }
+ },
+ "upgrade_divine_barrier": {
+  "name": "Święta Bariera",
+  "desc": "<span class=\"highlight\">Usuń wszystkie efekty niebędące ogłuszeniami</span> z celu i zapewnij mu <span class=\"highlight\">barierę</span> oraz <span class=\"highlight\">szybkość ruchu</span>. <span class=\"diminish\"><br>Można rzucić na siebie. Czas odnowienia jest skracany o połowę przy rzucie na kogoś innego.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   },
+   "BuffDuration": {
+    "label": "Czas trwania wzmocnienia",
+    "postfix": " s",
+    "postvalue": "wzmocnienia"
+   },
+   "CombatBarrier": {
+    "label": "Bariera",
+    "postvalue": "pkt. bariery"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "TechRangeMultiplier": {
+    "label": "Zasięg zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zasięgu zdolności"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Promień",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "promienia"
+   }
+  }
+ },
+ "upgrade_thermal_detonator": {
+  "name": "Ogień Alchemiczny",
+  "desc": "Rzuć flaszką, która eksploduje po kontakcie, tworząc obszar zadający rosnące {g:citadel_inline_attribute:'SpiritDamage'} <span class=\"highlight\">na sekundę</span> i redukujący <span class=\"highlight\">odporność na naboje</span> wroga.<br><br>Skuteczność jest mniejsza o {s:NonHeroReductionPercent}% przeciwko celom innym niż bohaterowie.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "DPS": {
+    "label": "Obrażenia na sekundę",
+    "postvalue": "pkt. obrażeń na sekundę"
+   },
+   "DPSMax": {
+    "label": "maks. obr./s",
+    "postvalue": "pkt. maks. obr./s"
+   },
+   "Radius": {
+    "label": "Promień",
+    "postfix": " m",
+    "postvalue": "promienia"
+   },
+   "BulletArmorReduction": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "SpiritPower": {
+    "label": "Moc duchowa",
+    "prefix": "+",
+    "postvalue": "pkt. mocy duchowej"
+   }
+  }
+ },
+ "upgrade_blood_tribute": {
+  "name": "Krwawy Hołd",
+  "desc": "Przełączana: ciągle poświęcaj zdrowie, by ulepszać swoją {g:citadel_inline_attribute:'FireRate'}, <span class=\"highlight\">odporność na osłabienia</span> oraz <span class=\"highlight\">szybkość ruchu</span>. ",
+  "labels": {
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "HealthDrainedPerSecond": {
+    "label": "Wysysane zdrowie",
+    "postfix": "/s",
+    "postvalue": "pkt. wysysanego zdrowia"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "StatusResistancePercent": {
+    "label": "Odporność na osłabienia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na osłabienia"
+   },
+   "InnateStatusResistancePercent": {
+    "label": "Odporność na osłabienia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na osłabienia"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   }
+  }
+ },
+ "upgrade_fleetfoot_boots": {
+  "name": "Lekki Krok",
+  "desc": "Usuwa karę do <span class=\"highlight\">szybkości ruchu</span> podczas strzelania.",
+  "sections": {
+   "upgrade_fleetfoot_boots_passive_desc": "Usuwa karę do <span class=\"highlight\">szybkości ruchu</span> podczas strzelania.",
+   "upgrade_fleetfoot_boots_active_desc": "Zyskaj dodatkową <span class=\"highlight\">szybkość ruchu</span> oraz <span class=\"highlight\">odporność na spowolnienie</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "SlideScale": {
+    "label": "Dystans ślizgu",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "dystansu ślizgu"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "SlowResistancePercent": {
+    "label": "Odporność na spowolnienie",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na spowolnienie"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   }
+  }
+ },
+ "upgrade_kinetic_sash": {
+  "name": "Kinetyczny Zryw",
+  "desc": "Podczas <span class=\"highlight\">zrywu ze skokiem</span> zyskujesz <span class=\"highlight\">szybkostrzelność</span> i dodatkową <span class=\"highlight\">amunicję</span> do kolejnego przeładowania. Trwa maksymalnie {s:AbilityDuration} s.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "BonusClipSize": {
+    "label": "Tymczasowa amunicja",
+    "prefix": "{s:sign}",
+    "postvalue": "szt. tymczasowej amunicji"
+   },
+   "Stamina": {
+    "label": "Wytrzymałość",
+    "prefix": "{s:sign}",
+    "postvalue": "wytrzymałości"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Regeneracja wytrzymałości",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "regeneracji wytrzymałości"
+   }
+  }
+ },
+ "upgrade_arcane_surge": {
+  "name": "Tajemny Przypływ",
+  "desc": "Po <span class=\"highlight\">zrywie ze skokiem</span> <span class=\"highlight\">następna użyta przez ciebie zdolność</span> w ciągu {s:ArcaneSurgeWindow} s będzie mieć premię do <span class=\"highlight\">zasięgu, czasu trwania</span> oraz <span class=\"highlight\">mocy duchowej</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas na rzut",
+    "postfix": " s",
+    "postvalue": "czasu na rzut"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Czas trwania zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "czasu trwania zdolności"
+   },
+   "SpiritPower": {
+    "label": "Moc duchowa",
+    "prefix": "+",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "TechRadiusMultiplierBuff": {
+    "label": "Promień",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "promienia"
+   },
+   "TechRangeMultiplierBuff": {
+    "label": "Zasięg zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zasięgu zdolności"
+   },
+   "Stamina": {
+    "label": "Wytrzymałość",
+    "prefix": "{s:sign}",
+    "postvalue": "wytrzymałości"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Regeneracja wytrzymałości",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "regeneracji wytrzymałości"
+   }
+  }
+ },
+ "upgrade_unstoppable": {
+  "name": "Nie do Powstrzymania",
+  "desc": "Tymczasowo stłum <span class=\"highlight\">negatywne efekty statusów</span> i zyskaj <span class=\"highlight\">niewrażliwość</span> na <span class=\"highlight\">ogłuszenie, uciszenie, uśpienie, unieruchomienie i rozbrojenie</span>.<br>Nie można rzucić podczas <span class=\"highlight\">ogłuszenia</span> lub <span class=\"highlight\">uśpienia</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "StatusResistancePercent": {
+    "label": "Odporność na osłabienia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na osłabienia"
+   }
+  }
+ },
+ "upgrade_colossus": {
+  "name": "Kolos",
+  "desc": "Zwiększ <span class=\"highlight\">swój rozmiar</span>, zyskując {g:citadel_inline_attribute:'BulletResist'}, <panel class=\"InlineAttributeIcon SpiritResist\" replacechar=\"_\"><span class=\"InlineAttributeName SpiritResist\">odporność duchową</span> oraz {g:citadel_inline_attribute:'MeleeDamage'}.<br><br>Pobliscy wrogowie otrzymują {g:citadel_inline_attribute:'Slow'} i zmniejszoną <span class=\"highlight\">szybkość zrywu</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "BonusBaseHealth": {
+    "label": "Bazowe zdrowie",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "pkt. bazowego zdrowia"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "BuffBulletResist": {
+    "label": "Odporność na naboje",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "BuffTechResist": {
+    "label": "Odporność duchowa",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "SlowPercent": {
+    "label": "Szybkość ruchu",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkości ruchu"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Odległość zrywu",
+    "postfix": "%",
+    "postvalue": "odległości zrywu"
+   },
+   "Radius": {
+    "label": "Promień",
+    "postfix": " m",
+    "postvalue": "promienia"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Skala modelu",
+    "postfix": "%",
+    "postvalue": "skali modelu"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Obrażenia wręcz",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń wręcz"
+   }
+  }
+ },
+ "upgrade_cold_front": {
+  "name": "Zimny Front",
+  "desc": "Wyzwól rozszerzający się lodowy wybuch, który zadaje {g:citadel_inline_attribute:'SpiritDamage'} i <span class=\"highlight\">spowalnia</span> cele, które trafi.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "SpreadDuration": {
+    "postfix": " s"
+   },
+   "EndRadius": {
+    "label": "Promień końcowy",
+    "postfix": " m",
+    "postvalue": "promienia końcowego"
+   },
+   "MovementSpeedSlow": {
+    "label": "Szybkość ruchu",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkości ruchu"
+   },
+   "Damage": {
+    "label": "Obrażenia",
+    "postvalue": "pkt. obrażeń"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   }
+  }
+ },
+ "upgrade_arctic_blast": {
+  "name": "Arktyczny Wybuch",
+  "desc": "Wyzwól rozszerzający się lodowy wybuch, który zadaje {g:citadel_inline_attribute:'SpiritDamage'}, <span class=\"highlight\">zamraża</span>, a następnie <span class=\"highlight\">spowalnia</span> cele, które trafi.<br><br>Spowolniony cel ma <span class=\"highlight\">zamrożoną regenerację wytrzymałości</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "SpreadDuration": {
+    "postfix": " s"
+   },
+   "EndRadius": {
+    "label": "Promień końcowy",
+    "postfix": " m",
+    "postvalue": "promienia końcowego"
+   },
+   "SlowPercent": {
+    "label": "Szybkość ruchu",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkości ruchu"
+   },
+   "SlowDuration": {
+    "label": "Czas trwania spowolnienia",
+    "postfix": " s",
+    "postvalue": "spowolnienia"
+   },
+   "Damage": {
+    "label": "Obrażenia",
+    "postvalue": "pkt. obrażeń"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "FreezeDuration": {
+    "label": "Czas trwania zamrożenia",
+    "postfix": " s",
+    "postvalue": "czasu trwania zamrożenia"
+   }
+  }
+ },
+ "upgrade_self_bubble": {
+  "name": "Eteryczne Przejście",
+  "desc": "Natychmiast przejdź w stan pustki i zyskaj nietykalność na krótki czas.",
+  "sections": {
+   "upgrade_self_bubble_desc": "Natychmiast przejdź w stan pustki i zyskaj nietykalność na krótki czas.",
+   "upgrade_self_bubble_desc2": "Następnie zyskujesz szereg tymczasowych wzmocnień:"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "BuffDuration": {
+    "label": "Czas trwania wzmocnienia",
+    "postfix": " s",
+    "postvalue": "wzmocnienia"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "BonusSpirit": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "FloatMoveSpeed": {
+    "label": "Szybkość unoszenia się",
+    "postfix": " m/s",
+    "postvalue": "szybkości unoszenia się"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   }
+  }
+ },
+ "upgrade_glitch": {
+  "name": "Przeklęta Relikwia",
+  "desc": "Rzuca klątwę na wroga – <span class=\"highlight\">przerywając jego działania, uciszając, rozbrajając</span> i <span class=\"highlight\">uniemożliwiając mu użycie przedmiotów</span>. <span class=\"highlight\">Usuwa wszystkie premie ze zdolności innych niż ostateczne.</span><br><br>W tym czasie twoje własne <span class=\"highlight\">zadawane obrażenia</span> ulegają zmniejszeniu.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "AbilityCastRange": {
+    "label": "Zasięg rzutu",
+    "postfix": " m",
+    "postvalue": "zasięgu rzutu"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Kara do obrażeń",
+    "postfix": "%",
+    "postvalue": "kary do obrażeń"
+   }
+  }
+ },
+ "upgrade_arcane_extension": {
+  "name": "Przedłużacz Czasu Trwania",
+  "desc": "Nasyć zdolność, wydłużając jej <span class=\"highlight\">czas trwania</span>.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Czas trwania zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "czasu trwania zdolności"
+   }
+  }
+ },
+ "upgrade_imbued_duration_extender": {
+  "name": "Doskonały Czas Trwania",
+  "desc": "Wydłuża <span class=\"highlight\">czas trwania</span> twoich zdolności i przedmiotów.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Czas trwania zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "czasu trwania zdolności"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   }
+  }
+ },
+ "upgrade_glass_cannon": {
+  "name": "Szklane Działo",
+  "desc": "Każde zabójstwo bohatera przyznaje <span class=\"highlight\">trwałą szybkostrzelność</span> (maksymalnie {s:MaxStacks} razy). Śmierć skutkuje utratą 1 kumulacji.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "MaxHealthLossPercent": {
+    "label": "Maksymalne zdrowie",
+    "postfix": "%",
+    "postvalue": "maks. zdrowia"
+   },
+   "BonusClipPerKill": {
+    "label": "Dodatkowa amunicja za zabójstwo",
+    "prefix": "{s:sign}",
+    "postvalue": "dodatkowej amunicji za zabójstwo"
+   },
+   "FireRatePerKill": {
+    "label": "Szybkostrzelność na zabójstwo",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności za zabójstwo"
+   },
+   "MaxStacks": {
+    "label": "Maks. kumulacji",
+    "postvalue": "maks. kumulacji"
+   },
+   "SlowPercent": {
+    "label": "Spowolnienie od nabojów po aktywacji",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "spowolnienia od nabojów po aktywacji"
+   },
+   "SlowDuration": {
+    "label": "Czas trwania spowolnienia",
+    "postfix": " s",
+    "postvalue": "spowolnienia"
+   }
+  }
+ },
+ "upgrade_fury_trance": {
+  "name": "Trans Furii",
+  "desc": "Przyznaje <span class=\"highlight\">szybkostrzelność</span>, <span class=\"highlight\">odporność duchową</span> i <span class=\"highlight\">szybkość ruchu</span> oraz usuwa karę do <span class=\"highlight\">szybkości ruchu</span> podczas strzelania, ale nakłada na ciebie <span class=\"highlight\">uciszenie</span> i <span class=\"highlight\">wyłącza zużycie i regenerację wytrzymałości</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "BulletLifestealPercent": {
+    "label": "Kradzież życia z nabojów",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "kradzieży życia z nabojów"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Szybkostrzelność",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   }
+  }
+ },
+ "upgrade_surging_power": {
+  "name": "Wampiryczny Wybuch",
+  "desc": "Przyznaje <span class=\"highlight\">kradzież życia</span>, <span class=\"highlight\">szybkostrzelność</span> i <span class=\"highlight\">amunicję</span>. Ta dodatkowa amunicja nie jest ograniczana przez rozmiar twojego magazynka.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Szybkostrzelność",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "ActiveBonusLifesteal": {
+    "label": "Kradzież życia z nabojów",
+    "postfix": "%",
+    "postvalue": "kradzieży życia z nabojów"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "ActiveReloadPercent": {
+    "label": "Amunicja",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "amunicji"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "BulletLifestealPercent": {
+    "label": "Kradzież życia z nabojów",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "kradzieży życia z nabojów"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   }
+  }
+ },
+ "upgrade_boxing_glove": {
+  "name": "Cios Życia",
+  "desc": "Twój <span class=\"highlight\">atak wręcz</span> nakłada <span class=\"highlight\">spowolnienie ruchu</span> oraz <span class=\"highlight\">leczy cię</span> o pewien procent <span class=\"highlight\">zadanych obrażeń wręcz</span> + stałą wartość. <span class=\"diminish\"><br><br>Leczenie wynosi {s:NonHeroHealPct}% przeciwko celom innym niż bohaterowie.<br>Czas odnowienia jest {s:LightMeleeCooldownMult}× dłuższy w przypadku lekkich ataków wręcz.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "SlowPercent": {
+    "label": "Szybkość ruchu",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkości ruchu"
+   },
+   "SlowDuration": {
+    "label": "Czas trwania spowolnienia",
+    "postfix": " s",
+    "postvalue": "spowolnienia"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Obrażenia wręcz",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń wręcz"
+   },
+   "LifestealHeal": {
+    "label": "Leczenie po ataku wręcz",
+    "postvalue": "pkt. leczenia po ataku wręcz"
+   },
+   "LifestealHealPercent": {
+    "label": "Leczenie po ataku wręcz",
+    "postfix": "%",
+    "postvalue": "leczenia po ataku wręcz"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_acolytes_glove": {
+  "name": "Duchowe Uderzenie",
+  "desc": "Kiedy wykonujesz <span class=\"highlight\">lekki lub mocny atak wręcz</span> przeciwko bohaterowi, zadajesz dodatkowe {g:citadel_inline_attribute:'SpiritDamage'} i redukujesz <span class=\"highlight\">odporność duchową</span> celu.<span class=\"diminish\"><br><br>Czas odnowienia jest {s:LightMeleeCooldownMult}× dłuższy w przypadku lekkich ataków wręcz.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "SpiritDamage": {
+    "label": "Obrażenia duchowe",
+    "postvalue": "pkt. obrażeń duchowych"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   }
+  }
+ },
+ "upgrade_spirit_snatch": {
+  "name": "Duchowy Chwyt",
+  "desc": "Kiedy wykonujesz <span class=\"highlight\">lekki lub mocny atak wręcz</span> przeciwko bohaterowi, zadajesz dodatkowe {g:citadel_inline_attribute:'SpiritDamage'} i kradniesz <span class=\"highlight\">odporność duchową</span> oraz <span class=\"highlight\">moc duchową</span> celu.<span class=\"diminish\"><br><br>Efekt jest zmniejszany o {s:LightMeleeReduction}% dla lekkich ataków wręcz.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "SpiritDamage": {
+    "label": "Obrażenia duchowe",
+    "postvalue": "pkt. obrażeń duchowych"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "TechArmorGain": {
+    "label": "Kradzież odporności duchowej",
+    "postfix": "%",
+    "postvalue": "kradzionej odporności duchowej"
+   },
+   "TechPowerReduction": {
+    "label": "Moc duchowa",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "TechPowerGain": {
+    "label": "Kradzież mocy duchowej",
+    "postvalue": "pkt. kradzionej mocy duchowej"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Obrażenia wręcz",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń wręcz"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_melee_charge": {
+  "name": "Szarża Wręcz",
+  "desc": "Twój kolejny <span class=\"highlight\">mocny atak wręcz</span> wymierzony we wroga <span class=\"highlight\">zadaje większe obrażenia</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Obrażenia wręcz",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń wręcz"
+   },
+   "MeleeDistanceScale": {
+    "label": "Dystans mocnego ataku wręcz",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "dystansu mocnego ataku wręcz"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Dodatkowe obrażenia od mocnego ataku",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "dodatkowych obrażeń od mocnego ataku"
+   }
+  }
+ },
+ "upgrade_crushing_fists": {
+  "name": "Miażdżące Pięści",
+  "desc": "Twoje <span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span> <span class=\"highlight\">będą przywracać amunicję</span> i nakładać na wrogów <span class=\"highlight\">kumulujące się zmniejszenie odporności na naboje</span>. Mocny atak wręcz nakłada 2 kumulacje.<br><br>Jeżeli cel będzie miał na sobie maksymalną liczbę kumulacji, to <span class=\"highlight\">zostanie ogłuszony</span>.",
+  "sections": {
+   "upgrade_melee_charge_desc": "Twój kolejny <span class=\"highlight\">mocny atak wręcz</span> wymierzony we wroga <span class=\"highlight\">zadaje większe obrażenia</span>.",
+   "upgrade_crushing_fists_desc": "Twoje <span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span> <span class=\"highlight\">będą przywracać amunicję</span> i nakładać na wrogów <span class=\"highlight\">kumulujące się zmniejszenie odporności na naboje</span>. Mocny atak wręcz nakłada 2 kumulacje.<br><br>Jeżeli cel będzie miał na sobie maksymalną liczbę kumulacji, to <span class=\"highlight\">zostanie ogłuszony</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Obrażenia wręcz",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń wręcz"
+   },
+   "MeleeDistanceScale": {
+    "label": "Dystans mocnego ataku wręcz",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "dystansu mocnego ataku wręcz"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Dodatkowe obrażenia od mocnego ataku",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "dodatkowych obrażeń od mocnego ataku"
+   },
+   "MaxStacks": {
+    "label": "Maks. kumulacji",
+    "postvalue": "maks. kumulacji"
+   },
+   "DebuffDuration": {
+    "label": "Czas trwania osłabienia",
+    "postfix": " s",
+    "postvalue": "osłabienia"
+   },
+   "StunDuration": {
+    "label": "Czas trwania ogłuszenia",
+    "postfix": " s",
+    "postvalue": "ogłuszenia"
+   },
+   "LightMeleeAmmo": {
+    "label": "Amunicja",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "amunicji"
+   },
+   "HeavyMeleeMultiplier": {
+    "label": "Premia do mocnego ataku wręcz",
+    "postfix": "×",
+    "postvalue": "premii do mocnego ataku wręcz"
+   },
+   "BulletResistReduction": {
+    "label": "Odporność na naboje",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   }
+  }
+ },
+ "upgrade_diviners_kevlar": {
+  "name": "Kevlar Wróżbity",
+  "desc": "Po rzucie <span class=\"highlight\">zdolności ostatecznej</span> zyskujesz <span class=\"highlight\">barierę</span> oraz tymczasową <span class=\"highlight\">moc duchową</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "CombatBarrier": {
+    "label": "Bariera",
+    "postvalue": "pkt. bariery"
+   },
+   "BuffDuration": {
+    "label": "Czas trwania wzmocnienia",
+    "postfix": " s",
+    "postvalue": "wzmocnienia"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Czas trwania zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "czasu trwania zdolności"
+   },
+   "UltimateCooldownReduction": {
+    "label": "Redukcja czasu odnowienia um. ost.",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "redukcji czasu odnowienia um. ost."
+   }
+  }
+ },
+ "upgrade_resonant_healing": {
+  "name": "Promienna Regeneracja",
+  "desc": "Podczas walki użycie zdolności <span class=\"highlight\">leczy cię</span> i na krótko zapewnia dodatkową <span class=\"highlight\">szybkość ruchu</span>.",
+  "sections": {
+   "upgrade_mystic_regeneration_desc": "Zadawanie <panel class=\"InlineAttributeIcon SpiritDamage replacechar=\"_\"><span class=\"InlineAttributeName SpiritDamage\">obrażeń duchowych</span> wrogim bohaterom zapewnia ci dodatkową <panel class=\"InlineAttributeIcon Regen replacechar=\"_\"><span class=\"InlineAttributeName Regen\">regenerację</span>. Kumuluje się podczas zadawania obrażeń różnym bohaterom.",
+   "upgrade_resonant_healing_desc": "Podczas walki użycie zdolności <span class=\"highlight\">leczy cię</span> i na krótko zapewnia dodatkową <span class=\"highlight\">szybkość ruchu</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "HealingPerCast": {
+    "postvalue": "pkt. leczenia po rzucie zdolności"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "Regeneration": {
+    "label": "Regeneracja",
+    "postfix": " pkt. zdr./s",
+    "postvalue": "regeneracji"
+   },
+   "RegenerationDuration": {
+    "label": "Czas trwania regeneracji",
+    "postfix": " s",
+    "postvalue": "regeneracji"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_boundless_spirit": {
+  "name": "Bezkresny Duch",
+  "labels": {
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   },
+   "TechPowerPercent": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "mocy duchowej"
+   }
+  }
+ },
+ "upgrade_burst_fire": {
+  "name": "Ściana Ognia",
+  "desc": "Zyskaj na krótko <span class=\"highlight\">szybkostrzelność</span> i <span class=\"highlight\">szybkość ruchu</span>, gdy jeden z twoich nabojów trafi bohatera.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "ActivatedFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "SlideScale": {
+    "label": "Dystans ślizgu",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "dystansu ślizgu"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   }
+  }
+ },
+ "upgrade_endurance": {
+  "name": "Dodatkowa Regeneracja",
+  "labels": {
+   "BonusHealthRegen": {
+    "label": "Regeneracja zdrowia",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji zdrowia"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   }
+  }
+ },
+ "upgrade_magic_storm": {
+  "name": "Przypływ Mocy",
+  "desc": "Nasyć zdolność <span class=\"highlight\">trwałą mocą duchową</span>. Po użyciu tej zdolności zyskujesz premię do <span class=\"highlight\">szybkości ruchu</span> i utrzymujesz pełną szybkość przy ataku.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "ImbuedTechPower": {
+    "label": "Moc duchowa nasyconej zdolności",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej nasyconej zdolności"
+   },
+   "FireRateBonus": {
+    "label": "Premia do szybkostrzelności",
+    "postfix": "%",
+    "postvalue": "premii do szybkostrzelności"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Czas trwania szybkości ruchu",
+    "postfix": " s",
+    "postvalue": "premii do szybkości ruchu"
+   }
+  }
+ },
+ "upgrade_suppressor": {
+  "name": "Tłumiciel",
+  "desc": "Gdy zadajesz {g:citadel_inline_attribute:'SpiritDamage'} wrogom, to redukujesz także ich <span class=\"highlight\">szybkostrzelność</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "FireRateSlow": {
+    "label": "Szybkostrzelność",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   }
+  }
+ },
+ "upgrade_quick_silver": {
+  "name": "Rtęciowe Przeładowanie",
+  "desc": "Po użyciu twoja nasycona zdolność zadaje {g:citadel_inline_attribute:'BonusSpiritDamage'}, przyznaje ci {g:citadel_inline_attribute:'BonusFireRate'} oraz <span class=\"highlight\">przeładowuje magazynek</span>. Premie skalują się wraz z upływem czasu i osiągają maksymalny efekt po zakończeniu czasu odnowienia.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "BuffDuration": {
+    "label": "Czas trwania wzmocnienia",
+    "postfix": " s",
+    "postvalue": "wzmocnienia"
+   },
+   "Damage": {
+    "label": "Obrażenia",
+    "postvalue": "pkt. obrażeń"
+   },
+   "AmmoReloadPercent": {
+    "label": "Przeładowane naboje",
+    "postfix": "%",
+    "postvalue": "przeładowanych nabojów"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Czas naładowania",
+    "postfix": " s",
+    "postvalue": "czasu naładowania"
+   }
+  }
+ },
+ "upgrade_ethereal_bullets": {
+  "name": "Merkuryczne Magnum",
+  "desc": "Po użyciu twoja nasycona zdolność zadaje {g:citadel_inline_attribute:'BonusSpiritDamage'}, przyznaje ci {g:citadel_inline_attribute:'BonusFireRate'} oraz <span class=\"highlight\">przeładowuje magazynek</span>. Premie skalują się wraz z upływem czasu i osiągają maksymalny efekt po zakończeniu czasu odnowienia. Do momentu kolejnego przeładowania <span class=\"highlight\">naboje zadają {g:citadel_inline_attribute:'BonusSpiritDamage'}</span> zależne od twojej mocy duchowej.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "BuffDuration": {
+    "label": "Czas trwania wzmocnienia",
+    "postfix": " s",
+    "postvalue": "wzmocnienia"
+   },
+   "Damage": {
+    "label": "Obrażenia",
+    "postvalue": "pkt. obrażeń"
+   },
+   "AmmoReloadPercent": {
+    "label": "Przeładowane naboje",
+    "postfix": "%",
+    "postvalue": "przeładowanych nabojów"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Czas naładowania",
+    "postfix": " s",
+    "postvalue": "czasu naładowania"
+   },
+   "BulletsBonusMagicDamage": {
+    "label": "Bazowe obrażenia od nabojów",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "bazowych obrażeń od nabojów"
+   },
+   "BonusClipSizePercent": {
+    "label": "Maksymalna amunicja",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "maks. sztuk amunicji"
+   }
+  }
+ },
+ "upgrade_intensifying_clip": {
+  "name": "Potęgujący Magazynek",
+  "desc": "Zwiększa <span class=\"highlight\">obrażenia od broni</span> przy ciągłym oddawaniu strzałów z broni.",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Maksymalna amunicja",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "maks. sztuk amunicji"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "ShootDurationForMax": {
+    "label": "Czas do maksymalnych obrażeń",
+    "postfix": " s",
+    "postvalue": "czasu do maks. obrażeń"
+   },
+   "BaseAttackDamagePercentAtMaxDuration": {
+    "label": "Maksymalne obrażenia od broni",
+    "postfix": "%",
+    "postvalue": "maks. obrażeń od broni"
+   }
+  }
+ },
+ "upgrade_reinforcing_casings": {
+  "name": "Rosnąca Odporność",
+  "desc": "Przyznaje <span class=\"highlight\">odporność na naboje</span>, gdy twoje naboje trafiają bohatera. <span class=\"highlight\">Każdy strzał może przyznać tylko jedną kumulację.</span>",
+  "labels": {
+   "WeaponPower": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "pkt. obrażeń od broni"
+   },
+   "MaxArmorStacks": {
+    "label": "Maksymalna odporność na naboje",
+    "postfix": "%",
+    "postvalue": "maksymalnej odporności na naboje"
+   },
+   "BulletResistPerStack": {
+    "label": "Odporność na naboje za kumulację",
+    "postfix": "%",
+    "postvalue": "odporności na naboje za kumulację"
+   },
+   "BulletResistDuration": {
+    "label": "Czas trwania kumulacji",
+    "postfix": " s",
+    "postvalue": "czasu trwania kumulacji"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "BonusClipSizePercent": {
+    "label": "Maksymalna amunicja",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "maks. sztuk amunicji"
+   }
+  }
+ },
+ "upgrade_blitz_bullets": {
+  "name": "Szybka Salwa",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   }
+  }
+ },
+ "upgrade_veil_walker": {
+  "name": "Wędrowiec Woalu",
+  "desc": "Przejście przez <span class=\"highlight\">kosmiczny woal</span> przyznaje ci <span class=\"highlight\">niewidzialność</span>, <span class=\"highlight\">leczenie</span> oraz zwiększoną <span class=\"highlight\">szybkość ruchu</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "InvisFadeToDuration": {
+    "label": "Czas zanikania",
+    "postfix": " s",
+    "postvalue": "czasu zanikania"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Szybkość sprintu po użyciu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu po użyciu"
+   },
+   "SpottedRadius": {
+    "label": "Promień dostrzeżenia",
+    "postfix": " m",
+    "postvalue": "promienia dostrzeżenia"
+   },
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "SpiritPower": {
+    "label": "Moc duchowa",
+    "prefix": "+",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "InvisDuration": {
+    "label": "Czas trwania niewidzialności",
+    "postfix": " s",
+    "postvalue": "niewidzialności"
+   }
+  }
+ },
+ "upgrade_vex_barrier": {
+  "name": "Bariera Reaktywna",
+  "desc": "Zyskaj <span class=\"highlight\">barierę</span>, gdy zostaniesz <span class=\"highlight\">ogłuszony, skuty, unieruchomiony, uśpiony lub uciszony</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Bariera",
+    "postvalue": "pkt. bariery"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   }
+  }
+ },
+ "upgrade_auto_cleanse": {
+  "name": "Nieugięty",
+  "desc": "Kolejne <span class=\"highlight\">ogłuszenie, skucie, unieruchomienie, uśpienie, uciszenie lub przerażenie</span> zostanie automatycznie oczyszczone. Następnie zyskujesz <span class=\"highlight\">barierę</span>, a wszystkie twoje <span class=\"highlight\">czasy odnowienia zdolności</span> zostają skrócone o {s:CooldownReductionOnProc}%.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "BulletResist": {
+    "label": "Odporność na naboje",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "CooldownReductionOnProc": {
+    "label": "Skrócenie odnowienia",
+    "prefix": "{s:sign}",
+    "postfix": " s",
+    "postvalue": "skrócenia odnowienia"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Bariera",
+    "postvalue": "pkt. bariery"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   }
+  }
+ },
+ "upgrade_medic_bullets": {
+  "name": "Strzał Witalności",
+  "desc": "Twój kolejny nabój <span class=\"highlight\">uleczy cię</span> w zależności od trafionego celu.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "Radius": {
+    "label": "Promień",
+    "postfix": " m",
+    "postvalue": "promienia"
+   },
+   "ProcChance": {
+    "label": "Szansa na aktywację",
+    "postfix": "%",
+    "postvalue": "szansy na aktywację"
+   },
+   "HealFromHero": {
+    "label": "Leczenie od bohaterów",
+    "postvalue": "pkt. leczenia od bohaterów"
+   },
+   "HealFromNPC": {
+    "label": "Leczenie od NPC / kul",
+    "postvalue": "pkt. leczenia od NPC / kul"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   }
+  }
+ },
+ "upgrade_titan_round": {
+  "name": "Tytaniczny Magazynek",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Maksymalna amunicja",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "maks. sztuk amunicji"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   }
+  }
+ },
+ "upgrade_split_shot": {
+  "name": "Rozszczepiony Strzał",
+  "desc": "Spraw, by twoja broń oddawała <span class=\"highlight\">serię wielu strzałów</span>. <br><br>Trafienie więcej niż 1 bohatera na atak przyzna <span class=\"highlight\">kumulującą się premię do obrażeń od broni</span>. <br><br><span class=\"diminish\">Cele mogą zostać trafione tylko raz na serię strzałów</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "BonusShotsDuration": {
+    "label": "Czas trwania wzmocnienia",
+    "postfix": " s",
+    "postvalue": "wzmocnienia"
+   },
+   "BulletSplitShot": {
+    "label": "Seria wielu strzałów",
+    "postvalue": "strzałów jednocześnie"
+   },
+   "WeaponDamageBonusDuration": {
+    "label": "Czas trwania kumulacji",
+    "postfix": " s",
+    "postvalue": "czasu trwania kumulacji"
+   },
+   "WeaponDamagePerStack": {
+    "label": "Obrażenia od broni za kumulację",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni na kumulację"
+   },
+   "MaxStacks": {
+    "label": "Maks. kumulacji",
+    "postvalue": "maks. kumulacji"
+   }
+  }
+ },
+ "upgrade_active_reload": {
+  "name": "Aktywne Przeładowanie",
+  "desc": "Podczas przeładowania naciśnięcie {g:citadel_binding:'Reload'} podczas wyróżnionej części <span class=\"highlight\">natychmiastowo zakończy przeładowanie</span> i przyzna ci <span class=\"highlight\">szybkostrzelność</span>, <span class=\"highlight\">kradzież życia z nabojów</span> oraz <span class=\"highlight\">szybkość ruchu</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "BulletLifestealPercent": {
+    "label": "Kradzież życia z nabojów",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "kradzieży życia z nabojów"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "BonusClipSizePercent": {
+    "label": "Maksymalna amunicja",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "maks. sztuk amunicji"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   }
+  }
+ },
+ "upgrade_magic_carpet": {
+  "name": "Magiczny Dywan",
+  "desc": "Przyzwij magiczny dywan, na którym <span class=\"highlight\">odlecisz</span>. Podczas lotu jesteś niewrażliwy na spowolnienia, a wykonanie dowolnego działania usunie dywan. <span class=\"diminish\"><br>Podczas przyzywania dywanu nie można używać zdolności</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "SummonDuration": {
+    "label": "Czas przyzywania",
+    "postfix": " s",
+    "postvalue": "czasu przyzywania"
+   },
+   "FlyMoveSpeed": {
+    "label": "Premia do szybkości lotu",
+    "prefix": "+",
+    "postfix": " m/s",
+    "postvalue": "premii do szybkości lotu"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Czas trwania zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "czasu trwania zdolności"
+   },
+   "AirControlPercent": {
+    "label": "Kontrola w powietrzu",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "kontroli w powietrzu"
+   },
+   "GravityScale": {
+    "label": "Skala grawitacji",
+    "postfix": "%",
+    "postvalue": "skali grawitacji"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_spirit_burn": {
+  "name": "Duchowe Spalenie",
+  "desc": "Zadanie wrogowi znacznych <panel class=\"InlineAttributeIcon SpiritDamage replacechar=\"_\"><span class=\"InlineAttributeName SpiritDamage\">obrażeń duchowych</span> w ciągu {s:DamageThresholdDuration} s wywołuje eksplozję, która zadaje mu obrażenia i go podpala. Podpaleni wrogowie otrzymują obrażenia okresowe, a działające na nich leczenie zostaje osłabione.<br><span class=\"diminish\">Czas odnowienia jest liczony oddzielnie dla każdego wroga, więc dany cel można podpalić tylko raz na cykl. Zadaje o połowę mniejsze obrażenia celom innym niż bohaterowie.</span>",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Zasięg zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zasięgu zdolności"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Promień",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "promienia"
+   },
+   "DamageThreshold": {
+    "label": "Próg obrażeń",
+    "postvalue": "pkt. obr. do aktywacji"
+   },
+   "ExplosionDamage": {
+    "label": "Obrażenia od eksplozji",
+    "postvalue": "pkt. obrażeń od eksplozji"
+   },
+   "ExplosionRadius": {
+    "label": "Promień eksplozji",
+    "postfix": " m",
+    "postvalue": "promienia eksplozji"
+   },
+   "DPS": {
+    "label": "Obrażenia na sekundę",
+    "postvalue": "pkt. obrażeń na sekundę"
+   },
+   "DebuffDuration": {
+    "label": "Czas trwania osłabienia",
+    "postfix": " s",
+    "postvalue": "osłabienia"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Otrzymywane leczenie",
+    "postfix": "%",
+    "postvalue": "otrzymywanego leczenia"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Otrzymywane leczenie",
+    "postfix": "%",
+    "postvalue": "otrzymywanego leczenia"
+   },
+   "ImmunityDuration": {
+    "label": "Czas trwania niewrażliwości",
+    "postfix": " s",
+    "postvalue": "niewrażliwości"
+   }
+  }
+ },
+ "upgrade_ultimate_burst": {
+  "name": "Zwój Błyskawicy",
+  "desc": "Obrażenia z twojej zdolności ostatecznej nakładają {g:citadel_inline_attribute:'Stun'} oraz zadają {g:citadel_inline_attribute:'BonusSpiritDamage'} po krótkim opóźnieniu.</span>",
+  "sections": {
+   "upgrade_ultimate_burst_desc": "Obrażenia z twojej zdolności ostatecznej nakładają {g:citadel_inline_attribute:'Stun'} oraz zadają {g:citadel_inline_attribute:'BonusSpiritDamage'} po krótkim opóźnieniu.</span>",
+   "upgrade_ultimate_burst_hint": "<span class=\"diminish\">Ten efekt może zostać aktywowany tylko raz na cel na jedną zdolność ostateczną.</span>",
+   "upgrade_ultimate_burst_upgrade": "<span class=\"highlight\">Efekty Mistycznego Spowolnienia</span>"
+  },
+  "labels": {
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "Damage": {
+    "label": "Obrażenia",
+    "postvalue": "pkt. obrażeń"
+   },
+   "SlowPercent": {
+    "label": "Szybkość ruchu",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkości ruchu"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "StunDuration": {
+    "label": "Czas trwania ogłuszenia",
+    "postfix": " s",
+    "postvalue": "ogłuszenia"
+   },
+   "DelayBeforeStun": {
+    "label": "Opóźnienie przed efektem",
+    "postfix": " s",
+    "postvalue": "opóźnienia przed efektem"
+   },
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   },
+   "MovementSpeedSlow": {
+    "label": "Szybkość ruchu po zadaniu obrażeń duchowych",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkości ruchu po zadaniu obrażeń duchowych"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Odległość zrywu",
+    "postfix": "%",
+    "postvalue": "odległości zrywu"
+   }
+  }
+ },
+ "upgrade_absorbing_armor": {
+  "name": "Wiedźmia Kolczuga",
+  "desc": "Gdy otrzymujesz spore {g:citadel_inline_attribute:'SpiritDamage'} od wroga, skracasz <span class=\"highlight\">czas odnowienia losowej zdolności</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "CooldownReductionPerHit": {
+    "label": "Skrócenie czasu odnowienia po trafieniu",
+    "postfix": " s",
+    "postvalue": "skrócenia czasu odnowienia po trafieniu"
+   },
+   "CooldownReduction": {
+    "label": "Skrócenie odnowienia zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "skrócenia odnowienia zdolności"
+   },
+   "DamageThreshold": {
+    "label": "Próg obrażeń",
+    "postvalue": "pkt. obr. do aktywacji"
+   }
+  }
+ },
+ "upgrade_healbuff": {
+  "name": "Uzdrawiające Tempo",
+  "desc": "Nakładane na siebie lub sojusznika {g:citadel_inline_attribute:'Healing'} przyznaje celowi {g:citadel_inline_attribute:'BonusFireRate'} oraz {g:citadel_inline_attribute:'BonusMoveSpeed'}.<br><br><span class=\"diminish\">Nie ma zastosowania do wrodzonej regeneracji ani pasywnej kradzieży życia od nabojów i duchowej.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "BuffDuration": {
+    "label": "Czas trwania wzmocnienia",
+    "postfix": " s",
+    "postvalue": "wzmocnienia"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "BonusHealthRegen": {
+    "label": "Regeneracja zdrowia",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji zdrowia"
+   },
+   "HealAmpCastPercent": {
+    "label": "Zapewniane leczenie",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zapewnianego leczenia"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   }
+  }
+ },
+ "upgrade_aprounds": {
+  "name": "Przebijacz Pancerza",
+  "desc": "Istnieje możliwość, że twoje naboje staną się nie do uniknięcia, <span class=\"highlight\">przebijając</span> wrogów oraz <span class=\"highlight\">ignorując ich odporność na naboje</span>.",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Prędkość nabojów",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "prędkości nabojów"
+   },
+   "ProcChance": {
+    "label": "Szansa na aktywację",
+    "postfix": "%",
+    "postvalue": "szansy na aktywację"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   }
+  }
+ },
+ "upgrade_infinite_rounds": {
+  "name": "Nieskończone Naboje",
+  "desc": "Masz <span class=\"highlight\">nieskończoną amunicję</span>.",
+  "sections": {
+   "upgrade_aprounds_desc": "Istnieje możliwość, że twoje naboje staną się nie do uniknięcia, <span class=\"highlight\">przebijając</span> wrogów oraz <span class=\"highlight\">ignorując ich odporność na naboje</span>.",
+   "upgrade_infinite_rounds_desc": "Masz <span class=\"highlight\">nieskończoną amunicję</span>."
+  },
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Prędkość nabojów",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "prędkości nabojów"
+   },
+   "ProcChance": {
+    "label": "Szansa na aktywację",
+    "postfix": "%",
+    "postvalue": "szansy na aktywację"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   }
+  }
+ },
+ "upgrade_deflecting_armor": {
+  "name": "Pancerz Płytowy",
+  "desc": "Zyskaj szanse na odbicie nadlatujących nabojów, zapobiegając wszystkim <panel class=\\\"InlineAttributeIcon WeaponDamage\\\" replacechar=\\\"_\\\"><span class=\\\"InlineAttributeName WeaponDamage\\\">obrażeniom od broni</span> lub na powstrzymanie <span class=\"highlight\">efektów po trafieniu</span> od nabojów.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "DeflectionPercent": {
+    "label": "Szanse na odbicie",
+    "postfix": "%",
+    "postvalue": "szansy na odbicie"
+   },
+   "BulletProcDeflectionPercent": {
+    "label": "Szanse na powstrzymanie efektu po trafieniu",
+    "postfix": "%",
+    "postvalue": "szansy na powstrzymanie efektu po trafieniu"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_spellbreaker": {
+  "name": "Łamacz Czarów",
+  "desc": "Następnym razem, gdy otrzymasz spore {g:citadel_inline_attribute:'SpiritDamage'}, zostaną one znacząco zredukowane.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "TechResist": {
+    "label": "Odporność duchowa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności duchowej"
+   },
+   "StatusResistancePercent": {
+    "label": "Odporność na osłabienia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na osłabienia"
+   },
+   "DamageThreshold": {
+    "label": "Próg obrażeń",
+    "postvalue": "pkt. obr. do aktywacji"
+   },
+   "SpiritDamageReductionProc": {
+    "label": "Redukcja obrażeń duchowych",
+    "postfix": "%",
+    "postvalue": "redukcji obrażeń duchowych"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_juggernaut": {
+  "name": "Niszczyciel",
+  "desc": "<span class=\"highlight\">Szybkostrzelność</span> wrogów, którzy cię postrzelą, zostaje spowolniona.",
+  "labels": {
+   "MeleeResistPercent": {
+    "label": "Odporność na atak wręcz",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na atak wręcz"
+   },
+   "SlowResistancePercent": {
+    "label": "Odporność na spowolnienie",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na spowolnienie"
+   },
+   "FireRateSlow": {
+    "label": "Szybkostrzelność",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "BonusHealthRegen": {
+    "label": "Regeneracja zdrowia",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji zdrowia"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "FireRateSlowDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   }
+  }
+ },
+ "upgrade_enchanted_holsters": {
+  "name": "Czaromiot",
+  "desc": "Za każdym razem, gdy podczas walki użyjesz zdolności lub przedmiotu, zyskaj kumulującą się premię do szybkostrzelności i szybkości przeładowywania.<br><span class=\"diminish\">Każda kumulacja odświeża czas trwania.</span>",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Skrócenie odnowienia zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "skrócenia odnowienia zdolności"
+   },
+   "BonusFireRate": {
+    "label": "Szybkostrzelność",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności"
+   },
+   "ReloadSpeedMultipler": {
+    "label": "Czas przeładowania",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "czasu przeładowania"
+   },
+   "BuffDuration": {
+    "label": "Czas trwania wzmocnienia",
+    "postfix": " s",
+    "postvalue": "wzmocnienia"
+   },
+   "MaxStacks": {
+    "label": "Maks. kumulacji",
+    "postvalue": "maks. kumulacji"
+   }
+  }
+ },
+ "upgrade_weapon_backstabber": {
+  "name": "Prześladowca",
+  "desc": "Zadawanie <panel class=\"InlineAttributeIcon WeaponDamage\" replacechar=\"_\"><span class=\"InlineAttributeName WeaponDamage\">obrażeń od broni</span> na bliskim dystansie otwiera ranę i przyznaje ci {g:citadel_inline_attribute:'BonusMoveSpeed'}.<br><br>Zranieni wrogowie otrzymują {g:citadel_inline_attribute:'SpiritDPS'}, mają mniejszą {g:citadel_inline_attribute:'BulletResist'} oraz są ujawniani <span class=\"highlight\">przez ściany</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "DPS": {
+    "label": "Obrażenia na sekundę",
+    "postvalue": "pkt. obrażeń na sekundę"
+   },
+   "ProcRadius": {
+    "label": "Bliski zasięg",
+    "postfix": " m",
+    "postvalue": "bliskiego zasięgu"
+   },
+   "DebuffRadius": {
+    "label": "Dodatkowy promień",
+    "postfix": " m",
+    "postvalue": "dodatkowego promienia"
+   },
+   "BulletResistReduction": {
+    "label": "Odporność na naboje",
+    "postfix": "%",
+    "postvalue": "odporności na naboje"
+   },
+   "DebuffDuration": {
+    "label": "Czas trwania osłabienia",
+    "postfix": " s",
+    "postvalue": "osłabienia"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "ReduceFootstepSound": {
+    "label": "Odległość dźwięku kroków",
+    "postfix": "%",
+    "postvalue": "odległości dźwięku kroków"
+   }
+  }
+ },
+ "upgrade_express_shot": {
+  "name": "Ekspresowy Strzał",
+  "desc": "Twój kolejny atak <span class=\"highlight\">wystrzeli podwójnie</span> w krótkim odstępie. Podwójny atak ma większą prędkość nabojów, <span class=\"highlight\">zwiększone obrażenia</span> oraz zużywa dodatkową amunicję.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Prędkość nabojów",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "prędkości nabojów"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "ProcAmmoConsumed": {
+    "label": "Zużywana dodatkowa amunicja",
+    "postvalue": "zużywanej dodatkowej amunicji"
+   },
+   "ProcBulletVelocity": {
+    "label": "Prędkość nabojów",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "prędkości nabojów"
+   },
+   "ProcBaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "ProcBaseAttackDamagePercentAltFire": {
+    "label": "Obrażenia od ataku alternatywnego",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od ataku alternatywnego"
+   }
+  }
+ },
+ "upgrade_icarus_wings": {
+  "name": "Skrzydła Serafina",
+  "desc": "Będąc w powietrzu, zadajesz więcej obrażeń i otrzymujesz zmniejszone obrażenia. Pozwala na <span class=\"highlight\">nieograniczone</span> powietrzne zrywy i skoki.",
+  "labels": {
+   "AirBonusDamageGiven": {
+    "label": "Obrażenia w powietrzu",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "pkt. obrażeń w powietrzu"
+   },
+   "AirBonusDamageTaken": {
+    "label": "Otrzymane obrażenia w powietrzu",
+    "postfix": "%",
+    "postvalue": "pkt. otrzymanych obrażeń w powietrzu"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Regeneracja wytrzymałości",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "regeneracji wytrzymałości"
+   },
+   "GravityScale": {
+    "label": "Skala grawitacji",
+    "postfix": "%",
+    "postvalue": "skali grawitacji"
+   },
+   "AirControlPercent": {
+    "label": "Kontrola w powietrzu",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "kontroli w powietrzu"
+   },
+   "AirControlAccelPercent": {
+    "label": "Przyspieszenie w powietrzu",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "przyspieszenia w powietrzu"
+   }
+  }
+ },
+ "upgrade_mystical_piano": {
+  "name": "Mistyczne Pianino",
+  "desc": "Po krótkim opóźnieniu przeciwnicy na wskazanym obszarze zostają ogłuszeni i tracą wytrzymałość. Po ogłuszeniu będą tymczasowo oszołomieni.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "AbilityCastDelay": {
+    "label": "Opóźnienie rzutu",
+    "postfix": " s",
+    "postvalue": "opóźnienia rzutu"
+   },
+   "StunDelay": {
+    "label": "Opóźnienie ogłuszenia",
+    "postfix": " s",
+    "postvalue": "opóźnienia ogłuszenia"
+   },
+   "StunDuration": {
+    "label": "Czas trwania ogłuszenia",
+    "postfix": " s",
+    "postvalue": "ogłuszenia"
+   },
+   "DazeDuration": {
+    "label": "Czas trwania oszołomienia",
+    "postfix": " s",
+    "postvalue": "czasu trwania oszołomienia"
+   },
+   "Radius": {
+    "label": "Promień",
+    "postfix": " m",
+    "postvalue": "promienia"
+   }
+  }
+ },
+ "upgrade_nullification_aura": {
+  "name": "Unicestwiająca Salwa",
+  "desc": "Usuwa wszelkie wzmocnienia oraz zapobiega użyciu wytrzymałości i leczeniu na wrogach.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "SpreadDuration": {
+    "postfix": " s"
+   },
+   "EndRadius": {
+    "label": "Promień końcowy",
+    "postfix": " m",
+    "postvalue": "promienia końcowego"
+   },
+   "Damage": {
+    "label": "Obrażenia",
+    "postvalue": "pkt. obrażeń"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "StatusResistancePercent": {
+    "label": "Odporność na osłabienia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na osłabienia"
+   }
+  }
+ },
+ "upgrade_celestial_guidance": {
+  "name": "Niebiańskie Błogosławieństwo",
+  "desc": "Nakłada niezwykle silne oczyszczenie, które orzeźwia wszystkich sojuszników.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "MinHeal": {
+    "label": "Minimalne leczenie",
+    "postvalue": "pkt. minimalnego leczenia"
+   },
+   "HealPercentAmount": {
+    "label": "Wartość leczenia",
+    "postfix": "%",
+    "postvalue": "leczenia"
+   },
+   "Radius": {
+    "label": "Promień",
+    "postfix": " m",
+    "postvalue": "promienia"
+   },
+   "BuffDuration": {
+    "label": "Czas trwania wzmocnienia",
+    "postfix": " s",
+    "postvalue": "wzmocnienia"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Regeneracja wytrzymałości",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "regeneracji wytrzymałości"
+   },
+   "BuffMoveSpeedBonus": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   }
+  }
+ },
+ "upgrade_eternal_gift": {
+  "name": "Wieczny Dar",
+  "desc": "Okresowo zyskujesz losową trwałą premię do statystyk.",
+  "sections": {
+   "upgrade_eternal_gift_desc": "Okresowo zyskujesz losową trwałą premię do statystyk.",
+   "upgrade_eternal_gift_respawn_desc": "Skraca czas odrodzenia po następnej śmierci."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "RespawnTime": {
+    "label": "Czas odrodzenia",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "czssu odrodzenia"
+   },
+   "BuffFrequency": {
+    "label": "Częstotliwość premii",
+    "postfix": " s",
+    "postvalue": "częstotliwości premii"
+   }
+  }
+ },
+ "upgrade_patrons_blessing": {
+  "name": "Pozazmysłowe Przewodnictwo",
+  "desc": "Zapewnia tobie i sojusznikom silną aurę duchową. Ma mniejsze działanie na sojusznikach.",
+  "sections": {
+   "upgrade_patrons_blessing_desc": "Zapewnia tobie i sojusznikom silną aurę duchową. Ma mniejsze działanie na sojusznikach.",
+   "upgrade_patrons_blessing_proc_desc": "Zadanie znacznych <span class=\"highlight\">obrażeń</span> wrogowi w ciągu {s:DamageThresholdDuration} s powoduje leczenie ciebie i pobliskich sojuszników."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "Radius": {
+    "label": "Promień",
+    "postfix": " m",
+    "postvalue": "promienia"
+   },
+   "TechRangeMultiplier": {
+    "label": "Zasięg zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zasięgu zdolności"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Promień",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "promienia"
+   },
+   "CooldownReduction": {
+    "label": "Skrócenie odnowienia zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "skrócenia odnowienia zdolności"
+   },
+   "AllyPercentage": {
+    "label": "Skuteczność na sojusznikach",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "skuteczności na sojusznikach"
+   },
+   "HealAmount": {
+    "label": "Wartość leczenia",
+    "postvalue": "pkt. leczenia"
+   },
+   "HealRadius": {
+    "label": "Promień leczenia",
+    "postfix": " m",
+    "postvalue": "promienia leczenia"
+   },
+   "DamageThreshold": {
+    "label": "Próg obrażeń",
+    "postvalue": "pkt. obr. do aktywacji"
+   }
+  }
+ },
+ "upgrade_eldritch_shot": {
+  "name": "Nawiedzony Strzał",
+  "desc": "Twój następny nabój nakłada potężne osłabienie zmniejszające zadawane przez wroga obrażenia, leczenie i szybkość ruchu. Zadaje również {g:citadel_inline_attribute:'BonusSpiritDamage'} pkt. obrażeń na podstawie aktualnego poziomu zdrowia celu.<br><br>Nabój jest większy i przebija cele.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "Radius": {
+    "label": "Promień",
+    "postfix": " m",
+    "postvalue": "promienia"
+   },
+   "ProcChance": {
+    "label": "Szansa na aktywację",
+    "postfix": "%",
+    "postvalue": "szansy na aktywację"
+   },
+   "ProcCooldown": {
+    "label": "Maksymalna częstotliwość",
+    "postfix": " s",
+    "postvalue": "maksymalnej częstotliwości"
+   },
+   "BulletRadius": {
+    "label": "Promień naboju",
+    "postfix": " m",
+    "postvalue": "promienia naboju"
+   },
+   "DebuffDuration": {
+    "label": "Czas trwania osłabienia",
+    "postfix": " s",
+    "postvalue": "osłabienia"
+   },
+   "HealthPctDamage": {
+    "label": "Obecne zdrowie jako obrażenia",
+    "postfix": "%",
+    "postvalue": "obecnego zdrowia jako obr."
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Kara do obrażeń",
+    "postfix": "%",
+    "postvalue": "kary do obrażeń"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Otrzymywane leczenie",
+    "postfix": "%",
+    "postvalue": "otrzymywanego leczenia"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Otrzymywane leczenie",
+    "postfix": "%",
+    "postvalue": "otrzymywanego leczenia"
+   },
+   "MovementSpeedSlow": {
+    "label": "Szybkość ruchu",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "szybkości ruchu"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Odległość zrywu",
+    "postfix": "%",
+    "postvalue": "odległości zrywu"
+   }
+  }
+ },
+ "upgrade_cloak_of_opportunity": {
+  "name": "Opończa Okazji",
+  "desc": "Zablokuj kolejne osłabienie, które nałożyłoby <span class=\"highlight\">blokadę ruchu, ogłuszenie, skucie, unieruchomienie, sen lub przerażenie</span> i stań się <span class=\"highlight\">nie do powstrzymania</span>. Zyskaj również <span class=\"highlight\">barierę</span> oraz {g:citadel_inline_attribute:'BonusMoveSpeed'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "CombatBarrier": {
+    "label": "Bariera",
+    "postvalue": "pkt. bariery"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "BuffDuration": {
+    "label": "Czas trwania wzmocnienia",
+    "postfix": " s",
+    "postvalue": "wzmocnienia"
+   },
+   "StatusImmuneDuration": {
+    "label": "Czas trwania bycia nie do powstrzymania",
+    "postfix": " s",
+    "postvalue": "czasu trwania bycia nie do powstrzymania"
+   }
+  }
+ },
+ "upgrade_runed_gauntlets": {
+  "name": "Runiczne Rękawice",
+  "desc": "Za każdym razem, gdy trafisz mocnym atakiem wręcz, twoje czasy odnowienia zostają skrócone.",
+  "sections": {
+   "upgrade_runed_gauntlets_parry_desc": "Przebija się przez parowanie.",
+   "upgrade_runed_gauntlets_desc": "Za każdym razem, gdy trafisz mocnym atakiem wręcz, twoje czasy odnowienia zostają skrócone."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "MeleeDistanceScale": {
+    "label": "Dystans mocnego ataku wręcz",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "dystansu mocnego ataku wręcz"
+   },
+   "MeleeResistPercent": {
+    "label": "Odporność na atak wręcz",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "odporności na atak wręcz"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Obrażenia wręcz",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń wręcz"
+   },
+   "CooldownReductionOnHitMin": {
+    "label": "Minimalna redukcja",
+    "postfix": " s",
+    "postvalue": "minimalnej redukcji"
+   },
+   "CooldownReductionOnHitPct": {
+    "label": "Skrócenie czasu odnowienia po trafieniu",
+    "postfix": "%",
+    "postvalue": "skrócenia czasu odnowienia po trafieniu"
+   }
+  }
+ },
+ "upgrade_electric_slippers": {
+  "name": "Elektryczne Kapcie",
+  "desc": "Podczas ślizgu unikasz nabojów, masz zwiększoną szybkostrzelność i zadajesz obrażenia wrogom wokół siebie. <span class=\"diminish\"><br><br>Czas odnowienia jest osobny dla każdego celu.</span>",
+  "labels": {
+   "Radius": {
+    "label": "Promień",
+    "postfix": " m",
+    "postvalue": "promienia"
+   },
+   "ProcCooldown": {
+    "label": "Maksymalna częstotliwość",
+    "postfix": " s",
+    "postvalue": "maksymalnej częstotliwości"
+   },
+   "Damage": {
+    "label": "Obrażenia",
+    "postvalue": "pkt. obrażeń"
+   },
+   "SlideScale": {
+    "label": "Dystans ślizgu",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "dystansu ślizgu"
+   },
+   "EvasionWhileSliding": {
+    "label": "Szansa na unik podczas ślizgu",
+    "postfix": "%",
+    "postvalue": "szansy na unik podczas ślizgu"
+   },
+   "Stamina": {
+    "label": "Wytrzymałość",
+    "prefix": "{s:sign}",
+    "postvalue": "wytrzymałości"
+   },
+   "FireRateWhileSliding": {
+    "label": "Szybkostrzelność podczas ślizgu",
+    "postfix": "%",
+    "postvalue": "szybkostrzelności podczas ślizgu"
+   }
+  }
+ },
+ "upgrade_prism_blast": {
+  "name": "Pryzmatyczny Wybuch",
+  "desc": "Przechodzisz w stan pustki i stajesz się <span class=\"highlight\">nieobieralny za cel i nietykalny</span> na krótki czas, w którym wokół ciebie strzelają i obracają się lasery.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "BeamLength": {
+    "label": "Długość wiązki",
+    "postfix": " m",
+    "postvalue": "długości wiązki"
+   },
+   "BeamWidth": {
+    "label": "Szerokość wiązki",
+    "postfix": " m",
+    "postvalue": "szerokości wiązki"
+   },
+   "DPS": {
+    "label": "Obrażenia na sekundę",
+    "postvalue": "pkt. obrażeń na sekundę"
+   },
+   "FloatMoveSpeed": {
+    "label": "Szybkość unoszenia się",
+    "postfix": " m/s",
+    "postvalue": "szybkości unoszenia się"
+   }
+  }
+ },
+ "upgrade_unstable_concoction": {
+  "name": "Niestabilny Wywar",
+  "desc": "Wypij wywar, który sprawia, że jesteś <span class=\"highlight\">nie do powstrzymania</span> oraz przyznaje ci <span class=\"highlight\">szybkość, zdrowie, moc duchową i obrażenia od broni</span>. Po krótkim czasie <span class=\"highlight\">umierasz i eksplodujesz</span>, ogłuszając pobliskich wrogów i zadając obrażenia zależne od twojego maksymalnego zdrowia. Śmierć w ten sposób skraca czas odrodzenia o <span class=\"highlight\">{s:RespawnTimeMod}%</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "TechPower": {
+    "label": "Moc duchowa",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej"
+   },
+   "BonusMoveSpeed": {
+    "label": "Szybkość ruchu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości ruchu"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "MaxHPDamage": {
+    "label": "Maksymalne zdrowie jako obrażenia",
+    "postfix": "%",
+    "postvalue": "maks. zdrowia jako obr."
+   },
+   "StunDuration": {
+    "label": "Czas trwania ogłuszenia",
+    "postfix": " s",
+    "postvalue": "ogłuszenia"
+   },
+   "Radius": {
+    "label": "Promień",
+    "postfix": " m",
+    "postvalue": "promienia"
+   }
+  }
+ },
+ "upgrade_shivas_bracelet": {
+  "name": "Odmrażające Oczarowanie",
+  "desc": "Nasycona zdolność ma <span class=\"highlight\">krótszy czas odnowienia</span> oraz zyskuje <span class=\"highlight\">moc duchową</span>. Gdy ta zdolność zadaje obrażenia, <span class=\"highlight\">zamraża cel</span> oraz zadaje <span class=\"highlight\">dodatkowe obrażenia</span>. <span class=\"diminish\"><br><br>Czas odnowienia jest osobny dla każdego celu.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "ImbuedCooldownReduction": {
+    "label": "Redukcja odnowienia nasyconej zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "redukcji odnowienia nasyconej zdolności"
+   },
+   "ImbuedTechPower": {
+    "label": "Moc duchowa nasyconej zdolności",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. mocy duchowej nasyconej zdolności"
+   },
+   "Damage": {
+    "label": "Obrażenia",
+    "postvalue": "pkt. obrażeń"
+   },
+   "FreezeDuration": {
+    "label": "Czas trwania zamrożenia",
+    "postfix": " s",
+    "postvalue": "czasu trwania zamrożenia"
+   }
+  }
+ },
+ "upgrade_shadow_strike": {
+  "name": "Cieniste Uderzenie",
+  "desc": "Stań się <span class=\"highlight\">niewidzialny</span> po <span class=\"highlight\">użyciu wytrzymałości</span>. Niewidzialność nie ma zasięgu wykrycia, a wykonanie <span class=\"highlight\">ataku wręcz</span> w tym czasie <span class=\"highlight\">ukradnie odporność na naboje i duchową</span> celu oraz nałoży na niego <span class=\"highlight\">obrażenia okresowe</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Czas trwania niewidzialności",
+    "postfix": " s",
+    "postvalue": "niewidzialności"
+   },
+   "InvisFadeToDuration": {
+    "label": "Czas zanikania",
+    "postfix": " s",
+    "postvalue": "czasu zanikania"
+   },
+   "ResistStealAmount": {
+    "label": "Kradziona odporność",
+    "postfix": "%",
+    "postvalue": "kradzionej odporności"
+   },
+   "DPS": {
+    "label": "Obrażenia na sekundę",
+    "postvalue": "pkt. obrażeń na sekundę"
+   },
+   "MaxStacks": {
+    "label": "Maks. kumulacji",
+    "postvalue": "maks. kumulacji"
+   },
+   "StealDuration": {
+    "label": "Czas trwania kradzieży",
+    "postfix": " s",
+    "postvalue": "czasu trwania kradzieży"
+   },
+   "Stamina": {
+    "label": "Wytrzymałość",
+    "prefix": "{s:sign}",
+    "postvalue": "wytrzymałości"
+   },
+   "BonusHealth": {
+    "label": "Dodatkowe zdrowie",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. dodatkowego zdrowia"
+   }
+  }
+ },
+ "upgrade_bulletshredimbue": {
+  "name": "Zaklęcie Balistyczne",
+  "desc": "Nasyć zdolność, zwiększając jej <span class=\"highlight\">zasięg</span>. Zadanie obrażeń tą zdolnością zapewnia zwiększone <span class=\"highlight\">obrażenia od broni</span> za każde <span class=\"highlight\">trafienie unikalnego bohatera</span>. Ma zmniejszony efekt na celach innych niż bohaterowie.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Czas trwania",
+    "postfix": " s",
+    "postvalue": "czasu trwania"
+   },
+   "TechRangeMultiplier": {
+    "label": "Zasięg zdolności",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "zasięgu zdolności"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Promień",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "promienia"
+   },
+   "WeaponPowerPerStack": {
+    "label": "Obrażenia od broni za kumulację",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni na kumulację"
+   },
+   "WeaponPowerPerStackNonHero": {
+    "label": "Premia za inne cele",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "premii za inne cele"
+   },
+   "NonHeroStackLimit": {
+    "label": "Limit kumulacji na innych celach",
+    "postvalue": "maks. kumulacji na innych celach"
+   }
+  }
+ },
+ "upgrade_rechargingbullets": {
+  "name": "Odnawiający Ostrzał",
+  "desc": "Zadanie znaczących <panel class=\"InlineAttributeIcon WeaponDamage\" replacechar=\"_\"><span class=\"InlineAttributeName WeaponDamage\">obrażeń od broni</span> odnawia ładunek dla <span class=\"highlight\">każdej twojej zdolności z ładunkami</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Czas odnowienia",
+    "postfix": " s",
+    "postvalue": "czasu odnowienia"
+   },
+   "BonusClipSizePercent": {
+    "label": "Maksymalna amunicja",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "maks. sztuk amunicji"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Obrażenia od broni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "obrażeń od broni"
+   },
+   "DamageThreshold": {
+    "label": "Próg obrażeń",
+    "postvalue": "pkt. obr. do aktywacji"
+   },
+   "DamageWindow": {
+    "label": "Przedział czasowy",
+    "postfix": " s",
+    "postvalue": "przedziału"
+   }
+  }
+ },
+ "upgrade_goose_egg": {
+  "name": "Jajo Złotej Gęsi",
+  "desc": "Zjedz jajo, zyskując <span class=\"highlight\">dusze</span> oraz <span class=\"highlight\">trwałe premie</span>.<br><br>Wartość jaja zwiększa się wraz z czasem posiadania.<br><br><span class=\"diminish\">Zyskaj trwałą premię za każde {s:BonusBuffsPerGold} przechowanych dusz w momencie zjedzenia.",
+  "labels": {
+   "AbilityChannelTime": {
+    "label": "Czas trwania inkantacji",
+    "postfix": " s",
+    "postvalue": "czasu trwania inkantacji"
+   },
+   "BonusGoldPerMinute": {
+    "postvalue": "dusz na minutę"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Kara do obrażeń",
+    "postfix": "%",
+    "postvalue": "kary do obrażeń"
+   },
+   "BonusSprintSpeed": {
+    "label": "Szybkość sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "szybkości sprintu"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regeneracja poza walką",
+    "prefix": "{s:sign}",
+    "postvalue": "pkt. regeneracji poza walką"
+   }
+  }
+ }
+}

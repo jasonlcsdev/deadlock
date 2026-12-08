@@ -1,0 +1,6330 @@
+{
+ "upgrade_clip_size": {
+  "name": "Увеличенный магазин",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Макс. боезапас",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Макс. боезапас"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   }
+  }
+ },
+ "upgrade_non_player_bonus": {
+  "name": "Чудовищные патроны",
+  "labels": {
+   "NonPlayerBonusWeaponPower": {
+    "label": "Урон от оружия по всем, кроме героев",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Урон от оружия по всем, кроме героев"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   },
+   "NonPlayerBulletResist": {
+    "label": "Сопротивляемость пулям (ото всех, кроме героев)",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопротивляемость пулям (ото всех, кроме героев)"
+   }
+  }
+ },
+ "upgrade_non_player_bonus_sacrifice": {
+  "name": "Жертвенный ритуал",
+  "desc": "Вы поглощаете выбранное существо, не являющееся героем, получая <span class=\"highlight\">бонусные души в размере {s:BonusSoulsPct}%</span> и мощный долгосрочный положительный эффект.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "Урон от оружия по всем, кроме героев",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Урон от оружия по всем, кроме героев"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   },
+   "NonPlayerBulletResist": {
+    "label": "Сопротивляемость пулям (ото всех, кроме героев)",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопротивляемость пулям (ото всех, кроме героев)"
+   },
+   "BonusSoulsPct": {
+    "label": "Бонусные души",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Бонусные души"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "BonusAbilityCharges": {
+    "label": "Число зарядов умения",
+    "prefix": "{s:sign}",
+    "postvalue": "Число зарядов умения"
+   },
+   "TechRangeMultiplier": {
+    "label": "к дальности умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к дальности умений"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радиус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Радиус"
+   }
+  }
+ },
+ "upgrade_chain_lightning": {
+  "name": "Тесла-пули",
+  "desc": "У ваших выстрелов есть шанс поразить цель <span class=\"highlight\">электричеством</span>. <span class=\"highlight\">Электрический заряд</span> также отскочит на ближайшего к цели врага.",
+  "labels": {
+   "ProcCooldown": {
+    "label": "Мин. интервал срабатывания",
+    "postfix": " с.",
+    "postvalue": "Мин. интервал срабатывания"
+   },
+   "DamagePerChain": {
+    "label": "Урон от электричества",
+    "postvalue": "Урон от электричества"
+   },
+   "BonusPerChain": {
+    "label": "Урон при отскоке",
+    "postvalue": "Урон при отскоке"
+   },
+   "ChainRadius": {
+    "label": "Радиус отскока",
+    "postfix": " м",
+    "postvalue": "Радиус отскока"
+   },
+   "ProcChance": {
+    "label": "Шанс срабатывания",
+    "postfix": "%",
+    "postvalue": "Шанс срабатывания"
+   },
+   "ChainCount": {
+    "label": "Макс. отскоков",
+    "postvalue": "Макс. отскоков"
+   }
+  }
+ },
+ "upgrade_capacitor": {
+  "name": "Конденсатор",
+  "desc": "Вы выпускаете снаряд, наносящий <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}урон</span> и накладывающий сильное замедление, которое постепенно развеивается. Цель также <span class=\"highlight\">не может использовать выносливость</span>, а на её <span class=\"highlight\">предметы и умения, связанные с движением</span>, накладывается <span class=\"highlight\">безмолвие</span>.",
+  "sections": {
+   "upgrade_chain_lightning_desc": "У ваших выстрелов есть шанс поразить цель <span class=\"highlight\">электричеством</span>. <span class=\"highlight\">Электрический заряд</span> также отскочит на ближайшего к цели врага.",
+   "upgrade_capacitor_desc": "Вы выпускаете снаряд, наносящий <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}урон</span> и накладывающий сильное замедление, которое постепенно развеивается. Цель также <span class=\"highlight\">не может использовать выносливость</span>, а на её <span class=\"highlight\">предметы и умения, связанные с движением</span>, накладывается <span class=\"highlight\">безмолвие</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "ProcCooldown": {
+    "label": "Мин. интервал срабатывания",
+    "postfix": " с.",
+    "postvalue": "Мин. интервал срабатывания"
+   },
+   "DamagePerChain": {
+    "label": "Урон от электричества",
+    "postvalue": "Урон от электричества"
+   },
+   "BonusPerChain": {
+    "label": "Урон при отскоке",
+    "postvalue": "Урон при отскоке"
+   },
+   "ChainRadius": {
+    "label": "Радиус отскока",
+    "postfix": " м",
+    "postvalue": "Радиус отскока"
+   },
+   "ProcChance": {
+    "label": "Шанс срабатывания",
+    "postfix": "%",
+    "postvalue": "Шанс срабатывания"
+   },
+   "ChainCount": {
+    "label": "Макс. отскоков",
+    "postvalue": "Макс. отскоков"
+   },
+   "Damage": {
+    "label": "Урон",
+    "postvalue": "Урон"
+   },
+   "MaxSlowPercent": {
+    "label": "Макс. скорость передвижения",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Макс. скорость передвижения"
+   },
+   "SlowDuration": {
+    "label": "Длительность замедления",
+    "postfix": " с.",
+    "postvalue": "Длительность замедления"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   }
+  }
+ },
+ "upgrade_hollow_point_rounds": {
+  "name": "Разрывник",
+  "desc": "Когда у вас <span class=\"highlight\">более {s:LifeThreshold}% здоровья</span>, вы наносите дополнительный <span class=\"highlight\">урон от оружия</span>, а ваши пули снижают <span class=\"highlight\">сопротивляемость пулям</span> у врагов.",
+  "labels": {
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "BulletArmorReduction": {
+    "label": "Сопротивляемость пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "DebuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   }
+  }
+ },
+ "upgrade_pristine_emblem": {
+  "name": "Вскрывающие патроны",
+  "desc": "Повышает <span class=\"highlight\">урон от оружия</span>, наносимый врагам, у которых <span class=\"highlight\">больше {s:EnemyLifeThreshold}% здоровья</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "EnemyLifeThreshold": {
+    "postfix": "%"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Скорость пуль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорость пуль"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "BaseAttackDamagePercentBonus": {
+    "label": "Урон от оружия",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   }
+  }
+ },
+ "upgrade_high_velocity_mag": {
+  "name": "Скоростные патроны",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Скорость пуль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорость пуль"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   }
+  }
+ },
+ "upgrade_lifestrike_gauntlets": {
+  "name": "Ударная кража здоровья",
+  "desc": "Ваша следующая атака <span class=\"highlight\">ближнего боя</span> <span class=\"highlight\">лечит вас</span>. <span class=\"diminish\"><br><br>Лечение от существ, не являющихся героями, эффективно на {s:NonHeroHealPct}%. <br>Множитель времени перезарядки составляет {s:LightMeleeCooldownMult} при нанесении лёгких ударов ближнего боя.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Урон в ближнем бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Урон в ближнем бою"
+   },
+   "LifestrikeHeal": {
+    "label": "Лечение при попадании в ближнем бою",
+    "postvalue": "Лечение при попадании в ближнем бою"
+   }
+  }
+ },
+ "upgrade_melee_rebuttal": {
+  "name": "Отпор",
+  "desc": "В случае успешного <span class=\"highlight\">парирования</span> атаки вражеского героя вы <span class=\"highlight\">лечите</span> себя на объём, соответствующий парированному урону, отражаете этот урон на цель и получаете временный бонус к <span class=\"highlight\">наносимому урону</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "ParryCooldownReduction": {
+    "label": "Время перезарядки парирования",
+    "prefix": "-",
+    "postfix": " с.",
+    "postvalue": "Время перезарядки парирования"
+   },
+   "BuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "BonusDamagePercent": {
+    "label": "Доп. урон",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Доп. урон"
+   },
+   "ParrySuccessHealPercentage": {
+    "label": "Парированный урон в лечение",
+    "postfix": "%",
+    "postvalue": "парированного урона в лечение"
+   },
+   "MeleeResistPercent": {
+    "label": "Сопротивляемость в ближнем бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопротивляемость в ближнем бою"
+   }
+  }
+ },
+ "upgrade_counterspell": {
+  "name": "Контрчары",
+  "desc": "Ваше следующее парирование <span class=\"highlight\">защитит вас от урона и эффектов вражеских умений и предметов</span>. При успешном парировании умения вы получите {g:citadel_inline_attribute:'Heal'} и бонусы к <panel class=\"InlineAttributeIcon MoveSpeed\" replacechar=\"_\"><span class=\"InlineAttributeName MoveSpeed\">скорости передвижения</span> и <panel class=\"InlineAttributeIcon Spirit\" replacechar=\"_\"><span class=\"InlineAttributeName Spirit\">спиритической мощи</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "SpiritPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "+",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "BuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "SpellParryDuration": {
+    "label": "Длительность парирования заклинаний",
+    "postfix": " с.",
+    "postvalue": "Длительность парирования заклинаний"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "SpiritPowerInnate": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спирит. мощи"
+   },
+   "HealOnSuccess": {
+    "label": "Лечение",
+    "postvalue": "ед. лечения"
+   }
+  }
+ },
+ "upgrade_weighted_shots": {
+  "name": "Утяжелённые выстрелы",
+  "desc": "Ваши пули накладывают на врагов накапливаемое <span class=\"highlight\">снижение скорости передвижения</span>.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "StatusResistancePercent": {
+    "label": "Сопр. отриц. эффектам",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. отриц. эффектам"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Восстановление выносливости",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Восстановление выносливости"
+   },
+   "SlowPercent": {
+    "label": "Скорость передвижения",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Скорость передвижения"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Дальность рывка",
+    "postfix": "%",
+    "postvalue": "Дальность рывка"
+   },
+   "SlowDuration": {
+    "label": "Длительность замедления",
+    "postfix": " с.",
+    "postvalue": "Длительность замедления"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   }
+  }
+ },
+ "upgrade_close_range": {
+  "name": "Ближняя дистанция",
+  "desc": "Когда цель выстрелов находится на <span class=\"highlight\">малой дальности</span>, вы наносите больше <span class=\"highlight\">урона оружием</span>.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Урон от оружия"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Малая дальность",
+    "postfix": " м",
+    "postvalue": "Малая дальность"
+   },
+   "MeleeResistPercent": {
+    "label": "Сопротивляемость в ближнем бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопротивляемость в ближнем бою"
+   }
+  }
+ },
+ "upgrade_long_range": {
+  "name": "Дальняя дистанция",
+  "desc": "Вы наносите больше <span class=\"highlight\">урона оружием</span>, когда цель находится <span class=\"highlight\">за пределами минимальной дальности</span>.",
+  "labels": {
+   "LongRangeBonusWeaponPower": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Урон от оружия"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "Мин. дальность",
+    "postfix": " м",
+    "postvalue": "Мин. дальность"
+   },
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   },
+   "BonusAttackRangePercent": {
+    "label": "Эффективная дальность оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Эффективная дальность оружия"
+   }
+  }
+ },
+ "upgrade_slowing_bullets": {
+  "name": "Замедляющие пули",
+  "desc": "Ваши пули накладывают на врагов накапливаемое <span class=\"highlight\">снижение скорости передвижения</span>.",
+  "labels": {
+   "SlowPercent": {
+    "label": "Скорость передвижения",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Скорость передвижения"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Дальность рывка",
+    "postfix": "%",
+    "postvalue": "Дальность рывка"
+   },
+   "SlowDuration": {
+    "label": "Длительность замедления",
+    "postfix": " с.",
+    "postvalue": "Длительность замедления"
+   }
+  }
+ },
+ "upgrade_inhibitor": {
+  "name": "Ограничитель",
+  "desc": "Ваши пули накладывают на цель накапливаемый эффект, который снижает <span class=\"highlight\">наносимый ею урон</span> и <span class=\"highlight\">её лечение</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "DebuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Снижение урона",
+    "postfix": "%",
+    "postvalue": "Снижение урона"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Получаемое лечение",
+    "postfix": "%",
+    "postvalue": "к получаемому лечению"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Получаемое лечение",
+    "postfix": "%",
+    "postvalue": "к получаемому лечению"
+   }
+  }
+ },
+ "upgrade_tech_defense_shredders": {
+  "name": "Душегубные пули",
+  "desc": "Ваши пули накладывают на цель эффект, снижающий её <span class=\"highlight\">сопротивляемость спиритизму</span> и дающий вам и вашим союзникам <span class=\"highlight\">кражу здоровья жертвы спиритизмом</span>.",
+  "labels": {
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "DebuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Кража здоровья спиритизмом",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Кража здоровья спиритизмом"
+   }
+  }
+ },
+ "upgrade_dps_aura": {
+  "name": "Героическая аура",
+  "desc": "Даёт <span class=\"highlight\">сопротивляемость пулям</span> союзникам поблизости.",
+  "sections": {
+   "upgrade_dps_aura_desc": "Даёт <span class=\"highlight\">сопротивляемость пулям</span> союзникам поблизости.",
+   "upgrade_dps_aura_active_desc": "Повышает <span class=\"highlight\">{g:citadel_inline_attribute:'MoveSpeed'}</span> и <span class=\"highlight\">{g:citadel_inline_attribute:'FireRate'}</span> у вас и союзников поблизости. У <span class=\"highlight\">солдатов</span> эффект удваивается."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "Radius": {
+    "label": "радиус",
+    "postfix": " м",
+    "postvalue": "Радиус"
+   },
+   "ActiveRadius": {
+    "label": "Радиус активного эффекта",
+    "postfix": " м",
+    "postvalue": "Радиус активного эффекта"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   }
+  }
+ },
+ "upgrade_targeted_silence": {
+  "name": "Волна безмолвия",
+  "desc": "Вы выпускаете расширяющийся снаряд, который ненадолго накладывает на врагов <span class=\"highlight\">безмолвие</span> и наносит урон при попадании. <br><br><span class=\"diminish\">Безмолвие не прерывает подготавливаемые умения.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "Damage": {
+    "label": "Урон",
+    "postvalue": "Урон"
+   }
+  }
+ },
+ "upgrade_proc_silence": {
+  "name": "Глушитель",
+  "desc": "Ваши пули накладывают накапливаемое <span class=\"highlight\">безмолвие</span>. Жертвы становятся невосприимчивы к накапливанию через <span class=\"highlight\">{s:ImmunityDuration} сек.</span> после истечения действия безмолвия.",
+  "sections": {
+   "upgrade_proc_silence_debuff_desc": "Ваши пули снижают наносимый целью <span class=\"highlight\">спиритический урон</span>.",
+   "upgrade_proc_silence_desc": "Ваши пули накладывают накапливаемое <span class=\"highlight\">безмолвие</span>. Жертвы становятся невосприимчивы к накапливанию через <span class=\"highlight\">{s:ImmunityDuration} сек.</span> после истечения действия безмолвия."
+  },
+  "labels": {
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "TechDamageReduction": {
+    "label": "Уменьшение спиритического урона",
+    "postfix": "%",
+    "postvalue": "Уменьшение спиритического урона"
+   },
+   "SilenceDuration": {
+    "label": "Длительность безмолвия",
+    "postfix": " с.",
+    "postvalue": "Длительность безмолвия"
+   },
+   "DebuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "ImmunityDuration": {
+    "label": "Длит. невосприимчивости",
+    "postfix": " с.",
+    "postvalue": "Длит. невосприимчивости"
+   }
+  }
+ },
+ "upgrade_berserker": {
+  "name": "Берсерк",
+  "desc": "Повышает наносимый <span class=\"highlight\">урон от оружия</span>, когда вы получаете урон на протяжении долгого времени.",
+  "labels": {
+   "DamageDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "DamageToStack": {
+    "label": "Полученный урон в ед. эффекта",
+    "postvalue": "Полученный урон в ед. эффекта"
+   },
+   "WeaponPowerPerStack": {
+    "label": "Урон от оружия за ед. эффекта",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия за накопление"
+   },
+   "MaxStacks": {
+    "label": "Максимум ед. эффекта",
+    "postvalue": "Максимум ед. эффекта"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   }
+  }
+ },
+ "upgrade_fervor": {
+  "name": "Ярость",
+  "desc": "Когда у вас <span class=\"highlight\">меньше {s:LowHealthThreshold}% здоровья</span>, вы на указанный период получаете бонусы к характеристикам, а наложенные на вас отрицательные эффекты ослабляются.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "LowHealthThreshold": {
+    "label": "Порог здоровья",
+    "postfix": "%",
+    "postvalue": "Порог здоровья"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "BulletLifestealPercent": {
+    "label": "Кража здоровья пулями",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Кража здоровья пулями"
+   },
+   "FervorMovespeed": {
+    "label": "Скорость передвижения",
+    "postfix": " м/с",
+    "postvalue": "Скорость передвижения"
+   },
+   "FervorFireRate": {
+    "label": "Скорострельность",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "FervorStatusResistancePercent": {
+    "label": "Сопр. отриц. эффектам",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. отриц. эффектам"
+   }
+  }
+ },
+ "upgrade_siphon_bullets": {
+  "name": "Вытягивающие пули",
+  "desc": "Ваши выстрелы на время <span class=\"highlight\">крадут долю от максимального здоровья</span> жертв. Украденное здоровье возвращается врагам по окончании действия эффекта.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "MaxStacks": {
+    "label": "Максимум ед. эффекта",
+    "postvalue": "Максимум ед. эффекта"
+   },
+   "StealDuration": {
+    "label": "Длительность кражи",
+    "postfix": " с.",
+    "postvalue": "Длительность кражи"
+   },
+   "ProcCooldown": {
+    "label": "Мин. интервал срабатывания",
+    "postfix": " с.",
+    "postvalue": "Мин. интервал срабатывания"
+   },
+   "HealthStealPctHero": {
+    "label": "Кража макс. здоровья",
+    "postfix": "%",
+    "postvalue": "Кража макс. здоровья"
+   }
+  }
+ },
+ "upgrade_headshot_booster": {
+  "name": "Усилитель выстрелов в голову",
+  "desc": "Ваше следующее <span class=\"highlight\">попадание в голову</span> вражескому герою нанесёт ему {g:citadel_inline_attribute:'BonusWeaponDamage'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Бонус к урону при попадании в голову",
+    "prefix": "{s:sign}",
+    "postvalue": "Бонус к урону при попадании в голову"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "ProcChance": {
+    "label": "Шанс срабатывания",
+    "postfix": "%",
+    "postvalue": "Шанс срабатывания"
+   }
+  }
+ },
+ "upgrade_headshot_booster2": {
+  "name": "Ослабляющий выстрел в голову",
+  "desc": "<span class=\"highlight\">Попадание в голову</span> снижает <span class=\"highlight\">сопротивляемость пулям</span> у жертвы.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "BulletResistReduction": {
+    "label": "Сопр. пулям",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "DebuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_sharpshooter": {
+  "name": "Прицельная стрельба",
+  "desc": "Вы наносите больше <span class=\"highlight\">урона оружием</span>, когда цель находится <span class=\"highlight\">за пределами минимальной дальности</span>.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "LongRangeBonusWeaponPower": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Урон от оружия"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "Мин. дальность",
+    "postfix": " м",
+    "postvalue": "Мин. дальность"
+   },
+   "BonusAttackRangePercent": {
+    "label": "Эффективная дальность оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Эффективная дальность оружия"
+   },
+   "BonusZoomPercent": {
+    "label": "Приближение оружием",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Приближение оружием"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Скорость пуль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорость пуль"
+   }
+  }
+ },
+ "upgrade_headhunter": {
+  "name": "Охотник за головами",
+  "desc": "Ваше следующее <span class=\"highlight\">попадание в голову</span> вражескому герою нанесёт ему {g:citadel_inline_attribute:'BonusWeaponDamage'}. Вы также получите {g:citadel_inline_attribute:'Heal'}, а ваша {g:citadel_inline_attribute:'MoveSpeed'} ненадолго повысится.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Бонус к урону при попадании в голову",
+    "prefix": "{s:sign}",
+    "postvalue": "Бонус к урону при попадании в голову"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "HealPercentPerHeadshot": {
+    "label": "Лечение за попадание в голову",
+    "postfix": "%",
+    "postvalue": "Лечение за попадание в голову"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Длительность ускорения передвижения",
+    "postfix": " с.",
+    "postvalue": "Длительность ускорения передвижения"
+   },
+   "ProcChance": {
+    "label": "Шанс срабатывания",
+    "postfix": "%",
+    "postvalue": "Шанс срабатывания"
+   }
+  }
+ },
+ "upgrade_spellslinger_headshots": {
+  "name": "Спиритический разрыв",
+  "desc": "Ваши пули накладывают на цель эффект, снижающий её <span class=\"highlight\">сопротивляемость спиритизму</span> и дающий вам и вашим союзникам <span class=\"highlight\">кражу здоровья жертвы спиритизмом</span>.",
+  "sections": {
+   "upgrade_spellslinger_headshots_part1_desc": "Ваши пули накладывают на цель эффект, снижающий её <span class=\"highlight\">сопротивляемость спиритизму</span> и дающий вам и вашим союзникам <span class=\"highlight\">кражу здоровья жертвы спиритизмом</span>.",
+   "upgrade_spellslinger_headshots_part2_desc": "<span class=\"highlight\">Попадания в голову</span> ещё больше снижают <span class=\"highlight\">сопротивляемость спиритизму</span> у жертвы."
+  },
+  "labels": {
+   "ProcCooldown": {
+    "label": "Мин. интервал срабатывания",
+    "postfix": " с.",
+    "postvalue": "Мин. интервал срабатывания"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "MaxStacks": {
+    "label": "Максимум ед. эффекта",
+    "postvalue": "Максимум ед. эффекта"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Кража здоровья спиритизмом",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Кража здоровья спиритизмом"
+   },
+   "MagicResistReduction": {
+    "label": "Сопр. спиритизму при попадании в голову",
+    "postfix": "%",
+    "postvalue": "от сопр. спиритизму при попадании в голову"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "DebuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   }
+  }
+ },
+ "upgrade_banshee_slugs": {
+  "name": "Калечащий выстрел в голову",
+  "desc": "<span class=\"highlight\">Попадание в голову</span> уменьшает жертве <span class=\"highlight\">сопротивляемость пулям и спиритизму</span>, а также <span class=\"highlight\">получаемое лечение</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "BulletResistReduction": {
+    "label": "Сопр. пулям",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "MagicResistReduction": {
+    "label": "Сопр. спиритизму",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Получаемое лечение",
+    "postfix": "%",
+    "postvalue": "к получаемому лечению"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Получаемое лечение",
+    "postfix": "%",
+    "postvalue": "к получаемому лечению"
+   },
+   "DebuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   }
+  }
+ },
+ "upgrade_crackshot": {
+  "name": "Мистический выстрел",
+  "desc": "Ваша следующая пуля нанесёт дополнительный {g:citadel_inline_attribute:'SpiritDamage'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "Radius": {
+    "label": "радиус",
+    "postfix": " м",
+    "postvalue": "Радиус"
+   },
+   "ProcChance": {
+    "label": "Шанс срабатывания",
+    "postfix": "%",
+    "postvalue": "Шанс срабатывания"
+   },
+   "ProcCooldown": {
+    "label": "Мин. интервал срабатывания",
+    "postfix": " с.",
+    "postvalue": "Мин. интервал срабатывания"
+   },
+   "ProcBonusMagicDamage": {
+    "label": "Спиритический урон",
+    "prefix": "{s:sign}",
+    "postvalue": "Спиритический урон"
+   },
+   "SpiritPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "+",
+    "postvalue": "ед. к спиритической мощи"
+   }
+  }
+ },
+ "upgrade_critshot": {
+  "name": "Удачный выстрел",
+  "desc": "Ваши пули могут стать усиленными и нанести <span class=\"highlight\">дополнительный урон</span> при попадании.<br><span class=\"diminish\">Дополнительный урон не может быть критическим.</span>",
+  "labels": {
+   "Radius": {
+    "label": "радиус",
+    "postfix": " м",
+    "postvalue": "Радиус"
+   },
+   "ProcChance": {
+    "label": "Шанс срабатывания",
+    "postfix": "%",
+    "postvalue": "Шанс срабатывания"
+   },
+   "CritDamagePercent": {
+    "label": "Бонус к урону от оружия",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Доп. урон от оружия"
+   },
+   "BonusClipSizePercent": {
+    "label": "Макс. боезапас",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Макс. боезапас"
+   }
+  }
+ },
+ "upgrade_close_quarter_combat": {
+  "name": "Стрельба в упор",
+  "desc": "Когда цель выстрелов находится на <span class=\"highlight\">малой дальности</span>, вы <span class=\"highlight\">замедляете её передвижение</span> выстрелами и наносите больше <span class=\"highlight\">урона оружием</span>.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Урон от оружия"
+   },
+   "SlowPercent": {
+    "label": "Скорость передвижения",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Скорость передвижения"
+   },
+   "SlowDuration": {
+    "label": "Длительность замедления",
+    "postfix": " с.",
+    "postvalue": "Длительность замедления"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Малая дальность",
+    "postfix": " м",
+    "postvalue": "Малая дальность"
+   },
+   "MeleeResistPercent": {
+    "label": "Сопротивляемость в ближнем бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопротивляемость в ближнем бою"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_toxic_bullets": {
+  "name": "Токсичные пули",
+  "desc": "От ваших пуль у врагов накапливается эффект <span class=\"highlight\">кровотечения</span>, который наносит им постепенный урон в <span class=\"highlight\">процентах</span> от их <span class=\"highlight\">макс. здоровья</span>, а также снижает им <span class=\"highlight\">получаемое лечение</span>.",
+  "labels": {
+   "DotHealthPercent": {
+    "label": "Урон от кровотечения",
+    "postfix": "% урона в секунду",
+    "postvalue": "Урон от кровотечения"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Получаемое лечение",
+    "postfix": "%",
+    "postvalue": "к получаемому лечению"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Получаемое лечение",
+    "postfix": "%",
+    "postvalue": "к получаемому лечению"
+   }
+  }
+ },
+ "upgrade_ricochet": {
+  "name": "Рикошет",
+  "desc": "Ваши пули <span class=\"highlight\">рикошетят</span> во врагов рядом с целью, <span class=\"highlight\">накладывая эффекты выстрелов</span> и <span class=\"highlight\">нанося долю изначального урона</span>.",
+  "labels": {
+   "RicochetDamagePercent": {
+    "label": "Урон рикошета",
+    "postfix": "%",
+    "postvalue": "Урон рикошета"
+   },
+   "RicochetRadius": {
+    "label": "Дальность рикошета",
+    "postfix": " м",
+    "postvalue": "Дальность рикошета"
+   },
+   "RicochetTargets": {
+    "label": "Число целей рикошета",
+    "postvalue": "Число целей рикошета"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   }
+  }
+ },
+ "upgrade_health": {
+  "name": "Добавочное здоровье",
+  "labels": {
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_vampire": {
+  "name": "Пулевая кража здоровья",
+  "labels": {
+   "BulletLifestealPercent": {
+    "label": "Кража здоровья пулями",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Кража здоровья пулями"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   }
+  }
+ },
+ "upgrade_debuff_reducer": {
+  "name": "Уменьшитель эффектов",
+  "desc": "Снижает <span class=\"highlight\">длительность</span> всех накладываемых на вас отрицательных эффектов.",
+  "labels": {
+   "StatusResistancePercent": {
+    "label": "Сопр. отриц. эффектам",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. отриц. эффектам"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_reduce_debuff_duration": {
+  "name": "Развеивание магии",
+  "desc": "<span class=\"highlight\">Снимает с вас все отрицательные эффекты, кроме наложенных ультами.</span> Если был снят хоть один эффект, вы <span class=\"highlight\">лечите себя</span> и получаете <span class=\"highlight\">бонус к скорости передвижения</span>. <br><span class=\"diminish\">Нельзя применять в состоянии оглушения и сна.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "BuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "HealOnActivate": {
+    "label": "Лечение",
+    "postvalue": "лечения"
+   }
+  }
+ },
+ "upgrade_tech_purge": {
+  "name": "Спиритическая стойкость",
+  "desc": "Если у вас менее <span class=\"highlight\">{s:HealthThreshold}% здоровья</span>, вы получаете дополнительную сопротивляемость спиритизму.",
+  "labels": {
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   }
+  }
+ },
+ "upgrade_improved_bullet_armor": {
+  "name": "Пулевая стойкость",
+  "desc": "Если у вас менее <span class=\"highlight\">{s:HealthThreshold}% здоровья</span>, вы получаете дополнительную <span class=\"highlight\">сопротивляемость пулям</span>.",
+  "labels": {
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   }
+  }
+ },
+ "upgrade_metal_skin": {
+  "name": "Металлическая кожа",
+  "desc": "Даёт <span class=\"highlight\">невосприимчивость к пулям</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "ActiveMoveSpeedPenalty": {
+    "label": "Снижение скорости перемещения при активации",
+    "postfix": " м/c",
+    "postvalue": "Снижение скорости перемещения при активации"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Дальность рывка",
+    "postfix": "%",
+    "postvalue": "Дальность рывка"
+   },
+   "GravityScale": {
+    "label": "Сила гравитации",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "к силе гравитации"
+   }
+  }
+ },
+ "upgrade_healing_booster": {
+  "name": "Усилитель лечения",
+  "desc": "Повышает эффективность вашего <span class=\"highlight\">лечения</span>.",
+  "labels": {
+   "HealAmpCastPercent": {
+    "label": "Исходящее лечение",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ед. исходящего лечения"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   }
+  }
+ },
+ "upgrade_chonky": {
+  "name": "Выдержка",
+  "desc": "Если в течение некоторого времени не получать урон, вам даётся восстановление здоровья.",
+  "sections": {
+   "upgrade_chonky_desc": "Если в течение некоторого времени не получать урон, вам даётся восстановление здоровья.",
+   "upgrade_chonky_high_health_passive_desc": "Увеличивает вашу <span class=\"highlight\">скорость передвижения</span>, когда у вас <span class=\"highlight\">больше {s:HealthThreshold}% здоровья</span>."
+  },
+  "labels": {
+   "RestoreDelay": {
+    "label": "Задержка восстановления",
+    "prefix": "{s:sign}",
+    "postfix": " с.",
+    "postvalue": "Задержка восстановления"
+   },
+   "HealLifePercentOutOfCombat": {
+    "label": "Восстановление от макс. здоровья",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Восстановление от макс. здоровья"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_damage_recycler": {
+  "name": "Кровопийца",
+  "desc": "Ослабляет накладываемое на вас врагами <span class=\"highlight\">снижения лечения</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Кража здоровья спиритизмом",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Кража здоровья спиритизмом"
+   },
+   "BulletLifestealPercent": {
+    "label": "Кража здоровья пулями",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Кража здоровья пулями"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_sprint_booster": {
+  "name": "Беговые ботинки",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   }
+  }
+ },
+ "upgrade_trophy_collector": {
+  "name": "Собиратель трофеев",
+  "desc": "При каждой <span class=\"highlight\">помощи или убийстве</span> вы получаете бонус к <span class=\"highlight\">скорости бега</span> и <span class=\"highlight\">дальности умений</span>, а ещё у вас начинают <span class=\"highlight\">пассивно генерироваться души</span>. Данный эффект накапливается и не обнуляется в случае смерти.",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   },
+   "StackingBonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   },
+   "StackingTechRangeMultiplier": {
+    "label": "к дальности умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к дальности умений"
+   },
+   "StackingGoldPerMinute": {
+    "label": "Души в минуту",
+    "postvalue": "Души в минуту"
+   },
+   "MaxStacks": {
+    "label": "Максимум ед. эффекта",
+    "postvalue": "Максимум ед. эффекта"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "Урон от оружия по всем, кроме героев",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Урон от оружия по всем, кроме героев"
+   }
+  }
+ },
+ "upgrade_cardio_calibrator": {
+  "name": "Скоростная стойкость",
+  "desc": "Уменьшает эффективность наложенного врагами снижения <span class=\"highlight\">скорости передвижения</span>.",
+  "labels": {
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "SlowResistancePercent": {
+    "label": "Сопротивляемость замедлению",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопротивляемость замедлению"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   }
+  }
+ },
+ "upgrade_superior_stamina": {
+  "name": "Превосходная выносливость",
+  "desc": "Позволяет делать дополнительный <span class=\"highlight\">прыжок</span> или <span class=\"highlight\">рывок в воздухе</span> перед приземлением.",
+  "labels": {
+   "Stamina": {
+    "label": "Выносливость",
+    "prefix": "{s:sign}",
+    "postvalue": "Выносливость"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Восстановление выносливости",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Восстановление выносливости"
+   },
+   "AirMoveIncreasePercent": {
+    "label": "Дальность прыжка в воздухе/с рывком",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Дальность прыжка в воздухе/с рывком"
+   }
+  }
+ },
+ "upgrade_rapid_rounds": {
+  "name": "Спешная стрельба",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   }
+  }
+ },
+ "upgrade_improved_stamina": {
+  "name": "Добавочная выносливость",
+  "labels": {
+   "Stamina": {
+    "label": "Выносливость",
+    "prefix": "{s:sign}",
+    "postvalue": "Выносливость"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Восстановление выносливости",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Восстановление выносливости"
+   }
+  }
+ },
+ "upgrade_bullet_armor_reduction_aura": {
+  "name": "Аура охотника",
+  "desc": "Снижает <span class=\"highlight\">сопротивляемость пулям и скорострельность</span> у врагов поблизости. Если рядом только один вражеский герой, <span class=\"highlight\">эффект удваивается</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "Radius": {
+    "label": "радиус",
+    "postfix": " м",
+    "postvalue": "Радиус"
+   },
+   "BulletArmorReduction": {
+    "label": "Сопротивляемость пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "FireRateSlow": {
+    "label": "Скорострельность",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   }
+  }
+ },
+ "upgrade_grit": {
+  "name": "Крепость",
+  "desc": "Вы ненадолго получаете <span class=\"highlight\">барьер</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "CombatBarrier": {
+    "label": "Барьер",
+    "postvalue": "Барьер"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   },
+   "BarrierDuration": {
+    "label": "Время действия барьера",
+    "postfix": " с.",
+    "postvalue": "Время действия барьера"
+   }
+  }
+ },
+ "upgrade_weapon_shielding": {
+  "name": "Оружейная защита",
+  "desc": "Даёт вам <span class=\"highlight\">барьер</span>, когда вражеские герои наносят вам значительный {g:citadel_inline_attribute:'WeaponDamage'} за короткий интервал времени.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "DamageWindow": {
+    "label": "Интервал",
+    "postfix": " сек.",
+    "postvalue": "Интервал"
+   },
+   "DamageThreshold": {
+    "label": "Порог урона",
+    "postvalue": "Порог урона"
+   },
+   "CombatBarrier": {
+    "label": "Барьер",
+    "postvalue": "Барьер"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   },
+   "BarrierDuration": {
+    "label": "Время действия барьера",
+    "postfix": " с.",
+    "postvalue": "Время действия барьера"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   }
+  }
+ },
+ "upgrade_spirit_bubble": {
+  "name": "Спиритическая защита",
+  "desc": "Даёт вам <span class=\"highlight\">барьер</span>, когда вражеские герои наносят вам значительный {g:citadel_inline_attribute:'SpiritDamage'} за короткий интервал времени.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "DamageWindow": {
+    "label": "Интервал",
+    "postfix": " сек.",
+    "postvalue": "Интервал"
+   },
+   "DamageThreshold": {
+    "label": "Порог урона",
+    "postvalue": "Порог урона"
+   },
+   "CombatBarrier": {
+    "label": "Барьер",
+    "postvalue": "Барьер"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   },
+   "BarrierDuration": {
+    "label": "Время действия барьера",
+    "postfix": " с.",
+    "postvalue": "Время действия барьера"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   }
+  }
+ },
+ "upgrade_regenerating_bullet_shield": {
+  "name": "Боевой жилет",
+  "desc": "Если у вас <span class=\"highlight\">более {s:LifeThreshold}% здоровья</span>, увеличивается наносимый вами <span class=\"highlight\">{g:citadel_inline_attribute:'WeaponDamage'}</span> и вам даётся <span class=\"highlight\">{g:citadel_inline_attribute:'BonusFireRate'}</span>.",
+  "labels": {
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   }
+  }
+ },
+ "upgrade_magic_shield": {
+  "name": "Эмблема заклинателя",
+  "desc": "Если у вас <span class=\"highlight\">более {s:LifeThreshold}% здоровья</span>, вам даётся дополнительная <span class=\"highlight\">{g:citadel_inline_attribute:'Spirit'}</span> и <span class=\"highlight\">сокращённое время перезарядки умений</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "CooldownReduction": {
+    "label": "Сокращение перезарядки умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к сокращению перезарядки умений"
+   }
+  }
+ },
+ "upgrade_improved_spirit": {
+  "name": "Добавочный спиритизм",
+  "labels": {
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   }
+  }
+ },
+ "upgrade_mystic_regeneration": {
+  "name": "Мистическое восстановление",
+  "desc": "Нанесение <panel class=\"InlineAttributeIcon SpiritDamage\" replacechar=\"_\"><span class=\"InlineAttributeName SpiritDamage\">спиритического урона</span> вражеским героям даёт вам бонусное {g:citadel_inline_attribute:'Regen'}. Накапливается при нанесении урона разным героям.",
+  "labels": {
+   "Regeneration": {
+    "label": "Восстановление",
+    "postfix": " ед./c",
+    "postvalue": "Восстановление"
+   },
+   "RegenerationDuration": {
+    "label": "Длительность восстановления",
+    "postfix": " с.",
+    "postvalue": "Длительность восстановления"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_soaring_spirit": {
+  "name": "Улучшенный спиритизм",
+  "labels": {
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   }
+  }
+ },
+ "upgrade_tech_overflow": {
+  "name": "Спиритическое переполнение",
+  "desc": "Стреляя в героев, вы <span class=\"highlight\">накапливаете</span> эффект, который повышает ваши <span class=\"highlight\">скорострельность</span>, <span class=\"highlight\">спиритическую мощь</span> и <span class=\"highlight\">кражу здоровья спиритизмом</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Кража здоровья спиритизмом",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Кража здоровья спиритизмом"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "BonusSpirit": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "Спиритическая мощь"
+   },
+   "BonusSpiritLifesteal": {
+    "label": "Кража здоровья спиритизмом",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к краже здоровья спиритизмом"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Длительность умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к длительности умений"
+   }
+  }
+ },
+ "upgrade_return_fire": {
+  "name": "Обратный огонь",
+  "desc": "Автоматически <span class=\"highlight\">выстреливает</span> в любого врага, который наносит вам урон умением или оружием.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "BulletDamageReflectedPct": {
+    "label": "Возвращение урона от пуль",
+    "postfix": "%",
+    "postvalue": "Возвращение урона от пуль"
+   },
+   "SpiritDamageReflectedPct": {
+    "label": "Возвращение спиритического урона",
+    "postfix": "%",
+    "postvalue": "Возвращение спиритического урона"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   }
+  }
+ },
+ "upgrade_tech_range": {
+  "name": "Усиленное расширение",
+  "desc": "Увеличивает <span class=\"highlight\">дальность</span> и <span class=\"highlight\">радиус действия</span> ваших умений и предметов.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "к дальности умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к дальности умений"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радиус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Радиус"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   }
+  }
+ },
+ "upgrade_magic_reach": {
+  "name": "Мистическое расширение",
+  "desc": "Увеличивает <span class=\"highlight\">дальность</span> выбранного умения и <span class=\"highlight\">радиус его эффекта</span>.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "к дальности умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к дальности умений"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радиус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Радиус"
+   }
+  }
+ },
+ "upgrade_extra_charge": {
+  "name": "Добавочные заряды",
+  "labels": {
+   "BonusAbilityCharges": {
+    "label": "Число зарядов умения",
+    "prefix": "{s:sign}",
+    "postvalue": "Число зарядов умения"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Бонус к спирит. мощи для заряжаемых умений",
+    "prefix": "+",
+    "postvalue": "ед. к спирит. мощи для заряжаемых умений"
+   }
+  }
+ },
+ "upgrade_health_stealing_magic": {
+  "name": "Спиритическая кража здоровья",
+  "labels": {
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Кража здоровья спиритизмом",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Кража здоровья спиритизмом"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_bullet_resist_shredder": {
+  "name": "Измельчитель пулестойкости",
+  "desc": "Снижает <span class=\"highlight\">сопротивляемость пулям</span> у врагов, которым вы наносите {g:citadel_inline_attribute:'SpiritDamage'}.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "BulletArmorReduction": {
+    "label": "Сопротивляемость пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   }
+  }
+ },
+ "upgrade_mystic_reverb": {
+  "name": "Мистический отзвук",
+  "desc": "Усиливает выбранное умение: оно получает <span class=\"highlight\">кражу здоровья</span>, <span class=\"highlight\">замедляет</span> цель и после короткой задержки наносит врагам вокруг неё <span class=\"highlight\">долю от нанесённого ей урона</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "TechDamagePercent": {
+    "postvalue": "Урон"
+   },
+   "DelayDuration": {
+    "postvalue": "Длительность задержки"
+   },
+   "Radius": {
+    "label": "радиус",
+    "postfix": " м",
+    "postvalue": "Радиус"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Кража здоровья спиритизмом",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Кража здоровья спиритизмом"
+   },
+   "ImbueAbilityLifesteal": {
+    "label": "Кража здоровья от усиления",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Кража здоровья от усиления"
+   },
+   "MovementSpeedSlow": {
+    "label": "Скорость передвижения",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "от скорости передвижения"
+   },
+   "MaxHealthDamage": {
+    "label": "Доп. урон от текущего здоровья",
+    "postfix": "%",
+    "postvalue": "Доп. урон от текущего здоровья"
+   }
+  }
+ },
+ "upgrade_magic_burst": {
+  "name": "Мистический импульс",
+  "desc": "Постепенно заряжается <panel class=\"InlineAttributeIcon BonusSpiritDamage\" replacechar=\"_\"><span class=\"InlineAttributeName BonusSpiritDamage\">спиритическим уроном</span>, благодаря чему умения, наносящие более <span class=\"highlight\">{s:MinimumDamage}</span> ед. урона, причиняют дополнительный урон.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "Damage": {
+    "label": "Дополнительный урон",
+    "postvalue": "Дополнительный урон"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Время зарядки",
+    "postfix": " с.",
+    "postvalue": "Время зарядки"
+   }
+  }
+ },
+ "upgrade_magic_shock": {
+  "name": "Гроза танков",
+  "desc": "Постепенно заряжается <panel class=\"InlineAttributeIcon BonusSpiritDamage\" replacechar=\"_\"><span class=\"InlineAttributeName BonusSpiritDamage\">спиритическим уроном</span>, благодаря чему умения, наносящие более <span class=\"highlight\">{s:MinimumDamage}</span> ед. урона, причиняют дополнительный урон. <span class=\"highlight\">Игнорирует сопротивляемость спиритизму.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "CurrentHealthDamage": {
+    "label": "Доп. урон от текущего здоровья",
+    "postfix": "%",
+    "postvalue": "Доп. урон от текущего здоровья"
+   },
+   "Damage": {
+    "label": "Урон",
+    "postvalue": "Урон"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Время зарядки",
+    "postfix": " с.",
+    "postvalue": "Время зарядки"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_magic_vulnerability": {
+  "name": "Мистическая уязвимость",
+  "desc": "Когда враг получает {g:citadel_inline_attribute:'SpiritDamage'}, у него снижается {g:citadel_inline_attribute:'SpiritResist'}.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   }
+  }
+ },
+ "upgrade_healbane": {
+  "name": "Гроза целителей",
+  "desc": "Наносимый вами {g:citadel_inline_attribute:'SpiritDamage'} снижает врагу <span class=\"highlight\">получаемое лечение</span>. Если вражеский герой умирает, находясь под действием этого эффекта, вы значительно восстанавливаете здоровье.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Получаемое лечение",
+    "postfix": "%",
+    "postvalue": "к получаемому лечению"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Получаемое лечение",
+    "postfix": "%",
+    "postvalue": "к получаемому лечению"
+   },
+   "HealOnKill": {
+    "label": "Лечение за убийство героя",
+    "postvalue": "Лечение за убийство героя"
+   }
+  }
+ },
+ "upgrade_magic_slow": {
+  "name": "Мистическое замедление",
+  "desc": "Когда цель получает {g:citadel_inline_attribute:'SpiritDamage'}, у неё снижается <span class=\"highlight\">скорость передвижения</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "MovementSpeedSlow": {
+    "label": "Скорость передвижения",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "от скорости передвижения"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Дальность рывка",
+    "postfix": "%",
+    "postvalue": "Дальность рывка"
+   },
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_escalating_exposure": {
+  "name": "Растущее воздействие",
+  "desc": "Нанося {g:citadel_inline_attribute:'SpiritDamage'}, вы получаете накапливаемое <span class=\"highlight\">повышение спиритизма</span>, которое увеличивает {g:citadel_inline_attribute:'SpiritDamage'}, наносимый вами цели.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "ProcCooldown": {
+    "label": "Мин. интервал срабатывания за цель",
+    "postfix": " сек.",
+    "postvalue": "Мин. интервал срабатывания за цель"
+   },
+   "MagicIncreasePerStack": {
+    "label": "Спирит. урон за накопление",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Спирит. урон за накопление"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "MaxStacks": {
+    "label": "Максимум ед. эффекта",
+    "postvalue": "Максимум ед. эффекта"
+   },
+   "TechArmorDamageReduction": {
+    "label": "Сопр. спиритизму при нанесении спирит. урона",
+    "postfix": "%",
+    "postvalue": "сопр. спиритизму при нанесении спирит. урона"
+   }
+  }
+ },
+ "upgrade_rapid_recharge": {
+  "name": "Спешные заряды",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Уменьшение интервала умений с зарядами",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Уменьшение интервала умений с зарядами"
+   },
+   "BonusAbilityCharges": {
+    "label": "Число зарядов умения",
+    "prefix": "{s:sign}",
+    "postvalue": "Число зарядов умения"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Сокращение перезарядки умений с зарядами",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "к сокращению перезарядки умений с зарядами"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Бонус к спирит. мощи для заряжаемых умений",
+    "prefix": "+",
+    "postvalue": "ед. к спирит. мощи для заряжаемых умений"
+   }
+  }
+ },
+ "upgrade_omnicharge_pendant": {
+  "name": "Всезарядная печать",
+  "desc": "Позволяет добавить любому активному умению, не являющемуся ультом, <span class=\"highlight\">дополнительные заряды</span>. У умений с системой зарядов повышается их число.",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Уменьшение интервала умений с зарядами",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Уменьшение интервала умений с зарядами"
+   },
+   "BonusAbilityCharges": {
+    "label": "Умение с зарядами",
+    "prefix": "{s:sign}",
+    "postvalue": "Умение с зарядами"
+   },
+   "BonusAbilityChargesNonCharge": {
+    "label": "Умение без зарядов",
+    "prefix": "{s:sign}",
+    "postvalue": "Умение без зарядов"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Сокращение перезарядки умений с зарядами",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "к сокращению перезарядки умений с зарядами"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Бонус к спирит. мощи для заряжаемых умений",
+    "prefix": "+",
+    "postvalue": "ед. к спирит. мощи для заряжаемых умений"
+   }
+  }
+ },
+ "upgrade_magic_tempo": {
+  "name": "Сжатая перезарядка умения",
+  "desc": "Сокращает <span class=\"highlight\">время перезарядки</span> выбранного умения.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Сокращение перезарядки умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сокращение перезарядки умений"
+   }
+  }
+ },
+ "upgrade_cooldown_reduction": {
+  "name": "Превосходная перезарядка умений",
+  "desc": "Сокращает <span class=\"highlight\">время перезарядки</span> ваших умений.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Сокращение перезарядки умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к сокращению перезарядки умений"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   }
+  }
+ },
+ "upgrade_transcendent_cooldown": {
+  "name": "Трансцендентная перезарядка",
+  "desc": "Сокращает <span class=\"highlight\">время перезарядки</span> ваших умений и предметов.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Сокращение перезарядки умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к сокращению перезарядки умений"
+   },
+   "ItemCooldownReduction": {
+    "label": "Сокращение перезарядки предметов",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к сокращению перезарядки предметов"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   }
+  }
+ },
+ "upgrade_containment": {
+  "name": "Замедляющие чары",
+  "desc": "<span class=\"highlight\">Замедляет передвижение</span> выбранного врага и накладывает <span class=\"highlight\">безмолвие</span> на его <span class=\"highlight\">предметы и умения, связанные с передвижением</span>.<br><span class=\"diminish\">Увеличивает гравитацию цели.<br>Не влияет на расход её выносливости.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "SlowPercent": {
+    "label": "Скорость передвижения",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Скорость передвижения"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Дальность рывка",
+    "postfix": "%",
+    "postvalue": "Дальность рывка"
+   },
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   }
+  }
+ },
+ "upgrade_spirit_sap": {
+  "name": "Спиритическое истощение",
+  "desc": "Снижает <span class=\"highlight\">сопротивляемость спиритизму</span> и <span class=\"highlight\">спиритическую мощь</span> выбранного врага.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "MagicResistReduction": {
+    "label": "Сопр. спиритизму",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "TechPowerReduction": {
+    "label": "Спиритическая мощь",
+    "postvalue": "Спиритическая мощь"
+   }
+  }
+ },
+ "upgrade_focus_lens": {
+  "name": "Фокусная линза",
+  "desc": "Накладывает <span class=\"highlight\">безмолвие</span> на выбранного врага. Часть <span class=\"highlight\">всего урона</span>, нанесённого в период безмолвия, накладывается на цель по окончании действия эффекта.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "PercentDamage": {
+    "label": "Урон по окончании",
+    "postfix": "%",
+    "postvalue": "Урон по окончании"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "MagicResistReduction": {
+    "label": "Сопр. спиритизму",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "TechPowerReduction": {
+    "label": "Спиритическая мощь",
+    "postvalue": "Спиритическая мощь"
+   },
+   "ResistReductionDuration": {
+    "label": "Длительность снижения сопротивляемости и мощи",
+    "postfix": " сек.",
+    "postvalue": "Длительность снижения сопротивляемости и мощи"
+   }
+  }
+ },
+ "upgrade_withering_whip": {
+  "name": "Ржавый ствол",
+  "desc": "У выбранной цели снижаются <span class=\"highlight\">скорострельность</span> и <span class=\"highlight\">сопротивляемость пулям</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " сек.",
+    "postvalue": "Длительность"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "Damage": {
+    "label": "Урон",
+    "postvalue": "Урон"
+   },
+   "FireRateSlow": {
+    "label": "Скорострельность",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   },
+   "BulletArmorReduction": {
+    "label": "Сопротивляемость пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   }
+  }
+ },
+ "upgrade_greater_withering_whip": {
+  "name": "Чары обезоруживания",
+  "desc": "<span class=\"highlight\">Разоружает</span> выбранного врага и снижает его <span class=\"highlight\">сопротивляемость пулям</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "BulletArmorReduction": {
+    "label": "Сопротивляемость пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   }
+  }
+ },
+ "upgrade_rescue_beam": {
+  "name": "Спасательный луч",
+  "desc": "<span class=\"highlight\">Лечит</span> вас и выбранного союзного героя в зависимости от <span class=\"highlight\">максимального здоровья</span>. Один раз за время лечения вы можете <span class=\"highlight\">притянуть</span> цель к себе. Можно применить на себя.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityChannelTime": {
+    "label": "Длительность применения",
+    "postfix": " с.",
+    "postvalue": "Длительность применения"
+   },
+   "HealPercentAmount": {
+    "label": "Лечение",
+    "postfix": "%",
+    "postvalue": "Лечение"
+   },
+   "HealInterval": {
+    "label": "Интервал лечения",
+    "postfix": " с.",
+    "postvalue": "Интервал лечения"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   },
+   "SelfModifier": {
+    "postfix": "%"
+   },
+   "TechRangeMultiplier": {
+    "label": "к дальности умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к дальности умений"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радиус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Радиус"
+   }
+  }
+ },
+ "upgrade_rupture": {
+  "name": "Разложение",
+  "desc": "Вы <span class=\"highlight\">постепенно наносите урон</span> цели на основе её текущего здоровья.<br>Урон от «Разложения» не может убить и не влияет на срабатывание предметов.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Получаемое лечение",
+    "postfix": "%",
+    "postvalue": "к получаемому лечению"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Получаемое лечение",
+    "postfix": "%",
+    "postvalue": "к получаемому лечению"
+   },
+   "DotHealthPercent": {
+    "label": "Урон от кровотечения",
+    "postfix": "% урона в секунду",
+    "postvalue": "Урон от кровотечения"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_discord": {
+  "name": "Кара",
+  "desc": "Накладывает на союзника <span class=\"highlight\">сопротивляемость спиритизму</span>, <span class=\"highlight\">сопротивляемость отриц. эффектам</span> и ауру, которая наносит <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}урон</span> врагам пропорционально их макс. здоровью. Отрицательные эффекты, уже наложенные на цель, ослабляются.<br>Можно применять на себя.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "MaxHealthPercentAsDPS": {
+    "label": "Макс. здоровья в секунду",
+    "postfix": "%",
+    "postvalue": "от макс. здоровья в секунду"
+   },
+   "AuraRadius": {
+    "label": "Радиус ауры",
+    "postfix": " м",
+    "postvalue": "Радиус ауры"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "CombatBarrier": {
+    "label": "Барьер",
+    "postvalue": "Барьер"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "StatusResistancePercent": {
+    "label": "Сопр. отриц. эффектам",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. отриц. эффектам"
+   }
+  }
+ },
+ "upgrade_target_stun": {
+  "name": "Нокдаун",
+  "desc": "Вы накладываете <span class=\"highlight\">оглушение</span> после задержки в <span class=\"highlight\">{s:StunDelay} сек.</span> Оглушение действует дольше на цели, <span class=\"highlight\">находящиеся в воздухе</span>.<br><br><span class=\"diminish\">Во время действия оглушения гравитация цели увеличивается.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "StunDelay": {
+    "label": "Задержка оглушения",
+    "postfix": " с.",
+    "postvalue": "Задержка оглушения"
+   },
+   "StunDuration": {
+    "label": "Длительность оглушения",
+    "postfix": " с.",
+    "postvalue": "Длительность оглушения"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "TechRangeMultiplier": {
+    "label": "к дальности умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к дальности умений"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радиус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Радиус"
+   }
+  }
+ },
+ "upgrade_phantom_strike": {
+  "name": "Фантомный удар",
+  "desc": "<span class=\"highlight\">Телепортирует</span> вас к выбранному врагу и притягивает его к земле, нанося <span class=\"highlight\">урон</span>, <span class=\"highlight\">обезоруживая</span> его, и снижая <span class=\"highlight\">скорость его передвижения</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "SlowPercent": {
+    "label": "Скорость передвижения",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Скорость передвижения"
+   },
+   "SlowDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " сек.",
+    "postvalue": "Длительность эффекта"
+   },
+   "ImpactDamage": {
+    "label": "Урон при попадании",
+    "postvalue": "ед. урона"
+   }
+  }
+ },
+ "upgrade_warp_stone": {
+  "name": "Камень переноса",
+  "desc": "<span class=\"highlight\">Телепортирует</span> вас вперёд и увеличивает <span class=\"highlight\">сопротивляемость пулям</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность телепортации",
+    "postfix": " м",
+    "postvalue": "Дальность телепортации"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "CasterBuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " сек.",
+    "postvalue": "Длительность эффекта"
+   }
+  }
+ },
+ "upgrade_aoe_root": {
+  "name": "Паутинный вихрь",
+  "desc": "Вы бросаете <span class=\"highlight\">вакуумную</span> гранату, которая притягивает врагов в небольшую область и накладывает на них <span class=\"highlight\">«Замедляющие чары»</span>.  <span class=\"diminish\"><br><br>Альт. огонь: применить на конкретную цель.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "CaptureRadius": {
+    "label": "Радиус приковывания",
+    "postfix": " м",
+    "postvalue": "Радиус приковывания"
+   },
+   "TetherDuration": {
+    "label": "Длительность приковывания",
+    "postfix": " с.",
+    "postvalue": "Длительность приковывания"
+   },
+   "TetherRadius": {
+    "postfix": " м"
+   },
+   "SlowPercent": {
+    "label": "Скорость передвижения",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Скорость передвижения"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Дальность рывка",
+    "postfix": "%",
+    "postvalue": "Дальность рывка"
+   },
+   "TechRangeMultiplier": {
+    "label": "к дальности умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к дальности умений"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радиус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Радиус"
+   },
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   }
+  }
+ },
+ "upgrade_ability_refresher": {
+  "name": "Обновитель",
+  "desc": "<span class=\"highlight\">Сбрасывает перезарядку</span> всех ваших умений и <span class=\"highlight\">восстанавливает все их заряды</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   }
+  }
+ },
+ "upgrade_ability_power_shard": {
+  "name": "Осколок эха",
+  "desc": "<span class=\"highlight\">Сбрасывает перезарядку</span> усиленного умения (кроме ультов).<br><br>Перезарядка этого предмета увеличивается в зависимости от <span class=\"highlight\">перезарядки усиленного умения</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "ImbuedCooldownMultiplier": {
+    "label": "Перезарядка усиленных умений",
+    "postfix": "%",
+    "postvalue": "от перезарядки усиленного умения"
+   }
+  }
+ },
+ "upgrade_tech_damage_pulse": {
+  "name": "Терзающий пульс",
+  "desc": "Периодически наносит {g:citadel_inline_attribute:'SpiritDamage'} двум ближайшим врагам неподалёку.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "DamagePulseAmount": {
+    "label": "Урон от импульса",
+    "postvalue": "Урон от импульса"
+   },
+   "DamagePulseRadius": {
+    "label": "Радиус пульсации",
+    "postfix": " м",
+    "postvalue": "Радиус пульсации"
+   },
+   "MeleeResistPercent": {
+    "label": "Сопротивляемость в ближнем бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопротивляемость в ближнем бою"
+   }
+  }
+ },
+ "upgrade_cheat_death": {
+  "name": "Обман смерти",
+  "desc": "Если вам наносят смертельный урон, вы получаете <span class=\"highlight\">временное бессмертие</span>, а также <span class=\"highlight\">избавляетесь от всех отрицательных эффектов, кроме оглушения</span>.<br><br>В этом состоянии вы наносите <span class=\"highlight\">уменьшенный урон</span>, и имеете <span class=\"highlight\">сниженное лечение</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "DeathImmunityDuration": {
+    "label": "Длительность бессмертия",
+    "postfix": " сек.",
+    "postvalue": "Длительность бессмертия"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "DeathImmunityDamageReduction": {
+    "label": "Уменьшение урона",
+    "postfix": "%",
+    "postvalue": "Уменьшение урона"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Получаемое лечение",
+    "postfix": "%",
+    "postvalue": "к получаемому лечению"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Получаемое лечение",
+    "postfix": "%",
+    "postvalue": "к получаемому лечению"
+   }
+  }
+ },
+ "upgrade_cloaking_device_active": {
+  "name": "Сплетение теней",
+  "desc": "Даёт <span class=\"highlight\">скрытность</span>. Получение урона ненадолго раскроет вас.",
+  "sections": {
+   "upgrade_cloaking_device_active_desc": "Даёт <span class=\"highlight\">скрытность</span>. Получение урона ненадолго раскроет вас.",
+   "upgrade_cloaking_device_active_ambush_desc": "<br>Если вы атакуете или используете умение, ваша скрытность прекращается и начинается <span class=\"highlight\">засада</span>, которая временно увеличивает ваш <span class=\"highlight\">урон от оружия</span> и <span class=\"highlight\">спиритическую мощь</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность скрытности",
+    "postfix": " сек.",
+    "postvalue": "Длительность скрытности"
+   },
+   "InvisFadeToDuration": {
+    "label": "Длительность исчезновения",
+    "postfix": " с.",
+    "postvalue": "Длительность исчезновения"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Скорость бега в невидимости",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега в невидимости"
+   },
+   "SpottedRadius": {
+    "label": "Радиус обнаружения",
+    "postfix": " м",
+    "postvalue": "Радиус обнаружения"
+   },
+   "AmbushDuration": {
+    "label": "Длительность засады",
+    "postfix": " сек.",
+    "postvalue": "Длительность засады"
+   },
+   "AmbushBuildUpDuration": {
+    "label": "Время до макс. бонуса засады",
+    "postfix": " сек.",
+    "postvalue": "до макс. бонуса засады"
+   },
+   "AmbushBonusWeaponDamage": {
+    "label": "Урон от оружия в засаде",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "к урону от оружия в засаде"
+   },
+   "AmbushBonusTechPower": {
+    "label": "Спиритическая мощь в засаде",
+    "prefix": "+",
+    "postvalue": "ед. к спиритической мощи в засаде"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   },
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   }
+  }
+ },
+ "upgrade_rocket_booster": {
+  "name": "Грациозный скачок",
+  "desc": "<span class=\"highlight\">Подбрасывает вас</span> ввысь и даёт вам <span class=\"highlight\">барьер</span>. Находясь в воздухе, вы можете снова применить этот предмет, чтобы ускорить падение.<br><br><span class=\"diminish\">Нельзя использовать в течение {s:InterruptCooldown} сек. после того, как вас атаковал вражеский герой.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "InterruptCooldown": {
+    "label": "Перезарядка после прерывания",
+    "postfix": " с.",
+    "postvalue": "Перезарядка после прерывания"
+   },
+   "AirControlPercent": {
+    "label": "Управление в воздухе",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Управление в воздухе"
+   },
+   "AirControlPercentBarrier": {
+    "label": "Управление в воздухе",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Управление в воздухе"
+   },
+   "SlamDownRadius": {
+    "postfix": " м"
+   },
+   "SlowPercent": {
+    "label": "Скорость передвижения",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Скорость передвижения"
+   },
+   "SlowDuration": {
+    "label": "Длительность замедления",
+    "postfix": " с.",
+    "postvalue": "Длительность замедления"
+   },
+   "CombatBarrier": {
+    "label": "Барьер",
+    "postvalue": "Барьер"
+   },
+   "BarrierDuration": {
+    "label": "Время действия барьера",
+    "postfix": " с.",
+    "postvalue": "Время действия барьера"
+   }
+  }
+ },
+ "upgrade_health_nova": {
+  "name": "Вспышка исцеления",
+  "desc": "<span class=\"highlight\">Лечит</span> вас и союзников поблизости.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "TotalHealthRegen": {
+    "label": "Общее восст. здоровья",
+    "postvalue": "Общее восст. здоровья"
+   },
+   "RegenDuration": {
+    "label": "Длительность восстановления",
+    "postfix": " с.",
+    "postvalue": "Длительность восстановления"
+   },
+   "AuraRadius": {
+    "label": "Радиус ауры",
+    "postfix": " м",
+    "postvalue": "Радиус ауры"
+   },
+   "SpiritPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "+",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "TechRangeMultiplier": {
+    "label": "к дальности умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к дальности умений"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радиус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Радиус"
+   }
+  }
+ },
+ "upgrade_restorative_locket": {
+  "name": "Живительный медальон",
+  "desc": "Если враг применяет умение в радиусе {s:Radius} м от вас, вы получаете <span class=\"highlight\">единицу эффекта восстановления</span>. <br><br>Поглотите все накопленные единицы, чтобы <span class=\"highlight\">полечить себя</span> и восстановить <span class=\"highlight\">до {s:MaxStaminaRestore} ед. выносливости</span> в зависимости от числа накопленных единиц.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "Radius": {
+    "label": "радиус",
+    "postfix": " м",
+    "postvalue": "Радиус"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "HealPerStack": {
+    "label": "Лечение за ед. эффекта",
+    "postvalue": "Лечение за ед. эффекта"
+   },
+   "MaxStacks": {
+    "label": "Максимум ед. эффекта",
+    "postvalue": "Максимум ед. эффекта"
+   },
+   "MinStaminaRestore": {
+    "label": "Мин. восст. выносливости",
+    "postvalue": "Мин. восст. выносливости"
+   },
+   "MaxStaminaRestore": {
+    "label": "Макс. восст. выносливости",
+    "postvalue": "Макс. восст. выносливости"
+   }
+  }
+ },
+ "upgrade_health_stimpak": {
+  "name": "Обряд лечения",
+  "desc": "Даёт цели <span class=\"highlight\">восстановление здоровья</span> и <span class=\"highlight\">скорость бега</span>. Эффект пропадает, если цель получает урон от вражеских героев или построек. Можно применить на себя.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "TotalHealthRegen": {
+    "label": "Общее восст. здоровья",
+    "postvalue": "Общее восст. здоровья"
+   },
+   "RegenDuration": {
+    "label": "Длительность восстановления",
+    "postfix": " с.",
+    "postvalue": "Длительность восстановления"
+   },
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   }
+  }
+ },
+ "upgrade_shrink_ray": {
+  "name": "Луч уменьшения",
+  "desc": "Уменьшает <span class=\"highlight\">размер модели</span> и даёт цели бонус к <span class=\"highlight\">скорости передвижения</span>. Позволяет цели <span class=\"highlight\">использовать туннели</span>. Можно применить на себя.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "ShrinkDuration": {
+    "label": "Длительность уменьшения",
+    "postfix": " сек.",
+    "postvalue": "Длительность уменьшения"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Масштаб модели",
+    "postfix": "%",
+    "postvalue": "Масштаб модели"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   }
+  }
+ },
+ "upgrade_infuser": {
+  "name": "Насытитель",
+  "desc": "Даёт бонус к <span class=\"highlight\">краже здоровья спиритизмом</span> и <span class=\"highlight\">спиритической мощи</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "BonusSpirit": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "Спиритическая мощь"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Кража здоровья спиритизмом",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Кража здоровья спиритизмом"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "AbilityLifestealPercentHeroPassive": {
+    "label": "Кража здоровья спиритизмом",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Кража здоровья спиритизмом"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   }
+  }
+ },
+ "upgrade_guardian_ward": {
+  "name": "Заслон стража",
+  "desc": "Цель получает <span class=\"highlight\">барьер</span> и временное повышение <span class=\"highlight\">скорости передвижения</span>. <span class=\"diminish\"><br>Можно применять на себя.<br>Если применяется не на себя, время перезарядки сокращается вдвое.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   },
+   "BuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "GuardianWardCombatBarrier": {
+    "label": "Барьер",
+    "postvalue": "Барьер"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "TechRangeMultiplier": {
+    "label": "к дальности умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к дальности умений"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радиус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Радиус"
+   }
+  }
+ },
+ "upgrade_divine_barrier": {
+  "name": "Божественный барьер",
+  "desc": "<span class=\"highlight\">Снимает все отрицательные эффекты (кроме оглушения)</span> с цели, а также даёт ей <span class=\"highlight\">барьер</span> и бонус к <span class=\"highlight\">скорости передвижения</span>. <span class=\"diminish\"><br>Можно применять на себя. При применении не на себя время перезарядки сокращается вдвое.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   },
+   "BuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "CombatBarrier": {
+    "label": "Барьер",
+    "postvalue": "Барьер"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "TechRangeMultiplier": {
+    "label": "к дальности умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к дальности умений"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радиус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Радиус"
+   }
+  }
+ },
+ "upgrade_thermal_detonator": {
+  "name": "Алхимический огонь",
+  "desc": "Вы бросаете колбу, которая взрывается в указанной точке и создаёт область, наносящую растущий {g:citadel_inline_attribute:'SpiritDamage'} <span class=\"highlight\">каждую секунду</span> и снижающую <span class=\"highlight\">сопротивляемость пулям</span> у врагов.<br><br>Урон существам, не являющимися героями, ниже на {s:NonHeroReductionPercent}%.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "DPS": {
+    "label": "Урон в секунду",
+    "postvalue": "Урон в секунду"
+   },
+   "DPSMax": {
+    "label": "Макс. урон в секунду",
+    "postvalue": "Макс. урон в секунду"
+   },
+   "Radius": {
+    "label": "радиус",
+    "postfix": " м",
+    "postvalue": "Радиус"
+   },
+   "BulletArmorReduction": {
+    "label": "Сопротивляемость пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "SpiritPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "+",
+    "postvalue": "ед. к спиритической мощи"
+   }
+  }
+ },
+ "upgrade_blood_tribute": {
+  "name": "Кровавая дань",
+  "desc": "Когда включено: вы постоянно жертвуете здоровьем, чтобы повысить {g:citadel_inline_attribute:'FireRate'}, <span class=\"highlight\">сопротивляемость отрицательным эффектам</span> и <span class=\"highlight\">скорость передвижения</span>.",
+  "labels": {
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "HealthDrainedPerSecond": {
+    "label": "Отобранное здоровье",
+    "postfix": " ед./с",
+    "postvalue": "Отобранное здоровье"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "StatusResistancePercent": {
+    "label": "Сопр. отриц. эффектам",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. отриц. эффектам"
+   },
+   "InnateStatusResistancePercent": {
+    "label": "Сопр. отриц. эффектам",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. отриц. эффектам"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   }
+  }
+ },
+ "upgrade_fleetfoot_boots": {
+  "name": "Проворная поступь",
+  "desc": "Убирает <span class=\"highlight\">снижение скорости передвижения</span> во время стрельбы.",
+  "sections": {
+   "upgrade_fleetfoot_boots_passive_desc": "Убирает <span class=\"highlight\">снижение скорости передвижения</span> во время стрельбы.",
+   "upgrade_fleetfoot_boots_active_desc": "Даёт бонус к <span class=\"highlight\">скорости передвижения</span> и <span class=\"highlight\">сопротивляемости замедлению</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "SlideScale": {
+    "label": "Дальность скольжения",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Дальность скольжения"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "SlowResistancePercent": {
+    "label": "Сопротивляемость замедлению",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопротивляемость замедлению"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   }
+  }
+ },
+ "upgrade_kinetic_sash": {
+  "name": "Кинетический рывок",
+  "desc": "При совершении <span class=\"highlight\">рывка с прыжком</span> вы получаете бонус к <span class=\"highlight\">скорострельности</span> и <span class=\"highlight\">боезапасу</span> до следующей перезарядки. Действует до {s:AbilityDuration} сек.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "BonusClipSize": {
+    "label": "Временный боезапас",
+    "prefix": "{s:sign}",
+    "postvalue": "Временный боезапас"
+   },
+   "Stamina": {
+    "label": "Выносливость",
+    "prefix": "{s:sign}",
+    "postvalue": "Выносливость"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Восстановление выносливости",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Восстановление выносливости"
+   }
+  }
+ },
+ "upgrade_arcane_surge": {
+  "name": "Колдовской порыв",
+  "desc": "После совершения <span class=\"highlight\">рывка с прыжком</span> <span class=\"highlight\">следующее умение, которое вы используете</span> в течение {s:ArcaneSurgeWindow} сек., будет иметь бонусную <span class=\"highlight\">дальность, длительность</span> и <span class=\"highlight\">спиритическую мощь</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Окно применения",
+    "postfix": " сек.",
+    "postvalue": "Окно применения"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Длительность умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к длительности умений"
+   },
+   "SpiritPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "+",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "TechRadiusMultiplierBuff": {
+    "label": "Радиус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Радиус"
+   },
+   "TechRangeMultiplierBuff": {
+    "label": "Дальность умения",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Дальность умения"
+   },
+   "Stamina": {
+    "label": "Выносливость",
+    "prefix": "{s:sign}",
+    "postvalue": "Выносливость"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Восстановление выносливости",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Восстановление выносливости"
+   }
+  }
+ },
+ "upgrade_unstoppable": {
+  "name": "Неудержимость",
+  "desc": "Временно подавляет <span class=\"highlight\">отрицательные эффекты</span> и даёт вам <span class=\"highlight\">невосприимчивость</span> к <span class=\"highlight\">оглушению, безмолвию, сну, оцепенению и обезоруживанию</span>.<br>Нельзя использовать во время <span class=\"highlight\">оглушения</span> или <span class=\"highlight\">сна</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "StatusResistancePercent": {
+    "label": "Сопр. отриц. эффектам",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. отриц. эффектам"
+   }
+  }
+ },
+ "upgrade_colossus": {
+  "name": "Колосс",
+  "desc": "Вы <span class=\"highlight\">увеличиваетесь в размерах</span> и получаете бонусы к сопротивляемости <panel class=\"InlineAttributeIcon BulletResist\" replacechar=\"_\"><span class=\"InlineAttributeName BulletResist\">пулям</span> и <panel class=\"InlineAttributeIcon SpiritResist\" replacechar=\"_\"><span class=\"InlineAttributeName SpiritResist\">спиритизму</span>, а также наносите повышенный {g:citadel_inline_attribute:'MeleeDamage'}. <br><br>Враги поблизости <panel class=\"InlineAttributeIcon Slow\" replacechar=\"_\"><span class=\"InlineAttributeName Slow\">замедляются</span> и имеют сниженную <span class=\"highlight\">скорость рывка</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "BonusBaseHealth": {
+    "label": "Базовое здоровье",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "к базовому здоровью"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "BuffBulletResist": {
+    "label": "Сопр. пулям",
+    "postfix": "%",
+    "postvalue": "к сопр. пулям"
+   },
+   "BuffTechResist": {
+    "label": "Сопр. спиритизму",
+    "postfix": "%",
+    "postvalue": "к сопр. спиритизму"
+   },
+   "SlowPercent": {
+    "label": "Скорость передвижения",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Скорость передвижения"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Дальность рывка",
+    "postfix": "%",
+    "postvalue": "Дальность рывка"
+   },
+   "Radius": {
+    "label": "радиус",
+    "postfix": " м",
+    "postvalue": "Радиус"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Масштаб модели",
+    "postfix": "%",
+    "postvalue": "Масштаб модели"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Урон в ближнем бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Урон в ближнем бою"
+   }
+  }
+ },
+ "upgrade_cold_front": {
+  "name": "Холодный фронт",
+  "desc": "Вы выпускаете расширяющуюся леденящую волну, которая наносит {g:citadel_inline_attribute:'SpiritDamage'} и <span class=\"highlight\">замедляет</span> задетых врагов.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "SpreadDuration": {
+    "postfix": " с."
+   },
+   "EndRadius": {
+    "label": "Конечный радиус",
+    "postfix": " м",
+    "postvalue": "Конечный радиус"
+   },
+   "MovementSpeedSlow": {
+    "label": "Скорость передвижения",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "от скорости передвижения"
+   },
+   "Damage": {
+    "label": "Урон",
+    "postvalue": "Урон"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   }
+  }
+ },
+ "upgrade_arctic_blast": {
+  "name": "Арктический взрыв",
+  "desc": "Вы выпускаете расширяющуюся леденящую волну, которая наносит {g:citadel_inline_attribute:'SpiritDamage'} и <span class=\"highlight\">замораживает</span>, а затем <span class=\"highlight\">замедляет</span> задетые цели.<br><br>У замедленных жертв <span class=\"highlight\">замораживается восстановление выносливости</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "SpreadDuration": {
+    "postfix": " с."
+   },
+   "EndRadius": {
+    "label": "Конечный радиус",
+    "postfix": " м",
+    "postvalue": "Конечный радиус"
+   },
+   "SlowPercent": {
+    "label": "Скорость передвижения",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Скорость передвижения"
+   },
+   "SlowDuration": {
+    "label": "Длительность замедления",
+    "postfix": " сек.",
+    "postvalue": "Длительность замедления"
+   },
+   "Damage": {
+    "label": "Урон",
+    "postvalue": "Урон"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "FreezeDuration": {
+    "label": "Длительность заморозки",
+    "postfix": " с.",
+    "postvalue": "Длительность заморозки"
+   }
+  }
+ },
+ "upgrade_self_bubble": {
+  "name": "Развоплощение",
+  "desc": "Вы мгновенно переходите в состояние пустоты и кратковременно становитесь неуязвимы.",
+  "sections": {
+   "upgrade_self_bubble_desc": "Вы мгновенно переходите в состояние пустоты и кратковременно становитесь неуязвимы.",
+   "upgrade_self_bubble_desc2": "После этого вы получаете временные усиления:"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " сек.",
+    "postvalue": "Длительность"
+   },
+   "BuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "BonusSpirit": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "Спиритическая мощь"
+   },
+   "FloatMoveSpeed": {
+    "label": "Скорость полёта",
+    "postfix": " м/c",
+    "postvalue": "Скорость полёта"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   }
+  }
+ },
+ "upgrade_glitch": {
+  "name": "Проклятая реликвия",
+  "desc": "Проклинает врага: <span class=\"highlight\">прерывает его действия, накладывает безмолвие и обезоруживание</span> и <span class=\"highlight\">запрещает использовать предметы</span>. <span class=\"highlight\">Снимает все положительные эффекты, кроме наложенных ультами</span>.<br><br>Наносимый вами <span class=\"highlight\">урон</span> снижен на время действия проклятия.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "AbilityCastRange": {
+    "label": "Дальность применения",
+    "postfix": " м",
+    "postvalue": "Дальность применения"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Снижение урона",
+    "postfix": "%",
+    "postvalue": "Снижение урона"
+   }
+  }
+ },
+ "upgrade_arcane_extension": {
+  "name": "Увеличитель длительности",
+  "desc": "Усиливает выбранное умение, повышая <span class=\"highlight\">время его действия</span>.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Длительность умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к длительности умений"
+   }
+  }
+ },
+ "upgrade_imbued_duration_extender": {
+  "name": "Превосходная длительность",
+  "desc": "Увеличивает <span class=\"highlight\">длительность действия</span> ваших умений и предметов.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Длительность умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к длительности умений"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   }
+  }
+ },
+ "upgrade_glass_cannon": {
+  "name": "Стеклянная пушка",
+  "desc": "Каждое убийство героя даёт постоянный <span class=\"highlight\">бонус к скорострельности</span> (максимум — {s:MaxStacks} раз). При смерти владельца теряется один бонус.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "MaxHealthLossPercent": {
+    "label": "Макс. здоровье",
+    "postfix": "%",
+    "postvalue": "Макс. здоровье"
+   },
+   "BonusClipPerKill": {
+    "label": "Бонус к боезапасу за убийство",
+    "prefix": "{s:sign}",
+    "postvalue": "Бонус к боезапасу за убийство"
+   },
+   "FireRatePerKill": {
+    "label": "Скорострельность за убийство",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Скорострельность за убийство"
+   },
+   "MaxStacks": {
+    "label": "Максимум ед. эффекта",
+    "postvalue": "Максимум ед. эффекта"
+   },
+   "SlowPercent": {
+    "label": "Замедление от выстрелов",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "к замедлению от выстрелов"
+   },
+   "SlowDuration": {
+    "label": "Длительность замедления",
+    "postfix": " с.",
+    "postvalue": "Длительность замедления"
+   }
+  }
+ },
+ "upgrade_fury_trance": {
+  "name": "Яростный экстаз",
+  "desc": "Даёт <span class=\"highlight\">скорострельность</span>, <span class=\"highlight\">сопротивляемость спиритизму</span> и <span class=\"highlight\">скорость передвижения</span>, а также снимает штраф к <span class=\"highlight\">скорости передвижения</span> при стрельбе, но накладывает <span class=\"highlight\">безмолвие</span> и <span class=\"highlight\">не даёт восстанавливать и использовать выносливость</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "BulletLifestealPercent": {
+    "label": "Кража здоровья пулями",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Кража здоровья пулями"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Скорострельность",
+    "postfix": "%",
+    "postvalue": "к скорострельности"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   }
+  }
+ },
+ "upgrade_surging_power": {
+  "name": "Порыв вампиризма",
+  "desc": "Даёт бонус к <span class=\"highlight\">краже здоровья</span>, <span class=\"highlight\">скорострельности</span> и <span class=\"highlight\">боезапасу</span>. Увеличенный этим умением боезапас может превысить максимальный.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Скорострельность",
+    "postfix": "%",
+    "postvalue": "к скорострельности"
+   },
+   "ActiveBonusLifesteal": {
+    "label": "Кража здоровья пулями",
+    "postfix": "%",
+    "postvalue": "Кража здоровья пулями"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "ActiveReloadPercent": {
+    "label": "Боезапас",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Боезапас"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "BulletLifestealPercent": {
+    "label": "Кража здоровья пулями",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Кража здоровья пулями"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   }
+  }
+ },
+ "upgrade_boxing_glove": {
+  "name": "Витальный удар",
+  "desc": "Ваши атаки <span class=\"highlight\">ближнего боя</span> <span class=\"highlight\">замедляют врагов</span> и <span class=\"highlight\">лечат вас</span> на процент от нанесённого <span class=\"highlight\">в ближнем бою урона</span>, а также на фиксированное количество единиц. <span class=\"diminish\"><br><br>Лечение от существ, не являющихся героями, эффективно на {s:NonHeroHealPct}%. <br>Множитель времени перезарядки составляет {s:LightMeleeCooldownMult} при нанесении лёгких ударов ближнего боя.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "SlowPercent": {
+    "label": "Скорость передвижения",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Скорость передвижения"
+   },
+   "SlowDuration": {
+    "label": "Длительность замедления",
+    "postfix": " с.",
+    "postvalue": "Длительность замедления"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Урон в ближнем бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Урон в ближнем бою"
+   },
+   "LifestealHeal": {
+    "label": "Лечение при попадании в ближнем бою",
+    "postvalue": "Лечение при попадании в ближнем бою"
+   },
+   "LifestealHealPercent": {
+    "label": "Лечение при попадании в ближнем бою",
+    "postfix": "%",
+    "postvalue": "Лечение при попадании в ближнем бою"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_acolytes_glove": {
+  "name": "Спиритический удар",
+  "desc": "Совершив <span class=\"highlight\">лёгкий или тяжёлый удар ближнего боя</span> по герою, вы нанесёте ему дополнительный {g:citadel_inline_attribute:'SpiritDamage'} и уменьшите его <span class=\"highlight\">сопротивляемость спиритизму</span>.<span class=\"diminish\"><br><br>При нанесении лёгких ударов ближнего боя перезарядка длится в {s:LightMeleeCooldownMult} раза дольше.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "SpiritDamage": {
+    "label": "Спиритический урон",
+    "postvalue": "Спиритический урон"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   }
+  }
+ },
+ "upgrade_spirit_snatch": {
+  "name": "Похищение спиритизма",
+  "desc": "Совершив <span class=\"highlight\">лёгкий или тяжёлый удар ближнего боя</span> по герою, вы нанесёте ему дополнительный {g:citadel_inline_attribute:'SpiritDamage'}, а также украдёте его <span class=\"highlight\">сопротивляемость спиритизму</span> и <span class=\"highlight\">спиритическую мощь</span>.<span class=\"diminish\"><br><br>При нанесении лёгких ударов ближнего боя сила эффектов снижается на {s:LightMeleeReduction}%.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "SpiritDamage": {
+    "label": "Спиритический урон",
+    "postvalue": "Спиритический урон"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "TechArmorGain": {
+    "label": "Кража сопр. спиритизму",
+    "postfix": "%",
+    "postvalue": "Кража сопр. спиритизму"
+   },
+   "TechPowerReduction": {
+    "label": "Спиритическая мощь",
+    "postvalue": "Спиритическая мощь"
+   },
+   "TechPowerGain": {
+    "label": "Кража спирит. мощи",
+    "postvalue": "Кража спирит. мощи"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Урон в ближнем бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Урон в ближнем бою"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_melee_charge": {
+  "name": "Удар с зарядом",
+  "desc": "Ваш следующий <span class=\"highlight\">тяжёлый удар ближнего боя</span> наносит врагу <span class=\"highlight\">повышенный урон</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Урон в ближнем бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Урон в ближнем бою"
+   },
+   "MeleeDistanceScale": {
+    "label": "Дальность тяжёлого удара",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "к дальности тяжёлого удара"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Урон тяжёлого удара",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "к урону тяжёлого удара"
+   }
+  }
+ },
+ "upgrade_crushing_fists": {
+  "name": "Сокрушительные кулаки",
+  "desc": "Нанесённый вами <span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span> <span class=\"highlight\">восстанавливает ваш боезапас</span> и накладывает <span class=\"highlight\">накапливаемый эффект снижения сопротивляемости пулям</span> на врагов. Тяжёлый удар ближнего боя накладывает 2 ед. эффекта. <br><br>Если на цель наложено макс. число единиц эффекта, она <span class=\"highlight\">оглушается</span>.",
+  "sections": {
+   "upgrade_melee_charge_desc": "Ваш следующий <span class=\"highlight\">тяжёлый удар ближнего боя</span> наносит врагу <span class=\"highlight\">повышенный урон</span>.",
+   "upgrade_crushing_fists_desc": "Нанесённый вами <span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span> <span class=\"highlight\">восстанавливает ваш боезапас</span> и накладывает <span class=\"highlight\">накапливаемый эффект снижения сопротивляемости пулям</span> на врагов. Тяжёлый удар ближнего боя накладывает 2 ед. эффекта. <br><br>Если на цель наложено макс. число единиц эффекта, она <span class=\"highlight\">оглушается</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Урон в ближнем бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Урон в ближнем бою"
+   },
+   "MeleeDistanceScale": {
+    "label": "Дальность тяжёлого удара",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "к дальности тяжёлого удара"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Урон тяжёлого удара",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "к урону тяжёлого удара"
+   },
+   "MaxStacks": {
+    "label": "Максимум ед. эффекта",
+    "postvalue": "Максимум ед. эффекта"
+   },
+   "DebuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "StunDuration": {
+    "label": "Длительность оглушения",
+    "postfix": " с.",
+    "postvalue": "Длительность оглушения"
+   },
+   "LightMeleeAmmo": {
+    "label": "Боезапас",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Боезапас"
+   },
+   "HeavyMeleeMultiplier": {
+    "label": "Бонус при тяжёлом ударе",
+    "postfix": "x",
+    "postvalue": "Бонус при тяжёлом ударе"
+   },
+   "BulletResistReduction": {
+    "label": "Сопр. пулям",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   }
+  }
+ },
+ "upgrade_diviners_kevlar": {
+  "name": "Доспех прорицателя",
+  "desc": "Применив <span class=\"highlight\">ульт</span>, вы получаете <span class=\"highlight\">барьер</span> и временный бонус к <span class=\"highlight\">спиритической мощи</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "CombatBarrier": {
+    "label": "Барьер",
+    "postvalue": "Барьер"
+   },
+   "BuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Длительность умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к длительности умений"
+   },
+   "UltimateCooldownReduction": {
+    "label": "Сокращение перезарядки ульта",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к сокращению перезарядки ульта"
+   }
+  }
+ },
+ "upgrade_resonant_healing": {
+  "name": "Сияющее восстановление",
+  "desc": "В бою вы при применении умения вы получаете <span class=\"highlight\">лечение</span> и кратковременный бонус к <span class=\"highlight\">скорости передвижения</span>.",
+  "sections": {
+   "upgrade_mystic_regeneration_desc": "Нанесение <panel class=\"InlineAttributeIcon SpiritDamage\" replacechar=\"_\"><span class=\"InlineAttributeName SpiritDamage\">спиритического урона</span> вражеским героям даёт вам бонусное {g:citadel_inline_attribute:'Regen'}. Накапливается при нанесении урона разным героям.",
+   "upgrade_resonant_healing_desc": "В бою вы при применении умения вы получаете <span class=\"highlight\">лечение</span> и кратковременный бонус к <span class=\"highlight\">скорости передвижения</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "HealingPerCast": {
+    "postvalue": "Лечение при использовании умения"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "Regeneration": {
+    "label": "Восстановление",
+    "postfix": " ед./c",
+    "postvalue": "Восстановление"
+   },
+   "RegenerationDuration": {
+    "label": "Длительность восстановления",
+    "postfix": " с.",
+    "postvalue": "Длительность восстановления"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_boundless_spirit": {
+  "name": "Безграничный спиритизм",
+  "labels": {
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   },
+   "TechPowerPercent": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к спиритической мощи"
+   }
+  }
+ },
+ "upgrade_burst_fire": {
+  "name": "Шквальный огонь",
+  "desc": "Ненадолго увеличивает ваши <span class=\"highlight\">скорострельность</span> и <span class=\"highlight\">скорость передвижения</span> при попадании выстрелом по герою.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "ActivatedFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "SlideScale": {
+    "label": "Дальность скольжения",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Дальность скольжения"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   }
+  }
+ },
+ "upgrade_endurance": {
+  "name": "Добавочное восстановление",
+  "labels": {
+   "BonusHealthRegen": {
+    "label": "Восстановление здоровья",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к восст. здоровья"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   }
+  }
+ },
+ "upgrade_magic_storm": {
+  "name": "Прилив мощи",
+  "desc": "Усиливает выбранное умение: навсегда увеличивает его <span class=\"highlight\">спиритическую мощь</span>. Применив его, вы некоторое время <span class=\"highlight\">передвигаетесь быстрее</span> и не замедляетесь при совершении атак.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "ImbuedTechPower": {
+    "label": "Спирит. мощь усиленного умения",
+    "prefix": "{s:sign}",
+    "postvalue": "Спирит. мощь усиленного умения"
+   },
+   "FireRateBonus": {
+    "label": "Доп. скорострельность",
+    "postfix": "%",
+    "postvalue": "Доп. скорострельность"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Длительность ускорения передвижения",
+    "postfix": " с.",
+    "postvalue": "Длительность ускорения передвижения"
+   }
+  }
+ },
+ "upgrade_suppressor": {
+  "name": "Подавитель",
+  "desc": "Нанося {g:citadel_inline_attribute:'SpiritDamage'} врагам, вы также снижаете их <span class=\"highlight\">скорострельность</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "FireRateSlow": {
+    "label": "Скорострельность",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   }
+  }
+ },
+ "upgrade_quick_silver": {
+  "name": "Ртутная перезарядка",
+  "desc": "Усиленное умение постепенно заряжается, благодаря чему при использовании наносит {g:citadel_inline_attribute:'BonusSpiritDamage'}, даёт повышенную {g:citadel_inline_attribute:'FireRate'} и <span class=\"highlight\">перезаряжает оружие</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "BuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "Damage": {
+    "label": "Урон",
+    "postvalue": "Урон"
+   },
+   "AmmoReloadPercent": {
+    "label": "Перезаряжаемые пули",
+    "postfix": "%",
+    "postvalue": "Перезаряжаемые пули"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Время зарядки",
+    "postfix": " с.",
+    "postvalue": "Время зарядки"
+   }
+  }
+ },
+ "upgrade_ethereal_bullets": {
+  "name": "Ртутный Магнум",
+  "desc": "Усиленное умение постепенно заряжается, благодаря чему наносит {g:citadel_inline_attribute:'BonusSpiritDamage'}, <panel class=\"InlineAttributeIcon BonusFireRate\" replacechar=\"_\"><span class=\"InlineAttributeName BonusFireRate\">повышает скорострельность</span> и <span class=\"highlight\">перезаряжает оружие</span> при использовании. До следующей перезарядки оружия ваши <span class=\"highlight\">пули наносят {g:citadel_inline_attribute:'BonusSpiritDamage'}</span>, пропорциональный вашей спиритической мощи.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "BuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "Damage": {
+    "label": "Урон",
+    "postvalue": "Урон"
+   },
+   "AmmoReloadPercent": {
+    "label": "Перезаряжаемые пули",
+    "postfix": "%",
+    "postvalue": "Перезаряжаемые пули"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Время зарядки",
+    "postfix": " с.",
+    "postvalue": "Время зарядки"
+   },
+   "BulletsBonusMagicDamage": {
+    "label": "Базовый урон от пуль",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Базовый урон от пуль"
+   },
+   "BonusClipSizePercent": {
+    "label": "Макс. боезапас",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Макс. боезапас"
+   }
+  }
+ },
+ "upgrade_intensifying_clip": {
+  "name": "Усиливающий магазин",
+  "desc": "Увеличивает <span class=\"highlight\">урон от оружия</span> при непрерывной стрельбе.",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Макс. боезапас",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Макс. боезапас"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "ShootDurationForMax": {
+    "label": "Время до макс. урона",
+    "postfix": " сек.",
+    "postvalue": "Время до макс. урона"
+   },
+   "BaseAttackDamagePercentAtMaxDuration": {
+    "label": "Макс. бонус к урону от оружия",
+    "postfix": "%",
+    "postvalue": "Макс. бонус к урону от оружия"
+   }
+  }
+ },
+ "upgrade_reinforcing_casings": {
+  "name": "Растущая стойкость",
+  "desc": "Увеличивает вашу <span class=\"highlight\">сопротивляемость пулям</span>, когда ваши пули задевают героя. <span class=\"highlight\">Каждый выстрел может дать только одну единицу этого эффекта.</span>",
+  "labels": {
+   "WeaponPower": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Урон от оружия"
+   },
+   "MaxArmorStacks": {
+    "label": "Макс. сопр. пулям",
+    "postfix": "%",
+    "postvalue": "Макс. сопр. пулям"
+   },
+   "BulletResistPerStack": {
+    "label": "Сопр. пулям за ед. эффекта",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям за ед. эффекта"
+   },
+   "BulletResistDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " сек.",
+    "postvalue": "Длительность ед. эффекта"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "BonusClipSizePercent": {
+    "label": "Макс. боезапас",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Макс. боезапас"
+   }
+  }
+ },
+ "upgrade_blitz_bullets": {
+  "name": "Быстрый стрелок",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   }
+  }
+ },
+ "upgrade_veil_walker": {
+  "name": "Незримый покров",
+  "desc": "Пройдя через <span class=\"highlight\">вселенскую вуаль</span>, вы получите <span class=\"highlight\">скрытность</span>, <span class=\"highlight\">лечение</span> и повышенную <span class=\"highlight\">скорость передвижения</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "InvisFadeToDuration": {
+    "label": "Длительность исчезновения",
+    "postfix": " с.",
+    "postvalue": "Длительность исчезновения"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Скорость бега в невидимости",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега в невидимости"
+   },
+   "SpottedRadius": {
+    "label": "Радиус обнаружения",
+    "postfix": " м",
+    "postvalue": "Радиус обнаружения"
+   },
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "SpiritPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "+",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "InvisDuration": {
+    "label": "Длительность невидимости",
+    "postfix": " с.",
+    "postvalue": "Длительность невидимости"
+   }
+  }
+ },
+ "upgrade_vex_barrier": {
+  "name": "Барьерная реакция",
+  "desc": "Вы получаете <span class=\"highlight\">барьер</span>, когда <span class=\"highlight\">оглушены, скованы, обездвижены, спите или обезмолвлены</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Барьер",
+    "postvalue": "Барьер"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   }
+  }
+ },
+ "upgrade_auto_cleanse": {
+  "name": "Непреклонность",
+  "desc": "Следующий наложенный на вас эффект <span class=\"highlight\">оглушения, сковывания, обездвиживания, безмолвия или страха</span> автоматически снимается. При этом вы получаете <span class=\"highlight\">барьер</span>, а <span class=\"highlight\">перезарядка всех ваших умений</span> сокращается на {s:CooldownReductionOnProc}%.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "BulletResist": {
+    "label": "Сопр. пулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "CooldownReductionOnProc": {
+    "label": "Сокр. перезарядки умений",
+    "prefix": "{s:sign}",
+    "postfix": " сек.",
+    "postvalue": "Сокр. перезарядки умений"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Барьер",
+    "postvalue": "Барьер"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   }
+  }
+ },
+ "upgrade_medic_bullets": {
+  "name": "Живительный выстрел",
+  "desc": "Следующий выстрел вас <span class=\"highlight\">излечит</span> (количество будет зависеть от того, во что или кого вы попадёте).",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "Radius": {
+    "label": "радиус",
+    "postfix": " м",
+    "postvalue": "Радиус"
+   },
+   "ProcChance": {
+    "label": "Шанс срабатывания",
+    "postfix": "%",
+    "postvalue": "Шанс срабатывания"
+   },
+   "HealFromHero": {
+    "label": "Лечение от героев",
+    "postvalue": "Лечение от героев"
+   },
+   "HealFromNPC": {
+    "label": "Лечение от шаров и всех, кроме героев",
+    "postvalue": "Лечение от шаров и всех, кроме героев"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   }
+  }
+ },
+ "upgrade_titan_round": {
+  "name": "Титанический магазин",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Макс. боезапас",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Макс. боезапас"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   }
+  }
+ },
+ "upgrade_split_shot": {
+  "name": "Веерный выстрел",
+  "desc": "Ваше оружие начинает совершать <span class=\"highlight\">мультивыстрелы</span>. <br><br>Попадание в более чем одного героя за выстрел даёт <span class=\"highlight\">накапливаемый бонус к урону от оружия</span>. <br><br><span class=\"diminish\">При каждом мультивыстреле попасть в определённую цель можно только единожды.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "BonusShotsDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "BulletSplitShot": {
+    "label": "Мультивыстрелы",
+    "postvalue": "Мультивыстрелы"
+   },
+   "WeaponDamageBonusDuration": {
+    "label": "Длительность ед. эффекта",
+    "postfix": " сек.",
+    "postvalue": "Длительность ед. эффекта"
+   },
+   "WeaponDamagePerStack": {
+    "label": "Урон от оружия за ед. эффекта",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "к урону от оружия за накопление"
+   },
+   "MaxStacks": {
+    "label": "Максимум ед. эффекта",
+    "postvalue": "Максимум ед. эффекта"
+   }
+  }
+ },
+ "upgrade_active_reload": {
+  "name": "Активная перезарядка",
+  "desc": "Нажав {g:citadel_binding:'Reload'} в указанный момент перезарядки, вы <span class=\"highlight\">мгновенно завершите её</span> и получите бонус к <span class=\"highlight\">скорострельности</span>, <span class=\"highlight\">краже здоровья пулями</span> и <span class=\"highlight\">скорости передвижения</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "BulletLifestealPercent": {
+    "label": "Кража здоровья пулями",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Кража здоровья пулями"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "BonusClipSizePercent": {
+    "label": "Макс. боезапас",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Макс. боезапас"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   }
+  }
+ },
+ "upgrade_magic_carpet": {
+  "name": "Ковёр-самолёт",
+  "desc": "Призывает волшебный ковёр, который <span class=\"highlight\">уносит</span> вас прочь. Вам даётся невосприимчивость к замедлениям на время полёта, но любое ваше действие его прервёт. <span class=\"diminish\"><br>Во время призыва нельзя использовать умения.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "SummonDuration": {
+    "label": "Длительность призыва",
+    "postfix": " с.",
+    "postvalue": "Длительность призыва"
+   },
+   "FlyMoveSpeed": {
+    "label": "Бонус к скорости в полёте",
+    "prefix": "+",
+    "postfix": " м/c",
+    "postvalue": "к скорости в полёте"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Длительность умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к длительности умений"
+   },
+   "AirControlPercent": {
+    "label": "Управление в воздухе",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Управление в воздухе"
+   },
+   "GravityScale": {
+    "label": "Модификатор гравитации",
+    "postfix": "%",
+    "postvalue": "Модификатор гравитации"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_spirit_burn": {
+  "name": "Спиритический ожог",
+  "desc": "Если нанести врагу значительный <panel class=\"InlineAttributeIcon SpiritDamage\" replacechar=\"_\"><span class=\"InlineAttributeName SpiritDamage\">спиритический урон</span> в течение {s:DamageThresholdDuration} сек., происходит взрыв, который наносит урон этому врагу и обжигает его. Во время горения враги получают постепенный урон, а получаемое ими лечение уменьшается.<br><span class=\"diminish\">Для каждого врага действует отдельная перезарядка: до её окончания нельзя повторно наложить эффект. Если целью выбран не герой, урон уменьшается вдвое.</span>",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "к дальности умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к дальности умений"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радиус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Радиус"
+   },
+   "DamageThreshold": {
+    "label": "Порог урона",
+    "postvalue": "Порог урона"
+   },
+   "ExplosionDamage": {
+    "label": "Урон от взрыва",
+    "postvalue": "Урон от взрыва"
+   },
+   "ExplosionRadius": {
+    "label": "Радиус взрыва",
+    "postfix": " м",
+    "postvalue": "Радиус взрыва"
+   },
+   "DPS": {
+    "label": "Урон в секунду",
+    "postvalue": "Урон в секунду"
+   },
+   "DebuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Получаемое лечение",
+    "postfix": "%",
+    "postvalue": "к получаемому лечению"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Получаемое лечение",
+    "postfix": "%",
+    "postvalue": "к получаемому лечению"
+   },
+   "ImmunityDuration": {
+    "label": "Длит. невосприимчивости",
+    "postfix": " с.",
+    "postvalue": "Длит. невосприимчивости"
+   }
+  }
+ },
+ "upgrade_ultimate_burst": {
+  "name": "Свиток молнии",
+  "desc": "Урон от вашего ульта накладывает {g:citadel_inline_attribute:'Stun'} и наносит {g:citadel_inline_attribute:'BonusSpiritDamage'} после короткой задержки.</span>",
+  "sections": {
+   "upgrade_ultimate_burst_desc": "Урон от вашего ульта накладывает {g:citadel_inline_attribute:'Stun'} и наносит {g:citadel_inline_attribute:'BonusSpiritDamage'} после короткой задержки.</span>",
+   "upgrade_ultimate_burst_hint": "<span class=\"diminish\">Данный эффект срабатывает на каждой цели только один раз за ульт.</span>",
+   "upgrade_ultimate_burst_upgrade": "<span class=\"highlight\">Эффекты «Мистического замедления»</span>"
+  },
+  "labels": {
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "Damage": {
+    "label": "Урон",
+    "postvalue": "Урон"
+   },
+   "SlowPercent": {
+    "label": "Скорость передвижения",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Скорость передвижения"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "StunDuration": {
+    "label": "Длительность оглушения",
+    "postfix": " с.",
+    "postvalue": "Длительность оглушения"
+   },
+   "DelayBeforeStun": {
+    "label": "Задержка перед срабатыванием",
+    "postfix": " сек.",
+    "postvalue": "Задержка перед срабатыванием"
+   },
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   },
+   "MovementSpeedSlow": {
+    "label": "Уменьшение скорости передв. при получении спирит. урона",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "от скорости передв. при получении спирит. урона"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Дальность рывка",
+    "postfix": "%",
+    "postvalue": "Дальность рывка"
+   }
+  }
+ },
+ "upgrade_absorbing_armor": {
+  "name": "Ведьмовской доспех",
+  "desc": "Когда вы получаете большой {g:citadel_inline_attribute:'SpiritDamage'} от врагов, у <span class=\"highlight\">вашего случайно выбранного умения сокращается время перезарядки</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "CooldownReductionPerHit": {
+    "label": "Сокращение перезарядки за попадание",
+    "postfix": " с.",
+    "postvalue": "Сокращение перезарядки за попадание"
+   },
+   "CooldownReduction": {
+    "label": "Сокращение перезарядки умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к сокращению перезарядки умений"
+   },
+   "DamageThreshold": {
+    "label": "Порог урона",
+    "postvalue": "Порог урона"
+   }
+  }
+ },
+ "upgrade_healbuff": {
+  "name": "Целебный темп",
+  "desc": "Когда вы накладываете на себя или союзника {g:citadel_inline_attribute:'Heal'}, у цели будет {g:citadel_inline_attribute:'BonusFireRate'} и {g:citadel_inline_attribute:'BonusMoveSpeed'}.<br><br><span class=\"diminish\">Не распространяется на врождённое восстановление и пассивную кражу здоровья пулями/спиритизмом.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "BuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "BonusHealthRegen": {
+    "label": "Восстановление здоровья",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к восст. здоровья"
+   },
+   "HealAmpCastPercent": {
+    "label": "Исходящее лечение",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ед. исходящего лечения"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   }
+  }
+ },
+ "upgrade_aprounds": {
+  "name": "Бронебой",
+  "desc": "Ваши пули получают шанс стать неотвратимыми — такие <span class=\"highlight\">прошивают</span> врагов и <span class=\"highlight\">игнорируют их сопротивляемость пулям</span>.",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Скорость пуль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорость пуль"
+   },
+   "ProcChance": {
+    "label": "Шанс срабатывания",
+    "postfix": "%",
+    "postvalue": "Шанс срабатывания"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   }
+  }
+ },
+ "upgrade_infinite_rounds": {
+  "name": "Бесконечные патроны",
+  "desc": "Даёт <span class=\"highlight\">бесконечный</span> боезапас.",
+  "sections": {
+   "upgrade_aprounds_desc": "Ваши пули получают шанс стать неотвратимыми — такие <span class=\"highlight\">прошивают</span> врагов и <span class=\"highlight\">игнорируют их сопротивляемость пулям</span>.",
+   "upgrade_infinite_rounds_desc": "Даёт <span class=\"highlight\">бесконечный</span> боезапас."
+  },
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Скорость пуль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорость пуль"
+   },
+   "ProcChance": {
+    "label": "Шанс срабатывания",
+    "postfix": "%",
+    "postvalue": "Шанс срабатывания"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   }
+  }
+ },
+ "upgrade_deflecting_armor": {
+  "name": "Латная броня",
+  "desc": "Даёт шанс нейтрализовать либо наносимый пулями {g:citadel_inline_attribute:'WeaponDamage'}, либо <span class=\"highlight\">эффекты, накладываемые на вас пулями при попадании</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "DeflectionPercent": {
+    "label": "Шанс нейтрализации урона",
+    "postfix": "%",
+    "postvalue": "Шанс нейтрализации урона"
+   },
+   "BulletProcDeflectionPercent": {
+    "label": "Шанс нейтрализации эффектов",
+    "postfix": "%",
+    "postvalue": "Шанс нейтрализации эффектов"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_spellbreaker": {
+  "name": "Разрушитель чар",
+  "desc": "При следующем получении большого <panel class=\"InlineAttributeIcon SpiritDamage\" replacechar=\"_\"><span class=\"InlineAttributeName SpiritDamage\">спиритического урона</span> он будет существенно снижен.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "TechResist": {
+    "label": "Сопр. спиритизму",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. спиритизму"
+   },
+   "StatusResistancePercent": {
+    "label": "Сопр. отриц. эффектам",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. отриц. эффектам"
+   },
+   "DamageThreshold": {
+    "label": "Порог урона",
+    "postvalue": "Порог урона"
+   },
+   "SpiritDamageReductionProc": {
+    "label": "Уменьшение спиритического урона",
+    "postfix": "%",
+    "postvalue": "Уменьшение спиритического урона"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_juggernaut": {
+  "name": "Громила",
+  "desc": "У стреляющих в вас врагов снижается <span class=\"highlight\">скорострельность</span>.",
+  "labels": {
+   "MeleeResistPercent": {
+    "label": "Сопротивляемость в ближнем бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопротивляемость в ближнем бою"
+   },
+   "SlowResistancePercent": {
+    "label": "Сопротивляемость замедлению",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопротивляемость замедлению"
+   },
+   "FireRateSlow": {
+    "label": "Скорострельность",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "BonusHealthRegen": {
+    "label": "Восстановление здоровья",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к восст. здоровья"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "FireRateSlowDuration": {
+    "label": "Длительность",
+    "postfix": " сек.",
+    "postvalue": "Длительность"
+   }
+  }
+ },
+ "upgrade_enchanted_holsters": {
+  "name": "Метатель чар",
+  "desc": "При использовании умения или предмета в бою вы получаете суммирующийся положительный эффект, повышающий вашу скорострельность и скорость перезарядки. <br><span class=\"diminish\">Каждое новое использование продлевает действие эффекта.</span>",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Сокращение перезарядки умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к сокращению перезарядки умений"
+   },
+   "BonusFireRate": {
+    "label": "Скорострельность",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорострельность"
+   },
+   "ReloadSpeedMultipler": {
+    "label": "Время перезарядки",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Время перезарядки"
+   },
+   "BuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "MaxStacks": {
+    "label": "Максимум ед. эффекта",
+    "postvalue": "Максимум ед. эффекта"
+   }
+  }
+ },
+ "upgrade_weapon_backstabber": {
+  "name": "Преследователь",
+  "desc": "Нанесение <panel class=\"InlineAttributeIcon WeaponDamage\" replacechar=\"_\"><span class=\"InlineAttributeName WeaponDamage\">урона от оружия</span> на ближней дистанции открывает рану и даёт вам <panel class=\"InlineAttributeIcon BonusMoveSpeed\" replacechar=\"_\"><span class=\"InlineAttributeName BonusMoveSpeed\">увеличенную скорость передвижения</span>. <br><br>Раненые враги получают {g:citadel_inline_attribute:'SpiritDPS'}, имеют сниженную {g:citadel_inline_attribute:'BulletResist'} и становятся видимыми <span class=\"highlight\">сквозь стены</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "DPS": {
+    "label": "Урон в секунду",
+    "postvalue": "Урон в секунду"
+   },
+   "ProcRadius": {
+    "label": "Ближняя дистанция",
+    "postfix": " м",
+    "postvalue": "Ближняя дистанция"
+   },
+   "DebuffRadius": {
+    "label": "Радиус действия бонуса",
+    "postfix": " м",
+    "postvalue": "Радиус действия бонуса"
+   },
+   "BulletResistReduction": {
+    "label": "Сопр. пулям",
+    "postfix": "%",
+    "postvalue": "Сопр. пулям"
+   },
+   "DebuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "ReduceFootstepSound": {
+    "label": "Дальность слышимости шагов",
+    "postfix": "%",
+    "postvalue": "Дальность слышимости шагов"
+   }
+  }
+ },
+ "upgrade_express_shot": {
+  "name": "Экспресс-выстрел",
+  "desc": "При следующей атаке вы быстро произведёте <span class=\"highlight\">два выстрела</span> один за другим. Выпущенные при этом пули имеют повышенную скорость и наносят <span class=\"highlight\">дополнительный урон</span>. Данная атака расходует дополнительный боезапас.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Скорость пуль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорость пуль"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "ProcAmmoConsumed": {
+    "label": "Доп. расход боезапаса",
+    "postvalue": "Доп. расход боезапаса"
+   },
+   "ProcBulletVelocity": {
+    "label": "Скорость пуль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Скорость пуль"
+   },
+   "ProcBaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "ProcBaseAttackDamagePercentAltFire": {
+    "label": "Урон от альтернативного огня",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от альтернативного огня"
+   }
+  }
+ },
+ "upgrade_icarus_wings": {
+  "name": "Крылья серафима",
+  "desc": "Находясь в воздухе, вы наносите больше и получаете меньше урона. Вам также доступны <span class=\"highlight\">неограниченные</span> рывки и прыжки в воздухе.",
+  "labels": {
+   "AirBonusDamageGiven": {
+    "label": "Урон в воздухе",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Урон в воздухе"
+   },
+   "AirBonusDamageTaken": {
+    "label": "Полученный в воздухе урон",
+    "postfix": "%",
+    "postvalue": "Полученный в воздухе урон"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Восстановление выносливости",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Восстановление выносливости"
+   },
+   "GravityScale": {
+    "label": "Модификатор гравитации",
+    "postfix": "%",
+    "postvalue": "Модификатор гравитации"
+   },
+   "AirControlPercent": {
+    "label": "Управление в воздухе",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Управление в воздухе"
+   },
+   "AirControlAccelPercent": {
+    "label": "Ускорение в воздухе",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ускорение в воздухе"
+   }
+  }
+ },
+ "upgrade_mystical_piano": {
+  "name": "Мистическое фортепиано",
+  "desc": "После короткой задержки враги в выбранной области будут оглушены и лишены запаса выносливости. После оглушения враги будут временно ошеломлены.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "AbilityCastDelay": {
+    "label": "Задержка применения",
+    "postfix": " с.",
+    "postvalue": "Задержка применения"
+   },
+   "StunDelay": {
+    "label": "Задержка оглушения",
+    "postfix": " с.",
+    "postvalue": "Задержка оглушения"
+   },
+   "StunDuration": {
+    "label": "Длительность оглушения",
+    "postfix": " с.",
+    "postvalue": "Длительность оглушения"
+   },
+   "DazeDuration": {
+    "label": "Длительность ошеломления",
+    "postfix": " с.",
+    "postvalue": "Длительность ошеломления"
+   },
+   "Radius": {
+    "label": "радиус",
+    "postfix": " м",
+    "postvalue": "Радиус"
+   }
+  }
+ },
+ "upgrade_nullification_aura": {
+  "name": "Обнуляющий импульс",
+  "desc": "Снимает с врагов все положительные эффекты, а также не даёт им использовать выносливость и лечение.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "SpreadDuration": {
+    "postfix": " с."
+   },
+   "EndRadius": {
+    "label": "Конечный радиус",
+    "postfix": " м",
+    "postvalue": "Конечный радиус"
+   },
+   "Damage": {
+    "label": "Урон",
+    "postvalue": "Урон"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "StatusResistancePercent": {
+    "label": "Сопр. отриц. эффектам",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопр. отриц. эффектам"
+   }
+  }
+ },
+ "upgrade_celestial_guidance": {
+  "name": "Небесное благословение",
+  "desc": "Накладывает мощнейшее очищение, которое восстанавливает силы всех ваших союзников.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "MinHeal": {
+    "label": "Мин. лечение",
+    "postvalue": "Мин. лечение"
+   },
+   "HealPercentAmount": {
+    "label": "Лечение",
+    "postfix": "%",
+    "postvalue": "Лечение"
+   },
+   "Radius": {
+    "label": "радиус",
+    "postfix": " м",
+    "postvalue": "Радиус"
+   },
+   "BuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Восстановление выносливости",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Восстановление выносливости"
+   },
+   "BuffMoveSpeedBonus": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "к скорости передвижения"
+   }
+  }
+ },
+ "upgrade_eternal_gift": {
+  "name": "Вечный дар",
+  "desc": "Периодически даёт постоянный бонус к случайной характеристике.",
+  "sections": {
+   "upgrade_eternal_gift_desc": "Периодически даёт постоянный бонус к случайной характеристике.",
+   "upgrade_eternal_gift_respawn_desc": "Сокращает время возрождения после вашей следующей смерти."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "RespawnTime": {
+    "label": "Время возрождения",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Время возрождения"
+   },
+   "BuffFrequency": {
+    "label": "Частота получения бонуса",
+    "postfix": " с.",
+    "postvalue": "Частота получения бонуса"
+   }
+  }
+ },
+ "upgrade_patrons_blessing": {
+  "name": "Мистическая связь",
+  "desc": "Даёт вам и союзникам мощную спиритическую ауру. Сила ауры меньше для союзников.",
+  "sections": {
+   "upgrade_patrons_blessing_desc": "Даёт вам и союзникам мощную спиритическую ауру. Сила ауры меньше для союзников.",
+   "upgrade_patrons_blessing_proc_desc": "При нанесении значительного <span class=\"highlight\">урона</span> вражескому герою в течение {s:DamageThresholdDuration} сек. вы и союзники поблизости получите лечение."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "Radius": {
+    "label": "радиус",
+    "postfix": " м",
+    "postvalue": "Радиус"
+   },
+   "TechRangeMultiplier": {
+    "label": "к дальности умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к дальности умений"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радиус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Радиус"
+   },
+   "CooldownReduction": {
+    "label": "Сокращение перезарядки умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к сокращению перезарядки умений"
+   },
+   "AllyPercentage": {
+    "label": "Процент для союзников",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Процент для союзников"
+   },
+   "HealAmount": {
+    "label": "Лечение",
+    "postvalue": "Лечение"
+   },
+   "HealRadius": {
+    "label": "Радиус лечения",
+    "postfix": " м",
+    "postvalue": "Радиус лечения"
+   },
+   "DamageThreshold": {
+    "label": "Порог урона",
+    "postvalue": "Порог урона"
+   }
+  }
+ },
+ "upgrade_eldritch_shot": {
+  "name": "Терзающий выстрел",
+  "desc": "Ваша следующая пуля накладывает мощный отрицательный эффект, который снижает урон, лечение и скорость передвижения врага. Кроме того, она наносит {g:citadel_inline_attribute:'BonusSpiritDamage'} пропорционально текущему здоровью цели. <br><br>Пуля имеет больший размер и прошивает цели насквозь.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "Radius": {
+    "label": "радиус",
+    "postfix": " м",
+    "postvalue": "Радиус"
+   },
+   "ProcChance": {
+    "label": "Шанс срабатывания",
+    "postfix": "%",
+    "postvalue": "Шанс срабатывания"
+   },
+   "ProcCooldown": {
+    "label": "Мин. интервал срабатывания",
+    "postfix": " с.",
+    "postvalue": "Мин. интервал срабатывания"
+   },
+   "BulletRadius": {
+    "label": "Радиус пули",
+    "postfix": " м/c",
+    "postvalue": "Радиус пули"
+   },
+   "DebuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "HealthPctDamage": {
+    "label": "Урон от текущего здоровья",
+    "postfix": "%",
+    "postvalue": "Урон от текущего здоровья"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Снижение урона",
+    "postfix": "%",
+    "postvalue": "Снижение урона"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Получаемое лечение",
+    "postfix": "%",
+    "postvalue": "к получаемому лечению"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Получаемое лечение",
+    "postfix": "%",
+    "postvalue": "к получаемому лечению"
+   },
+   "MovementSpeedSlow": {
+    "label": "Скорость передвижения",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "от скорости передвижения"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Дальность рывка",
+    "postfix": "%",
+    "postvalue": "Дальность рывка"
+   }
+  }
+ },
+ "upgrade_cloak_of_opportunity": {
+  "name": "Плащ возможностей",
+  "desc": "Позволяет защититься от следующей <span class=\"highlight\">блокировки передвижения, оглушения, сковывания, обездвиживания, сна или страха</span> и даёт вам <span class=\"highlight\">неудержимость</span>. Вы также получаете <span class=\"highlight\">барьер</span> и увеличенную <span class=\"highlight\"><panel class=\"InlineAttributeIcon MoveSpeed\" replacechar=\"_\"><span class=\"InlineAttributeName MoveSpeed\">скорость передвижения</span></span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "CombatBarrier": {
+    "label": "Барьер",
+    "postvalue": "Барьер"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "BuffDuration": {
+    "label": "Длительность эффекта",
+    "postfix": " с.",
+    "postvalue": "Длительность эффекта"
+   },
+   "StatusImmuneDuration": {
+    "label": "Длительность неудержимости",
+    "postfix": " с.",
+    "postvalue": "Длительность неудержимости"
+   }
+  }
+ },
+ "upgrade_runed_gauntlets": {
+  "name": "Рунные рукавицы",
+  "desc": "При каждом попадании тяжёлым ударом время текущих перезарядок сокращается.",
+  "sections": {
+   "upgrade_runed_gauntlets_parry_desc": "Пробивает сквозь парирование.",
+   "upgrade_runed_gauntlets_desc": "При каждом попадании тяжёлым ударом время текущих перезарядок сокращается."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "MeleeDistanceScale": {
+    "label": "Дальность тяжёлого удара",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "к дальности тяжёлого удара"
+   },
+   "MeleeResistPercent": {
+    "label": "Сопротивляемость в ближнем бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сопротивляемость в ближнем бою"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Урон в ближнем бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Урон в ближнем бою"
+   },
+   "CooldownReductionOnHitMin": {
+    "label": "Мин. сокращение",
+    "postfix": " с.",
+    "postvalue": "Мин. сокращение"
+   },
+   "CooldownReductionOnHitPct": {
+    "label": "Сокращение перезарядки за попадание",
+    "postfix": "%",
+    "postvalue": "Сокращение перезарядки за попадание"
+   }
+  }
+ },
+ "upgrade_electric_slippers": {
+  "name": "Электротапки",
+  "desc": "При скольжении вы уклоняетесь от пуль, получаете бонус к скорострельности и наносите урон врагам вокруг. <span class=\"diminish\"><br><br>Перезарядка отдельна для каждой цели.</span>",
+  "labels": {
+   "Radius": {
+    "label": "радиус",
+    "postfix": " м",
+    "postvalue": "Радиус"
+   },
+   "ProcCooldown": {
+    "label": "Мин. интервал срабатывания",
+    "postfix": " с.",
+    "postvalue": "Мин. интервал срабатывания"
+   },
+   "Damage": {
+    "label": "Урон",
+    "postvalue": "Урон"
+   },
+   "SlideScale": {
+    "label": "Дальность скольжения",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Дальность скольжения"
+   },
+   "EvasionWhileSliding": {
+    "label": "Уклонение при скольжении",
+    "postfix": "%",
+    "postvalue": "Уклонение при скольжении"
+   },
+   "Stamina": {
+    "label": "Выносливость",
+    "prefix": "{s:sign}",
+    "postvalue": "Выносливость"
+   },
+   "FireRateWhileSliding": {
+    "label": "Скорострельность при скольжении",
+    "postfix": "%",
+    "postvalue": "Скорострельность при скольжении"
+   }
+  }
+ },
+ "upgrade_prism_blast": {
+  "name": "Призматический взрыв",
+  "desc": "Вы входите в состояние пустоты, которое ненадолго даёт вам <span class=\"highlight\">неуязвимость и запрещает выбирать вас целью</span>. Во время действия от вас исходят вращающиеся лазерные лучи.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " сек.",
+    "postvalue": "Длительность"
+   },
+   "BeamLength": {
+    "label": "Длина луча",
+    "postfix": " м",
+    "postvalue": "Длина луча"
+   },
+   "BeamWidth": {
+    "label": "Ширина луча",
+    "postfix": " м",
+    "postvalue": "Ширина луча"
+   },
+   "DPS": {
+    "label": "Урон в секунду",
+    "postvalue": "Урон в секунду"
+   },
+   "FloatMoveSpeed": {
+    "label": "Скорость полёта",
+    "postfix": " м/c",
+    "postvalue": "Скорость полёта"
+   }
+  }
+ },
+ "upgrade_unstable_concoction": {
+  "name": "Нестабильный отвар",
+  "desc": "Вы принимаете отвар, который даёт вам <span class=\"highlight\">неудержимость</span> и повышает вашу <span class=\"highlight\">скорость, здоровье и урон от оружия и спиритизма</span>. Спустя короткое время <span class=\"highlight\">вы погибаете и взрываетесь</span>, оглушая врагов поблизости и нанося урон, пропорциональный вашему максимальному здоровью. Такая смерть сокращает время вашего возрождения на <span class=\"highlight\">{s:RespawnTimeMod}%</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "TechPower": {
+    "label": "Спиритическая мощь",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к спиритической мощи"
+   },
+   "BonusMoveSpeed": {
+    "label": "Скорость передвижения",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость передвижения"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "MaxHPDamage": {
+    "label": "Урон от макс. здоровья",
+    "postfix": "%",
+    "postvalue": "Урон от макс. здоровья"
+   },
+   "StunDuration": {
+    "label": "Длительность оглушения",
+    "postfix": " с.",
+    "postvalue": "Длительность оглушения"
+   },
+   "Radius": {
+    "label": "радиус",
+    "postfix": " м",
+    "postvalue": "Радиус"
+   }
+  }
+ },
+ "upgrade_shivas_bracelet": {
+  "name": "Морозящий амулет",
+  "desc": "У усиленного умения <span class=\"highlight\">сокращается время перезарядки</span> и увеличивается <span class=\"highlight\">спиритическая мощь</span>. Когда умение наносит урон, цель <span class=\"highlight\">замораживается</span> и получает <span class=\"highlight\">дополнительный урон</span>. <span class=\"diminish\"><br><br>Перезарядка отдельна для каждой цели.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "ImbuedCooldownReduction": {
+    "label": "Сокращение перезарядки усиленного умения",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Сокращение перезарядки усиленных умений"
+   },
+   "ImbuedTechPower": {
+    "label": "Спирит. мощь усиленного умения",
+    "prefix": "{s:sign}",
+    "postvalue": "Спирит. мощь усиленного умения"
+   },
+   "Damage": {
+    "label": "Урон",
+    "postvalue": "Урон"
+   },
+   "FreezeDuration": {
+    "label": "Длительность заморозки",
+    "postfix": " с.",
+    "postvalue": "Длительность заморозки"
+   }
+  }
+ },
+ "upgrade_shadow_strike": {
+  "name": "Теневой удар",
+  "desc": "При расходовании <span class=\"highlight\">выносливости</span> вы получаете <span class=\"highlight\">невидимость</span> без радиуса обнаружения. При нанесении <span class=\"highlight\">удара ближнего боя</span> в невидимом состоянии вы <span class=\"highlight\">украдёте у цели сопротивляемость пулям и спиритизму</span>; цель также будет получать <span class=\"highlight\">постепенный урон</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Длительность невидимости",
+    "postfix": " с.",
+    "postvalue": "Длительность невидимости"
+   },
+   "InvisFadeToDuration": {
+    "label": "Длительность исчезновения",
+    "postfix": " с.",
+    "postvalue": "Длительность исчезновения"
+   },
+   "ResistStealAmount": {
+    "label": "Кража сопротивляемости",
+    "postfix": "%",
+    "postvalue": "Кража сопротивляемости"
+   },
+   "DPS": {
+    "label": "Урон в секунду",
+    "postvalue": "Урон в секунду"
+   },
+   "MaxStacks": {
+    "label": "Максимум ед. эффекта",
+    "postvalue": "Максимум ед. эффекта"
+   },
+   "StealDuration": {
+    "label": "Длительность кражи",
+    "postfix": " с.",
+    "postvalue": "Длительность кражи"
+   },
+   "Stamina": {
+    "label": "Выносливость",
+    "prefix": "{s:sign}",
+    "postvalue": "Выносливость"
+   },
+   "BonusHealth": {
+    "label": "Бонус к здоровью",
+    "prefix": "{s:sign}",
+    "postvalue": "ед. к здоровью"
+   }
+  }
+ },
+ "upgrade_bulletshredimbue": {
+  "name": "Баллистические чары",
+  "desc": "Выбранное умение получает повышенную <span class=\"highlight\">дальность</span>. Нанесение урона этим умением увеличивает <span class=\"highlight\">урон от оружия</span> за <span class=\"highlight\">каждого задетого героя</span>. Слабее действует на существ, не являющихся героями.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Длительность",
+    "postfix": " с.",
+    "postvalue": "Длительность"
+   },
+   "TechRangeMultiplier": {
+    "label": "к дальности умений",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к дальности умений"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радиус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Радиус"
+   },
+   "WeaponPowerPerStack": {
+    "label": "Урон от оружия за ед. эффекта",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия за накопление"
+   },
+   "WeaponPowerPerStackNonHero": {
+    "label": "Бонус к урону от оружия всем, кроме героев",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия всем, кроме героев"
+   },
+   "NonHeroStackLimit": {
+    "label": "Лимит накоплений для всех, кроме героев",
+    "postvalue": "Лимит накоплений для всех, кроме героев"
+   }
+  }
+ },
+ "upgrade_rechargingbullets": {
+  "name": "Прилив зарядов",
+  "desc": "Нанеся значительный {g:citadel_inline_attribute:'WeaponDamage'}, вы восстанавливаете заряд <span class=\"highlight\">у каждого умения с зарядами</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Перезарядка",
+    "postfix": " с.",
+    "postvalue": "Перезарядка"
+   },
+   "BonusClipSizePercent": {
+    "label": "Макс. боезапас",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Макс. боезапас"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Урон от оружия",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "к урону от оружия"
+   },
+   "DamageThreshold": {
+    "label": "Порог урона",
+    "postvalue": "Порог урона"
+   },
+   "DamageWindow": {
+    "label": "Интервал",
+    "postfix": " сек.",
+    "postvalue": "Интервал"
+   }
+  }
+ },
+ "upgrade_goose_egg": {
+  "name": "Золотое гусиное яйцо",
+  "desc": "Вылупив яйцо, вы получите <span class=\"highlight\">души</span> и <span class=\"highlight\">постоянные бонусы</span>.<br><br>Чем дольше у вас яйцо, тем выше его ценность.<br><br><span class=\"diminish\">При вылуплении яйца вы получите постоянный бонус за каждые {s:BonusBuffsPerGold} накопленных душ.",
+  "labels": {
+   "AbilityChannelTime": {
+    "label": "Длительность применения",
+    "postfix": " с.",
+    "postvalue": "Длительность применения"
+   },
+   "BonusGoldPerMinute": {
+    "postvalue": "Души в минуту"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Снижение урона",
+    "postfix": "%",
+    "postvalue": "Снижение урона"
+   },
+   "BonusSprintSpeed": {
+    "label": "Скорость бега",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "Скорость бега"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Восстановление вне боя",
+    "prefix": "{s:sign}",
+    "postvalue": "Восстановление вне боя"
+   }
+  }
+ }
+}

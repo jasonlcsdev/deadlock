@@ -1,0 +1,74 @@
+{
+ "generic_data_type": "CExplosionTypeData",
+ "default": {
+  "m_ParticleEffect": "particles/entity/env_explosion/explosion_default.vpcf",
+  "m_SoundName": "BaseExplosionEffect.Sound",
+  "m_bHasForces": true
+ },
+ "grenade": {
+  "m_ParticleEffect": "particles/entity/env_explosion/explosion_grenade.vpcf",
+  "m_SoundName": "Grenade.Explode",
+  "m_bHasForces": true
+ },
+ "molotov": {
+  "m_bIsIncindiary": true,
+  "m_ParticleEffect": "particles/entity/env_explosion/explosion_default.vpcf",
+  "m_SoundName": "Molotov.Explode",
+  "m_bHasForces": true
+ },
+ "fireworks": {
+  "m_bIsIncindiary": true,
+  "m_ParticleEffect": "particles/entity/env_explosion/explosion_default.vpcf",
+  "m_SoundName": "Fireworks.Explode",
+  "m_bHasForces": true
+ },
+ "gascan": {
+  "m_bIsIncindiary": true,
+  "m_ParticleEffect": "particles/entity/env_explosion/explosion_gascan.vpcf",
+  "m_SoundName": "Explosion.GasCan",
+  "m_bHasForces": true
+ },
+ "gascylinder": {
+  "m_bIsIncindiary": true,
+  "m_ParticleEffect": "particles/entity/env_explosion/explosion_gascylinder.vpcf",
+  "m_SoundName": "GasCylinder.Explode",
+  "m_bHasForces": true
+ },
+ "explosivebarrel": {
+  "m_bIsIncindiary": true,
+  "m_ParticleEffect": "particles/entity/env_explosion/explosion_barrel.vpcf",
+  "m_SoundName": "ExplosiveBarrel.Explode",
+  "m_bHasForces": true
+ },
+ "electrical": {
+  "m_ParticleEffect": "particles/entity/env_explosion/explosion_electrical.vpcf",
+  "m_SoundName": "Electrical.Explode"
+ },
+ "emp": {
+  "m_ParticleEffect": "particles/entity/env_explosion/explosion_emp.vpcf",
+  "m_SoundName": "EMP.Explode"
+ },
+ "shrapnel": {
+  "m_ParticleEffect": "particles/entity/env_explosion/explosion_default.vpcf",
+  "m_SoundName": "Shrapnel.Explode"
+ },
+ "smoke": {
+  "m_ParticleEffect": "particles/entity/env_explosion/explosion_smokegrenade.vpcf",
+  "m_SoundName": "SmokeGrenade.Explode"
+ },
+ "flashbang": {
+  "m_ParticleEffect": "particles/entity/env_explosion/explosion_flashbang.vpcf",
+  "m_SoundName": "Flashbang.Explode"
+ },
+ "tripmine": {
+  "m_ParticleEffect": "particles/entity/env_explosion/explosion_tripmine.vpcf",
+  "m_SoundName": "Tripmine.Explode"
+ },
+ "ice": {
+  "m_ParticleEffect": "particles/entity/env_explosion/explosion_default.vpcf",
+  "m_SoundName": "explode_3",
+  "m_DecalType": "Ice_Explosion_Decal"
+ },
+ "none": {},
+ "custom": {}
+}

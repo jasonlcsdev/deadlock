@@ -1,0 +1,6330 @@
+{
+ "upgrade_clip_size": {
+  "name": "Větší zásobník",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Max. počet nábojů",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Max. počet nábojů"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   }
+  }
+ },
+ "upgrade_non_player_bonus": {
+  "name": "Lovecké náboje",
+  "labels": {
+   "NonPlayerBonusWeaponPower": {
+    "label": "Fyzické poškození vůči NPC",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození vůči NPC"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   },
+   "NonPlayerBulletResist": {
+    "label": "Balistická odolnost vůči NPC",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost vůči NPC"
+   }
+  }
+ },
+ "upgrade_non_player_bonus_sacrifice": {
+  "name": "Rituální dýka",
+  "desc": "Vlastník zkonzumuje zacílené nepřátelské NPC, čímž získá dlouhotrvající buff a <span class=\"highlight\">{s:BonusSoulsPct} % jeho duší</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "Fyzické poškození vůči NPC",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození vůči NPC"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   },
+   "NonPlayerBulletResist": {
+    "label": "Balistická odolnost vůči NPC",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost vůči NPC"
+   },
+   "BonusSoulsPct": {
+    "label": "Bonusové duše",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Bonusové duše"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "BonusAbilityCharges": {
+    "label": "Bonusová nabití schopností",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonusová nabití schopností"
+   },
+   "TechRangeMultiplier": {
+    "label": "Dosahy schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Dosahy schopností"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Rozsah",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rozsah"
+   }
+  }
+ },
+ "upgrade_chain_lightning": {
+  "name": "Elektrické náboje",
+  "desc": "Vlastníkovy střely mají šanci <span class=\"highlight\">zelektrizovat</span> svůj cíl. Případný <span class=\"highlight\">elektrický šok</span> přeskočí také na nepřítele poblíž.",
+  "labels": {
+   "ProcCooldown": {
+    "label": "Max. frekvence",
+    "postfix": " s",
+    "postvalue": "Max. frekvence"
+   },
+   "DamagePerChain": {
+    "label": "Elektrické poškození",
+    "postvalue": "Elektrické poškození"
+   },
+   "BonusPerChain": {
+    "label": "Poškození při přeskoku",
+    "postvalue": "Poškození při přeskoku"
+   },
+   "ChainRadius": {
+    "label": "Dosah pro přeskok",
+    "postfix": " m",
+    "postvalue": "Dosah pro přeskok"
+   },
+   "ProcChance": {
+    "label": "Šance na spuštění",
+    "postfix": " %",
+    "postvalue": "Šance na spuštění"
+   },
+   "ChainCount": {
+    "label": "Max. počet přeskoků",
+    "postvalue": "Max. počet přeskoků"
+   }
+  }
+ },
+ "upgrade_capacitor": {
+  "name": "Kondenzátor",
+  "desc": "Vlastník vystřelí projektil, který nepříteli udělí <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'} spirituální poškození</span>, aplikuje na něj silné zpomalení (které postupně slábne), <span class=\"highlight\">zamezí mu ve spotřebovávání výdrže</span> a <span class=\"highlight\">umlčí veškeré jeho pohybové schopnosti a předměty</span>.",
+  "sections": {
+   "upgrade_chain_lightning_desc": "Vlastníkovy střely mají šanci <span class=\"highlight\">zelektrizovat</span> svůj cíl. Případný <span class=\"highlight\">elektrický šok</span> přeskočí také na nepřítele poblíž.",
+   "upgrade_capacitor_desc": "Vlastník vystřelí projektil, který nepříteli udělí <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'} spirituální poškození</span>, aplikuje na něj silné zpomalení (které postupně slábne), <span class=\"highlight\">zamezí mu ve spotřebovávání výdrže</span> a <span class=\"highlight\">umlčí veškeré jeho pohybové schopnosti a předměty</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "ProcCooldown": {
+    "label": "Max. frekvence",
+    "postfix": " s",
+    "postvalue": "Max. frekvence"
+   },
+   "DamagePerChain": {
+    "label": "Elektrické poškození",
+    "postvalue": "Elektrické poškození"
+   },
+   "BonusPerChain": {
+    "label": "Poškození při přeskoku",
+    "postvalue": "Poškození při přeskoku"
+   },
+   "ChainRadius": {
+    "label": "Dosah pro přeskok",
+    "postfix": " m",
+    "postvalue": "Dosah pro přeskok"
+   },
+   "ProcChance": {
+    "label": "Šance na spuštění",
+    "postfix": " %",
+    "postvalue": "Šance na spuštění"
+   },
+   "ChainCount": {
+    "label": "Max. počet přeskoků",
+    "postvalue": "Max. počet přeskoků"
+   },
+   "Damage": {
+    "label": "Poškození",
+    "postvalue": "Poškození"
+   },
+   "MaxSlowPercent": {
+    "label": "Max. rychlost pohybu",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Max. rychlost pohybu"
+   },
+   "SlowDuration": {
+    "label": "Trvání zpomalení",
+    "postfix": " s",
+    "postvalue": "Trvání zpomalení"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   }
+  }
+ },
+ "upgrade_hollow_point_rounds": {
+  "name": "Obranné náboje",
+  "desc": "Když má vlastník <span class=\"highlight\">více než {s:LifeThreshold} % zdraví</span>, udílí dodatečné <span class=\"highlight\">fyzické poškození</span> a jeho střely redukují <span class=\"highlight\">balistickou odolnost</span> nepřátel.",
+  "labels": {
+   "LifeThreshold": {
+    "postfix": " %"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "BulletArmorReduction": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "DebuffDuration": {
+    "label": "Trvání debuffu",
+    "postfix": " s",
+    "postvalue": "Trvání debuffu"
+   }
+  }
+ },
+ "upgrade_pristine_emblem": {
+  "name": "Rozehřívací náboje",
+  "desc": "Vlastník udílí dodatečné <span class=\"highlight\">fyzické poškození nepřátelům, kteří mají více než {s:EnemyLifeThreshold} % zdraví</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "EnemyLifeThreshold": {
+    "postfix": " %"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Rychlost střel",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střel"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "BaseAttackDamagePercentBonus": {
+    "label": "Fyzické poškození",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   }
+  }
+ },
+ "upgrade_high_velocity_mag": {
+  "name": "Vysokorychlostní zásobník",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Rychlost střel",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střel"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   }
+  }
+ },
+ "upgrade_lifestrike_gauntlets": {
+  "name": "Vampirické rukavice",
+  "desc": "Vlastníkův příští <span class=\"highlight\">úder</span> ho <span class=\"highlight\">vyléčí</span>.<span class=\"diminish\"><br><br>Vůči ne-okultistům má toto léčení pouze {s:NonHeroHealPct}% účinnost.<br>Pro slabé údery je doba obnovení {s:LightMeleeCooldownMult}× delší.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Poškození úderů",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Poškození úderů"
+   },
+   "LifestrikeHeal": {
+    "label": "Léčení po úderu",
+    "postvalue": "Léčení po úderu"
+   }
+  }
+ },
+ "upgrade_melee_rebuttal": {
+  "name": "Protiútok",
+  "desc": "Po úspěšném <span class=\"highlight\">vykrytí</span> úderu nepřátelského okultisty je vlastník <span class=\"highlight\">vyléčen</span> hodnotou vykrytého poškození, toto poškození vrátí nepříteli a dočasně získá bonus k <span class=\"highlight\">poškození</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "ParryCooldownReduction": {
+    "label": "Doba obnovení vykrytí",
+    "prefix": "-",
+    "postfix": " s",
+    "postvalue": "Doba obnovení vykrytí"
+   },
+   "BuffDuration": {
+    "label": "Trvání buffu",
+    "postfix": " s",
+    "postvalue": "Trvání buffu"
+   },
+   "BonusDamagePercent": {
+    "label": "Bonus k poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Bonus k poškození"
+   },
+   "ParrySuccessHealPercentage": {
+    "label": "Vykryté poškození na léčení",
+    "postfix": " %",
+    "postvalue": "Vykryté poškození na léčení"
+   },
+   "MeleeResistPercent": {
+    "label": "Odolnost vůči úderům",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči úderům"
+   }
+  }
+ },
+ "upgrade_counterspell": {
+  "name": "Protikouzlo",
+  "desc": "Příští vykrytí <span class=\"highlight\">ochrání vlastníka před poškozením a efekty nepřátelských schopností a předmětů</span>. Po úspěšném vykrytí schopnosti se vlastník {g:citadel_inline_attribute:'Heal'} a získá bonusy k {g:citadel_inline_attribute:'MoveSpeed'} a {g:citadel_inline_attribute:'Spirit'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "SpiritPower": {
+    "label": "Spirituální síla",
+    "prefix": "+",
+    "postvalue": "Spirituální síla"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "BuffDuration": {
+    "label": "Trvání buffu",
+    "postfix": " s",
+    "postvalue": "Trvání buffu"
+   },
+   "SpellParryDuration": {
+    "label": "Trvání bonusů po vykrytí schopnosti",
+    "postfix": " s",
+    "postvalue": "Trvání bonusů po vykrytí schopnosti"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "SpiritPowerInnate": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "HealOnSuccess": {
+    "label": "Léčení",
+    "postvalue": "Léčení"
+   }
+  }
+ },
+ "upgrade_weighted_shots": {
+  "name": "Posílené střely",
+  "desc": "Po určitém počtu vlastníkových střel je <span class=\"highlight\">snížena rychlost pohybu</span> nepřítele.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "StatusResistancePercent": {
+    "label": "Odolnost vůči debuffům",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči debuffům"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Rychlost regenerace výdrže",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost regenerace výdrže"
+   },
+   "SlowPercent": {
+    "label": "Rychlost pohybu",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost pohybu"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Vzdálenost výpadů",
+    "postfix": " %",
+    "postvalue": "Vzdálenost výpadů"
+   },
+   "SlowDuration": {
+    "label": "Trvání zpomalení",
+    "postfix": " s",
+    "postvalue": "Trvání zpomalení"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   }
+  }
+ },
+ "upgrade_close_range": {
+  "name": "Bajonet",
+  "desc": "Vlastník udílí dodatečné <span class=\"highlight\">fyzické poškození</span>, když se nachází v <span class=\"highlight\">těsné blízkosti</span> svého cíle.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Těsná blízkost",
+    "postfix": " m",
+    "postvalue": "Těsná blízkost"
+   },
+   "MeleeResistPercent": {
+    "label": "Odolnost vůči úderům",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči úderům"
+   }
+  }
+ },
+ "upgrade_long_range": {
+  "name": "Hledí",
+  "desc": "Vlastník udílí dodatečné <span class=\"highlight\">fyzické poškození</span>, když se nachází mimo <span class=\"highlight\">minimální vzdálenost</span> od svého cíle.",
+  "labels": {
+   "LongRangeBonusWeaponPower": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "Min. vzdálenost",
+    "postfix": " m",
+    "postvalue": "Min. vzdálenost"
+   },
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   },
+   "BonusAttackRangePercent": {
+    "label": "Efektivní dosah střel",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Efektivní dosah střel"
+   }
+  }
+ },
+ "upgrade_slowing_bullets": {
+  "name": "Zpomalující náboje",
+  "desc": "Po určitém počtu vlastníkových střel je <span class=\"highlight\">snížena rychlost pohybu</span> nepřítele.",
+  "labels": {
+   "SlowPercent": {
+    "label": "Rychlost pohybu",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost pohybu"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Vzdálenost výpadů",
+    "postfix": " %",
+    "postvalue": "Vzdálenost výpadů"
+   },
+   "SlowDuration": {
+    "label": "Trvání zpomalení",
+    "postfix": " s",
+    "postvalue": "Trvání zpomalení"
+   }
+  }
+ },
+ "upgrade_inhibitor": {
+  "name": "Omezující náboje",
+  "desc": "Po určitém počtu vlastníkových střel je sníženo <span class=\"highlight\">odchozí poškození</span> nepřítele a <span class=\"highlight\">redukováno jeho léčení</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "DebuffDuration": {
+    "label": "Trvání debuffu",
+    "postfix": " s",
+    "postvalue": "Trvání debuffu"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Penalizace poškození",
+    "postfix": " %",
+    "postvalue": "Penalizace poškození"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Příchozí léčení",
+    "postfix": " %",
+    "postvalue": "Příchozí léčení"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Příchozí léčení",
+    "postfix": " %",
+    "postvalue": "Příchozí léčení"
+   }
+  }
+ },
+ "upgrade_tech_defense_shredders": {
+  "name": "Spirituální náboje",
+  "desc": "Vlastníkovy střely aplikují na nepřátele debuff, který redukuje jejich <span class=\"highlight\">spirituální odolnost</span> a jak vlastníkovi, tak jeho spojencům poskytuje vůči těmto nepřátelům <span class=\"highlight\">spirituální vampirismus</span>.",
+  "labels": {
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "DebuffDuration": {
+    "label": "Trvání debuffu",
+    "postfix": " s",
+    "postvalue": "Trvání debuffu"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Spirituální vampirismus",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální vampirismus"
+   }
+  }
+ },
+ "upgrade_dps_aura": {
+  "name": "Hrdinská aura",
+  "desc": "Vlastník poskytuje spojencům poblíž bonus k <span class=\"highlight\">balistické odolnosti</span>.",
+  "sections": {
+   "upgrade_dps_aura_desc": "Vlastník poskytuje spojencům poblíž bonus k <span class=\"highlight\">balistické odolnosti</span>.",
+   "upgrade_dps_aura_active_desc": "Vlastník poskytne sobě a spojencům poblíž bonusy k <span class=\"highlight\">{g:citadel_inline_attribute:'MoveSpeed'}</span> a <span class=\"highlight\">{g:citadel_inline_attribute:'FireRate'}</span>. <span class=\"highlight\">Hráčské jednotky</span> získají dvojnásobné bonusy."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "Radius": {
+    "label": "Rozsah",
+    "postfix": " m",
+    "postvalue": "Rozsah"
+   },
+   "ActiveRadius": {
+    "label": "Aktivní rozsah",
+    "postfix": " m",
+    "postvalue": "Aktivní rozsah"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   }
+  }
+ },
+ "upgrade_targeted_silence": {
+  "name": "Umlčující vlna",
+  "desc": "Vlastník vypustí vlnu, která na krátkou dobu <span class=\"highlight\">umlčí</span> zasažené nepřátele a udělí jim poškození.<br><br><span class=\"diminish\">Umlčení nepřerušuje vyvolávání schopností.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "Damage": {
+    "label": "Poškození",
+    "postvalue": "Poškození"
+   }
+  }
+ },
+ "upgrade_proc_silence": {
+  "name": "Tlumič",
+  "desc": "Po určitém počtu vlastníkových střel je nepřítel <span class=\"highlight\">umlčen</span>. Oběti jsou <span class=\"highlight\">{s:ImmunityDuration} sekund</span> po vypršení debuffu imunní vůči dalšímu narůstání umlčení.",
+  "sections": {
+   "upgrade_proc_silence_debuff_desc": "Vlastníkovy střely redukují <span class=\"highlight\">odchozí spirituální poškození</span> nepřátel.",
+   "upgrade_proc_silence_desc": "Po určitém počtu vlastníkových střel je nepřítel <span class=\"highlight\">umlčen</span>. Oběti jsou <span class=\"highlight\">{s:ImmunityDuration} sekund</span> po vypršení debuffu imunní vůči dalšímu narůstání umlčení."
+  },
+  "labels": {
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "TechDamageReduction": {
+    "label": "Redukce spirituálního poškození",
+    "postfix": " %",
+    "postvalue": "Redukce spirituálního poškození"
+   },
+   "SilenceDuration": {
+    "label": "Trvání umlčení",
+    "postfix": " s",
+    "postvalue": "Trvání umlčení"
+   },
+   "DebuffDuration": {
+    "label": "Trvání debuffu",
+    "postfix": " s",
+    "postvalue": "Trvání debuffu"
+   },
+   "ImmunityDuration": {
+    "label": "Trvání imunity",
+    "postfix": " s",
+    "postvalue": "Trvání imunity"
+   }
+  }
+ },
+ "upgrade_berserker": {
+  "name": "Recept na zuřivost",
+  "desc": "Vlastníkovo <span class=\"highlight\">fyzické poškození</span> se navyšuje podle toho, kolik poškození utrží.",
+  "labels": {
+   "DamageDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "DamageToStack": {
+    "label": "Utržené poškození na sečtení",
+    "postvalue": "Utržené poškození na sečtení"
+   },
+   "WeaponPowerPerStack": {
+    "label": "Fyzické poškození za sečtení",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození za sečtení"
+   },
+   "MaxStacks": {
+    "label": "Max. počet sečtení",
+    "postvalue": "Max. počet sečtení"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   }
+  }
+ },
+ "upgrade_fervor": {
+  "name": "Pud sebezáchovy",
+  "desc": "Když má vlastník <span class=\"highlight\">méně než {s:LowHealthThreshold} % zdraví</span>, získá na chvíli bonusy k určitým statistikám a dojde k redukci jeho stávajících debuffů.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "LowHealthThreshold": {
+    "label": "Práh zdraví",
+    "postfix": " %",
+    "postvalue": "Práh zdraví"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "BulletLifestealPercent": {
+    "label": "Balistický vampirismus",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistický vampirismus"
+   },
+   "FervorMovespeed": {
+    "label": "Rychlost pohybu",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "FervorFireRate": {
+    "label": "Rychlost střelby",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "FervorStatusResistancePercent": {
+    "label": "Odolnost vůči debuffům",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči debuffům"
+   }
+  }
+ },
+ "upgrade_siphon_bullets": {
+  "name": "Transfúzní náboje",
+  "desc": "Vlastníkovy střely dočasně <span class=\"highlight\">kradou maximální zdraví</span> nepřátel. Ukradené zdraví je vráceno vždy s vypršením debuffu.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "MaxStacks": {
+    "label": "Max. počet sečtení",
+    "postvalue": "Max. počet sečtení"
+   },
+   "StealDuration": {
+    "label": "Trvání krádeže",
+    "postfix": " s",
+    "postvalue": "Trvání krádeže"
+   },
+   "ProcCooldown": {
+    "label": "Max. frekvence",
+    "postfix": " s",
+    "postvalue": "Max. frekvence"
+   },
+   "HealthStealPctHero": {
+    "label": "Ukradené max. zdraví",
+    "postfix": " %",
+    "postvalue": "Ukradené max. zdraví"
+   }
+  }
+ },
+ "upgrade_headshot_booster": {
+  "name": "Posilovač headshotů",
+  "desc": "Vlastníkův příští <span class=\"highlight\">zásah do hlavy</span> udělí nepřátelskému okultistovi {g:citadel_inline_attribute:'BonusWeaponDamage'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Bonus k poškození zásahem do hlavy",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus k poškození zásahem do hlavy"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "ProcChance": {
+    "label": "Šance na spuštění",
+    "postfix": " %",
+    "postvalue": "Šance na spuštění"
+   }
+  }
+ },
+ "upgrade_headshot_booster2": {
+  "name": "Oslabující náboje",
+  "desc": "<span class=\"highlight\">Zásahy do hlavy</span> redukují nepřátelům <span class=\"highlight\">balistickou odolnost</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "BulletResistReduction": {
+    "label": "Balistická odolnost",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "DebuffDuration": {
+    "label": "Trvání debuffu",
+    "postfix": " s",
+    "postvalue": "Trvání debuffu"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_sharpshooter": {
+  "name": "Odstřelovačské hledí",
+  "desc": "Vlastník udílí dodatečné <span class=\"highlight\">fyzické poškození</span>, když se nachází mimo <span class=\"highlight\">minimální vzdálenost</span> od svého cíle.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "LongRangeBonusWeaponPower": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "Min. vzdálenost",
+    "postfix": " m",
+    "postvalue": "Min. vzdálenost"
+   },
+   "BonusAttackRangePercent": {
+    "label": "Efektivní dosah střel",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Efektivní dosah střel"
+   },
+   "BonusZoomPercent": {
+    "label": "Přiblížení pohledu",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Přiblížení pohledu"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Rychlost střel",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střel"
+   }
+  }
+ },
+ "upgrade_headhunter": {
+  "name": "Transfúzní hledí",
+  "desc": "Vlastníkův příští <span class=\"highlight\">zásah do hlavy</span> udělí nepřátelskému okultistovi {g:citadel_inline_attribute:'BonusWeaponDamage'}, vlastníka {g:citadel_inline_attribute:'Heal'} a dočasně mu poskytne {g:citadel_inline_attribute:'BonusMoveSpeed'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Bonus k poškození zásahem do hlavy",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus k poškození zásahem do hlavy"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "HealPercentPerHeadshot": {
+    "label": "Léčení za zásah do hlavy",
+    "postfix": " %",
+    "postvalue": "Léčení za zásah do hlavy"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Trvání bonusu k rychlosti pohybu",
+    "postfix": " s",
+    "postvalue": "Trvání bonusu k rychlosti pohybu"
+   },
+   "ProcChance": {
+    "label": "Šance na spuštění",
+    "postfix": " %",
+    "postvalue": "Šance na spuštění"
+   }
+  }
+ },
+ "upgrade_spellslinger_headshots": {
+  "name": "Ostrostřelecké spirituální náboje",
+  "desc": "Vlastníkovy střely aplikují na nepřátele debuff, který redukuje jejich <span class=\"highlight\">spirituální odolnost</span> a jak vlastníkovi, tak jeho spojencům poskytuje vůči těmto nepřátelům <span class=\"highlight\">spirituální vampirismus</span>.",
+  "sections": {
+   "upgrade_spellslinger_headshots_part1_desc": "Vlastníkovy střely aplikují na nepřátele debuff, který redukuje jejich <span class=\"highlight\">spirituální odolnost</span> a jak vlastníkovi, tak jeho spojencům poskytuje vůči těmto nepřátelům <span class=\"highlight\">spirituální vampirismus</span>.",
+   "upgrade_spellslinger_headshots_part2_desc": "<span class=\"highlight\">Zásahy do hlavy</span> dále snižují <span class=\"highlight\">spirituální odolnost</span> nepřátel."
+  },
+  "labels": {
+   "ProcCooldown": {
+    "label": "Max. frekvence",
+    "postfix": " s",
+    "postvalue": "Max. frekvence"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "MaxStacks": {
+    "label": "Max. počet sečtení",
+    "postvalue": "Max. počet sečtení"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Spirituální vampirismus",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální vampirismus"
+   },
+   "MagicResistReduction": {
+    "label": "Spirituální odolnost za zásah do hlavy",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost za zásah do hlavy"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "DebuffDuration": {
+    "label": "Trvání debuffu",
+    "postfix": " s",
+    "postvalue": "Trvání debuffu"
+   }
+  }
+ },
+ "upgrade_banshee_slugs": {
+  "name": "Ostrostřelecké oslabující náboje",
+  "desc": "<span class=\"highlight\">Zásahy do hlavy</span> redukují nepřátelům <span class=\"highlight\">balistickou a spirituální odolnost a také příchozí léčení</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "BulletResistReduction": {
+    "label": "Balistická odolnost",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "MagicResistReduction": {
+    "label": "Spirituální odolnost",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Příchozí léčení",
+    "postfix": " %",
+    "postvalue": "Příchozí léčení"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Příchozí léčení",
+    "postfix": " %",
+    "postvalue": "Příchozí léčení"
+   },
+   "DebuffDuration": {
+    "label": "Trvání debuffu",
+    "postfix": " s",
+    "postvalue": "Trvání debuffu"
+   }
+  }
+ },
+ "upgrade_crackshot": {
+  "name": "Mystická kulka",
+  "desc": "Vlastníkova příští střela udělí bonusové {g:citadel_inline_attribute:'SpiritDamage'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "Radius": {
+    "label": "Rozsah",
+    "postfix": " m",
+    "postvalue": "Rozsah"
+   },
+   "ProcChance": {
+    "label": "Šance na spuštění",
+    "postfix": " %",
+    "postvalue": "Šance na spuštění"
+   },
+   "ProcCooldown": {
+    "label": "Max. frekvence",
+    "postfix": " s",
+    "postvalue": "Max. frekvence"
+   },
+   "ProcBonusMagicDamage": {
+    "label": "Spirituální poškození",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální poškození"
+   },
+   "SpiritPower": {
+    "label": "Spirituální síla",
+    "prefix": "+",
+    "postvalue": "Spirituální síla"
+   }
+  }
+ },
+ "upgrade_critshot": {
+  "name": "Talisman pro štěstí",
+  "desc": "Vlastníkovy střely mají šanci být posíleny, a tím pádem udělit <span class=\"highlight\">bonusové fyzické poškození</span>.<br><span class=\"diminish\">Bonusové poškození nemůže být kritické.</span>",
+  "labels": {
+   "Radius": {
+    "label": "Rozsah",
+    "postfix": " m",
+    "postvalue": "Rozsah"
+   },
+   "ProcChance": {
+    "label": "Šance na spuštění",
+    "postfix": " %",
+    "postvalue": "Šance na spuštění"
+   },
+   "CritDamagePercent": {
+    "label": "Bonus k fyzickému poškození",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Bonus k fyzickému poškození"
+   },
+   "BonusClipSizePercent": {
+    "label": "Max. počet nábojů",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Max. počet nábojů"
+   }
+  }
+ },
+ "upgrade_close_quarter_combat": {
+  "name": "Nabroušený bajonet",
+  "desc": "Zatímco se vlastník nachází v <span class=\"highlight\">těsné blízkosti</span> svého cíle, získává bonus k <span class=\"highlight\">fyzickému poškození</span> a jeho střely aplikují <span class=\"highlight\">zpomalení pohybu</span>.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "SlowPercent": {
+    "label": "Rychlost pohybu",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost pohybu"
+   },
+   "SlowDuration": {
+    "label": "Trvání zpomalení",
+    "postfix": " s",
+    "postvalue": "Trvání zpomalení"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Těsná blízkost",
+    "postfix": " m",
+    "postvalue": "Těsná blízkost"
+   },
+   "MeleeResistPercent": {
+    "label": "Odolnost vůči úderům",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči úderům"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_toxic_bullets": {
+  "name": "Toxické náboje",
+  "desc": "Po určitém počtu vlastníkových střel je na nepřítele <span class=\"highlight\">aplikován efekt krvácení</span>, vlivem kterého začne průběžně ztrácet <span class=\"highlight\">určité procento ze svého maximálního zdraví</span>. Krvácející nepřátelé mají také <span class=\"highlight\">redukované příchozí léčení</span>.",
+  "labels": {
+   "DotHealthPercent": {
+    "label": "Poškození krvácením",
+    "postfix": "% poškození/s",
+    "postvalue": "Poškození krvácením"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Příchozí léčení",
+    "postfix": " %",
+    "postvalue": "Příchozí léčení"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Příchozí léčení",
+    "postfix": " %",
+    "postvalue": "Příchozí léčení"
+   }
+  }
+ },
+ "upgrade_ricochet": {
+  "name": "Odrazné náboje",
+  "desc": "Vlastníkovy střely <span class=\"highlight\">se odráží</span> na nepřátele poblíž cíle, aplikují na ně <span class=\"highlight\">efekty závislé na šanci</span> a udílí jim <span class=\"highlight\">určité procento z původního poškození</span>.",
+  "labels": {
+   "RicochetDamagePercent": {
+    "label": "Poškození po odražení",
+    "postfix": " %",
+    "postvalue": "Poškození po odražení"
+   },
+   "RicochetRadius": {
+    "label": "Dosah po odražení",
+    "postfix": " m",
+    "postvalue": "Dosah po odražení"
+   },
+   "RicochetTargets": {
+    "label": "Cíle po odražení",
+    "postvalue": "Cíle po odražení"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   }
+  }
+ },
+ "upgrade_health": {
+  "name": "Dodatečné zdraví",
+  "labels": {
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_vampire": {
+  "name": "Vampirické náboje",
+  "labels": {
+   "BulletLifestealPercent": {
+    "label": "Balistický vampirismus",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistický vampirismus"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   }
+  }
+ },
+ "upgrade_debuff_reducer": {
+  "name": "Zeslabovač debuffů",
+  "desc": "Redukuje <span class=\"highlight\">trvání</span> všech negativních efektů aplikovaných na vlastníka.",
+  "labels": {
+   "StatusResistancePercent": {
+    "label": "Odolnost vůči debuffům",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči debuffům"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_reduce_debuff_duration": {
+  "name": "Odstraňovač magie",
+  "desc": "<span class=\"highlight\">Očistí všechny negativní efekty (s výjimkou ultimátních)</span>, které momentálně působí na vlastníka. Pokud dojde k odstranění nějakého efektu, vlastník <span class=\"highlight\">se vyléčí</span> a získá <span class=\"highlight\">bonus k rychlosti pohybu</span>.<br><span class=\"diminish\">Schopnost nelze seslat, zatímco je vlastník omráčen nebo uspán.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "BuffDuration": {
+    "label": "Trvání buffu",
+    "postfix": " s",
+    "postvalue": "Trvání buffu"
+   },
+   "HealOnActivate": {
+    "label": "Hodnota léčení",
+    "postvalue": "Hodnota léčení"
+   }
+  }
+ },
+ "upgrade_tech_purge": {
+  "name": "Spirituální zbroj",
+  "desc": "Když má vlastník <span class=\"highlight\">méně než {s:HealthThreshold} % zdraví</span>, získává bonus ke <span class=\"highlight\">spirituální odolnosti</span>.",
+  "labels": {
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   }
+  }
+ },
+ "upgrade_improved_bullet_armor": {
+  "name": "Balistická zbroj",
+  "desc": "Když má vlastník <span class=\"highlight\">méně než {s:HealthThreshold} % zdraví</span>, získává bonus k <span class=\"highlight\">balistické odolnosti</span>.",
+  "labels": {
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   }
+  }
+ },
+ "upgrade_metal_skin": {
+  "name": "Ocelová kůže",
+  "desc": "Vlastník se stane <span class=\"highlight\">imunním vůči střelám</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "ActiveMoveSpeedPenalty": {
+    "label": "Penalizace rychlosti pohybu po aktivaci",
+    "postfix": " m/s",
+    "postvalue": "Penalizace rychlosti pohybu po aktivaci"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Vzdálenost výpadů",
+    "postfix": " %",
+    "postvalue": "Vzdálenost výpadů"
+   },
+   "GravityScale": {
+    "label": "Působení gravitace",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Působení gravitace"
+   }
+  }
+ },
+ "upgrade_healing_booster": {
+  "name": "Posilovač léčení",
+  "desc": "Navyšuje účinnost vlastníkova <span class=\"highlight\">léčení</span>.",
+  "labels": {
+   "HealAmpCastPercent": {
+    "label": "Odchozí léčení",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odchozí léčení"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": " %"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   }
+  }
+ },
+ "upgrade_chonky": {
+  "name": "Životabudič",
+  "desc": "Když vlastník chvíli neutrží poškození, získá bonus k regeneraci zdraví.",
+  "sections": {
+   "upgrade_chonky_desc": "Když vlastník chvíli neutrží poškození, získá bonus k regeneraci zdraví.",
+   "upgrade_chonky_high_health_passive_desc": "Když má vlastník <span class=\"highlight\">více než {s:HealthThreshold} % zdraví</span>, získává bonus k <span class=\"highlight\">rychlosti pohybu</span>."
+  },
+  "labels": {
+   "RestoreDelay": {
+    "label": "Prodleva obnovení",
+    "prefix": "{s:sign}",
+    "postfix": " s",
+    "postvalue": "Prodleva obnovení"
+   },
+   "HealLifePercentOutOfCombat": {
+    "label": "Léčení dle max. zdraví",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Léčení dle max. zdraví"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_damage_recycler": {
+  "name": "Pijavice",
+  "desc": "Redukuje účinnost <span class=\"highlight\">redukce léčení</span> aplikovaného na vlastníka.",
+  "labels": {
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Spirituální vampirismus",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální vampirismus"
+   },
+   "BulletLifestealPercent": {
+    "label": "Balistický vampirismus",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistický vampirismus"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_sprint_booster": {
+  "name": "Sprinterské boty",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   }
+  }
+ },
+ "upgrade_trophy_collector": {
+  "name": "Sběratelská vášeň",
+  "desc": "Kdykoli vlastník provede <span class=\"highlight\">zabití nebo asistenci</span>, získá bonusy k <span class=\"highlight\">rychlosti sprintu</span>, <span class=\"highlight\">dosahům schopností</span> a <span class=\"highlight\">pasivnímu získávání duší</span>. Tento efekt se sčítá a přetrvává mezi životy.",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   },
+   "StackingBonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   },
+   "StackingTechRangeMultiplier": {
+    "label": "Dosahy schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Dosahy schopností"
+   },
+   "StackingGoldPerMinute": {
+    "label": "Duše za minutu",
+    "postvalue": "Duše za minutu"
+   },
+   "MaxStacks": {
+    "label": "Max. počet sečtení",
+    "postvalue": "Max. počet sečtení"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "Fyzické poškození vůči NPC",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození vůči NPC"
+   }
+  }
+ },
+ "upgrade_cardio_calibrator": {
+  "name": "Maratonské boty",
+  "desc": "Redukuje účinnost penalizací <span class=\"highlight\">rychlosti pohybu</span> aplikovaných na vlastníka.",
+  "labels": {
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "SlowResistancePercent": {
+    "label": "Odolnost vůči zpomalení",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči zpomalení"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   }
+  }
+ },
+ "upgrade_superior_stamina": {
+  "name": "Neochvějná výdrž",
+  "desc": "Umožňuje vlastníkovi před dopadem provést jeden <span class=\"highlight\">vzdušný skok</span> nebo <span class=\"highlight\">vzdušný výpad</span> navíc.",
+  "labels": {
+   "Stamina": {
+    "label": "Výdrž",
+    "prefix": "{s:sign}",
+    "postvalue": "Výdrž"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Rychlost regenerace výdrže",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost regenerace výdrže"
+   },
+   "AirMoveIncreasePercent": {
+    "label": "Vzdálenost vzdušných výskoků/výpadů",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Vzdálenost vzdušných výskoků/výpadů"
+   }
+  }
+ },
+ "upgrade_rapid_rounds": {
+  "name": "Vylepšená spoušť",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   }
+  }
+ },
+ "upgrade_improved_stamina": {
+  "name": "Dodatečná výdrž",
+  "labels": {
+   "Stamina": {
+    "label": "Výdrž",
+    "prefix": "{s:sign}",
+    "postvalue": "Výdrž"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Rychlost regenerace výdrže",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost regenerace výdrže"
+   }
+  }
+ },
+ "upgrade_bullet_armor_reduction_aura": {
+  "name": "Lovecká aura",
+  "desc": "Vlastník redukuje <span class=\"highlight\">balistickou odolnost a rychlost střelby</span> nepřátel poblíž. Pokud se poblíž něj nachází pouze jeden nepřátelský okultista, <span class=\"highlight\">redukce je dvojnásobná</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "Radius": {
+    "label": "Rozsah",
+    "postfix": " m",
+    "postvalue": "Rozsah"
+   },
+   "BulletArmorReduction": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "FireRateSlow": {
+    "label": "Rychlost střelby",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   }
+  }
+ },
+ "upgrade_grit": {
+  "name": "Špetka kuráže",
+  "desc": "Vlastník si pro sebe na krátkou chvíli vytvoří <span class=\"highlight\">bariéru</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "CombatBarrier": {
+    "label": "Bariéra",
+    "postvalue": "Bariéra"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   },
+   "BarrierDuration": {
+    "label": "Trvání bariéry",
+    "postfix": " s",
+    "postvalue": "Trvání bariéry"
+   }
+  }
+ },
+ "upgrade_weapon_shielding": {
+  "name": "Fyzický štít",
+  "desc": "Kdykoli vlastník v krátkém časovém rámci utrží značné {g:citadel_inline_attribute:'WeaponDamage'} od nepřátelských okultistů, získá <span class=\"highlight\">bariéru</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "DamageWindow": {
+    "label": "Časový rámec",
+    "postfix": " s",
+    "postvalue": "Časový rámec"
+   },
+   "DamageThreshold": {
+    "label": "Práh poškození",
+    "postvalue": "Práh poškození"
+   },
+   "CombatBarrier": {
+    "label": "Bariéra",
+    "postvalue": "Bariéra"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   },
+   "BarrierDuration": {
+    "label": "Trvání bariéry",
+    "postfix": " s",
+    "postvalue": "Trvání bariéry"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   }
+  }
+ },
+ "upgrade_spirit_bubble": {
+  "name": "Spirituální štít",
+  "desc": "Kdykoli vlastník v krátkém časovém rámci utrží značné {g:citadel_inline_attribute:'SpiritDamage'} od nepřátelských okultistů, získá <span class=\"highlight\">bariéru</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "DamageWindow": {
+    "label": "Časový rámec",
+    "postfix": " s",
+    "postvalue": "Časový rámec"
+   },
+   "DamageThreshold": {
+    "label": "Práh poškození",
+    "postvalue": "Práh poškození"
+   },
+   "CombatBarrier": {
+    "label": "Bariéra",
+    "postvalue": "Bariéra"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   },
+   "BarrierDuration": {
+    "label": "Trvání bariéry",
+    "postfix": " s",
+    "postvalue": "Trvání bariéry"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   }
+  }
+ },
+ "upgrade_regenerating_bullet_shield": {
+  "name": "Bojová vesta",
+  "desc": "Když má vlastník <span class=\"highlight\">více než {s:LifeThreshold} % zdraví</span>, udílí dodatečné <span class=\"highlight\">{g:citadel_inline_attribute:'WeaponDamage'}</span> a získává <span class=\"highlight\">{g:citadel_inline_attribute:'BonusFireRate'}</span>.",
+  "labels": {
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   },
+   "LifeThreshold": {
+    "postfix": " %"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   }
+  }
+ },
+ "upgrade_magic_shield": {
+  "name": "Kouzelnická vesta",
+  "desc": "Když má vlastník <span class=\"highlight\">více než {s:LifeThreshold} % zdraví</span>, získává bonusy ke <span class=\"highlight\">{g:citadel_inline_attribute:'Spirit'}</span> a <span class=\"highlight\">redukci dob obnovení</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   },
+   "LifeThreshold": {
+    "postfix": " %"
+   },
+   "CooldownReduction": {
+    "label": "Redukce dob obnovení schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Redukce dob obnovení schopností"
+   }
+  }
+ },
+ "upgrade_improved_spirit": {
+  "name": "Dodatečná spiritualita",
+  "labels": {
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   }
+  }
+ },
+ "upgrade_mystic_regeneration": {
+  "name": "Mystická regenerace",
+  "desc": "Kdykoli vlastník udělí nepřátelskému okultistovi {g:citadel_inline_attribute:'SpiritDamage'}, získá bonus k {g:citadel_inline_attribute:'Regen'}. Bonus se sčítá při udílení poškození různým okultistům.",
+  "labels": {
+   "Regeneration": {
+    "label": "Regenerace",
+    "postfix": " bodů zdraví/s",
+    "postvalue": "Regenerace"
+   },
+   "RegenerationDuration": {
+    "label": "Trvání regenerace",
+    "postfix": " s",
+    "postvalue": "Trvání regenerace"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_soaring_spirit": {
+  "name": "Vylepšená spiritualita",
+  "labels": {
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   }
+  }
+ },
+ "upgrade_tech_overflow": {
+  "name": "Násobič spiritualismu",
+  "desc": "Po <span class=\"highlight\">určitém počtu zásahů</span> okultistů získá vlastník bonusy k <span class=\"highlight\">rychlosti střelby</span>, <span class=\"highlight\">spirituální síle</span> a <span class=\"highlight\">spirituálnímu vampirismu</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Spirituální vampirismus",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální vampirismus"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": " %"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "BonusSpirit": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "BonusSpiritLifesteal": {
+    "label": "Spirituální vampirismus",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální vampirismus"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Trvání schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Trvání schopností"
+   }
+  }
+ },
+ "upgrade_return_fire": {
+  "name": "Runa opětování",
+  "desc": "Zajistí, že vlastník automaticky <span class=\"highlight\">vystřelí</span> na každého nepřítele, který mu udělí balistické nebo spirituální poškození.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "BulletDamageReflectedPct": {
+    "label": "Vrácené balistické poškození",
+    "postfix": " %",
+    "postvalue": "Vrácené balistické poškození"
+   },
+   "SpiritDamageReflectedPct": {
+    "label": "Vrácené spirituální poškození",
+    "postfix": " %",
+    "postvalue": "Vrácené spirituální poškození"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   }
+  }
+ },
+ "upgrade_tech_range": {
+  "name": "Expanze vlivu",
+  "desc": "Navyšuje <span class=\"highlight\">dosahy</span> a <span class=\"highlight\">rozsahy</span> vlastníkových schopností a schopností jiných předmětů.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Dosahy schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Dosahy schopností"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Rozsah",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rozsah"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   }
+  }
+ },
+ "upgrade_magic_reach": {
+  "name": "Expanze mysticismu",
+  "desc": "Umožňuje prodchnout schopnost pro navýšení jejího <span class=\"highlight\">dosahu</span> a <span class=\"highlight\">rozsahu</span>.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Dosahy schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Dosahy schopností"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Rozsah",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rozsah"
+   }
+  }
+ },
+ "upgrade_extra_charge": {
+  "name": "Dodatečné nabití",
+  "labels": {
+   "BonusAbilityCharges": {
+    "label": "Bonusová nabití schopností",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonusová nabití schopností"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Bonus ke spirituální síle schopností s nabitími",
+    "prefix": "+",
+    "postvalue": "Bonus ke spirituální síle schopností s nabitími"
+   }
+  }
+ },
+ "upgrade_health_stealing_magic": {
+  "name": "Vampirická mysl",
+  "labels": {
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Spirituální vampirismus",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální vampirismus"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": " %"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_bullet_resist_shredder": {
+  "name": "Drtič balistické zbroje",
+  "desc": "Když vlastník udělí nepříteli {g:citadel_inline_attribute:'SpiritDamage'}, také redukuje jeho <span class=\"highlight\">balistickou odolnost</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "BulletArmorReduction": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   }
+  }
+ },
+ "upgrade_mystic_reverb": {
+  "name": "Mystický opakovač",
+  "desc": "Umožňuje prodchnout schopnost <span class=\"highlight\">vampirismem</span> a zajistit, že na cíl aplikuje <span class=\"highlight\">zpomalení</span> a po krátké prodlevě udělí nepřátelům kolem něj <span class=\"highlight\">bonusové poškození ve výši určitého procenta uděleného touto schopností</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "TechDamagePercent": {
+    "postvalue": "Poškození"
+   },
+   "DelayDuration": {
+    "postvalue": "Prodleva poškození"
+   },
+   "Radius": {
+    "label": "Rozsah",
+    "postfix": " m",
+    "postvalue": "Rozsah"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Spirituální vampirismus",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální vampirismus"
+   },
+   "ImbueAbilityLifesteal": {
+    "label": "Vampirismus prodchnuté schopnosti",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Vampirismus prodchnuté schopnosti"
+   },
+   "MovementSpeedSlow": {
+    "label": "Rychlost pohybu",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost pohybu"
+   },
+   "MaxHealthDamage": {
+    "label": "Bonus k poškození dle moment. zdraví",
+    "postfix": " %",
+    "postvalue": "Bonus k poškození dle moment. zdraví"
+   }
+  }
+ },
+ "upgrade_magic_burst": {
+  "name": "Mystická dávka",
+  "desc": "Pokud vlastníkova schopnost udělí poškození vyšší než <span class=\"highlight\">{s:MinimumDamage}</span> bodů, udělí navíc {g:citadel_inline_attribute:'BonusSpiritDamage'}. Bonus dosáhne maxima po úplném obnovení této schopnosti.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "Damage": {
+    "label": "Bonus k poškození",
+    "postvalue": "Bonus k poškození"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Doba pro úplné obnovení",
+    "postfix": " s",
+    "postvalue": "Doba pro úplné obnovení"
+   }
+  }
+ },
+ "upgrade_magic_shock": {
+  "name": "Mystická bomba",
+  "desc": "Pokud vlastníkova schopnost udělí poškození vyšší než <span class=\"highlight\">{s:MinimumDamage}</span> bodů, udělí navíc {g:citadel_inline_attribute:'BonusSpiritDamage'}. Bonus dosáhne maxima po úplném obnovení této schopnosti. <span class=\"highlight\">Ignoruje spirituální odolnost.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "CurrentHealthDamage": {
+    "label": "Bonus k poškození dle moment. zdraví",
+    "postfix": " %",
+    "postvalue": "Bonus k poškození dle moment. zdraví"
+   },
+   "Damage": {
+    "label": "Poškození",
+    "postvalue": "Poškození"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Doba pro úplné obnovení",
+    "postfix": " s",
+    "postvalue": "Doba pro úplné obnovení"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_magic_vulnerability": {
+  "name": "Mystická zranitelnost",
+  "desc": "Když vlastník udělí nepříteli {g:citadel_inline_attribute:'SpiritDamage'}, také redukuje jeho <panel class=\"InlineAttributeIcon SpiritResist\" replacechar=\"_\"><span class=\"InlineAttributeName SpiritResist\">spirituální odolnost</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   }
+  }
+ },
+ "upgrade_healbane": {
+  "name": "Smrťákův dar",
+  "desc": "Vlastníkovo {g:citadel_inline_attribute:'SpiritDamage'} redukuje <span class=\"highlight\">příchozí léčení nepřátel</span>. Pokud pod tímto efektem zemře nepřátelský okultista, vlastník je vyléčen.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Příchozí léčení",
+    "postfix": " %",
+    "postvalue": "Příchozí léčení"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Příchozí léčení",
+    "postfix": " %",
+    "postvalue": "Příchozí léčení"
+   },
+   "HealOnKill": {
+    "label": "Léčení za zabití okultisty",
+    "postvalue": "Léčení za zabití okultisty"
+   }
+  }
+ },
+ "upgrade_magic_slow": {
+  "name": "Mystické zpomalení",
+  "desc": "Když vlastník udělí nepříteli {g:citadel_inline_attribute:'SpiritDamage'}, také redukuje jeho <span class=\"highlight\">rychlost pohybu</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "MovementSpeedSlow": {
+    "label": "Rychlost pohybu",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost pohybu"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Vzdálenost výpadů",
+    "postfix": " %",
+    "postvalue": "Vzdálenost výpadů"
+   },
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_escalating_exposure": {
+  "name": "Eskalující poškození",
+  "desc": "Kdykoli vlastník udělí {g:citadel_inline_attribute:'SpiritDamage'}, aplikuje na cíl <span class=\"highlight\">sečtení</span> navyšující jeho {g:citadel_inline_attribute:'SpiritDamage'} vůči tomuto cíli.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "ProcCooldown": {
+    "label": "Max. frekvence za cíl",
+    "postfix": " s",
+    "postvalue": "Max. frekvence za cíl"
+   },
+   "MagicIncreasePerStack": {
+    "label": "Navýšení spirituálního poškození za sečtení",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Navýšení spirituálního poškození za sečtení"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "MaxStacks": {
+    "label": "Max. počet sečtení",
+    "postvalue": "Max. počet sečtení"
+   },
+   "TechArmorDamageReduction": {
+    "label": "Odolnost při utržení spirituálního poškození",
+    "postfix": " %",
+    "postvalue": "Odolnost při utržení spirituálního poškození"
+   }
+  }
+ },
+ "upgrade_rapid_recharge": {
+  "name": "Rapidní dobíjení",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Kratší prodleva mezi nabitími",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kratší prodleva mezi nabitími"
+   },
+   "BonusAbilityCharges": {
+    "label": "Bonusová nabití schopností",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonusová nabití schopností"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Redukce dob obnovení schopností s nabitími",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Redukce dob obnovení schopností s nabitími"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Bonus ke spirituální síle schopností s nabitími",
+    "prefix": "+",
+    "postvalue": "Bonus ke spirituální síle schopností s nabitími"
+   }
+  }
+ },
+ "upgrade_omnicharge_pendant": {
+  "name": "Pečeť nabití",
+  "desc": "Umožňuje prodchnout libovolnou aktivní schopnost s výjimkou ultimátních <span class=\"highlight\">bonusovými nabitími</span>. Schopnosti, které už mají nabití, získají více těch bonusových.",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Kratší prodleva mezi nabitími",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Kratší prodleva mezi nabitími"
+   },
+   "BonusAbilityCharges": {
+    "label": "Schopnost s nabitími",
+    "prefix": "{s:sign}",
+    "postvalue": "Schopnost s nabitími"
+   },
+   "BonusAbilityChargesNonCharge": {
+    "label": "Schopnost bez nabití",
+    "prefix": "{s:sign}",
+    "postvalue": "Schopnost bez nabití"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Redukce dob obnovení schopností s nabitími",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Redukce dob obnovení schopností s nabitími"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Bonus ke spirituální síle schopností s nabitími",
+    "prefix": "+",
+    "postvalue": "Bonus ke spirituální síle schopností s nabitími"
+   }
+  }
+ },
+ "upgrade_magic_tempo": {
+  "name": "Urychlovač čekání",
+  "desc": "Umožňuje prodchnout schopnost pro redukování její <span class=\"highlight\">doby obnovení</span>.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Redukce dob obnovení schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Redukce dob obnovení schopností"
+   }
+  }
+ },
+ "upgrade_cooldown_reduction": {
+  "name": "Vylepšený urychlovač čekání",
+  "desc": "Redukuje <span class=\"highlight\">doby obnovení</span> vlastníkových schopností.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Redukce dob obnovení schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Redukce dob obnovení schopností"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   }
+  }
+ },
+ "upgrade_transcendent_cooldown": {
+  "name": "Plošný urychlovač čekání",
+  "desc": "Redukuje <span class=\"highlight\">doby obnovení</span> vlastníkových schopností a schopností jiných předmětů.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Redukce dob obnovení schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Redukce dob obnovení schopností"
+   },
+   "ItemCooldownReduction": {
+    "label": "Redukce dob obnovení předmětů",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Redukce dob obnovení předmětů"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   }
+  }
+ },
+ "upgrade_containment": {
+  "name": "Zpomalující znamení",
+  "desc": "Vlastník <span class=\"highlight\">sníží rychlost pohybu</span> nepřítele a také <span class=\"highlight\">umlčí veškeré jeho pohybové schopnosti a předměty</span>.<br><span class=\"diminish\">Na cíl více působí gravitace.<br>Spotřeba výdrže cíle není ovlivněna.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "SlowPercent": {
+    "label": "Rychlost pohybu",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost pohybu"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Vzdálenost výpadů",
+    "postfix": " %",
+    "postvalue": "Vzdálenost výpadů"
+   },
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   }
+  }
+ },
+ "upgrade_spirit_sap": {
+  "name": "Odsávač spiritualismu",
+  "desc": "Vlastník <span class=\"highlight\">redukuje spirituální odolnost</span> zacíleného nepřítele a také jeho <span class=\"highlight\">spirituální sílu</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "MagicResistReduction": {
+    "label": "Spirituální odolnost",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "TechPowerReduction": {
+    "label": "Spirituální síla",
+    "postvalue": "Spirituální síla"
+   }
+  }
+ },
+ "upgrade_focus_lens": {
+  "name": "Zaostřovací čočka",
+  "desc": "Vlastník <span class=\"highlight\">umlčí</span> zacíleného nepřítele. Část z <span class=\"highlight\">veškerého poškození utrženého během umlčení</span> je nepříteli po vypršení udělena znovu.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "PercentDamage": {
+    "label": "Poškození po vypršení",
+    "postfix": " %",
+    "postvalue": "Poškození po vypršení"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "MagicResistReduction": {
+    "label": "Spirituální odolnost",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "TechPowerReduction": {
+    "label": "Spirituální síla",
+    "postvalue": "Spirituální síla"
+   },
+   "ResistReductionDuration": {
+    "label": "Trvání redukce spirituality",
+    "postfix": " s",
+    "postvalue": "Trvání redukce spirituality"
+   }
+  }
+ },
+ "upgrade_withering_whip": {
+  "name": "Kouzlo zrezivění",
+  "desc": "Vlastník redukuje <span class=\"highlight\">rychlost střelby</span> a <span class=\"highlight\">balistickou odolnost</span> zacíleného nepřítele.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "Damage": {
+    "label": "Poškození",
+    "postvalue": "Poškození"
+   },
+   "FireRateSlow": {
+    "label": "Rychlost střelby",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   },
+   "BulletArmorReduction": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   }
+  }
+ },
+ "upgrade_greater_withering_whip": {
+  "name": "Odzbrojující znamení",
+  "desc": "Vlastník <span class=\"highlight\">odzbrojí</span> zacíleného nepřítele a redukuje jeho <span class=\"highlight\">balistickou odolnost</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "BulletArmorReduction": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   }
+  }
+ },
+ "upgrade_rescue_beam": {
+  "name": "Záchranný paprsek",
+  "desc": "Vlastník <span class=\"highlight\">vyléčí</span> sebe a zacíleného spojeneckého okultistu určitým procentem z <span class=\"highlight\">maximálního zdraví</span>. Zatímco probíhá léčení, může k sobě vlastník zacíleného spojence jednou <span class=\"highlight\">přitáhnout</span>. Vlastník může schopnost seslat také jenom sám na sebe.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityChannelTime": {
+    "label": "Max. doba vyvolávání",
+    "postfix": " s",
+    "postvalue": "Max. doba vyvolávání"
+   },
+   "HealPercentAmount": {
+    "label": "Hodnota léčení",
+    "postfix": " %",
+    "postvalue": "Hodnota léčení"
+   },
+   "HealInterval": {
+    "label": "Interval léčení",
+    "postfix": " s",
+    "postvalue": "Interval léčení"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   },
+   "SelfModifier": {
+    "postfix": " %"
+   },
+   "TechRangeMultiplier": {
+    "label": "Dosahy schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Dosahy schopností"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Rozsah",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rozsah"
+   }
+  }
+ },
+ "upgrade_rupture": {
+  "name": "Zaklínadlo rozkladu",
+  "desc": "Vlastník aplikuje na zacíleného nepřítele <span class=\"highlight\">průběžné poškození</span>, které se odvíjí od jeho momentálního zdraví.<br>Poškození nemůže být smrtící a nespouští předměty.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Příchozí léčení",
+    "postfix": " %",
+    "postvalue": "Příchozí léčení"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Příchozí léčení",
+    "postfix": " %",
+    "postvalue": "Příchozí léčení"
+   },
+   "DotHealthPercent": {
+    "label": "Poškození krvácením",
+    "postfix": "% poškození/s",
+    "postvalue": "Poškození krvácením"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_discord": {
+  "name": "Morová runa",
+  "desc": "Vlastník poskytne spojenci bonus ke <span class=\"highlight\">spirituální odolnosti</span> a <span class=\"highlight\">odolnosti vůči debuffům</span> a také auru, která nepřátelům poblíž udílí <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'} spirituální poškození</span> odvíjející se od jejich maximálního zdraví. Stávající debuffy jsou redukovány.<br>Vlastník může schopnost seslat sám na sebe.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "MaxHealthPercentAsDPS": {
+    "label": "Poškození dle max. zdraví/s",
+    "postfix": " %",
+    "postvalue": "Poškození dle max. zdraví/s"
+   },
+   "AuraRadius": {
+    "label": "Rozsah aury",
+    "postfix": " m",
+    "postvalue": "Rozsah aury"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "CombatBarrier": {
+    "label": "Bariéra",
+    "postvalue": "Bariéra"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "StatusResistancePercent": {
+    "label": "Odolnost vůči debuffům",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči debuffům"
+   }
+  }
+ },
+ "upgrade_target_stun": {
+  "name": "Kovadlina",
+  "desc": "Cíl je po <span class=\"highlight\">{s:StunDelay} sekundy</span> dlouhé prodlevě <span class=\"highlight\">omráčen</span>. Trvání omráčení je navýšeno vůči <span class=\"highlight\">cílům nacházejícím se ve vzduchu</span>.<br><br><span class=\"diminish\">Na cíl po dobu trvání omráčení více působí gravitace.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "StunDelay": {
+    "label": "Prodleva omráčení",
+    "postfix": " s",
+    "postvalue": "Prodleva omráčení"
+   },
+   "StunDuration": {
+    "label": "Trvání omráčení",
+    "postfix": " s",
+    "postvalue": "Trvání omráčení"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "TechRangeMultiplier": {
+    "label": "Dosahy schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Dosahy schopností"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Rozsah",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rozsah"
+   }
+  }
+ },
+ "upgrade_phantom_strike": {
+  "name": "Fantómův trik",
+  "desc": "Vlastník <span class=\"highlight\">se teleportuje</span> k nepřátelskému cíli a stáhne ho k zemi, čímž mu udělí <span class=\"highlight\">poškození</span>, sníží <span class=\"highlight\">rychlost jeho pohybu</span> a <span class=\"highlight\">odzbrojí ho</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "SlowPercent": {
+    "label": "Rychlost pohybu",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost pohybu"
+   },
+   "SlowDuration": {
+    "label": "Trvání debuffu",
+    "postfix": " s",
+    "postvalue": "Trvání debuffu"
+   },
+   "ImpactDamage": {
+    "label": "Poškození",
+    "postvalue": "Poškození"
+   }
+  }
+ },
+ "upgrade_warp_stone": {
+  "name": "Teleportační kámen",
+  "desc": "Vlastník <span class=\"highlight\">se teleportuje</span> o určitý počet metrů dopředu a získá bonus k <span class=\"highlight\">balistické odolnosti</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityCastRange": {
+    "label": "Vzdálenost teleportace",
+    "postfix": " m",
+    "postvalue": "Vzdálenost teleportace"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "CasterBuffDuration": {
+    "label": "Trvání buffu",
+    "postfix": " s",
+    "postvalue": "Trvání buffu"
+   }
+  }
+ },
+ "upgrade_aoe_root": {
+  "name": "Zpomalující pavučina",
+  "desc": "Vlastník vrhne <span class=\"highlight\">vakuový granát</span>, který přitáhne nepřátele ke středu malé oblasti a aplikuje na ně efekty předmětu <span class=\"highlight\">Zpomalující znamení</span>.<br><br><span class=\"diminish\">Alternativním sesláním je možné zacílit jednotku, která je pak brána jako střed oblasti.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "CaptureRadius": {
+    "label": "Rozsah pro přivázání",
+    "postfix": " m",
+    "postvalue": "Rozsah pro přivázání"
+   },
+   "TetherDuration": {
+    "label": "Trvání přivázání",
+    "postfix": " s",
+    "postvalue": "Trvání přivázání"
+   },
+   "TetherRadius": {
+    "postfix": " m"
+   },
+   "SlowPercent": {
+    "label": "Rychlost pohybu",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost pohybu"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Vzdálenost výpadů",
+    "postfix": " %",
+    "postvalue": "Vzdálenost výpadů"
+   },
+   "TechRangeMultiplier": {
+    "label": "Dosahy schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Dosahy schopností"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Rozsah",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rozsah"
+   },
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   }
+  }
+ },
+ "upgrade_ability_refresher": {
+  "name": "Obnovovač",
+  "desc": "<span class=\"highlight\">Resetuje doby obnovení</span> všech vlastníkových schopností a také <span class=\"highlight\">obnoví všechna jeho nabití</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   }
+  }
+ },
+ "upgrade_ability_power_shard": {
+  "name": "Opál ozvěny",
+  "desc": "<span class=\"highlight\">Resetuje dobu obnovení</span> prodchnuté schopnosti (s výjimkou ultimátní).<br><br>Doba obnovení předmětu je navýšena o <span class=\"highlight\">dobu obnovení prodchnuté schopnosti</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "ImbuedCooldownMultiplier": {
+    "label": "Doba obnovení prodchnuté schopnosti",
+    "postfix": " %",
+    "postvalue": "Doba obnovení prodchnuté schopnosti"
+   }
+  }
+ },
+ "upgrade_tech_damage_pulse": {
+  "name": "Pulzující prokletí",
+  "desc": "Pravidelně udílí {g:citadel_inline_attribute:'SpiritDamage'} dvěma nepřátelům nacházejícím se nejblíže vlastníkovi.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "DamagePulseAmount": {
+    "label": "Poškození za pulz",
+    "postvalue": "Poškození za pulz"
+   },
+   "DamagePulseRadius": {
+    "label": "Rozsah pulzů",
+    "postfix": " m",
+    "postvalue": "Rozsah pulzů"
+   },
+   "MeleeResistPercent": {
+    "label": "Odolnost vůči úderům",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči úderům"
+   }
+  }
+ },
+ "upgrade_cheat_death": {
+  "name": "Cinknuté karty",
+  "desc": "Namísto toho, aby vlastník utržil smrtící poškození, se <span class=\"highlight\">dočasně stane imunním vůči smrti</span> a <span class=\"highlight\">odstraní ze sebe všechny debuffy s výjimkou omráčení</span>.<br><br>Zatímco je vlastník imunní vůči smrti, udílí <span class=\"highlight\">redukované poškození</span> a je <span class=\"highlight\">redukováno jeho léčení</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "DeathImmunityDuration": {
+    "label": "Trvání imunity vůči smrti",
+    "postfix": " s",
+    "postvalue": "Trvání imunity vůči smrti"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "DeathImmunityDamageReduction": {
+    "label": "Redukce poškození",
+    "postfix": " %",
+    "postvalue": "Redukce poškození"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Příchozí léčení",
+    "postfix": " %",
+    "postvalue": "Příchozí léčení"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Příchozí léčení",
+    "postfix": " %",
+    "postvalue": "Příchozí léčení"
+   }
+  }
+ },
+ "upgrade_cloaking_device_active": {
+  "name": "Maskovací zařízení",
+  "desc": "Vlastník se stane <span class=\"highlight\">neviditelným</span>. Kdykoli poté utrží poškození, je krátce odhalen.",
+  "sections": {
+   "upgrade_cloaking_device_active_desc": "Vlastník se stane <span class=\"highlight\">neviditelným</span>. Kdykoli poté utrží poškození, je krátce odhalen.",
+   "upgrade_cloaking_device_active_ambush_desc": "<br>Útok nebo seslání schopnosti ukončí neviditelnost a zahájí <span class=\"highlight\">přepadení</span>, takže vlastník dočasně získá bonusy k <span class=\"highlight\">fyzickému poškození</span> a <span class=\"highlight\">spirituální síle</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání neviditelnosti",
+    "postfix": " s",
+    "postvalue": "Trvání neviditelnosti"
+   },
+   "InvisFadeToDuration": {
+    "label": "Prodleva zmizení",
+    "postfix": " s",
+    "postvalue": "Prodleva zmizení"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Rychlost sprintu v neviditelnosti",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu v neviditelnosti"
+   },
+   "SpottedRadius": {
+    "label": "Rozsah detekce",
+    "postfix": " m",
+    "postvalue": "Rozsah detekce"
+   },
+   "AmbushDuration": {
+    "label": "Trvání přepadení",
+    "postfix": " s",
+    "postvalue": "Trvání přepadení"
+   },
+   "AmbushBuildUpDuration": {
+    "label": "Čas pro plné nabití přepadení",
+    "postfix": " s",
+    "postvalue": "Čas pro plné nabití přepadení"
+   },
+   "AmbushBonusWeaponDamage": {
+    "label": "Fyzické poškození při přepadení",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození při přepadení"
+   },
+   "AmbushBonusTechPower": {
+    "label": "Spirituální síla při přepadení",
+    "prefix": "+",
+    "postvalue": "Spirituální síla při přepadení"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   },
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   }
+  }
+ },
+ "upgrade_rocket_booster": {
+  "name": "Pružinové boty",
+  "desc": "Vlastník <span class=\"highlight\">vyskočí vysoko do vzduchu</span> a získá <span class=\"highlight\">bariéru</span>. Opětovným sesláním schopnosti ve vzduchu je možné dopadnout zpět na zem rychleji.<br><br><span class=\"diminish\">Schopnost nelze seslat v rámci {s:InterruptCooldown} sekund od utržení poškození od nepřátelského okultisty.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "InterruptCooldown": {
+    "label": "Doba obnovení po přerušení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení po přerušení"
+   },
+   "AirControlPercent": {
+    "label": "Ovládání ve vzduchu",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Ovládání ve vzduchu"
+   },
+   "AirControlPercentBarrier": {
+    "label": "Ovládání ve vzduchu",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Ovládání ve vzduchu"
+   },
+   "SlamDownRadius": {
+    "postfix": " m"
+   },
+   "SlowPercent": {
+    "label": "Rychlost pohybu",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost pohybu"
+   },
+   "SlowDuration": {
+    "label": "Trvání zpomalení",
+    "postfix": " s",
+    "postvalue": "Trvání zpomalení"
+   },
+   "CombatBarrier": {
+    "label": "Bariéra",
+    "postvalue": "Bariéra"
+   },
+   "BarrierDuration": {
+    "label": "Trvání bariéry",
+    "postfix": " s",
+    "postvalue": "Trvání bariéry"
+   }
+  }
+ },
+ "upgrade_health_nova": {
+  "name": "Medicinální rituál",
+  "desc": "Vlastník <span class=\"highlight\">vyléčí</span> sebe a spojence poblíž.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "TotalHealthRegen": {
+    "label": "Celková regenerace zdraví",
+    "postvalue": "Celková regenerace zdraví"
+   },
+   "RegenDuration": {
+    "label": "Trvání regenerace",
+    "postfix": " s",
+    "postvalue": "Trvání regenerace"
+   },
+   "AuraRadius": {
+    "label": "Rozsah aury",
+    "postfix": " m",
+    "postvalue": "Rozsah aury"
+   },
+   "SpiritPower": {
+    "label": "Spirituální síla",
+    "prefix": "+",
+    "postvalue": "Spirituální síla"
+   },
+   "TechRangeMultiplier": {
+    "label": "Dosahy schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Dosahy schopností"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Rozsah",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rozsah"
+   }
+  }
+ },
+ "upgrade_restorative_locket": {
+  "name": "Léčivý medailon",
+  "desc": "Kdykoli nepřítel sešle schopnost v okruhu do {s:Radius} metrů od vlastníka, předmět získá <span class=\"highlight\">jedno sečtení</span>.<br><br>Sesláním schopnosti předmětu vlastník spotřebuje všechna jeho sečtení, <span class=\"highlight\">vyléčí se</span> a také si obnoví <span class=\"highlight\">až {s:MaxStaminaRestore} dílky výdrže</span> (podle počtu sečtení).",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "Radius": {
+    "label": "Rozsah",
+    "postfix": " m",
+    "postvalue": "Rozsah"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "HealPerStack": {
+    "label": "Léčení za sečtení",
+    "postvalue": "Léčení za sečtení"
+   },
+   "MaxStacks": {
+    "label": "Max. počet sečtení",
+    "postvalue": "Max. počet sečtení"
+   },
+   "MinStaminaRestore": {
+    "label": "Min. obnovená výdrž",
+    "postvalue": "Min. obnovená výdrž"
+   },
+   "MaxStaminaRestore": {
+    "label": "Max. obnovená výdrž",
+    "postvalue": "Max. obnovená výdrž"
+   }
+  }
+ },
+ "upgrade_health_stimpak": {
+  "name": "Ozdravný obřad",
+  "desc": "Vlastník poskytne cíli <span class=\"highlight\">regeneraci zdraví</span> a bonus k <span class=\"highlight\">rychlosti sprintu</span>. Buff je odstraněn utržením poškození od nepřátelských hráčů nebo struktur. Vlastník může schopnost seslat sám na sebe.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "TotalHealthRegen": {
+    "label": "Celková regenerace zdraví",
+    "postvalue": "Celková regenerace zdraví"
+   },
+   "RegenDuration": {
+    "label": "Trvání regenerace",
+    "postfix": " s",
+    "postvalue": "Trvání regenerace"
+   },
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   }
+  }
+ },
+ "upgrade_shrink_ray": {
+  "name": "Zmenšovací paprsek",
+  "desc": "Vlastník redukuje <span class=\"highlight\">velikost modelu</span> cíle a poskytne mu <span class=\"highlight\">bonus k rychlosti pohybu</span>. Zmenšení okultisté mohou <span class=\"highlight\">procházet tunely</span>. Vlastník může schopnost seslat sám na sebe.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "ShrinkDuration": {
+    "label": "Trvání zmenšení",
+    "postfix": " s",
+    "postvalue": "Trvání zmenšení"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Velikost modelu",
+    "postfix": " %",
+    "postvalue": "Velikost modelu"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   }
+  }
+ },
+ "upgrade_infuser": {
+  "name": "Pakt s upírem",
+  "desc": "Vlastník získá bonusy ke <span class=\"highlight\">spirituálnímu vampirismu</span> a <span class=\"highlight\">spirituální síle</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "BonusSpirit": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Spirituální vampirismus",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální vampirismus"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "AbilityLifestealPercentHeroPassive": {
+    "label": "Spirituální vampirismus",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální vampirismus"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": " %"
+   }
+  }
+ },
+ "upgrade_guardian_ward": {
+  "name": "Andělská bariéra",
+  "desc": "Vlastník poskytne cíli <span class=\"highlight\">bariéru</span> a dočasný bonus k <span class=\"highlight\">rychlosti pohybu</span>.<span class=\"diminish\"><br>Vlastník může schopnost seslat sám na sebe.<br>Pokud je schopnost seslána na někoho jiného, doba obnovení je poloviční.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   },
+   "BuffDuration": {
+    "label": "Trvání buffu",
+    "postfix": " s",
+    "postvalue": "Trvání buffu"
+   },
+   "GuardianWardCombatBarrier": {
+    "label": "Bariéra",
+    "postvalue": "Bariéra"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "TechRangeMultiplier": {
+    "label": "Dosahy schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Dosahy schopností"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Rozsah",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rozsah"
+   }
+  }
+ },
+ "upgrade_divine_barrier": {
+  "name": "Božská bariéra",
+  "desc": "Vlastník odstraní z cíle <span class=\"highlight\">všechny debuffy s výjimkou omráčení</span> a poskytne mu <span class=\"highlight\">bariéru</span> a bonus k <span class=\"highlight\">rychlosti pohybu</span>.<br><span class=\"diminish\">Vlastník může schopnost seslat sám na sebe. Pokud je schopnost seslána na někoho jiného, doba obnovení je poloviční.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   },
+   "BuffDuration": {
+    "label": "Trvání buffu",
+    "postfix": " s",
+    "postvalue": "Trvání buffu"
+   },
+   "CombatBarrier": {
+    "label": "Bariéra",
+    "postvalue": "Bariéra"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "TechRangeMultiplier": {
+    "label": "Dosahy schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Dosahy schopností"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Rozsah",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rozsah"
+   }
+  }
+ },
+ "upgrade_thermal_detonator": {
+  "name": "Ohnivá voda",
+  "desc": "Vlastník hodí baňku, která při kontaktu s nepřítelem nebo překážkou vybuchne a vytvoří oblast, v níž začnou nepřátelé dostávat navyšující se {g:citadel_inline_attribute:'SpiritDamage'} <span class=\"highlight\">za sekundu</span>, a také zajistí, že tito nepřátelé budou mít redukovanou <span class=\"highlight\">balistickou odolnost</span>.<br><br>Účinnost je o {s:NonHeroReductionPercent} % nižší vůči ne-okultistům.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "DPS": {
+    "label": "Poškození/s",
+    "postvalue": "Poškození/s"
+   },
+   "DPSMax": {
+    "label": "Max. poškození/s",
+    "postvalue": "Max. poškození/s"
+   },
+   "Radius": {
+    "label": "Rozsah",
+    "postfix": " m",
+    "postvalue": "Rozsah"
+   },
+   "BulletArmorReduction": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "SpiritPower": {
+    "label": "Spirituální síla",
+    "prefix": "+",
+    "postvalue": "Spirituální síla"
+   }
+  }
+ },
+ "upgrade_blood_tribute": {
+  "name": "Krvavá daň",
+  "desc": "Přepnutí: Vlastník začne průběžně obětovat své zdraví, aby výměnou za něj získal bonusy k {g:citadel_inline_attribute:'FireRate'}, <span class=\"highlight\">odolnosti vůči debuffům</span> a <span class=\"highlight\">rychlosti pohybu</span>.",
+  "labels": {
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "HealthDrainedPerSecond": {
+    "label": "Sání zdraví",
+    "postfix": "/s",
+    "postvalue": "Sání zdraví"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "StatusResistancePercent": {
+    "label": "Odolnost vůči debuffům",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči debuffům"
+   },
+   "InnateStatusResistancePercent": {
+    "label": "Odolnost vůči debuffům",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči debuffům"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   }
+  }
+ },
+ "upgrade_fleetfoot_boots": {
+  "name": "Střelecké boty",
+  "desc": "Odstraňuje penalizaci <span class=\"highlight\">rychlosti pohybu</span> vlastníka během střílení.",
+  "sections": {
+   "upgrade_fleetfoot_boots_passive_desc": "Odstraňuje penalizaci <span class=\"highlight\">rychlosti pohybu</span> vlastníka během střílení.",
+   "upgrade_fleetfoot_boots_active_desc": "Vlastník získá bonusy k <span class=\"highlight\">rychlosti pohybu</span> a <span class=\"highlight\">odolnosti vůči zpomalení</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "SlideScale": {
+    "label": "Vzdálenost skluzu",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Vzdálenost skluzu"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "SlowResistancePercent": {
+    "label": "Odolnost vůči zpomalení",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči zpomalení"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   }
+  }
+ },
+ "upgrade_kinetic_sash": {
+  "name": "Pistolnický výpad",
+  "desc": "Kdykoli vlastník provede <span class=\"highlight\">vymrštění</span>, do dalšího přebití získá bonusy k <span class=\"highlight\">rychlosti střelby</span> a <span class=\"highlight\">počtu nábojů</span>. Trvá maximálně {s:AbilityDuration} sekund.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "BonusClipSize": {
+    "label": "Dočasné náboje",
+    "prefix": "{s:sign}",
+    "postvalue": "Dočasné náboje"
+   },
+   "Stamina": {
+    "label": "Výdrž",
+    "prefix": "{s:sign}",
+    "postvalue": "Výdrž"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Rychlost regenerace výdrže",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost regenerace výdrže"
+   }
+  }
+ },
+ "upgrade_arcane_surge": {
+  "name": "Arkanistický výpad",
+  "desc": "Poté, co vlastník provede <span class=\"highlight\">vymrštění</span>, je zajištěno, že na <span class=\"highlight\">příští schopnost, kterou sešle</span> v rámci {s:ArcaneSurgeWindow} sekund, se budou vztahovat bonusy k <span class=\"highlight\">dosahu, trvání</span> a <span class=\"highlight\">spirituální síle</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Okno pro seslání",
+    "postfix": " s",
+    "postvalue": "Okno pro seslání"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Trvání schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Trvání schopností"
+   },
+   "SpiritPower": {
+    "label": "Spirituální síla",
+    "prefix": "+",
+    "postvalue": "Spirituální síla"
+   },
+   "TechRadiusMultiplierBuff": {
+    "label": "Rozsah",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rozsah"
+   },
+   "TechRangeMultiplierBuff": {
+    "label": "Dosahy schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Dosahy schopností"
+   },
+   "Stamina": {
+    "label": "Výdrž",
+    "prefix": "{s:sign}",
+    "postvalue": "Výdrž"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Rychlost regenerace výdrže",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost regenerace výdrže"
+   }
+  }
+ },
+ "upgrade_unstoppable": {
+  "name": "Esence nezastavitelnosti",
+  "desc": "Vlastník dočasně potlačí <span class=\"highlight\">negativní stavové efekty</span> a stane se <span class=\"highlight\">imunním</span> vůči <span class=\"highlight\">omráčení, umlčení, uspání, zakořenění a odzbrojení</span>.<br>Schopnost nelze seslat, zatímco je vlastník <span class=\"highlight\">omráčen</span> nebo <span class=\"highlight\">uspán</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "StatusResistancePercent": {
+    "label": "Odolnost vůči debuffům",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči debuffům"
+   }
+  }
+ },
+ "upgrade_colossus": {
+  "name": "Kolosální duše",
+  "desc": "Vlastník <span class=\"highlight\">se zvětší</span> a získá bonusy k {g:citadel_inline_attribute:'BulletResist'}, {g:citadel_inline_attribute:'SpiritResist'} a {g:citadel_inline_attribute:'MeleeDamage'}.<br><br>Nepřátelé poblíž vlastníka jsou <panel class=\"InlineAttributeIcon Slow\" replacechar=\"_\"><span class=\"InlineAttributeName Slow\">zpomaleni</span> a je redukována <span class=\"highlight\">rychlost jejich výpadů</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "BonusBaseHealth": {
+    "label": "Základní zdraví",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Základní zdraví"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "BuffBulletResist": {
+    "label": "Balistická odolnost",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "BuffTechResist": {
+    "label": "Spirituální odolnost",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "SlowPercent": {
+    "label": "Rychlost pohybu",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost pohybu"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Vzdálenost výpadů",
+    "postfix": " %",
+    "postvalue": "Vzdálenost výpadů"
+   },
+   "Radius": {
+    "label": "Rozsah",
+    "postfix": " m",
+    "postvalue": "Rozsah"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Velikost modelu",
+    "postfix": " %",
+    "postvalue": "Velikost modelu"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Poškození úderů",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Poškození úderů"
+   }
+  }
+ },
+ "upgrade_cold_front": {
+  "name": "Severní vítr",
+  "desc": "Vlastník na své pozici vypustí rozšiřující se výbuch ledu, který zasaženým nepřátelům udělí {g:citadel_inline_attribute:'SpiritDamage'} a <span class=\"highlight\">sníží rychlost jejich pohybu</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "SpreadDuration": {
+    "postfix": " s"
+   },
+   "EndRadius": {
+    "label": "Konečný rozsah",
+    "postfix": " m",
+    "postvalue": "Konečný rozsah"
+   },
+   "MovementSpeedSlow": {
+    "label": "Rychlost pohybu",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost pohybu"
+   },
+   "Damage": {
+    "label": "Poškození",
+    "postvalue": "Poškození"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   }
+  }
+ },
+ "upgrade_arctic_blast": {
+  "name": "Kapesní blizard",
+  "desc": "Vlastník na své pozici vypustí rozšiřující se výbuch ledu, který zasaženým nepřátelům udělí {g:citadel_inline_attribute:'SpiritDamage'}, <span class=\"highlight\">zmrazí je</span> a následně <span class=\"highlight\">sníží rychlost jejich pohybu</span>.<br><br>Zpomalení nepřátelé mají také <span class=\"highlight\">zmrazenou regeneraci výdrže</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "SpreadDuration": {
+    "postfix": " s"
+   },
+   "EndRadius": {
+    "label": "Konečný rozsah",
+    "postfix": " m",
+    "postvalue": "Konečný rozsah"
+   },
+   "SlowPercent": {
+    "label": "Rychlost pohybu",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost pohybu"
+   },
+   "SlowDuration": {
+    "label": "Trvání zpomalení",
+    "postfix": " s",
+    "postvalue": "Trvání zpomalení"
+   },
+   "Damage": {
+    "label": "Poškození",
+    "postvalue": "Poškození"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "FreezeDuration": {
+    "label": "Trvání zmrazení",
+    "postfix": " s",
+    "postvalue": "Trvání zmrazení"
+   }
+  }
+ },
+ "upgrade_self_bubble": {
+  "name": "Éterický plášť",
+  "desc": "Vlastník se vmžiku obklopí prázdnotou a na krátkou dobu se stane nezranitelným.",
+  "sections": {
+   "upgrade_self_bubble_desc": "Vlastník se vmžiku obklopí prázdnotou a na krátkou dobu se stane nezranitelným.",
+   "upgrade_self_bubble_desc2": "Poté získá několik dočasných buffů:"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "BuffDuration": {
+    "label": "Trvání buffu",
+    "postfix": " s",
+    "postvalue": "Trvání buffu"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "BonusSpirit": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "FloatMoveSpeed": {
+    "label": "Rychlost levitace",
+    "postfix": " m/s",
+    "postvalue": "Rychlost levitace"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   }
+  }
+ },
+ "upgrade_glitch": {
+  "name": "Prokletá relikvie",
+  "desc": "Vlastník prokleje nepřítele – <span class=\"highlight\">přeruší, umlčí a odzbrojí ho</span>, <span class=\"highlight\">zamezí mu v používání předmětů</span> a <span class=\"highlight\">odstraní všechny jeho buffy s výjimkou ultimátních</span>.<br><br>Po dobu trvání je ovšem také sníženo <span class=\"highlight\">poškození udílené vlastníkem</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "AbilityCastRange": {
+    "label": "Dosah schopnosti",
+    "postfix": " m",
+    "postvalue": "Dosah schopnosti"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Penalizace poškození",
+    "postfix": " %",
+    "postvalue": "Penalizace poškození"
+   }
+  }
+ },
+ "upgrade_arcane_extension": {
+  "name": "Prodlužovač trvání",
+  "desc": "Umožňuje prodchnout schopnost pro navýšení jejího <span class=\"highlight\">trvání</span>.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Trvání schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Trvání schopností"
+   }
+  }
+ },
+ "upgrade_imbued_duration_extender": {
+  "name": "Plošný prodlužovač trvání",
+  "desc": "Navyšuje <span class=\"highlight\">trvání</span> vlastníkových schopností a schopností jiných předmětů.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Trvání schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Trvání schopností"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   }
+  }
+ },
+ "upgrade_glass_cannon": {
+  "name": "Fórový kanón",
+  "desc": "Každé zabití okultisty poskytuje vlastníkovi <span class=\"highlight\">permanentní bonus k rychlosti střelby</span> (maximálně {s:MaxStacks} sečtení). Úmrtím je vždy jedno sečtení ztraceno.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "MaxHealthLossPercent": {
+    "label": "Max. zdraví",
+    "postfix": " %",
+    "postvalue": "Max. zdraví"
+   },
+   "BonusClipPerKill": {
+    "label": "Bonus k nábojům za zabití",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus k nábojům za zabití"
+   },
+   "FireRatePerKill": {
+    "label": "Rychlost střelby za zabití",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby za zabití"
+   },
+   "MaxStacks": {
+    "label": "Max. počet sečtení",
+    "postvalue": "Max. počet sečtení"
+   },
+   "SlowPercent": {
+    "label": "Zpomalení pohybu spuštěním",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Zpomalení pohybu spuštěním"
+   },
+   "SlowDuration": {
+    "label": "Trvání zpomalení",
+    "postfix": " s",
+    "postvalue": "Trvání zpomalení"
+   }
+  }
+ },
+ "upgrade_fury_trance": {
+  "name": "Zuřivý trans",
+  "desc": "Vlastník získá bonusy k <span class=\"highlight\">rychlosti střelby</span>, <span class=\"highlight\">spirituální odolnosti</span> a <span class=\"highlight\">rychlosti pohybu</span> a je odstraněna jeho <span class=\"highlight\">penalizace rychlosti pohybu během střílení</span>, ale zároveň je <span class=\"highlight\">umlčen</span> a <span class=\"highlight\">nemůže spotřebovávat výdrž, která se mu také neregeneruje</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "BulletLifestealPercent": {
+    "label": "Balistický vampirismus",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistický vampirismus"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Rychlost střelby",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   }
+  }
+ },
+ "upgrade_surging_power": {
+  "name": "Vampirický rituál",
+  "desc": "Vlastník získá bonusy k <span class=\"highlight\">vampirismu</span>, <span class=\"highlight\">rychlosti střelby</span> a <span class=\"highlight\">počtu nábojů</span>. Tyto přidané náboje ignorují maximální velikost zásobníku.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Rychlost střelby",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "ActiveBonusLifesteal": {
+    "label": "Balistický vampirismus",
+    "postfix": " %",
+    "postvalue": "Balistický vampirismus"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "ActiveReloadPercent": {
+    "label": "Náboje",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Náboje"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "BulletLifestealPercent": {
+    "label": "Balistický vampirismus",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistický vampirismus"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   }
+  }
+ },
+ "upgrade_boxing_glove": {
+  "name": "Krvesajné rukavice",
+  "desc": "<span class=\"highlight\">Údery</span> <span class=\"highlight\">léčí vlastníka</span> určitým procentem z <span class=\"highlight\">uděleného poškození</span> dále navýšeným o fixní hodnotu a aplikují na cíl <span class=\"highlight\">zpomalení pohybu</span>.<span class=\"diminish\"><br><br>Vůči ne-okultistům má toto léčení pouze {s:NonHeroHealPct}% účinnost.<br>Pro slabé údery je doba obnovení {s:LightMeleeCooldownMult}× delší.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "SlowPercent": {
+    "label": "Rychlost pohybu",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost pohybu"
+   },
+   "SlowDuration": {
+    "label": "Trvání zpomalení",
+    "postfix": " s",
+    "postvalue": "Trvání zpomalení"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Poškození úderů",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Poškození úderů"
+   },
+   "LifestealHeal": {
+    "label": "Fixní bonus k léčení",
+    "postvalue": "Fixní bonus k léčení"
+   },
+   "LifestealHealPercent": {
+    "label": "Poškození na léčení",
+    "postfix": " %",
+    "postvalue": "Poškození na léčení"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_acolytes_glove": {
+  "name": "Spirituální rukavice",
+  "desc": "Když vlastník zasáhne nepřátelského okultistu <span class=\"highlight\">slabým nebo silným úderem</span>, udělí mu bonusové {g:citadel_inline_attribute:'SpiritDamage'} a redukuje jeho <span class=\"highlight\">spirituální odolnost</span>.<span class=\"diminish\"><br><br>Pro slabé údery je doba obnovení {s:LightMeleeCooldownMult}× delší.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "SpiritDamage": {
+    "label": "Spirituální poškození",
+    "postvalue": "Spirituální poškození"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   }
+  }
+ },
+ "upgrade_spirit_snatch": {
+  "name": "Přivlastňující rukavice",
+  "desc": "Když vlastník zasáhne nepřátelského okultistu <span class=\"highlight\">slabým nebo silným úderem</span>, udělí mu bonusové {g:citadel_inline_attribute:'SpiritDamage'} a zároveň mu ukradne část <span class=\"highlight\">spirituální odolnosti</span> a <span class=\"highlight\">spirituální síly</span>.<span class=\"diminish\"><br><br>Pro slabé údery jsou efekty o {s:LightMeleeReduction} % slabší.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "SpiritDamage": {
+    "label": "Spirituální poškození",
+    "postvalue": "Spirituální poškození"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "TechArmorGain": {
+    "label": "Ukradená spirituální odolnost",
+    "postfix": " %",
+    "postvalue": "Ukradená spirituální odolnost"
+   },
+   "TechPowerReduction": {
+    "label": "Spirituální síla",
+    "postvalue": "Spirituální síla"
+   },
+   "TechPowerGain": {
+    "label": "Ukradená spirituální síla",
+    "postvalue": "Ukradená spirituální síla"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Poškození úderů",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Poškození úderů"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_melee_charge": {
+  "name": "Magnetické rukavice",
+  "desc": "Vlastníkův příští <span class=\"highlight\">silný úder</span> udělí nepříteli <span class=\"highlight\">vyšší poškození</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Poškození úderů",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Poškození úderů"
+   },
+   "MeleeDistanceScale": {
+    "label": "Dosah silných úderů",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Dosah silných úderů"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Bonus k poškození silných úderů",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Bonus k poškození silných úderů"
+   }
+  }
+ },
+ "upgrade_crushing_fists": {
+  "name": "Drtivé rukavice",
+  "desc": "Když vlastník udělí <span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span>, <span class=\"highlight\">obnoví se mu určité procento nábojů</span> a na nepřítele je aplikován <span class=\"highlight\">sčitatelný debuff balistické odolnosti</span>. Silné údery aplikují 2 sečtení.<br><br>Pokud je na nepříteli dosaženo maximálního počtu sečtení, je <span class=\"highlight\">omráčen</span>.",
+  "sections": {
+   "upgrade_melee_charge_desc": "Vlastníkův příští <span class=\"highlight\">silný úder</span> udělí nepříteli <span class=\"highlight\">vyšší poškození</span>.",
+   "upgrade_crushing_fists_desc": "Když vlastník udělí <span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span>, <span class=\"highlight\">obnoví se mu určité procento nábojů</span> a na nepřítele je aplikován <span class=\"highlight\">sčitatelný debuff balistické odolnosti</span>. Silné údery aplikují 2 sečtení.<br><br>Pokud je na nepříteli dosaženo maximálního počtu sečtení, je <span class=\"highlight\">omráčen</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Poškození úderů",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Poškození úderů"
+   },
+   "MeleeDistanceScale": {
+    "label": "Dosah silných úderů",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Dosah silných úderů"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Bonus k poškození silných úderů",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Bonus k poškození silných úderů"
+   },
+   "MaxStacks": {
+    "label": "Max. počet sečtení",
+    "postvalue": "Max. počet sečtení"
+   },
+   "DebuffDuration": {
+    "label": "Trvání debuffu",
+    "postfix": " s",
+    "postvalue": "Trvání debuffu"
+   },
+   "StunDuration": {
+    "label": "Trvání omráčení",
+    "postfix": " s",
+    "postvalue": "Trvání omráčení"
+   },
+   "LightMeleeAmmo": {
+    "label": "Náboje",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Náboje"
+   },
+   "HeavyMeleeMultiplier": {
+    "label": "Bonus k poškození silných úderů",
+    "postfix": "×",
+    "postvalue": "Bonus k poškození silných úderů"
+   },
+   "BulletResistReduction": {
+    "label": "Balistická odolnost",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   }
+  }
+ },
+ "upgrade_diviners_kevlar": {
+  "name": "Ultimátní bariéra",
+  "desc": "Po seslání <span class=\"highlight\">ultimátní schopnosti</span> získá vlastník <span class=\"highlight\">bariéru</span> a také dočasný bonus ke <span class=\"highlight\">spirituální síle</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "CombatBarrier": {
+    "label": "Bariéra",
+    "postvalue": "Bariéra"
+   },
+   "BuffDuration": {
+    "label": "Trvání buffu",
+    "postfix": " s",
+    "postvalue": "Trvání buffu"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Trvání schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Trvání schopností"
+   },
+   "UltimateCooldownReduction": {
+    "label": "Redukce dob obnovení ultimátních schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Redukce dob obnovení ultimátních schopností"
+   }
+  }
+ },
+ "upgrade_resonant_healing": {
+  "name": "Zářivá regenerace",
+  "desc": "Když vlastník v boji sešle schopnost, je <span class=\"highlight\">vyléčen</span> a na krátkou dobu získá bonus k <span class=\"highlight\">rychlosti pohybu</span>.",
+  "sections": {
+   "upgrade_mystic_regeneration_desc": "Kdykoli vlastník udělí nepřátelskému okultistovi {g:citadel_inline_attribute:'SpiritDamage'}, získá bonus k {g:citadel_inline_attribute:'Regen'}. Bonus se sčítá při udílení poškození různým okultistům.",
+   "upgrade_resonant_healing_desc": "Když vlastník v boji sešle schopnost, je <span class=\"highlight\">vyléčen</span> a na krátkou dobu získá bonus k <span class=\"highlight\">rychlosti pohybu</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "HealingPerCast": {
+    "postvalue": "Léčení po seslání schopnosti"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "Regeneration": {
+    "label": "Regenerace",
+    "postfix": " bodů zdraví/s",
+    "postvalue": "Regenerace"
+   },
+   "RegenerationDuration": {
+    "label": "Trvání regenerace",
+    "postfix": " s",
+    "postvalue": "Trvání regenerace"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_boundless_spirit": {
+  "name": "Bezbřehá spiritualita",
+  "labels": {
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   },
+   "TechPowerPercent": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální síla"
+   }
+  }
+ },
+ "upgrade_burst_fire": {
+  "name": "Zrychlující dávkovač",
+  "desc": "Když jedna z vlastníkových střel zasáhne okultistu, vlastník dočasně získá bonusy k <span class=\"highlight\">rychlosti střelby</span> a <span class=\"highlight\">rychlosti pohybu</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "ActivatedFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "SlideScale": {
+    "label": "Vzdálenost skluzu",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Vzdálenost skluzu"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   }
+  }
+ },
+ "upgrade_endurance": {
+  "name": "Dodatečná regenerace",
+  "labels": {
+   "BonusHealthRegen": {
+    "label": "Regenerace zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace zdraví"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   }
+  }
+ },
+ "upgrade_magic_storm": {
+  "name": "Nával síly",
+  "desc": "Umožňuje prodchnout schopnost <span class=\"highlight\">bonusem ke spirituální síle</span>. Sesláním schopnosti vlastník zároveň získá <span class=\"highlight\">bonus k rychlosti pohybu</span> a při útočení si zachová plnou rychlost.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "ImbuedTechPower": {
+    "label": "Spirituální síla prodchnuté schopnosti",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla prodchnuté schopnosti"
+   },
+   "FireRateBonus": {
+    "label": "Bonus k rychlosti střelby",
+    "postfix": " %",
+    "postvalue": "Bonus k rychlosti střelby"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Trvání bonusu k rychlosti pohybu",
+    "postfix": " s",
+    "postvalue": "Trvání bonusu k rychlosti pohybu"
+   }
+  }
+ },
+ "upgrade_suppressor": {
+  "name": "Potlačující zaklínadlo",
+  "desc": "Když vlastník udělí nepříteli {g:citadel_inline_attribute:'SpiritDamage'}, také sníží <span class=\"highlight\">rychlost jeho střelby</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "FireRateSlow": {
+    "label": "Rychlost střelby",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   }
+  }
+ },
+ "upgrade_quick_silver": {
+  "name": "Kouzlo přebití",
+  "desc": "Umožňuje prodchnout schopnost, takže sesláním udělí {g:citadel_inline_attribute:'BonusSpiritDamage'}, vlastníkovi poskytne {g:citadel_inline_attribute:'BonusFireRate'} a také <span class=\"highlight\">přebije určité procento jeho nábojů</span>. Bonusy dosáhnou maxima po úplném obnovení této schopnosti.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "BuffDuration": {
+    "label": "Trvání buffu",
+    "postfix": " s",
+    "postvalue": "Trvání buffu"
+   },
+   "Damage": {
+    "label": "Poškození",
+    "postvalue": "Poškození"
+   },
+   "AmmoReloadPercent": {
+    "label": "Přebité náboje",
+    "postfix": " %",
+    "postvalue": "Přebité náboje"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Doba pro úplné obnovení",
+    "postfix": " s",
+    "postvalue": "Doba pro úplné obnovení"
+   }
+  }
+ },
+ "upgrade_ethereal_bullets": {
+  "name": "Začarovaný revolver",
+  "desc": "Umožňuje prodchnout schopnost, takže sesláním udělí {g:citadel_inline_attribute:'BonusSpiritDamage'}, vlastníkovi poskytne {g:citadel_inline_attribute:'BonusFireRate'} a také <span class=\"highlight\">přebije určité procento jeho nábojů</span>. Bonusy dosáhnou maxima po úplném obnovení této schopnosti. Vlastníkovy střely navíc do dalšího přebití <span class=\"highlight\">udílí {g:citadel_inline_attribute:'BonusSpiritDamage'}</span> odvíjející se od jeho spirituální síly.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "BuffDuration": {
+    "label": "Trvání buffu",
+    "postfix": " s",
+    "postvalue": "Trvání buffu"
+   },
+   "Damage": {
+    "label": "Poškození",
+    "postvalue": "Poškození"
+   },
+   "AmmoReloadPercent": {
+    "label": "Přebité náboje",
+    "postfix": " %",
+    "postvalue": "Přebité náboje"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Doba pro úplné obnovení",
+    "postfix": " s",
+    "postvalue": "Doba pro úplné obnovení"
+   },
+   "BulletsBonusMagicDamage": {
+    "label": "Základní balistické poškození",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Základní balistické poškození"
+   },
+   "BonusClipSizePercent": {
+    "label": "Max. počet nábojů",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Max. počet nábojů"
+   }
+  }
+ },
+ "upgrade_intensifying_clip": {
+  "name": "Stupňující zásobník",
+  "desc": "Když vlastník nepřetržitě střílí ze své zbraně, získává navyšující se bonus k <span class=\"highlight\">fyzickému poškození</span>.",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Max. počet nábojů",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Max. počet nábojů"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "ShootDurationForMax": {
+    "label": "Trvání střelby pro max. bonus",
+    "postfix": " s",
+    "postvalue": "Trvání střelby pro max. bonus"
+   },
+   "BaseAttackDamagePercentAtMaxDuration": {
+    "label": "Max. fyzické poškození",
+    "postfix": " %",
+    "postvalue": "Max. fyzické poškození"
+   }
+  }
+ },
+ "upgrade_reinforcing_casings": {
+  "name": "Eskalující odolnost",
+  "desc": "Kdykoli vlastník zasáhne okultistu, získá bonus k <span class=\"highlight\">balistické odolnosti</span>. <span class=\"highlight\">Každá střela může zajistit pouze jedno sečtení bonusu.</span>",
+  "labels": {
+   "WeaponPower": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "MaxArmorStacks": {
+    "label": "Max. balistická odolnost",
+    "postfix": " %",
+    "postvalue": "Max. balistická odolnost"
+   },
+   "BulletResistPerStack": {
+    "label": "Balistická odolnost za sečtení",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost za sečtení"
+   },
+   "BulletResistDuration": {
+    "label": "Trvání sečtení",
+    "postfix": " s",
+    "postvalue": "Trvání sečtení"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "BonusClipSizePercent": {
+    "label": "Max. počet nábojů",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Max. počet nábojů"
+   }
+  }
+ },
+ "upgrade_blitz_bullets": {
+  "name": "Střelecký výcvik",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   }
+  }
+ },
+ "upgrade_veil_walker": {
+  "name": "Kosmický rubáš",
+  "desc": "Když vlastník projde <span class=\"highlight\">kosmickým závojem</span>, získá <span class=\"highlight\">neviditelnost</span>, bonus k <span class=\"highlight\">rychlosti pohybu</span> a dojde k jeho <span class=\"highlight\">vyléčení</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "InvisFadeToDuration": {
+    "label": "Prodleva zmizení",
+    "postfix": " s",
+    "postvalue": "Prodleva zmizení"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Rychlost sprintu v neviditelnosti",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu v neviditelnosti"
+   },
+   "SpottedRadius": {
+    "label": "Rozsah detekce",
+    "postfix": " m",
+    "postvalue": "Rozsah detekce"
+   },
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "SpiritPower": {
+    "label": "Spirituální síla",
+    "prefix": "+",
+    "postvalue": "Spirituální síla"
+   },
+   "InvisDuration": {
+    "label": "Trvání neviditelnosti",
+    "postfix": " s",
+    "postvalue": "Trvání neviditelnosti"
+   }
+  }
+ },
+ "upgrade_vex_barrier": {
+  "name": "Reaktivní bariéra",
+  "desc": "Když je vlastník <span class=\"highlight\">omráčen, přivázán, znehybněn, uspán nebo umlčen</span>, získá <span class=\"highlight\">bariéru</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Bariéra",
+    "postvalue": "Bariéra"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   }
+  }
+ },
+ "upgrade_auto_cleanse": {
+  "name": "Očistná bariéra",
+  "desc": "Příští <span class=\"highlight\">omráčení, přivázání, znehybnění, uspání, umlčení nebo vystrašení</span> je automaticky očištěno. Když se tak stane, vlastník získá <span class=\"highlight\">bariéru</span> a <span class=\"highlight\">doby obnovení</span> všech jeho schopností jsou redukovány o {s:CooldownReductionOnProc} %.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "BulletResist": {
+    "label": "Balistická odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "CooldownReductionOnProc": {
+    "label": "Redukce dob obnovení",
+    "prefix": "{s:sign}",
+    "postfix": " s",
+    "postvalue": "Redukce dob obnovení"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Bariéra",
+    "postvalue": "Bariéra"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   }
+  }
+ },
+ "upgrade_medic_bullets": {
+  "name": "Léčivá kulka",
+  "desc": "Vlastníkova příští střela ho <span class=\"highlight\">vyléčí</span> v závislosti na tom, koho zasáhne.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "Radius": {
+    "label": "Rozsah",
+    "postfix": " m",
+    "postvalue": "Rozsah"
+   },
+   "ProcChance": {
+    "label": "Šance na spuštění",
+    "postfix": " %",
+    "postvalue": "Šance na spuštění"
+   },
+   "HealFromHero": {
+    "label": "Léčení od okultistů",
+    "postvalue": "Léčení od okultistů"
+   },
+   "HealFromNPC": {
+    "label": "Léčení od NPC/orbů",
+    "postvalue": "Léčení od NPC/orbů"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   }
+  }
+ },
+ "upgrade_titan_round": {
+  "name": "Obří zásobník",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Max. počet nábojů",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Max. počet nábojů"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   }
+  }
+ },
+ "upgrade_split_shot": {
+  "name": "Rozdělovač střel",
+  "desc": "Zajistí, že vlastníkovy útoky budou <span class=\"highlight\">rozděleny na více střel</span>.<br><br>Když útok zasáhne více než jednoho okultistu, získá vlastník <span class=\"highlight\">sčitatelný bonus k fyzickému poškození</span>.<br><br><span class=\"diminish\">Jeden cíl nemůže v rámci jednoho útoku zasáhnout více střel.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "BonusShotsDuration": {
+    "label": "Trvání buffu",
+    "postfix": " s",
+    "postvalue": "Trvání buffu"
+   },
+   "BulletSplitShot": {
+    "label": "Rozdělené střely",
+    "postvalue": "Rozdělené střely"
+   },
+   "WeaponDamageBonusDuration": {
+    "label": "Trvání sečtení",
+    "postfix": " s",
+    "postvalue": "Trvání sečtení"
+   },
+   "WeaponDamagePerStack": {
+    "label": "Fyzické poškození za sečtení",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození za sečtení"
+   },
+   "MaxStacks": {
+    "label": "Max. počet sečtení",
+    "postvalue": "Max. počet sečtení"
+   }
+  }
+ },
+ "upgrade_active_reload": {
+  "name": "Přebíjecí mechanismus",
+  "desc": "Když vlastník při přebíjení stiskne {g:citadel_binding:'Reload'}, zatímco se ukazatel nachází ve zvýrazněné části, <span class=\"highlight\">přebíjení bude okamžitě dokončeno</span> a vlastník získá bonusy k <span class=\"highlight\">rychlosti střelby</span>, <span class=\"highlight\">balistickému vampirismu</span> a <span class=\"highlight\">rychlosti pohybu</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "BulletLifestealPercent": {
+    "label": "Balistický vampirismus",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Balistický vampirismus"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "BonusClipSizePercent": {
+    "label": "Max. počet nábojů",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Max. počet nábojů"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   }
+  }
+ },
+ "upgrade_magic_carpet": {
+  "name": "Kouzelný koberec",
+  "desc": "Vlastník vyvolá kouzelný koberec, který ho začne <span class=\"highlight\">odnášet pryč</span>. Během letu na koberci je vlastník imunní vůči zpomalení a let může kdykoli přerušit provedením libovolné akce.<br><span class=\"diminish\">Zatímco je koberec vyvoláván, není možné seslat jinou schopnost.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "SummonDuration": {
+    "label": "Prodleva vyvolání",
+    "postfix": " s",
+    "postvalue": "Prodleva vyvolání"
+   },
+   "FlyMoveSpeed": {
+    "label": "Bonus k rychlosti pohybu v letu",
+    "prefix": "+",
+    "postfix": " m/s",
+    "postvalue": "Bonus k rychlosti pohybu v letu"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Trvání schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Trvání schopností"
+   },
+   "AirControlPercent": {
+    "label": "Ovládání ve vzduchu",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Ovládání ve vzduchu"
+   },
+   "GravityScale": {
+    "label": "Působení gravitace",
+    "postfix": " %",
+    "postvalue": "Působení gravitace"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_spirit_burn": {
+  "name": "Žhnoucí duše",
+  "desc": "Když vlastník udělí nepříteli v rámci {s:DamageThresholdDuration} sekund značné {g:citadel_inline_attribute:'SpiritDamage'}, je vyvolán výbuch udílející poškození a zapalující tohoto nepřítele. Hořící nepřítel dostává průběžné poškození a je redukováno jím přijímané léčení.<br><span class=\"diminish\">Doba obnovení je za nepřítele, takže každý nepřítel může být za jedno obnovení zapálen pouze jednou. Poškození je při použití na ne-okultistech poloviční.</span>",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Dosahy schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Dosahy schopností"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Rozsah",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rozsah"
+   },
+   "DamageThreshold": {
+    "label": "Práh poškození",
+    "postvalue": "Práh poškození"
+   },
+   "ExplosionDamage": {
+    "label": "Poškození výbuchem",
+    "postvalue": "Poškození výbuchem"
+   },
+   "ExplosionRadius": {
+    "label": "Rozsah výbuchu",
+    "postfix": " m",
+    "postvalue": "Rozsah výbuchu"
+   },
+   "DPS": {
+    "label": "Poškození/s",
+    "postvalue": "Poškození/s"
+   },
+   "DebuffDuration": {
+    "label": "Trvání debuffu",
+    "postfix": " s",
+    "postvalue": "Trvání debuffu"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Příchozí léčení",
+    "postfix": " %",
+    "postvalue": "Příchozí léčení"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Příchozí léčení",
+    "postfix": " %",
+    "postvalue": "Příchozí léčení"
+   },
+   "ImmunityDuration": {
+    "label": "Trvání imunity",
+    "postfix": " s",
+    "postvalue": "Trvání imunity"
+   }
+  }
+ },
+ "upgrade_ultimate_burst": {
+  "name": "Svitek bouře",
+  "desc": "Zajišťuje, že vlastníkova ultimátní schopnost aplikuje nejen své běžné efekty, ale po krátké prodlevě také udělí {g:citadel_inline_attribute:'BonusSpiritDamage'} a aplikuje {g:citadel_inline_attribute:'Stun'}.</span>",
+  "sections": {
+   "upgrade_ultimate_burst_desc": "Zajišťuje, že vlastníkova ultimátní schopnost aplikuje nejen své běžné efekty, ale po krátké prodlevě také udělí {g:citadel_inline_attribute:'BonusSpiritDamage'} a aplikuje {g:citadel_inline_attribute:'Stun'}.</span>",
+   "upgrade_ultimate_burst_hint": "<span class=\"diminish\">Tento efekt se může za jedno seslání ultimátní schopnosti spustit nejvýše jednou na každém cíli.</span>",
+   "upgrade_ultimate_burst_upgrade": "<span class=\"highlight\">Efekty Mystického zpomalení</span>"
+  },
+  "labels": {
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "Damage": {
+    "label": "Poškození",
+    "postvalue": "Poškození"
+   },
+   "SlowPercent": {
+    "label": "Rychlost pohybu",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost pohybu"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "StunDuration": {
+    "label": "Trvání omráčení",
+    "postfix": " s",
+    "postvalue": "Trvání omráčení"
+   },
+   "DelayBeforeStun": {
+    "label": "Prodleva spuštění",
+    "postfix": " s",
+    "postvalue": "Prodleva spuštění"
+   },
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   },
+   "MovementSpeedSlow": {
+    "label": "Rychlost pohybu po utržení spirituálního poškození",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost pohybu po utržení spirituálního poškození"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Vzdálenost výpadů",
+    "postfix": " %",
+    "postvalue": "Vzdálenost výpadů"
+   }
+  }
+ },
+ "upgrade_absorbing_armor": {
+  "name": "Čarodějnické pouto",
+  "desc": "Kdykoli vlastník utrží od nepřátel značné {g:citadel_inline_attribute:'SpiritDamage'}, dojde k redukci <span class=\"highlight\">doby obnovení jedné jeho náhodné schopnosti</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "CooldownReductionPerHit": {
+    "label": "Redukce dob obnovení za zásah",
+    "postfix": " s",
+    "postvalue": "Redukce dob obnovení za zásah"
+   },
+   "CooldownReduction": {
+    "label": "Redukce dob obnovení schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Redukce dob obnovení schopností"
+   },
+   "DamageThreshold": {
+    "label": "Práh poškození",
+    "postvalue": "Práh poškození"
+   }
+  }
+ },
+ "upgrade_healbuff": {
+  "name": "Lékařský buben",
+  "desc": "Když vlastník na sebe nebo na spojence aplikuje {g:citadel_inline_attribute:'Healing'}, cíl získá {g:citadel_inline_attribute:'BonusFireRate'} a {g:citadel_inline_attribute:'BonusMoveSpeed'}.<br><br><span class=\"diminish\">Nevztahuje se na vrozenou regeneraci ani na pasivní balistický/spirituální vampirismus.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "BuffDuration": {
+    "label": "Trvání buffu",
+    "postfix": " s",
+    "postvalue": "Trvání buffu"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "BonusHealthRegen": {
+    "label": "Regenerace zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace zdraví"
+   },
+   "HealAmpCastPercent": {
+    "label": "Odchozí léčení",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odchozí léčení"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": " %"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   }
+  }
+ },
+ "upgrade_aprounds": {
+  "name": "Průrazné náboje",
+  "desc": "Vlastníkovy střely mají šanci stát se nevyhnutelnými, <span class=\"highlight\">procházejícími skrze nepřátele</span> a <span class=\"highlight\">ignorujícími balistickou odolnost</span>.",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Rychlost střel",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střel"
+   },
+   "ProcChance": {
+    "label": "Šance na spuštění",
+    "postfix": " %",
+    "postvalue": "Šance na spuštění"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   }
+  }
+ },
+ "upgrade_infinite_rounds": {
+  "name": "Bezedný zásobník",
+  "desc": "Vlastník má <span class=\"highlight\">neomezený počet nábojů</span>.",
+  "sections": {
+   "upgrade_aprounds_desc": "Vlastníkovy střely mají šanci stát se nevyhnutelnými, <span class=\"highlight\">procházejícími skrze nepřátele</span> a <span class=\"highlight\">ignorujícími balistickou odolnost</span>.",
+   "upgrade_infinite_rounds_desc": "Vlastník má <span class=\"highlight\">neomezený počet nábojů</span>."
+  },
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Rychlost střel",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střel"
+   },
+   "ProcChance": {
+    "label": "Šance na spuštění",
+    "postfix": " %",
+    "postvalue": "Šance na spuštění"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   }
+  }
+ },
+ "upgrade_deflecting_armor": {
+  "name": "Plátová zbroj",
+  "desc": "Vlastník má šanci buď odrazit příchozí střely, vynulovat veškeré {g:citadel_inline_attribute:'WeaponDamage'}, nebo zabránit <span class=\"highlight\">všem efektům spuštěným při zásahu střelou</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "DeflectionPercent": {
+    "label": "Šance na odražení",
+    "postfix": " %",
+    "postvalue": "Šance na odražení"
+   },
+   "BulletProcDeflectionPercent": {
+    "label": "Šance na zabránění efektům",
+    "postfix": " %",
+    "postvalue": "Šance na zabránění efektům"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_spellbreaker": {
+  "name": "Rušič kouzel",
+  "desc": "Příští instance značného <panel class=\"InlineAttributeIcon SpiritDamage\" replacechar=\"_\"><span class=\"InlineAttributeName SpiritDamage\">spirituálního poškození</span> utržená vlastníkem je výrazně redukována.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "TechResist": {
+    "label": "Spirituální odolnost",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Spirituální odolnost"
+   },
+   "StatusResistancePercent": {
+    "label": "Odolnost vůči debuffům",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči debuffům"
+   },
+   "DamageThreshold": {
+    "label": "Práh poškození",
+    "postvalue": "Práh poškození"
+   },
+   "SpiritDamageReductionProc": {
+    "label": "Redukce spirituálního poškození",
+    "postfix": " %",
+    "postvalue": "Redukce spirituálního poškození"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_juggernaut": {
+  "name": "Kráčející skála",
+  "desc": "Nepřátelé, kteří zaútočí na vlastníka střelami, mají redukovanou <span class=\"highlight\">rychlost střelby</span>.",
+  "labels": {
+   "MeleeResistPercent": {
+    "label": "Odolnost vůči úderům",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči úderům"
+   },
+   "SlowResistancePercent": {
+    "label": "Odolnost vůči zpomalení",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči zpomalení"
+   },
+   "FireRateSlow": {
+    "label": "Rychlost střelby",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "BonusHealthRegen": {
+    "label": "Regenerace zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace zdraví"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "FireRateSlowDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   }
+  }
+ },
+ "upgrade_enchanted_holsters": {
+  "name": "Očarovaná výbava",
+  "desc": "Kdykoli vlastník v boji sešle schopnost nebo použije předmět, získá sčitatelný buff vylepšující rychlost střelby a přebíjení. <br><span class=\"diminish\">Každé sečtení obnoví trvání.</span>",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Redukce dob obnovení schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Redukce dob obnovení schopností"
+   },
+   "BonusFireRate": {
+    "label": "Rychlost střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby"
+   },
+   "ReloadSpeedMultipler": {
+    "label": "Trvání přebíjení",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Trvání přebíjení"
+   },
+   "BuffDuration": {
+    "label": "Trvání buffu",
+    "postfix": " s",
+    "postvalue": "Trvání buffu"
+   },
+   "MaxStacks": {
+    "label": "Max. počet sečtení",
+    "postvalue": "Max. počet sečtení"
+   }
+  }
+ },
+ "upgrade_weapon_backstabber": {
+  "name": "Stalkerovo ostří",
+  "desc": "Kdykoli vlastník udělí {g:citadel_inline_attribute:'WeaponDamage'} z těsné blízkosti, způsobí nepříteli zranění a pro sebe získá {g:citadel_inline_attribute:'BonusMoveSpeed'}.<br><br>Zranění nepřátelé dostávají {g:citadel_inline_attribute:'SpiritDPS'}, je redukována jejich <panel class=\"InlineAttributeIcon BulletResist\" replacechar=\"_\"><span class=\"InlineAttributeName BulletResist\">balistická odolnost</span> a <span class=\"highlight\">jsou vidět skrze zdi</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "DPS": {
+    "label": "Poškození/s",
+    "postvalue": "Poškození/s"
+   },
+   "ProcRadius": {
+    "label": "Těsná blízkost",
+    "postfix": " m",
+    "postvalue": "Těsná blízkost"
+   },
+   "DebuffRadius": {
+    "label": "Rozsah pro bonusy",
+    "postfix": " m",
+    "postvalue": "Rozsah pro bonusy"
+   },
+   "BulletResistReduction": {
+    "label": "Balistická odolnost",
+    "postfix": " %",
+    "postvalue": "Balistická odolnost"
+   },
+   "DebuffDuration": {
+    "label": "Trvání debuffu",
+    "postfix": " s",
+    "postvalue": "Trvání debuffu"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "ReduceFootstepSound": {
+    "label": "Dosah slyšitelnosti kroků",
+    "postfix": " %",
+    "postvalue": "Dosah slyšitelnosti kroků"
+   }
+  }
+ },
+ "upgrade_express_shot": {
+  "name": "Expresní spoušť",
+  "desc": "Vlastníkův příští útok <span class=\"highlight\">vystřelí dvakrát po sobě</span> s <span class=\"highlight\">navýšeným poškozením a rychlostí</span>. Tento útok spotřebuje více nábojů.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Rychlost střel",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střel"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "ProcAmmoConsumed": {
+    "label": "Náboje spotřebované navíc",
+    "postvalue": "Náboje spotřebované navíc"
+   },
+   "ProcBulletVelocity": {
+    "label": "Rychlost střel",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost střel"
+   },
+   "ProcBaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "ProcBaseAttackDamagePercentAltFire": {
+    "label": "Fyzické poškození alt. střelby",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození alt. střelby"
+   }
+  }
+ },
+ "upgrade_icarus_wings": {
+  "name": "Serafova křídla",
+  "desc": "Zatímco se vlastník nachází ve vzduchu, udílí vyšší poškození a dostává redukované poškození. Vlastník může také provést <span class=\"highlight\">neomezený počet</span> vzdušných výpadů a skoků.",
+  "labels": {
+   "AirBonusDamageGiven": {
+    "label": "Poškození ve vzduchu",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Poškození ve vzduchu"
+   },
+   "AirBonusDamageTaken": {
+    "label": "Poškození utržené ve vzduchu",
+    "postfix": " %",
+    "postvalue": "Poškození utržené ve vzduchu"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Rychlost regenerace výdrže",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost regenerace výdrže"
+   },
+   "GravityScale": {
+    "label": "Působení gravitace",
+    "postfix": " %",
+    "postvalue": "Působení gravitace"
+   },
+   "AirControlPercent": {
+    "label": "Ovládání ve vzduchu",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Ovládání ve vzduchu"
+   },
+   "AirControlAccelPercent": {
+    "label": "Zrychlení ve vzduchu",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Zrychlení ve vzduchu"
+   }
+  }
+ },
+ "upgrade_mystical_piano": {
+  "name": "Mystický klavír",
+  "desc": "Vlastník po krátké prodlevě shodí na nepřátele v cílové oblasti klavír, čímž je omráčí a vysaje jejich výdrž. Po skončení omráčení jsou nepřátelé dočasně omámeni.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "AbilityCastDelay": {
+    "label": "Prodleva seslání",
+    "postfix": " s",
+    "postvalue": "Prodleva seslání"
+   },
+   "StunDelay": {
+    "label": "Prodleva omráčení",
+    "postfix": " s",
+    "postvalue": "Prodleva omráčení"
+   },
+   "StunDuration": {
+    "label": "Trvání omráčení",
+    "postfix": " s",
+    "postvalue": "Trvání omráčení"
+   },
+   "DazeDuration": {
+    "label": "Trvání omámení",
+    "postfix": " s",
+    "postvalue": "Trvání omámení"
+   },
+   "Radius": {
+    "label": "Rozsah",
+    "postfix": " m",
+    "postvalue": "Rozsah"
+   }
+  }
+ },
+ "upgrade_nullification_aura": {
+  "name": "Nulifikační vlna",
+  "desc": "Vlastník odstraní z nepřátel veškeré pozitivní buffy a zamezí jim ve spotřebovávání výdrže a v léčení.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "SpreadDuration": {
+    "postfix": " s"
+   },
+   "EndRadius": {
+    "label": "Konečný rozsah",
+    "postfix": " m",
+    "postvalue": "Konečný rozsah"
+   },
+   "Damage": {
+    "label": "Poškození",
+    "postvalue": "Poškození"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "StatusResistancePercent": {
+    "label": "Odolnost vůči debuffům",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči debuffům"
+   }
+  }
+ },
+ "upgrade_celestial_guidance": {
+  "name": "Požehnání nebes",
+  "desc": "Vlastník vyšle extrémně účinné očišťující kouzlo, které obnoví spojence nacházející se kdekoli na mapě.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "MinHeal": {
+    "label": "Min. léčení",
+    "postvalue": "Min. léčení"
+   },
+   "HealPercentAmount": {
+    "label": "Hodnota léčení",
+    "postfix": " %",
+    "postvalue": "Hodnota léčení"
+   },
+   "Radius": {
+    "label": "Rozsah",
+    "postfix": " m",
+    "postvalue": "Rozsah"
+   },
+   "BuffDuration": {
+    "label": "Trvání buffu",
+    "postfix": " s",
+    "postvalue": "Trvání buffu"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Rychlost regenerace výdrže",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rychlost regenerace výdrže"
+   },
+   "BuffMoveSpeedBonus": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   }
+  }
+ },
+ "upgrade_eternal_gift": {
+  "name": "Dar věčnosti",
+  "desc": "Vlastník v pravidelných intervalech získává náhodné permanentní buffy statistik.",
+  "sections": {
+   "upgrade_eternal_gift_desc": "Vlastník v pravidelných intervalech získává náhodné permanentní buffy statistik.",
+   "upgrade_eternal_gift_respawn_desc": "Vlastník po své příští smrti rychleji oživne."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "RespawnTime": {
+    "label": "Čas do oživnutí",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Čas do oživnutí"
+   },
+   "BuffFrequency": {
+    "label": "Frekvence buffů",
+    "postfix": " s",
+    "postvalue": "Frekvence buffů"
+   }
+  }
+ },
+ "upgrade_patrons_blessing": {
+  "name": "Spirituální aura",
+  "desc": "Vlastník poskytuje sobě a spojencům mocnou spirituální auru. Na spojencích je účinnost o něco nižší.",
+  "sections": {
+   "upgrade_patrons_blessing_desc": "Vlastník poskytuje sobě a spojencům mocnou spirituální auru. Na spojencích je účinnost o něco nižší.",
+   "upgrade_patrons_blessing_proc_desc": "Když vlastník udělí nepříteli v rámci {s:DamageThresholdDuration} sekund značné <span class=\"highlight\">poškození</span>, vyléčí sebe a spojence poblíž."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "Radius": {
+    "label": "Rozsah",
+    "postfix": " m",
+    "postvalue": "Rozsah"
+   },
+   "TechRangeMultiplier": {
+    "label": "Dosahy schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Dosahy schopností"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Rozsah",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rozsah"
+   },
+   "CooldownReduction": {
+    "label": "Redukce dob obnovení schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Redukce dob obnovení schopností"
+   },
+   "AllyPercentage": {
+    "label": "Procento pro spojence",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Procento pro spojence"
+   },
+   "HealAmount": {
+    "label": "Hodnota léčení",
+    "postvalue": "Hodnota léčení"
+   },
+   "HealRadius": {
+    "label": "Rozsah léčení",
+    "postfix": " m",
+    "postvalue": "Rozsah léčení"
+   },
+   "DamageThreshold": {
+    "label": "Práh poškození",
+    "postvalue": "Práh poškození"
+   }
+  }
+ },
+ "upgrade_eldritch_shot": {
+  "name": "Pronásledující kulka",
+  "desc": "Vlastníkova příští střela aplikuje silný debuff, který redukuje odchozí poškození cíle, jeho léčení a jeho rychlost pohybu. Střela také udělí {g:citadel_inline_attribute:'BonusSpiritDamage'} odvíjející se od momentálního zdraví cíle.<br><br>Střela je větší a může prolétnout skrze nepřátele.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "Radius": {
+    "label": "Rozsah",
+    "postfix": " m",
+    "postvalue": "Rozsah"
+   },
+   "ProcChance": {
+    "label": "Šance na spuštění",
+    "postfix": " %",
+    "postvalue": "Šance na spuštění"
+   },
+   "ProcCooldown": {
+    "label": "Max. frekvence",
+    "postfix": " s",
+    "postvalue": "Max. frekvence"
+   },
+   "BulletRadius": {
+    "label": "Velikost střely",
+    "postfix": " m",
+    "postvalue": "Velikost střely"
+   },
+   "DebuffDuration": {
+    "label": "Trvání debuffu",
+    "postfix": " s",
+    "postvalue": "Trvání debuffu"
+   },
+   "HealthPctDamage": {
+    "label": "Poškození dle moment. zdraví",
+    "postfix": " %",
+    "postvalue": "Poškození dle moment. zdraví"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Penalizace poškození",
+    "postfix": " %",
+    "postvalue": "Penalizace poškození"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Příchozí léčení",
+    "postfix": " %",
+    "postvalue": "Příchozí léčení"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Příchozí léčení",
+    "postfix": " %",
+    "postvalue": "Příchozí léčení"
+   },
+   "MovementSpeedSlow": {
+    "label": "Rychlost pohybu",
+    "prefix": "-",
+    "postfix": " %",
+    "postvalue": "Rychlost pohybu"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Vzdálenost výpadů",
+    "postfix": " %",
+    "postvalue": "Vzdálenost výpadů"
+   }
+  }
+ },
+ "upgrade_cloak_of_opportunity": {
+  "name": "Plášť příležitostí",
+  "desc": "Vyblokuje příští debuff, který by na vlastníka aplikoval <span class=\"highlight\">uzamčení pohybu, omráčení, přivázání, znehybnění, uspání nebo vystrašení</span> a učiní vlastníka <span class=\"highlight\">nezastavitelným</span>. Vlastník získá také <span class=\"highlight\">bariéru</span> a bonus k {g:citadel_inline_attribute:'MoveSpeed'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "CombatBarrier": {
+    "label": "Bariéra",
+    "postvalue": "Bariéra"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "BuffDuration": {
+    "label": "Trvání buffu",
+    "postfix": " s",
+    "postvalue": "Trvání buffu"
+   },
+   "StatusImmuneDuration": {
+    "label": "Trvání nezastavitelnosti",
+    "postfix": " s",
+    "postvalue": "Trvání nezastavitelnosti"
+   }
+  }
+ },
+ "upgrade_runed_gauntlets": {
+  "name": "Runové rukavice",
+  "desc": "Kdykoli vlastník zasáhne nepřítele silným úderem, dojde k redukci jeho aktivních dob obnovení.",
+  "sections": {
+   "upgrade_runed_gauntlets_parry_desc": "Vlastníkovy údery projdou přes vykrytí.",
+   "upgrade_runed_gauntlets_desc": "Kdykoli vlastník zasáhne nepřítele silným úderem, dojde k redukci jeho aktivních dob obnovení."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "MeleeDistanceScale": {
+    "label": "Dosah silných úderů",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Dosah silných úderů"
+   },
+   "MeleeResistPercent": {
+    "label": "Odolnost vůči úderům",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Odolnost vůči úderům"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Poškození úderů",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Poškození úderů"
+   },
+   "CooldownReductionOnHitMin": {
+    "label": "Min. redukce",
+    "postfix": " s",
+    "postvalue": "Min. redukce"
+   },
+   "CooldownReductionOnHitPct": {
+    "label": "Redukce doby obnovení při zásahu",
+    "postfix": " %",
+    "postvalue": "Redukce doby obnovení při zásahu"
+   }
+  }
+ },
+ "upgrade_electric_slippers": {
+  "name": "Elektrické boty",
+  "desc": "Vlastník získá při skluzu bonus k balistickému úhybu, bonus k rychlosti střelby a udělí poškození nepřátelům kolem sebe. <span class=\"diminish\"><br><br>Doba obnovení je za cíl.</span>",
+  "labels": {
+   "Radius": {
+    "label": "Rozsah",
+    "postfix": " m",
+    "postvalue": "Rozsah"
+   },
+   "ProcCooldown": {
+    "label": "Max. frekvence",
+    "postfix": " s",
+    "postvalue": "Max. frekvence"
+   },
+   "Damage": {
+    "label": "Poškození",
+    "postvalue": "Poškození"
+   },
+   "SlideScale": {
+    "label": "Vzdálenost skluzu",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Vzdálenost skluzu"
+   },
+   "EvasionWhileSliding": {
+    "label": "Úhyb při skluzu",
+    "postfix": " %",
+    "postvalue": "Úhyb při skluzu"
+   },
+   "Stamina": {
+    "label": "Výdrž",
+    "prefix": "{s:sign}",
+    "postvalue": "Výdrž"
+   },
+   "FireRateWhileSliding": {
+    "label": "Rychlost střelby při skluzu",
+    "postfix": " %",
+    "postvalue": "Rychlost střelby při skluzu"
+   }
+  }
+ },
+ "upgrade_prism_blast": {
+  "name": "Světelná koule",
+  "desc": "Vlastník se obklopí prázdnotou a na krátkou dobu se stane <span class=\"highlight\">nezaměřitelným a nezranitelným</span>. Během této doby z něj také vystřelují rotující laserové paprsky.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "BeamLength": {
+    "label": "Délka paprsku",
+    "postfix": " m",
+    "postvalue": "Délka paprsku"
+   },
+   "BeamWidth": {
+    "label": "Šířka paprsku",
+    "postfix": " m",
+    "postvalue": "Šířka paprsku"
+   },
+   "DPS": {
+    "label": "Poškození/s",
+    "postvalue": "Poškození/s"
+   },
+   "FloatMoveSpeed": {
+    "label": "Rychlost levitace",
+    "postfix": " m/s",
+    "postvalue": "Rychlost levitace"
+   }
+  }
+ },
+ "upgrade_unstable_concoction": {
+  "name": "Nestálá tinktura",
+  "desc": "Vlastník vypije tinkturu, která mu poskytne <span class=\"highlight\">nezastavitelnost</span> a bonusy k <span class=\"highlight\">rychlosti, zdraví a spirituálnímu i fyzickému poškození</span>. Chvíli poté vlastník <span class=\"highlight\">zemře a vybuchne</span>, čímž omráčí nepřátele poblíž a udělí jim poškození odvíjející se od jeho maximálního zdraví. Čas do oživnutí je po takové smrti o <span class=\"highlight\">{s:RespawnTimeMod} %</span> kratší.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "TechPower": {
+    "label": "Spirituální síla",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla"
+   },
+   "BonusMoveSpeed": {
+    "label": "Rychlost pohybu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost pohybu"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "MaxHPDamage": {
+    "label": "Poškození dle max. zdraví",
+    "postfix": " %",
+    "postvalue": "Poškození dle max. zdraví"
+   },
+   "StunDuration": {
+    "label": "Trvání omráčení",
+    "postfix": " s",
+    "postvalue": "Trvání omráčení"
+   },
+   "Radius": {
+    "label": "Rozsah",
+    "postfix": " m",
+    "postvalue": "Rozsah"
+   }
+  }
+ },
+ "upgrade_shivas_bracelet": {
+  "name": "Náramek zimy",
+  "desc": "Umožňuje prodchnout schopnost pro <span class=\"highlight\">redukování její doby obnovení</span> a navýšení její <span class=\"highlight\">spirituální síly</span>. Když poté vlastník touto schopností udělí poškození, cíl <span class=\"highlight\">zamrzne na místě</span> a utrží <span class=\"highlight\">bonusové poškození</span>.<span class=\"diminish\"><br><br>Doba obnovení je za cíl.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "ImbuedCooldownReduction": {
+    "label": "Redukce doby obnovení prodchnuté schopnosti",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Redukce doby obnovení prodchnuté schopnosti"
+   },
+   "ImbuedTechPower": {
+    "label": "Spirituální síla prodchnuté schopnosti",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirituální síla prodchnuté schopnosti"
+   },
+   "Damage": {
+    "label": "Poškození",
+    "postvalue": "Poškození"
+   },
+   "FreezeDuration": {
+    "label": "Trvání zmrazení",
+    "postfix": " s",
+    "postvalue": "Trvání zmrazení"
+   }
+  }
+ },
+ "upgrade_shadow_strike": {
+  "name": "Stínový plášť",
+  "desc": "Vlastník se <span class=\"highlight\">se spotřebováním výdrže</span> <span class=\"highlight\">zneviditelní</span> a nebude možné ho detekovat. Když poté z neviditelnosti provede <span class=\"highlight\">úder</span>, <span class=\"highlight\">ukradne cíli část z balistické a spirituální odolnosti</span> a cíl začne dostávat <span class=\"highlight\">průběžné poškození</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Trvání neviditelnosti",
+    "postfix": " s",
+    "postvalue": "Trvání neviditelnosti"
+   },
+   "InvisFadeToDuration": {
+    "label": "Prodleva zmizení",
+    "postfix": " s",
+    "postvalue": "Prodleva zmizení"
+   },
+   "ResistStealAmount": {
+    "label": "Ukradená odolnost",
+    "postfix": " %",
+    "postvalue": "Ukradená odolnost"
+   },
+   "DPS": {
+    "label": "Poškození/s",
+    "postvalue": "Poškození/s"
+   },
+   "MaxStacks": {
+    "label": "Max. počet sečtení",
+    "postvalue": "Max. počet sečtení"
+   },
+   "StealDuration": {
+    "label": "Trvání krádeže",
+    "postfix": " s",
+    "postvalue": "Trvání krádeže"
+   },
+   "Stamina": {
+    "label": "Výdrž",
+    "prefix": "{s:sign}",
+    "postvalue": "Výdrž"
+   },
+   "BonusHealth": {
+    "label": "Zdraví",
+    "prefix": "{s:sign}",
+    "postvalue": "Zdraví"
+   }
+  }
+ },
+ "upgrade_bulletshredimbue": {
+  "name": "Balistické očarování",
+  "desc": "Umožňuje prodchnout schopnost pro navýšení jejího <span class=\"highlight\">dosahu</span>. Když poté vlastník touto schopností udělí poškození, získá za <span class=\"highlight\">každého unikátního zasaženého nepřítele</span> <span class=\"highlight\">bonus k fyzickému poškození</span>. Účinnost je nižší vůči ne-okultistům.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Trvání",
+    "postfix": " s",
+    "postvalue": "Trvání"
+   },
+   "TechRangeMultiplier": {
+    "label": "Dosahy schopností",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Dosahy schopností"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Rozsah",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Rozsah"
+   },
+   "WeaponPowerPerStack": {
+    "label": "Fyzické poškození za sečtení",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození za sečtení"
+   },
+   "WeaponPowerPerStackNonHero": {
+    "label": "Bonus k fyzickému pošk. za ne-okultistu",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Bonus k fyzickému pošk. za ne-okultistu"
+   },
+   "NonHeroStackLimit": {
+    "label": "Limit sečtení na ne-okultistech",
+    "postvalue": "Limit sečtení na ne-okultistech"
+   }
+  }
+ },
+ "upgrade_rechargingbullets": {
+  "name": "Dobíjecí náboje",
+  "desc": "Když vlastník udělí značné {g:citadel_inline_attribute:'WeaponDamage'}, obnoví si nabití <span class=\"highlight\">všech schopností s nabitími</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Doba obnovení",
+    "postfix": " s",
+    "postvalue": "Doba obnovení"
+   },
+   "BonusClipSizePercent": {
+    "label": "Max. počet nábojů",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Max. počet nábojů"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Fyzické poškození",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Fyzické poškození"
+   },
+   "DamageThreshold": {
+    "label": "Práh poškození",
+    "postvalue": "Práh poškození"
+   },
+   "DamageWindow": {
+    "label": "Časový rámec",
+    "postfix": " s",
+    "postvalue": "Časový rámec"
+   }
+  }
+ },
+ "upgrade_goose_egg": {
+  "name": "Zlaté vejce",
+  "desc": "Vlastník nechá vylíhnout vejce, čímž získá jeho <span class=\"highlight\">duše</span> a <span class=\"highlight\">permanentní buffy</span>.<br><br>Hodnota vejce roste s tím, jak dlouho ho vlastník nese.<br><br><span class=\"diminish\">Permanentní buff se ve vejci objeví vždy po nastřádání {s:BonusBuffsPerGold} duší.</span>",
+  "labels": {
+   "AbilityChannelTime": {
+    "label": "Max. doba vyvolávání",
+    "postfix": " s",
+    "postvalue": "Max. doba vyvolávání"
+   },
+   "BonusGoldPerMinute": {
+    "postvalue": "Hodnota v duších za minutu"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Penalizace poškození",
+    "postfix": " %",
+    "postvalue": "Penalizace poškození"
+   },
+   "BonusSprintSpeed": {
+    "label": "Rychlost sprintu",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "Rychlost sprintu"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Regenerace mimo boj",
+    "prefix": "{s:sign}",
+    "postvalue": "Regenerace mimo boj"
+   }
+  }
+ }
+}

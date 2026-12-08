@@ -1,0 +1,16 @@
+{
+  "name": "deadlock",
+  "version": "1.0.0",
+  "description": "Extraction des données de Deadlock (Valve, Source 2) vers du JSON, base d'un futur wiki.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.5.1"
+  }
+}

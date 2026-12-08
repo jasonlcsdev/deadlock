@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Test glTF Deadlock</title>
+<style>html,body{margin:0;background:#1b1b1f;color:#ddd;font:14px sans-serif}#log{position:fixed;left:8px;top:8px;white-space:pre}</style>
+<script type="importmap">{"imports":{"three":"./three/build/three.module.js","three/addons/":"./three/examples/jsm/"}}</script>
+</head><body><div id="log">chargement…</div>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+const log = document.getElementById('log');
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+r.setSize(900, 900); r.outputColorSpace = THREE.SRGBColorSpace; document.body.appendChild(r.domElement);
+const scene = new THREE.Scene();
+scene.add(new THREE.HemisphereLight(0xffffff, 0x444444, 2.2));
+const sun = new THREE.DirectionalLight(0xffffff, 2.5); sun.position.set(2, 3, 4); scene.add(sun);
+const cam = new THREE.PerspectiveCamera(35, 1, 0.01, 10000);
+try {
+  const gltf = await new GLTFLoader().loadAsync('./inferno.glb');
+  const root = gltf.scene; scene.add(root);
+  const box = new THREE.Box3().setFromObject(root);
+  const size = box.getSize(new THREE.Vector3()), c = box.getCenter(new THREE.Vector3());
+  const d = Math.max(size.x, size.y, size.z) * 1.6;
+  // les modèles Source 2 sont en Z-up ; on vise le centre quelle que soit l'orientation
+  cam.position.set(c.x, c.y, c.z + d); cam.lookAt(c);
+  let meshes = 0; root.traverse(o => { if (o.isMesh) meshes++; });
+  r.render(scene, cam);
+  log.textContent = `OK  maillages=${meshes}  taille=${size.x.toFixed(1)} x ${size.y.toFixed(1)} x ${size.z.toFixed(1)}`;
+  document.title = 'DONE';
+} catch (e) { log.textContent = 'ERREUR ' + e; document.title = 'DONE'; }
+</script></body></html>

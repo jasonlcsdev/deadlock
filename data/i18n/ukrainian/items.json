@@ -1,0 +1,6412 @@
+{
+ "upgrade_clip_size": {
+  "name": "Збільшений магазин",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Макс. набоїв",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "макс. набоям"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   }
+  }
+ },
+ "upgrade_non_player_bonus": {
+  "name": "Мисливські набої",
+  "labels": {
+   "NonPlayerBonusWeaponPower": {
+    "label": "Збройова шкода проти НГП",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді проти НГП"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   },
+   "NonPlayerBulletResist": {
+    "label": "Опір кулям проти НГП",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям проти НГП"
+   }
+  }
+ },
+ "upgrade_non_player_bonus_sacrifice": {
+  "name": "Жертва культу",
+  "desc": "Пожирає цільового ворожого НГП і здобуває на <span class=\"highlight\">{s:BonusSoulsPct}% більше душ</span> та довготривале посилення.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "Збройова шкода проти НГП",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді проти НГП"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   },
+   "NonPlayerBulletResist": {
+    "label": "Опір кулям проти НГП",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям проти НГП"
+   },
+   "BonusSoulsPct": {
+    "label": "Додаткові душі",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "додатковим душам"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "BonusAbilityCharges": {
+    "label": "Додача зарядів умінь",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі зарядів умінь"
+   },
+   "TechRangeMultiplier": {
+    "label": "Дальність умінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "дальності вмінь"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радіус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "радіусу"
+   }
+  }
+ },
+ "upgrade_chain_lightning": {
+  "name": "Електричні кулі",
+  "desc": "Кулі мають шанс <span class=\"highlight\">вдарити електричним струмом</span> ціль. <span class=\"highlight\">Струм</span> відскочить до ворога поблизу.",
+  "labels": {
+   "ProcCooldown": {
+    "label": "Макс. частота",
+    "postfix": " с",
+    "postvalue": "макс. частоті"
+   },
+   "DamagePerChain": {
+    "label": "Шкода від струму",
+    "postvalue": "шкоді від струму"
+   },
+   "BonusPerChain": {
+    "label": "Шкода в стрибку",
+    "postvalue": "шкоді в стрибку"
+   },
+   "ChainRadius": {
+    "label": "Радіус стрибка",
+    "postfix": " м",
+    "postvalue": "радіусу стрибка"
+   },
+   "ProcChance": {
+    "label": "Шанс спрацювання",
+    "postfix": "%",
+    "postvalue": "шансу спрацювання"
+   },
+   "ChainCount": {
+    "label": "Макс. стрибків",
+    "postvalue": "макс. стрибків"
+   }
+  }
+ },
+ "upgrade_capacitor": {
+  "name": "Конденсатор",
+  "desc": "Запускає снаряд, що завдає <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'} шкоди</span>, накладає потужне сповільнення, яке поступово зникає, <span class=\"highlight\">не дозволяє користуватися витривалістю</span>, а також <span class=\"highlight\">знемовлює</span> <span class=\"highlight\">предмети та вміння цілі, які діють на рух</span>.",
+  "sections": {
+   "upgrade_chain_lightning_desc": "Кулі мають шанс <span class=\"highlight\">вдарити електричним струмом</span> ціль. <span class=\"highlight\">Струм</span> відскочить до ворога поблизу.",
+   "upgrade_capacitor_desc": "Запускає снаряд, що завдає <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'} шкоди</span>, накладає потужне сповільнення, яке поступово зникає, <span class=\"highlight\">не дозволяє користуватися витривалістю</span>, а також <span class=\"highlight\">знемовлює</span> <span class=\"highlight\">предмети та вміння цілі, які діють на рух</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "ProcCooldown": {
+    "label": "Макс. частота",
+    "postfix": " с",
+    "postvalue": "макс. частоті"
+   },
+   "DamagePerChain": {
+    "label": "Шкода від струму",
+    "postvalue": "шкоді від струму"
+   },
+   "BonusPerChain": {
+    "label": "Шкода в стрибку",
+    "postvalue": "шкоді в стрибку"
+   },
+   "ChainRadius": {
+    "label": "Радіус стрибка",
+    "postfix": " м",
+    "postvalue": "радіусу стрибка"
+   },
+   "ProcChance": {
+    "label": "Шанс спрацювання",
+    "postfix": "%",
+    "postvalue": "шансу спрацювання"
+   },
+   "ChainCount": {
+    "label": "Макс. стрибків",
+    "postvalue": "макс. стрибків"
+   },
+   "Damage": {
+    "label": "Шкода",
+    "postvalue": "шкоді"
+   },
+   "MaxSlowPercent": {
+    "label": "Макс. швидкість руху",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "макс. швидкості руху"
+   },
+   "SlowDuration": {
+    "label": "Час сповільнення",
+    "postfix": " с",
+    "postvalue": "часу сповільнення"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   }
+  }
+ },
+ "upgrade_hollow_point_rounds": {
+  "name": "Експансивні набої",
+  "desc": "За наявності <span class=\"highlight\">понад {s:LifeThreshold}% здоров’я</span> завдає додаткової <span class=\"highlight\">збройової шкоди</span>, а кулі зменшують у ворога <span class=\"highlight\">опір кулям</span>.",
+  "labels": {
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "BulletArmorReduction": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "DebuffDuration": {
+    "label": "Час ослаблення",
+    "postfix": " с",
+    "postvalue": "часу ослаблення"
+   }
+  }
+ },
+ "upgrade_pristine_emblem": {
+  "name": "Розігрівні набої",
+  "desc": "Атаки проти <span class=\"highlight\">ворогів із понад {s:EnemyLifeThreshold}% здоров’я</span> завдають додаткової <span class=\"highlight\">збройової шкоди</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "EnemyLifeThreshold": {
+    "postfix": "%"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Швидкість куль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкості куль"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "BaseAttackDamagePercentBonus": {
+    "label": "Збройова шкода",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   }
+  }
+ },
+ "upgrade_high_velocity_mag": {
+  "name": "Швидкісні набої",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Швидкість куль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкості куль"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   }
+  }
+ },
+ "upgrade_lifestrike_gauntlets": {
+  "name": "Ближній вампіризм",
+  "desc": "Наступна атака <span class=\"highlight\">ближнього бою</span> від власника <span class=\"highlight\">лікує його</span>. <span class=\"diminish\"><br><br>Це лікування має {s:NonHeroHealPct}% ефективності проти негероїв. <br>Зарядка у ×{s:LightMeleeCooldownMult} довша, ніж для легких ударів ближнього бою.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Ближня шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ближній шкоді"
+   },
+   "LifestrikeHeal": {
+    "label": "Лікування за ближній удар",
+    "postvalue": "лікуванню за ближній удар"
+   }
+  }
+ },
+ "upgrade_melee_rebuttal": {
+  "name": "Протидія",
+  "desc": "Успішне <span class=\"highlight\">парирування</span> ворожого героя дає <span class=\"highlight\">лікування</span> на обсяг парируваної шкоди й повертає цю шкоду цілі, а також тимчасово збільшує <span class=\"highlight\">шкоду</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "ParryCooldownReduction": {
+    "label": "Зарядка парирування",
+    "prefix": "-",
+    "postfix": " с",
+    "postvalue": "зарядці парирування"
+   },
+   "BuffDuration": {
+    "label": "Час посилення",
+    "postfix": " с",
+    "postvalue": "часу посилення"
+   },
+   "BonusDamagePercent": {
+    "label": "Додаткова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "додачі шкоди"
+   },
+   "ParrySuccessHealPercentage": {
+    "label": "Парирувана шкода як лікування",
+    "postfix": "%",
+    "postvalue": "парируваній шкоді як лікуванню"
+   },
+   "MeleeResistPercent": {
+    "label": "Опір ближньому бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору ближньому бою"
+   }
+  }
+ },
+ "upgrade_counterspell": {
+  "name": "Протичари",
+  "desc": "Наступне парирування <span class=\"highlight\">захистить від шкоди та ефектів ворожих умінь і предметів</span>. Успішне парирування {g:citadel_inline_attribute:'Heals'} й дає більше {g:citadel_inline_attribute:'MoveSpeed'} та {g:citadel_inline_attribute:'Spirit'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "SpiritPower": {
+    "label": "Духовна сила",
+    "prefix": "+",
+    "postvalue": "духовній силі"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "BuffDuration": {
+    "label": "Час посилення",
+    "postfix": " с",
+    "postvalue": "часу посилення"
+   },
+   "SpellParryDuration": {
+    "label": "Час парирування чарів",
+    "postfix": " с",
+    "postvalue": "часу парирування чарів"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "SpiritPowerInnate": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postvalue": "духовній силі"
+   },
+   "HealOnSuccess": {
+    "label": "Лікування",
+    "postvalue": "лікуванню"
+   }
+  }
+ },
+ "upgrade_weighted_shots": {
+  "name": "Важчі постріли",
+  "desc": "Кулі накопичують <span class=\"highlight\">сповільнення руху</span> для ворогів.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "StatusResistancePercent": {
+    "label": "Опір ослабленню",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору ослабленню"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Поновлення витривалості",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "поновленню витривалості"
+   },
+   "SlowPercent": {
+    "label": "Швидкість руху",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкості руху"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Відстань ривка",
+    "postfix": "%",
+    "postvalue": "відстані ривка"
+   },
+   "SlowDuration": {
+    "label": "Час сповільнення",
+    "postfix": " с",
+    "postvalue": "часу сповільнення"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   }
+  }
+ },
+ "upgrade_close_range": {
+  "name": "Близька відстань",
+  "desc": "Завдає додаткової <span class=\"highlight\">збройової шкоди</span> на <span class=\"highlight\">короткій відстані</span> до цілі.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Коротка відстань",
+    "postfix": " м",
+    "postvalue": "короткій відстані"
+   },
+   "MeleeResistPercent": {
+    "label": "Опір ближньому бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору ближньому бою"
+   }
+  }
+ },
+ "upgrade_long_range": {
+  "name": "Далека відстань",
+  "desc": "Завдає додаткової <span class=\"highlight\">збройової шкоди</span>, якщо відстань до цілі <span class=\"highlight\">далі мінімальної</span>.",
+  "labels": {
+   "LongRangeBonusWeaponPower": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "Мін. відстань",
+    "postfix": " м",
+    "postvalue": "мін. відстані"
+   },
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   },
+   "BonusAttackRangePercent": {
+    "label": "Дальність зменшення шкоди",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "дальності зменшення шкоди"
+   }
+  }
+ },
+ "upgrade_slowing_bullets": {
+  "name": "Гальмівні кулі",
+  "desc": "Кулі накопичують <span class=\"highlight\">сповільнення руху</span> для ворогів.",
+  "labels": {
+   "SlowPercent": {
+    "label": "Швидкість руху",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкості руху"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Відстань ривка",
+    "postfix": "%",
+    "postvalue": "відстані ривка"
+   },
+   "SlowDuration": {
+    "label": "Час сповільнення",
+    "postfix": " с",
+    "postvalue": "часу сповільнення"
+   }
+  }
+ },
+ "upgrade_inhibitor": {
+  "name": "Сповільнювач",
+  "desc": "Після влучання кулі накопичують зменшення <span class=\"highlight\">вихідної шкоди</span> цілі й накладають <span class=\"highlight\">зменшення лікування</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "DebuffDuration": {
+    "label": "Час ослаблення",
+    "postfix": " с",
+    "postvalue": "часу ослаблення"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Штраф шкоди",
+    "postfix": "%",
+    "postvalue": "штрафу шкоди"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Вхідне лікування",
+    "prefix": "",
+    "postfix": "%",
+    "postvalue": "вхідному лікуванню"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Вхідне лікування",
+    "postfix": "%",
+    "postvalue": "вхідному лікуванню"
+   }
+  }
+ },
+ "upgrade_tech_defense_shredders": {
+  "name": "Духодроб",
+  "desc": "Кулі накладають ослаблення, що зменшує <span class=\"highlight\">духовний опір</span> цілі й дає власнику та його союзникам <span class=\"highlight\">духовний вампіризм</span> проти неї.",
+  "labels": {
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "DebuffDuration": {
+    "label": "Час ослаблення",
+    "postfix": " с",
+    "postvalue": "часу ослаблення"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Духовний вампіризм",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному вампіризму"
+   }
+  }
+ },
+ "upgrade_dps_aura": {
+  "name": "Аура героя",
+  "desc": "Дає <span class=\"highlight\">опір кулям</span> дружнім істотам поблизу.",
+  "sections": {
+   "upgrade_dps_aura_desc": "Дає <span class=\"highlight\">опір кулям</span> дружнім істотам поблизу.",
+   "upgrade_dps_aura_active_desc": "Дає більше <span class=\"highlight\">{g:citadel_inline_attribute:'MoveSpeed'}</span> і <span class=\"highlight\">{g:citadel_inline_attribute:'FireRate'}</span> власнику та союзникам поблизу. <span class=\"highlight\">Міньйони</span> отримують подвійне значення."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "Radius": {
+    "label": "Радіус",
+    "postfix": " м",
+    "postvalue": "радіусу"
+   },
+   "ActiveRadius": {
+    "label": "Радіус після дії",
+    "postfix": " м",
+    "postvalue": "радіусу після дії"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   }
+  }
+ },
+ "upgrade_targeted_silence": {
+  "name": "Хвиля тиші",
+  "desc": "Запускає розширювальний снаряд, який <span class=\"highlight\">знемовлює</span> ворогів на короткий час і завдає шкоди в разі влучання. <br><br><span class=\"diminish\">Знемовлення не перебиває процес заряджання вмінь.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "Damage": {
+    "label": "Шкода",
+    "postvalue": "шкоді"
+   }
+  }
+ },
+ "upgrade_proc_silence": {
+  "name": "Знемовлювач",
+  "desc": "Кулі власника накопичують <span class=\"highlight\">знемовлення</span> цілей. Жертви мають імунітет до накопичення впродовж <span class=\"highlight\">{s:ImmunityDuration} с</span> після завершення дії знемовлення.",
+  "sections": {
+   "upgrade_proc_silence_debuff_desc": "Після влучання кулі зменшують <span class=\"highlight\">вихідну духовну шкоду</span> цілі.",
+   "upgrade_proc_silence_desc": "Кулі власника накопичують <span class=\"highlight\">знемовлення</span> цілей. Жертви мають імунітет до накопичення впродовж <span class=\"highlight\">{s:ImmunityDuration} с</span> після завершення дії знемовлення."
+  },
+  "labels": {
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "TechDamageReduction": {
+    "label": "Зменшення духовної шкоди",
+    "postfix": "%",
+    "postvalue": "зменшенню духовної шкоди"
+   },
+   "SilenceDuration": {
+    "label": "Час знемовлення",
+    "postfix": " с",
+    "postvalue": "часу знемовлення"
+   },
+   "DebuffDuration": {
+    "label": "Час ослаблення",
+    "postfix": " с",
+    "postvalue": "часу ослаблення"
+   },
+   "ImmunityDuration": {
+    "label": "Час імунітету",
+    "postfix": " с",
+    "postvalue": "часу імунітету"
+   }
+  }
+ },
+ "upgrade_berserker": {
+  "name": "Берсерк",
+  "desc": "<span class=\"highlight\">Збройова шкода</span> збільшується під час отримання тривалої шкоди.",
+  "labels": {
+   "DamageDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "DamageToStack": {
+    "label": "Зазнана шкода в заряд",
+    "postvalue": "зазнаній шкоді в заряд"
+   },
+   "WeaponPowerPerStack": {
+    "label": "Збройова шкода за поєднання",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді за поєднання"
+   },
+   "MaxStacks": {
+    "label": "Макс. поєднань",
+    "postvalue": "макс. поєднанням"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   }
+  }
+ },
+ "upgrade_fervor": {
+  "name": "Лихоманка",
+  "desc": "Коли у вас <span class=\"highlight\">менше ніж {s:LowHealthThreshold}% здоров’я</span>, ви на деякий час отримаєте підвищення показників, а також на вас менше впливатимуть наявні ослаблення.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "LowHealthThreshold": {
+    "label": "Поріг здоров’я",
+    "postfix": "%",
+    "postvalue": "порогу здоров’я"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "BulletLifestealPercent": {
+    "label": "Вампіризм від куль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "вампіризму від куль"
+   },
+   "FervorMovespeed": {
+    "label": "Швидкість руху",
+    "postfix": " м/с",
+    "postvalue": "швидкості руху"
+   },
+   "FervorFireRate": {
+    "label": "Швидкострільність",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "FervorStatusResistancePercent": {
+    "label": "Опір ослабленню",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору ослабленню"
+   }
+  }
+ },
+ "upgrade_siphon_bullets": {
+  "name": "Сифонні кулі",
+  "desc": "Ваші кулі тимчасово <span class=\"highlight\">викрадають максимальне здоров’я</span> ворогів. Викрадене здоров’я повернеться до ворогів після завершення дії ослаблення.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "MaxStacks": {
+    "label": "Макс. поєднань",
+    "postvalue": "макс. поєднанням"
+   },
+   "StealDuration": {
+    "label": "Час дії викрадення",
+    "postfix": " с",
+    "postvalue": "часу дії викрадення"
+   },
+   "ProcCooldown": {
+    "label": "Макс. частота",
+    "postfix": " с",
+    "postvalue": "макс. частоті"
+   },
+   "HealthStealPctHero": {
+    "label": "Викрадення макс. здоров’я",
+    "postfix": "%",
+    "postvalue": "викраденню макс. здоров’я"
+   }
+  }
+ },
+ "upgrade_headshot_booster": {
+  "name": "Головостріл",
+  "desc": "Наступний <span class=\"highlight\">постріл у голову</span> ворожому герою завдає {g:citadel_inline_attribute:'BonusWeaponDamage'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Додача шкоди пострілам у голову",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі шкоди пострілам у голову"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "ProcChance": {
+    "label": "Шанс спрацювання",
+    "postfix": "%",
+    "postvalue": "шансу спрацювання"
+   }
+  }
+ },
+ "upgrade_headshot_booster2": {
+  "name": "Згубний головостріл",
+  "desc": "<span class=\"highlight\">Постріл у голову</span> зменшує для цілі <span class=\"highlight\">опір кулям</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "BulletResistReduction": {
+    "label": "Опір кулям",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "DebuffDuration": {
+    "label": "Час ослаблення",
+    "postfix": " с",
+    "postvalue": "часу ослаблення"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_sharpshooter": {
+  "name": "Прицільний постріл",
+  "desc": "Завдає додаткової <span class=\"highlight\">збройової шкоди</span>, якщо відстань до цілі <span class=\"highlight\">далі мінімальної</span>.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "LongRangeBonusWeaponPower": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "Мін. відстань",
+    "postfix": " м",
+    "postvalue": "мін. відстані"
+   },
+   "BonusAttackRangePercent": {
+    "label": "Дальність зменшення шкоди",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "дальності зменшення шкоди"
+   },
+   "BonusZoomPercent": {
+    "label": "Збройове наближення",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовому наближенню"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Швидкість куль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкості куль"
+   }
+  }
+ },
+ "upgrade_headhunter": {
+  "name": "Мисливець за головами",
+  "desc": "Наступний <span class=\"highlight\">постріл у голову</span> ворожому герою завдає {g:citadel_inline_attribute:'BonusWeaponDamage'}, застосовує до вас {g:citadel_inline_attribute:'Healing'} і призводить до надання {g:citadel_inline_attribute:'BonusMoveSpeed'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Додача шкоди пострілам у голову",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі шкоди пострілам у голову"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "HealPercentPerHeadshot": {
+    "label": "Лікування за постріл у голову",
+    "postfix": "%",
+    "postvalue": "лікуванню за постріл у голову"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Час швидкості руху",
+    "postfix": " с",
+    "postvalue": "часу швидкості руху"
+   },
+   "ProcChance": {
+    "label": "Шанс спрацювання",
+    "postfix": "%",
+    "postvalue": "шансу спрацювання"
+   }
+  }
+ },
+ "upgrade_spellslinger_headshots": {
+  "name": "Духовний розрив",
+  "desc": "Кулі накладають ослаблення, що зменшує <span class=\"highlight\">духовний опір</span> цілі й дає власнику та його союзникам <span class=\"highlight\">духовний вампіризм</span> проти неї.",
+  "sections": {
+   "upgrade_spellslinger_headshots_part1_desc": "Кулі накладають ослаблення, що зменшує <span class=\"highlight\">духовний опір</span> цілі й дає власнику та його союзникам <span class=\"highlight\">духовний вампіризм</span> проти неї.",
+   "upgrade_spellslinger_headshots_part2_desc": "<span class=\"highlight\">Влучання в голову</span> цілі зменшують її <span class=\"highlight\">духовний опір</span> ще більше."
+  },
+  "labels": {
+   "ProcCooldown": {
+    "label": "Макс. частота",
+    "postfix": " с",
+    "postvalue": "макс. частоті"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "MaxStacks": {
+    "label": "Макс. поєднань",
+    "postvalue": "макс. поєднанням"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Духовний вампіризм",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному вампіризму"
+   },
+   "MagicResistReduction": {
+    "label": "Духовний опір за постріл у голову",
+    "postfix": "%",
+    "postvalue": "духовному опору за постріл у голову"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "DebuffDuration": {
+    "label": "Час ослаблення",
+    "postfix": " с",
+    "postvalue": "часу ослаблення"
+   }
+  }
+ },
+ "upgrade_banshee_slugs": {
+  "name": "Головолом",
+  "desc": "<span class=\"highlight\">Постріл у голову</span> знижує <span class=\"highlight\">опір кулям, духовний опір і вхідне лікування</span> цілі.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "BulletResistReduction": {
+    "label": "Опір кулям",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "MagicResistReduction": {
+    "label": "Духовний опір",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Вхідне лікування",
+    "prefix": "",
+    "postfix": "%",
+    "postvalue": "вхідному лікуванню"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Вхідне лікування",
+    "postfix": "%",
+    "postvalue": "вхідному лікуванню"
+   },
+   "DebuffDuration": {
+    "label": "Час ослаблення",
+    "postfix": " с",
+    "postvalue": "часу ослаблення"
+   }
+  }
+ },
+ "upgrade_crackshot": {
+  "name": "Містичний постріл",
+  "desc": "Ваш наступний постріл завдає додаткової {g:citadel_inline_attribute:'SpiritDamage'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "Radius": {
+    "label": "Радіус",
+    "postfix": " м",
+    "postvalue": "радіусу"
+   },
+   "ProcChance": {
+    "label": "Шанс спрацювання",
+    "postfix": "%",
+    "postvalue": "шансу спрацювання"
+   },
+   "ProcCooldown": {
+    "label": "Макс. частота",
+    "postfix": " с",
+    "postvalue": "макс. частоті"
+   },
+   "ProcBonusMagicDamage": {
+    "label": "Духовна шкода",
+    "prefix": "{s:sign}",
+    "postvalue": "духовній шкоді"
+   },
+   "SpiritPower": {
+    "label": "Духовна сила",
+    "prefix": "+",
+    "postvalue": "духовній силі"
+   }
+  }
+ },
+ "upgrade_critshot": {
+  "name": "Щасливий постріл",
+  "desc": "Дає шанс на посилення куль, яке дозволить їм завдати <span class=\"highlight\">додаткової збройової шкоди</span> в разі влучання.<br><span class=\"diminish\">Додаткова шкода не може бути критичною</span>.",
+  "labels": {
+   "Radius": {
+    "label": "Радіус",
+    "postfix": " м",
+    "postvalue": "радіусу"
+   },
+   "ProcChance": {
+    "label": "Шанс спрацювання",
+    "postfix": "%",
+    "postvalue": "шансу спрацювання"
+   },
+   "CritDamagePercent": {
+    "label": "Додаткова збройова шкода",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "додачі збройової шкоди"
+   },
+   "BonusClipSizePercent": {
+    "label": "Макс. набоїв",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "макс. набоям"
+   }
+  }
+ },
+ "upgrade_close_quarter_combat": {
+  "name": "Упритул",
+  "desc": "Коли власник перебуває на <span class=\"highlight\">короткій відстані</span> до своєї цілі, він здобуває <span class=\"highlight\">збройову шкоду</span> і його кулі накладають <span class=\"highlight\">сповільнення руху</span>.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "SlowPercent": {
+    "label": "Швидкість руху",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкості руху"
+   },
+   "SlowDuration": {
+    "label": "Час сповільнення",
+    "postfix": " с",
+    "postvalue": "часу сповільнення"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Коротка відстань",
+    "postfix": " м",
+    "postvalue": "короткій відстані"
+   },
+   "MeleeResistPercent": {
+    "label": "Опір ближньому бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору ближньому бою"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_toxic_bullets": {
+  "name": "Токсичні кулі",
+  "desc": "Кулі накопичують для ворогів <span class=\"highlight\">кровотечу</span>, через яку вони поступово втрачають <span class=\"highlight\">відсоток</span> свого <span class=\"highlight\">максимального здоров’я</span>. Також у цілі з кровотечею зменшується <span class=\"highlight\">вхідне лікування</span>.",
+  "labels": {
+   "DotHealthPercent": {
+    "label": "Шкода від кровотечі",
+    "postfix": "% ШЗС",
+    "postvalue": "шкоді від кровотечі"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Вхідне лікування",
+    "prefix": "",
+    "postfix": "%",
+    "postvalue": "вхідному лікуванню"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Вхідне лікування",
+    "postfix": "%",
+    "postvalue": "вхідному лікуванню"
+   }
+  }
+ },
+ "upgrade_ricochet": {
+  "name": "Рикошет",
+  "desc": "Кулі <span class=\"highlight\">зрикошетять</span> на ворогів біля цілі, <span class=\"highlight\">накладаючи ефекти від куль</span> та <span class=\"highlight\">завдаючи відсоток початкової шкоди</span>.",
+  "labels": {
+   "RicochetDamagePercent": {
+    "label": "Шкода рикошету",
+    "postfix": "%",
+    "postvalue": "шкоді рикошету"
+   },
+   "RicochetRadius": {
+    "label": "Відстань рикошету",
+    "postfix": " м",
+    "postvalue": "відстані рикошету"
+   },
+   "RicochetTargets": {
+    "label": "Цілі рикошету",
+    "postvalue": "до цілей рикошету"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   }
+  }
+ },
+ "upgrade_health": {
+  "name": "Додаткове здоров’я",
+  "labels": {
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_vampire": {
+  "name": "Вампіризм від куль",
+  "labels": {
+   "BulletLifestealPercent": {
+    "label": "Вампіризм від куль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "вампіризму від куль"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   }
+  }
+ },
+ "upgrade_debuff_reducer": {
+  "name": "Зменшувач ослаблення",
+  "desc": "Зменшує <span class=\"highlight\">тривалість дії</span> всіх накладених на власника негативних ефектів.",
+  "labels": {
+   "StatusResistancePercent": {
+    "label": "Опір ослабленню",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору ослабленню"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_reduce_debuff_duration": {
+  "name": "Розвіяння магії",
+  "desc": "<span class=\"highlight\">Очищує всі неультимативні негативні ефекти</span>, що накладені на власника. Коли ефект вилучається, власник <span class=\"highlight\">лікується</span> та здобуває <span class=\"highlight\">додаткову швидкість руху</span>. <br><span class=\"diminish\">Не можна використовувати під час приголомшення чи сну</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "BuffDuration": {
+    "label": "Час посилення",
+    "postfix": " с",
+    "postvalue": "часу посилення"
+   },
+   "HealOnActivate": {
+    "label": "Обсяг лікування",
+    "postvalue": "обсягу лікування"
+   }
+  }
+ },
+ "upgrade_tech_purge": {
+  "name": "Духовна стійкість",
+  "desc": "Коли власник має <span class=\"highlight\">менше ніж {s:HealthThreshold}% здоров’я</span>, здобуває додатковий <span class=\"highlight\">духовний опір</span>.",
+  "labels": {
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   }
+  }
+ },
+ "upgrade_improved_bullet_armor": {
+  "name": "Кульова стійкість",
+  "desc": "Коли власник має <span class=\"highlight\">менше ніж {s:HealthThreshold}% здоров’я</span>, здобуває додатковий <span class=\"highlight\">опір кулям</span>.",
+  "labels": {
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   }
+  }
+ },
+ "upgrade_metal_skin": {
+  "name": "Металева шкіра",
+  "desc": "Надає <span class=\"highlight\">імунітет до куль</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "ActiveMoveSpeedPenalty": {
+    "label": "Штраф дієвої швидкості руху",
+    "postfix": " м/c",
+    "postvalue": "штрафу дієвої швидкості руху"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Відстань ривка",
+    "postfix": "%",
+    "postvalue": "відстані ривка"
+   },
+   "GravityScale": {
+    "label": "Переміна гравітації",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "переміні гравітації"
+   }
+  }
+ },
+ "upgrade_healing_booster": {
+  "name": "Посилювач лікування",
+  "desc": "Збільшує ефективність <span class=\"highlight\">лікування</span>.",
+  "labels": {
+   "HealAmpCastPercent": {
+    "label": "Вихідне лікування",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "вихідному лікуванню"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   }
+  }
+ },
+ "upgrade_chonky": {
+  "name": "Стійкість",
+  "desc": "Якщо не отримувати шкоди впродовж певного часу, надається відновлення здоров’я.",
+  "sections": {
+   "upgrade_chonky_desc": "Якщо не отримувати шкоди впродовж певного часу, надається відновлення здоров’я.",
+   "upgrade_chonky_high_health_passive_desc": "За наявності <span class=\"highlight\">понад {s:HealthThreshold}% здоров’я</span> надається додаткова <span class=\"highlight\">швидкість руху</span>."
+  },
+  "labels": {
+   "RestoreDelay": {
+    "label": "Поновлення затримки",
+    "prefix": "{s:sign}",
+    "postfix": " с",
+    "postvalue": "поновленню затримки"
+   },
+   "HealLifePercentOutOfCombat": {
+    "label": "Відновлення макс. здоров’я",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "відновленню макс. здоров’я"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_damage_recycler": {
+  "name": "Кровопивця",
+  "desc": "Послаблює ефект накладеного ворогом <span class=\"highlight\">зменшення лікування</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Духовний вампіризм",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному вампіризму"
+   },
+   "BulletLifestealPercent": {
+    "label": "Вампіризм від куль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "вампіризму від куль"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_sprint_booster": {
+  "name": "Бігові чоботи",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   }
+  }
+ },
+ "upgrade_trophy_collector": {
+  "name": "Колекціонер",
+  "desc": "Щоразу після здійсненого <span class=\"highlight\">вбивства чи підмоги</span> здобуває додатковий <span class=\"highlight\">біг</span>, <span class=\"highlight\">дальність умінь</span> і <span class=\"highlight\">пасивну генерацію душ</span>. Ефект поєднується і зберігається навіть після смерті.",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   },
+   "StackingBonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   },
+   "StackingTechRangeMultiplier": {
+    "label": "Дальність умінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "дальності вмінь"
+   },
+   "StackingGoldPerMinute": {
+    "label": "Душі за хвилину",
+    "postvalue": "душам за хвилину"
+   },
+   "MaxStacks": {
+    "label": "Макс. поєднань",
+    "postvalue": "макс. поєднанням"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "Збройова шкода проти НГП",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді проти НГП"
+   }
+  }
+ },
+ "upgrade_cardio_calibrator": {
+  "name": "Стала швидкість",
+  "desc": "Послаблює ефект накладених ворогом штрафів до <span class=\"highlight\">швидкості руху</span>.",
+  "labels": {
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "SlowResistancePercent": {
+    "label": "Опір сповільненню",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору сповільненню"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   }
+  }
+ },
+ "upgrade_superior_stamina": {
+  "name": "Майстерна витривалість",
+  "desc": "Дає можливість додатково використовувати <span class=\"highlight\">повітряні стрибки</span> або <span class=\"highlight\">повітряні ривки</span> перед приземленням.",
+  "labels": {
+   "Stamina": {
+    "label": "Витривалість",
+    "prefix": "{s:sign}",
+    "postvalue": "витривалості"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Поновлення витривалості",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "поновленню витривалості"
+   },
+   "AirMoveIncreasePercent": {
+    "label": "Дальність стрибка/ривка в повітрі",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "дальності стрибка/ривка в повітрі"
+   }
+  }
+ },
+ "upgrade_rapid_rounds": {
+  "name": "Блискавичні набої",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   }
+  }
+ },
+ "upgrade_improved_stamina": {
+  "name": "Додаткова витривалість",
+  "labels": {
+   "Stamina": {
+    "label": "Витривалість",
+    "prefix": "{s:sign}",
+    "postvalue": "витривалості"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Поновлення витривалості",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "поновленню витривалості"
+   }
+  }
+ },
+ "upgrade_bullet_armor_reduction_aura": {
+  "name": "Аура полювання",
+  "desc": "Зменшує <span class=\"highlight\">опір кулям та швидкострільність</span> ворогам поблизу. Якщо поряд лише один ворог, цей <span class=\"highlight\">ефект подвоюється</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "Radius": {
+    "label": "Радіус",
+    "postfix": " м",
+    "postvalue": "радіусу"
+   },
+   "BulletArmorReduction": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "FireRateSlow": {
+    "label": "Швидкострільність",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   }
+  }
+ },
+ "upgrade_grit": {
+  "name": "Витримка",
+  "desc": "Ненадовго отримує <span class=\"highlight\">бар’єр</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "CombatBarrier": {
+    "label": "Бар’єр",
+    "postvalue": "бар’єру"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   },
+   "BarrierDuration": {
+    "label": "Час бар’єру",
+    "postfix": " с",
+    "postvalue": "часу бар’єру"
+   }
+  }
+ },
+ "upgrade_weapon_shielding": {
+  "name": "Збройовий щит",
+  "desc": "Здобуває <span class=\"highlight\">бар’єр</span> щоразу, коли зазнає {g:citadel_inline_attribute:'WeaponDamage'} від ворожого героя за короткий проміжок часу.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "DamageWindow": {
+    "label": "Інтервал",
+    "postfix": " с",
+    "postvalue": "інтервалу"
+   },
+   "DamageThreshold": {
+    "label": "Поріг шкоди",
+    "postvalue": "порогу шкоди"
+   },
+   "CombatBarrier": {
+    "label": "Бар’єр",
+    "postvalue": "бар’єру"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   },
+   "BarrierDuration": {
+    "label": "Час бар’єру",
+    "postfix": " с",
+    "postvalue": "часу бар’єру"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   }
+  }
+ },
+ "upgrade_spirit_bubble": {
+  "name": "Духовний щит",
+  "desc": "Здобуває <span class=\"highlight\">бар’єр</span> щоразу, коли зазнає {g:citadel_inline_attribute:'SpiritDamage'} від ворожого героя за короткий проміжок часу.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "DamageWindow": {
+    "label": "Інтервал",
+    "postfix": " с",
+    "postvalue": "інтервалу"
+   },
+   "DamageThreshold": {
+    "label": "Поріг шкоди",
+    "postvalue": "порогу шкоди"
+   },
+   "CombatBarrier": {
+    "label": "Бар’єр",
+    "postvalue": "бар’єру"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   },
+   "BarrierDuration": {
+    "label": "Час бар’єру",
+    "postfix": " с",
+    "postvalue": "часу бар’єру"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   }
+  }
+ },
+ "upgrade_regenerating_bullet_shield": {
+  "name": "Бойовий жилет",
+  "desc": "За наявності <span class=\"highlight\">понад {s:LifeThreshold}% здоров’я</span> дає більше <span class=\"highlight\">{g:citadel_inline_attribute:'WeaponDamage'}</span> та <span class=\"highlight\">{g:citadel_inline_attribute:'BonusFireRate'}</span>.",
+  "labels": {
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   }
+  }
+ },
+ "upgrade_magic_shield": {
+  "name": "Емблема чарівника",
+  "desc": "За наявності <span class=\"highlight\">понад {s:LifeThreshold}% здоров’я</span> дає більше додаткової <span class=\"highlight\">{g:citadel_inline_attribute:'Spirit'}</span> та <span class=\"highlight\">зменшення зарядки</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "CooldownReduction": {
+    "label": "Зменшення зарядки вмінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "зменшенню зарядки вмінь"
+   }
+  }
+ },
+ "upgrade_improved_spirit": {
+  "name": "Додатковий дух",
+  "labels": {
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   }
+  }
+ },
+ "upgrade_mystic_regeneration": {
+  "name": "Містичне відновлення",
+  "desc": "Завдаючи {g:citadel_inline_attribute:'SpiritDamage'} ворожим героям, ви отримуєте додаткове {g:citadel_inline_attribute:'Regen'} здоров’я. Поєднується, якщо шкода завдається різним героям.",
+  "labels": {
+   "Regeneration": {
+    "label": "Відновлення",
+    "postfix": " ОЗ/с",
+    "postvalue": "відновленню"
+   },
+   "RegenerationDuration": {
+    "label": "Час відновлення здоров’я",
+    "postfix": " с",
+    "postvalue": "часу відновлення здоров’я"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_soaring_spirit": {
+  "name": "Покращений дух",
+  "labels": {
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   }
+  }
+ },
+ "upgrade_tech_overflow": {
+  "name": "Духовне сповнення",
+  "desc": "Здобуває додаткову <span class=\"highlight\">швидкострільність</span>, <span class=\"highlight\">духовну силу</span> й <span class=\"highlight\">духовний вампіризм</span>, <span class=\"highlight\">накопичуючи заряди</span> під час стрільби по героях.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Духовний вампіризм",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному вампіризму"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "BonusSpirit": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postvalue": "духовній силі"
+   },
+   "BonusSpiritLifesteal": {
+    "label": "Духовний вампіризм",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному вампіризму"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Час дії вмінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "часу дії вмінь"
+   }
+  }
+ },
+ "upgrade_return_fire": {
+  "name": "Вогонь у відповідь",
+  "desc": "Автоматично <span class=\"highlight\">стріляє кулею</span> в нападника, який завдав власнику шкоди своїми вміннями чи зброєю.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "BulletDamageReflectedPct": {
+    "label": "Повернення шкоди від куль",
+    "postfix": "%",
+    "postvalue": "поверненню шкоди від куль"
+   },
+   "SpiritDamageReflectedPct": {
+    "label": "Повернення духовної шкоди",
+    "postfix": "%",
+    "postvalue": "поверненню духовної шкоди"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   }
+  }
+ },
+ "upgrade_tech_range": {
+  "name": "Великий засяг",
+  "desc": "Збільшує <span class=\"highlight\">дальність</span> і <span class=\"highlight\">радіус дії ефектів</span> умінь і предметів.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Дальність умінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "дальності вмінь"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радіус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "радіусу"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   }
+  }
+ },
+ "upgrade_magic_reach": {
+  "name": "Містичний засяг",
+  "desc": "Насичує вміння для збільшення його <span class=\"highlight\">дальності</span> та <span class=\"highlight\">радіуса дії ефекту</span>.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Дальність умінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "дальності вмінь"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радіус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "радіусу"
+   }
+  }
+ },
+ "upgrade_extra_charge": {
+  "name": "Додатковий заряд",
+  "labels": {
+   "BonusAbilityCharges": {
+    "label": "Додача зарядів умінь",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі зарядів умінь"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Додача духовної сили вмінням із зарядами",
+    "prefix": "+",
+    "postvalue": "додачі духовної сили вмінням із зарядами"
+   }
+  }
+ },
+ "upgrade_health_stealing_magic": {
+  "name": "Духовний вампіризм",
+  "labels": {
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Духовний вампіризм",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному вампіризму"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_bullet_resist_shredder": {
+  "name": "Зменшувач опору кулям",
+  "desc": "Зменшує <span class=\"highlight\">опір кулям</span> ворогам, коли завдаєте їм {g:citadel_inline_attribute:'SpiritDamage'}.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "BulletArmorReduction": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   }
+  }
+ },
+ "upgrade_mystic_reverb": {
+  "name": "Містичний відгомін",
+  "desc": "Насичує вміння <span class=\"highlight\">вампіризмом</span> і накладає <span class=\"highlight\">сповільнення</span> на зачеплену ціль, а також завдає <span class=\"highlight\">додатковий відсоток завданої шкоди</span> ворогам навколо цілі після невеликої затримки.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "TechDamagePercent": {
+    "postvalue": "шкоді"
+   },
+   "DelayDuration": {
+    "postvalue": "часу затримки"
+   },
+   "Radius": {
+    "label": "Радіус",
+    "postfix": " м",
+    "postvalue": "радіусу"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Духовний вампіризм",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному вампіризму"
+   },
+   "ImbueAbilityLifesteal": {
+    "label": "Вампіризм від насичення",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "вампіризму від насичення"
+   },
+   "MovementSpeedSlow": {
+    "label": "Швидкість руху",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкості руху"
+   },
+   "MaxHealthDamage": {
+    "label": "Додаткова шкода від поточного здоров’я",
+    "postfix": "%",
+    "postvalue": "додатковій шкоді від поточного здоров’я"
+   }
+  }
+ },
+ "upgrade_magic_burst": {
+  "name": "Містичний вибух",
+  "desc": "Заряджується поступово за допомогою {g:citadel_inline_attribute:'BonusSpiritDamage'}, щоб уміння, які завдають більше <span class=\"highlight\">{s:MinimumDamage}</span> шкоди, могли завдати додаткової шкоди.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "Damage": {
+    "label": "Додаткова шкода",
+    "postvalue": "додачі шкоди"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Час накопичення",
+    "postfix": " с",
+    "postvalue": "часу накопичення"
+   }
+  }
+ },
+ "upgrade_magic_shock": {
+  "name": "Протитанк",
+  "desc": "Заряджується поступово за допомогою {g:citadel_inline_attribute:'BonusSpiritDamage'}, щоб уміння, які завдають більше ніж <span class=\"highlight\">{s:MinimumDamage}</span> шкоди, могли завдати додаткової шкоди. <span class=\"highlight\">Ігнорує духовний опір.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "CurrentHealthDamage": {
+    "label": "Додаткова шкода від поточного здоров’я",
+    "postfix": "%",
+    "postvalue": "додатковій шкоді від поточного здоров’я"
+   },
+   "Damage": {
+    "label": "Шкода",
+    "postvalue": "шкоді"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Час накопичення",
+    "postfix": " с",
+    "postvalue": "часу накопичення"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_magic_vulnerability": {
+  "name": "Містична вразливість",
+  "desc": "Коли ворог зазнає {g:citadel_inline_attribute:'SpiritDamage'}, його <panel class=\"InlineAttributeIcon SpiritResist\" replacechar=\"_\"><span class=\"InlineAttributeName SpiritResist\">духовний опір</span> зменшується.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   }
+  }
+ },
+ "upgrade_healbane": {
+  "name": "Згубне зцілення",
+  "desc": "Завдана вами {g:citadel_inline_attribute:'SpiritDamage'} зменшує <span class=\"highlight\">вхідне лікування</span> ворога. Якщо ворожий герой помирає під дією цього ефекту, ви отримуєте значне лікування.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Вхідне лікування",
+    "prefix": "",
+    "postfix": "%",
+    "postvalue": "вхідному лікуванню"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Вхідне лікування",
+    "postfix": "%",
+    "postvalue": "вхідному лікуванню"
+   },
+   "HealOnKill": {
+    "label": "Лікування за вбивство героя",
+    "postvalue": "лікуванню за вбивство героя"
+   }
+  }
+ },
+ "upgrade_magic_slow": {
+  "name": "Містичне сповільнення",
+  "desc": "Коли ціль зазнає {g:citadel_inline_attribute:'SpiritDamage'}, її <span class=\"highlight\">швидкість руху</span> зменшується.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "MovementSpeedSlow": {
+    "label": "Швидкість руху",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкості руху"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Відстань ривка",
+    "postfix": "%",
+    "postvalue": "відстані ривка"
+   },
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_escalating_exposure": {
+  "name": "Підвищення вразливості",
+  "desc": "Завдання {g:citadel_inline_attribute:'SpiritDamage'} застосовує накопичувальне <span class=\"highlight\">духовне посилення</span>, що призводить до підвищення {g:citadel_inline_attribute:'SpiritDamage'}, якої ви завдаєте цілі.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "ProcCooldown": {
+    "label": "Максимальна частота за ціль",
+    "postfix": " с",
+    "postvalue": "макс. частоті за ціль"
+   },
+   "MagicIncreasePerStack": {
+    "label": "Духовне посилення за поєднання",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному посиленню за поєднання"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "MaxStacks": {
+    "label": "Макс. поєднань",
+    "postvalue": "макс. поєднанням"
+   },
+   "TechArmorDamageReduction": {
+    "label": "Духовний опір від духовної шкоди",
+    "postfix": "%",
+    "postvalue": "духовному опору від духовної шкоди"
+   }
+  }
+ },
+ "upgrade_rapid_recharge": {
+  "name": "Швидка перезарядка",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Зменшення інтервалів між зарядами",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "зменшенню інтервалів між зарядами"
+   },
+   "BonusAbilityCharges": {
+    "label": "Додача зарядів умінь",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі зарядів умінь"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Зменшення зарядки вмінням із зарядами",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "зменшенню зарядки вмінням із зарядами"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Додача духовної сили вмінням із зарядами",
+    "prefix": "+",
+    "postvalue": "додачі духовної сили вмінням із зарядами"
+   }
+  }
+ },
+ "upgrade_omnicharge_pendant": {
+  "name": "Усезарядна печатка",
+  "desc": "Насичує будь-яке дієве неультимативне вміння <span class=\"highlight\">додатковими зарядами вміння</span>. Уже заряджені здобувають додаткові заряди.",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Зменшення інтервалів між зарядами",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "зменшенню інтервалів між зарядами"
+   },
+   "BonusAbilityCharges": {
+    "label": "Заряджене вміння",
+    "prefix": "{s:sign}",
+    "postvalue": "зарядженому вмінню"
+   },
+   "BonusAbilityChargesNonCharge": {
+    "label": "Незаряджене вміння",
+    "prefix": "{s:sign}",
+    "postvalue": "незарядженому вмінню"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Зменшення зарядки вмінням із зарядами",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "зменшенню зарядки вмінням із зарядами"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Додача духовної сили вмінням із зарядами",
+    "prefix": "+",
+    "postvalue": "додачі духовної сили вмінням із зарядами"
+   }
+  }
+ },
+ "upgrade_magic_tempo": {
+  "name": "Компресія зарядки",
+  "desc": "Насичує вміння зменшенням часу його <span class=\"highlight\">зарядки</span>.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Зменшення зарядки вмінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "зменшенню зарядки вмінь"
+   }
+  }
+ },
+ "upgrade_cooldown_reduction": {
+  "name": "Чудова зарядка",
+  "desc": "Зменшує <span class=\"highlight\">час зарядки</span> умінь.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Зменшення зарядки вмінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "зменшенню зарядки вмінь"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   }
+  }
+ },
+ "upgrade_transcendent_cooldown": {
+  "name": "Трансцендентна зарядка",
+  "desc": "Зменшує <span class=\"highlight\">час зарядки</span> умінь і предметів.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Зменшення зарядки вмінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "зменшенню зарядки вмінь"
+   },
+   "ItemCooldownReduction": {
+    "label": "Зменшення зарядки предметів",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "зменшенню зарядки предметів"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   }
+  }
+ },
+ "upgrade_containment": {
+  "name": "Гальмівний врок",
+  "desc": "<span class=\"highlight\">Сповільнює рух</span> ворожої цілі. Також <span class=\"highlight\">знемовлює</span> її <span class=\"highlight\">вміння та предмети, що пов’язані з рухом</span>.<br><span class=\"diminish\">Збільшує гравітацію цілі.<br>Не впливає на можливість цілі використовувати витривалість</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "SlowPercent": {
+    "label": "Швидкість руху",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкості руху"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Відстань ривка",
+    "postfix": "%",
+    "postvalue": "відстані ривка"
+   },
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   }
+  }
+ },
+ "upgrade_spirit_sap": {
+  "name": "Духовне висушення",
+  "desc": "<span class=\"highlight\">Зменшує духовний опір</span> і <span class=\"highlight\">духовну силу</span> цілі.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "MagicResistReduction": {
+    "label": "Духовний опір",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "TechPowerReduction": {
+    "label": "Духовна сила",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   }
+  }
+ },
+ "upgrade_focus_lens": {
+  "name": "Фокусна лінза",
+  "desc": "<span class=\"highlight\">Знемовлює</span> ціль. Частка <span class=\"highlight\">всієї завданої шкоди</span> під час знемовлення накладається на ціль після завершення його дії.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "PercentDamage": {
+    "label": "Шкода після завершення",
+    "postfix": "%",
+    "postvalue": "шкоді після завершення"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "MagicResistReduction": {
+    "label": "Духовний опір",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "TechPowerReduction": {
+    "label": "Духовна сила",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "ResistReductionDuration": {
+    "label": "Час дії зменшення опору",
+    "postfix": " с",
+    "postvalue": "часу опору зменшенням"
+   }
+  }
+ },
+ "upgrade_withering_whip": {
+  "name": "Іржавий ствол",
+  "desc": "Зменшує <span class=\"highlight\">швидкострільність</span> та <span class=\"highlight\">опір кулям</span> у ворожої цілі.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "Damage": {
+    "label": "Шкода",
+    "postvalue": "шкоді"
+   },
+   "FireRateSlow": {
+    "label": "Швидкострільність",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   },
+   "BulletArmorReduction": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   }
+  }
+ },
+ "upgrade_greater_withering_whip": {
+  "name": "Роззбройний врок",
+  "desc": "<span class=\"highlight\">Роззброює</span> ворожу ціль і зменшує її <span class=\"highlight\">опір кулям</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "BulletArmorReduction": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   }
+  }
+ },
+ "upgrade_rescue_beam": {
+  "name": "Рятівний промінь",
+  "desc": "<span class=\"highlight\">Лікує</span> цільового союзного героя та власника на відсоток <span class=\"highlight\">максимального здоров’я</span>. Один раз під час лікування власник може <span class=\"highlight\">підтягнути</span> ціль до себе. Можна застосовувати на себе.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityChannelTime": {
+    "label": "Час заряджання",
+    "postfix": " с",
+    "postvalue": "часу заряджання"
+   },
+   "HealPercentAmount": {
+    "label": "Обсяг лікування",
+    "postfix": "%",
+    "postvalue": "обсягу лікування"
+   },
+   "HealInterval": {
+    "label": "Інтервал лікування",
+    "postfix": " с",
+    "postvalue": "інтервалу лікування"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   },
+   "SelfModifier": {
+    "postfix": "%"
+   },
+   "TechRangeMultiplier": {
+    "label": "Дальність умінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "дальності вмінь"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радіус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "радіусу"
+   }
+  }
+ },
+ "upgrade_rupture": {
+  "name": "Згасання",
+  "desc": "<span class=\"highlight\">Поступово завдає шкоди</span> цілі на основі її поточного здоров’я.<br>Шкода від згасання несмертельна й не викликає спрацювання від предметів.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Вхідне лікування",
+    "prefix": "",
+    "postfix": "%",
+    "postvalue": "вхідному лікуванню"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Вхідне лікування",
+    "postfix": "%",
+    "postvalue": "вхідному лікуванню"
+   },
+   "DotHealthPercent": {
+    "label": "Шкода від кровотечі",
+    "postfix": "% ШЗС",
+    "postvalue": "шкоді від кровотечі"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_discord": {
+  "name": "Кара",
+  "desc": "Застосовує на союзну ціль <span class=\"highlight\">духовний опір</span>, <span class=\"highlight\">опір ослабленню</span> й ауру, що завдає <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'} шкоди</span> ворогам пропорційно до їхнього максимального здоров’я. Наявні на цілі ослаблення зменшуються.<br>Можна застосувати на себе.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "MaxHealthPercentAsDPS": {
+    "label": "Макс. здоров‘я за секунду",
+    "postfix": "%",
+    "postvalue": "макс. здоров‘ю за секунду"
+   },
+   "AuraRadius": {
+    "label": "Радіус аури",
+    "postfix": " м",
+    "postvalue": "радіусу аури"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "CombatBarrier": {
+    "label": "Бар’єр",
+    "postvalue": "бар’єру"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "StatusResistancePercent": {
+    "label": "Опір ослабленню",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору ослабленню"
+   }
+  }
+ },
+ "upgrade_target_stun": {
+  "name": "Струс",
+  "desc": "Застосовує <span class=\"highlight\">приголомшення</span> через <span class=\"highlight\">{s:StunDelay} с</span>. Тривалість приголомшення зростає для цілей <span class=\"highlight\">у повітрі</span>.<br><br><span class=\"diminish\">Збільшує гравітацію цілі протягом приголомшення.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "StunDelay": {
+    "label": "Затримка приголомшення",
+    "postfix": " с",
+    "postvalue": "затримці приголомшення"
+   },
+   "StunDuration": {
+    "label": "Час приголомшення",
+    "postfix": " с",
+    "postvalue": "часу приголомшення"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "TechRangeMultiplier": {
+    "label": "Дальність умінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "дальності вмінь"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радіус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "радіусу"
+   }
+  }
+ },
+ "upgrade_phantom_strike": {
+  "name": "Фантомний удар",
+  "desc": "<span class=\"highlight\">Телепортує</span> до ворожої цілі та притискає її до землі. Завдає <span class=\"highlight\">шкоди</span>, зменшує <span class=\"highlight\">швидкість руху</span> та <span class=\"highlight\">роззброює</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "SlowPercent": {
+    "label": "Швидкість руху",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкості руху"
+   },
+   "SlowDuration": {
+    "label": "Час ослаблення",
+    "postfix": " с",
+    "postvalue": "часу ослаблення"
+   },
+   "ImpactDamage": {
+    "label": "Шкода від удару",
+    "postvalue": "шкоді від удару"
+   }
+  }
+ },
+ "upgrade_warp_stone": {
+  "name": "Камінь спотворення",
+  "desc": "<span class=\"highlight\">Телепортує</span> вперед, надаючи <span class=\"highlight\">опір кулям</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність телепортації",
+    "postfix": " м",
+    "postvalue": "дальності телепортації"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "CasterBuffDuration": {
+    "label": "Час посилення",
+    "postfix": " с",
+    "postvalue": "часу посилення"
+   }
+  }
+ },
+ "upgrade_aoe_root": {
+  "name": "Вакуумне павутиння",
+  "desc": "Кидає <span class=\"highlight\">вакуумну</span> гранату, що притягує всіх ворогів у невелику область і накладає на них <span class=\"highlight\">гальмівний врок</span>. <span class=\"diminish\"><br><br>Альтернативне застосування націлює безпосередньо на істоту.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "CaptureRadius": {
+    "label": "Радіус прив’язування",
+    "postfix": " м",
+    "postvalue": "радіусу прив’язування"
+   },
+   "TetherDuration": {
+    "label": "Час дії прив’язі",
+    "postfix": " с",
+    "postvalue": "часу дії прив’язі"
+   },
+   "TetherRadius": {
+    "postfix": " м"
+   },
+   "SlowPercent": {
+    "label": "Швидкість руху",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкості руху"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Відстань ривка",
+    "postfix": "%",
+    "postvalue": "відстані ривка"
+   },
+   "TechRangeMultiplier": {
+    "label": "Дальність умінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "дальності вмінь"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радіус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "радіусу"
+   },
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   }
+  }
+ },
+ "upgrade_ability_refresher": {
+  "name": "Оновлювач",
+  "desc": "<span class=\"highlight\">Скидає зарядку</span> всіх умінь і <span class=\"highlight\">відновлює всі заряди</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   }
+  }
+ },
+ "upgrade_ability_power_shard": {
+  "name": "Уламок відлуння",
+  "desc": "<span class=\"highlight\">Скидає зарядку</span> насиченого неультимативного вміння.<br><br>Зарядка цього предмета збільшується на величину <span class=\"highlight\">зарядки насиченого вміння</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "ImbuedCooldownMultiplier": {
+    "label": "Зарядка насичених умінь",
+    "postfix": "%",
+    "postvalue": "зарядці насичених умінь"
+   }
+  }
+ },
+ "upgrade_tech_damage_pulse": {
+  "name": "Пульс страждань",
+  "desc": "Періодично завдає {g:citadel_inline_attribute:'SpiritDamage'} двом найближчим ворогам неподалік.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "DamagePulseAmount": {
+    "label": "Шкода імпульсу",
+    "postvalue": "шкоді імпульсу"
+   },
+   "DamagePulseRadius": {
+    "label": "Радіус імпульсу",
+    "postfix": " м",
+    "postvalue": "радіусу імпульсу"
+   },
+   "MeleeResistPercent": {
+    "label": "Опір ближньому бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору ближньому бою"
+   }
+  }
+ },
+ "upgrade_cheat_death": {
+  "name": "Обман смерті",
+  "desc": "Коли власник мав би зазнати смертельної шкоди, він натомість отримує <span class=\"highlight\">тимчасовий імунітет до смерті</span> та <span class=\"highlight\">позбувається всіх ослаблень, крім приголомшень</span>. Під час імунітету до смерті завдає <span class=\"highlight\">зменшеної шкоди</span> та має <span class=\"highlight\">зменшене лікування</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "DeathImmunityDuration": {
+    "label": "Час імунітету до смерті",
+    "postfix": " с",
+    "postvalue": "часу імунітету до смерті"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "DeathImmunityDamageReduction": {
+    "label": "Зменшення шкоди",
+    "postfix": "%",
+    "postvalue": "зменшенню шкоди"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Вхідне лікування",
+    "prefix": "",
+    "postfix": "%",
+    "postvalue": "вхідному лікуванню"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Вхідне лікування",
+    "postfix": "%",
+    "postvalue": "вхідному лікуванню"
+   }
+  }
+ },
+ "upgrade_cloaking_device_active": {
+  "name": "Тіньове плетиво",
+  "desc": "Надає <span class=\"highlight\">непомітність</span>. Щоразу, коли власник зазнає шкоди в непомітності, він ненадовго розкривається перед ворогами.",
+  "sections": {
+   "upgrade_cloaking_device_active_desc": "Надає <span class=\"highlight\">непомітність</span>. Щоразу, коли власник зазнає шкоди в непомітності, він ненадовго розкривається перед ворогами.",
+   "upgrade_cloaking_device_active_ambush_desc": "<br>Атака чи використання вміння припиняє непомітність і починає <span class=\"highlight\">напад із засідки</span>, тимчасово надаючи додаткову <span class=\"highlight\">збройову шкоду</span> і <span class=\"highlight\">духовну силу</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії непомітності",
+    "postfix": " с",
+    "postvalue": "часу непомітності"
+   },
+   "InvisFadeToDuration": {
+    "label": "Час зникнення",
+    "postfix": " с",
+    "postvalue": "часу зникнення"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Швидкість бігу в невидимості",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу в невидимості"
+   },
+   "SpottedRadius": {
+    "label": "Радіус виявлення",
+    "postfix": " м",
+    "postvalue": "радіусу виявлення"
+   },
+   "AmbushDuration": {
+    "label": "Час дії засідки",
+    "postfix": " с",
+    "postvalue": "часу дії засідки"
+   },
+   "AmbushBuildUpDuration": {
+    "label": "Час до повної засідки",
+    "postfix": " с",
+    "postvalue": "часу до повної засідки"
+   },
+   "AmbushBonusWeaponDamage": {
+    "label": "Збройова шкода із засідки",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді із засідки"
+   },
+   "AmbushBonusTechPower": {
+    "label": "Духовна сила із засідки",
+    "prefix": "+",
+    "postvalue": "духовній силі із засідки"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   },
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   }
+  }
+ },
+ "upgrade_rocket_booster": {
+  "name": "Величний стрибок",
+  "desc": "<span class=\"highlight\">Запускає власника</span> високо в повітря й дає <span class=\"highlight\">бар’єр</span>. У повітрі можна знову скористатися активним ефектом, щоби швидше опуститися.<br><br><span class=\"diminish\">Не можна скористатися впродовж {s:InterruptCooldown} с після атаки від ворожого героя.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "InterruptCooldown": {
+    "label": "Зарядка перебивання",
+    "postfix": " с",
+    "postvalue": "зарядці перебивання"
+   },
+   "AirControlPercent": {
+    "label": "Керування в повітрі",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "керуванню в повітрі"
+   },
+   "AirControlPercentBarrier": {
+    "label": "Керування в повітрі",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "керуванню в повітрі"
+   },
+   "SlamDownRadius": {
+    "postfix": " м"
+   },
+   "SlowPercent": {
+    "label": "Швидкість руху",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкості руху"
+   },
+   "SlowDuration": {
+    "label": "Час сповільнення",
+    "postfix": " с",
+    "postvalue": "часу сповільнення"
+   },
+   "CombatBarrier": {
+    "label": "Бар’єр",
+    "postvalue": "бар’єру"
+   },
+   "BarrierDuration": {
+    "label": "Час бар’єру",
+    "postfix": " с",
+    "postvalue": "часу бар’єру"
+   }
+  }
+ },
+ "upgrade_health_nova": {
+  "name": "Зоряне зцілення",
+  "desc": "<span class=\"highlight\">Лікує</span> себе та союзників поблизу.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "TotalHealthRegen": {
+    "label": "Усе відновлення ОЗ",
+    "postvalue": "всьому відновленню ОЗ"
+   },
+   "RegenDuration": {
+    "label": "Час відновлення",
+    "postfix": " с",
+    "postvalue": "часу відновлення"
+   },
+   "AuraRadius": {
+    "label": "Радіус аури",
+    "postfix": " м",
+    "postvalue": "радіусу аури"
+   },
+   "SpiritPower": {
+    "label": "Духовна сила",
+    "prefix": "+",
+    "postvalue": "духовній силі"
+   },
+   "TechRangeMultiplier": {
+    "label": "Дальність умінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "дальності вмінь"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радіус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "радіусу"
+   }
+  }
+ },
+ "upgrade_restorative_locket": {
+  "name": "Цілющий медальйон",
+  "desc": "Коли ворог застосовує вміння в радіусі {s:Radius} м від власника, зберігає один <span class=\"highlight\">заряд поновлення</span>. <br><br>Використовує всі заряди для <span class=\"highlight\">лікування себе</span> й відновлення <span class=\"highlight\">до {s:MaxStaminaRestore} витривалості</span> на основі того, скільки зарядів наявно.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "Radius": {
+    "label": "Радіус",
+    "postfix": " м",
+    "postvalue": "радіусу"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "HealPerStack": {
+    "label": "Лікування за поєднання",
+    "postvalue": "лікуванню за поєднання"
+   },
+   "MaxStacks": {
+    "label": "Макс. поєднань",
+    "postvalue": "макс. поєднанням"
+   },
+   "MinStaminaRestore": {
+    "label": "Мін. поновлення витривалості",
+    "postvalue": "мін. поновленню витривалості"
+   },
+   "MaxStaminaRestore": {
+    "label": "Макс. поновлення витривалості",
+    "postvalue": "макс. поновленню витривалості"
+   }
+  }
+ },
+ "upgrade_health_stimpak": {
+  "name": "Лікувальний обряд",
+  "desc": "Дає цілі <span class=\"highlight\">відновлення здоров’я</span> та <span class=\"highlight\">швидкість бігу</span>. Розвіюється, якщо власник зазнав шкоди від ворожих гравців чи ключових об’єктів. Можна застосувати на себе.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "TotalHealthRegen": {
+    "label": "Усе відновлення ОЗ",
+    "postvalue": "всьому відновленню ОЗ"
+   },
+   "RegenDuration": {
+    "label": "Час відновлення",
+    "postfix": " с",
+    "postvalue": "часу відновлення"
+   },
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   }
+  }
+ },
+ "upgrade_shrink_ray": {
+  "name": "Зменшувальний промінь",
+  "desc": "Зменшує <span class=\"highlight\">розмір моделі</span> й дає цілі <span class=\"highlight\">швидкість руху</span>. У цьому режимі можна <span class=\"highlight\">користуватися тунелями</span>. Можна застосовувати на себе.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "ShrinkDuration": {
+    "label": "Час зменшення",
+    "postfix": " с",
+    "postvalue": "часу зменшення"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Розмір моделі",
+    "postfix": "%",
+    "postvalue": "розміру моделі"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   }
+  }
+ },
+ "upgrade_infuser": {
+  "name": "Наповнення",
+  "desc": "Дає <span class=\"highlight\">духовний вампіризм</span> та <span class=\"highlight\">духовну силу</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "BonusSpirit": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postvalue": "духовній силі"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Духовний вампіризм",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному вампіризму"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "AbilityLifestealPercentHeroPassive": {
+    "label": "Духовний вампіризм",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному вампіризму"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   }
+  }
+ },
+ "upgrade_guardian_ward": {
+  "name": "Охоронний бар’єр",
+  "desc": "Дає цілі <span class=\"highlight\">бар’єр</span> і тимчасову додаткову <span class=\"highlight\">швидкість руху</span>. <span class=\"diminish\"><br>Можна застосувати на себе.<br>Час зарядки зменшується наполовину, якщо застосувати на когось іншого.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   },
+   "BuffDuration": {
+    "label": "Час посилення",
+    "postfix": " с",
+    "postvalue": "часу посилення"
+   },
+   "GuardianWardCombatBarrier": {
+    "label": "Бар’єр",
+    "postvalue": "бар’єру"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "TechRangeMultiplier": {
+    "label": "Дальність умінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "дальності вмінь"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радіус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "радіусу"
+   }
+  }
+ },
+ "upgrade_divine_barrier": {
+  "name": "Священний бар’єр",
+  "desc": "<span class=\"highlight\">Усуває всі неприголомшувальні ослаблення</span> з цілі й дає їй <span class=\"highlight\">бар’єр</span> та додаткову <span class=\"highlight\">швидкість руху</span>. <span class=\"diminish\"><br>Можна застосовувати на себе. Час зарядки зменшується наполовину, якщо застосувати на когось іншого.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   },
+   "BuffDuration": {
+    "label": "Час посилення",
+    "postfix": " с",
+    "postvalue": "часу посилення"
+   },
+   "CombatBarrier": {
+    "label": "Бар’єр",
+    "postvalue": "бар’єру"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "TechRangeMultiplier": {
+    "label": "Дальність умінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "дальності вмінь"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радіус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "радіусу"
+   }
+  }
+ },
+ "upgrade_thermal_detonator": {
+  "name": "Алхімічне полум’я",
+  "desc": "Кидає колбу, що вибухає при зіткненні з поверхнею і створює область, яка завдає збільшуваної {g:citadel_inline_attribute:'SpiritDamage'} <span class=\"highlight\">за секунду</span> та зменшує <span class=\"highlight\">опір кулям</span> у ворогів.<br><br>Завдає на {s:NonHeroReductionPercent}% менше ШЗС негероям.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "DPS": {
+    "label": "Шкода за секунду",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "шкоді за секунду"
+   },
+   "DPSMax": {
+    "label": "Максимальна ШЗС",
+    "postvalue": "макс. ШЗС"
+   },
+   "Radius": {
+    "label": "Радіус",
+    "postfix": " м",
+    "postvalue": "радіусу"
+   },
+   "BulletArmorReduction": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "SpiritPower": {
+    "label": "Духовна сила",
+    "prefix": "+",
+    "postvalue": "духовній силі"
+   }
+  }
+ },
+ "upgrade_blood_tribute": {
+  "name": "Кривава данина",
+  "desc": "Перемикається. Постійно жертвує здоров’я для покращення {g:citadel_inline_attribute:'FireRate'}, <span class=\"highlight\">опору ослабленням</span> та <span class=\"highlight\">швидкості руху</span>.",
+  "labels": {
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "HealthDrainedPerSecond": {
+    "label": "Витягування здоров’я",
+    "postfix": "/с",
+    "postvalue": "витягуванню здоров’я"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "StatusResistancePercent": {
+    "label": "Опір ослабленню",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору ослабленню"
+   },
+   "InnateStatusResistancePercent": {
+    "label": "Опір ослабленню",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору ослабленню"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   }
+  }
+ },
+ "upgrade_fleetfoot_boots": {
+  "name": "Прудкі ноги",
+  "desc": "Вилучає штраф <span class=\"highlight\">швидкості руху</span> під час стрільби.",
+  "sections": {
+   "upgrade_fleetfoot_boots_passive_desc": "Вилучає штраф <span class=\"highlight\">швидкості руху</span> під час стрільби.",
+   "upgrade_fleetfoot_boots_active_desc": "Дає додаткову <span class=\"highlight\">швидкість руху</span> та <span class=\"highlight\">опір сповільненню</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "SlideScale": {
+    "label": "Дальність ковзання",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "дальності ковзання"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "SlowResistancePercent": {
+    "label": "Опір сповільненню",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору сповільненню"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   }
+  }
+ },
+ "upgrade_kinetic_sash": {
+  "name": "Кінетичний ривок",
+  "desc": "<span class=\"highlight\">Стрибок-ривок</span> надасть додаткові <span class=\"highlight\">швидкострільність</span> та <span class=\"highlight\">набої</span> до наступного перезаряджання. Триває до {s:AbilityDuration} с.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "BonusClipSize": {
+    "label": "Тимчасові набої",
+    "prefix": "{s:sign}",
+    "postvalue": "тимчасовим набоям"
+   },
+   "Stamina": {
+    "label": "Витривалість",
+    "prefix": "{s:sign}",
+    "postvalue": "витривалості"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Поновлення витривалості",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "поновленню витривалості"
+   }
+  }
+ },
+ "upgrade_arcane_surge": {
+  "name": "Духовна напруга",
+  "desc": "Після <span class=\"highlight\">стрибка-ривка</span> <span class=\"highlight\">наступне вміння, яке ви застосуєте </span> протягом {s:ArcaneSurgeWindow} с, матиме додаткові <span class=\"highlight\">дальність, тривалість</span> і <span class=\"highlight\">духовну силу</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Вікно застосування",
+    "postfix": " с",
+    "postvalue": "вікну застосування"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Час дії вмінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "часу дії вмінь"
+   },
+   "SpiritPower": {
+    "label": "Духовна сила",
+    "prefix": "+",
+    "postvalue": "духовній силі"
+   },
+   "TechRadiusMultiplierBuff": {
+    "label": "Радіус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "радіусу"
+   },
+   "TechRangeMultiplierBuff": {
+    "label": "Дальність умінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "дальності вмінь"
+   },
+   "Stamina": {
+    "label": "Витривалість",
+    "prefix": "{s:sign}",
+    "postvalue": "витривалості"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Поновлення витривалості",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "поновленню витривалості"
+   }
+  }
+ },
+ "upgrade_unstoppable": {
+  "name": "Нестримність",
+  "desc": "Тимчасово зменшує <span class=\"highlight\">негативні ефекти стану</span> й дає <span class=\"highlight\">імунітет</span> до <span class=\"highlight\">приголомшення, знемовлення, сну, знерухомлення та роззброєння</span>.<br>Не можна використовувати під час <span class=\"highlight\">приголомшення</span> чи <span class=\"highlight\">сну</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "StatusResistancePercent": {
+    "label": "Опір ослабленню",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору ослабленню"
+   }
+  }
+ },
+ "upgrade_colossus": {
+  "name": "Велет",
+  "desc": "<span class=\"highlight\">Збільшує розмір</span> власника і його {g:citadel_inline_attribute_icon:'MeleeDamage'}<span class=\\\"InlineAttributeName MeleeDamage\\\">ближню шкоду</span>, а також дає йому {g:citadel_inline_attribute_icon:'BulletResist'}<span class=\\\"InlineAttributeName BulletResist\\\">опір кулям</span> і {g:citadel_inline_attribute_icon:'SpiritResist'}<span class=\\\"InlineAttributeName SpiritResist\\\">духовний опір</span>. <br><br>Вороги поблизу зазнають {g:citadel_inline_attribute:'Slow'} і зменшення <span class=\"highlight\">швидкості ривка</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "BonusBaseHealth": {
+    "label": "Основне здоров’я",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "основному здоров’ю"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "BuffBulletResist": {
+    "label": "Опір кулям",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "BuffTechResist": {
+    "label": "Духовний опір",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "SlowPercent": {
+    "label": "Швидкість руху",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкості руху"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Відстань ривка",
+    "postfix": "%",
+    "postvalue": "відстані ривка"
+   },
+   "Radius": {
+    "label": "Радіус",
+    "postfix": " м",
+    "postvalue": "радіусу"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Розмір моделі",
+    "postfix": "%",
+    "postvalue": "розміру моделі"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Ближня шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ближній шкоді"
+   }
+  }
+ },
+ "upgrade_cold_front": {
+  "name": "Холодний фронт",
+  "desc": "Випускає розширюваний крижаний вибух, що завдає {g:citadel_inline_attribute:'SpiritDamage'} та <span class=\"highlight\">сповільнює</span> цілі, в які влучає.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "SpreadDuration": {
+    "postfix": " с"
+   },
+   "EndRadius": {
+    "label": "Кінцевий радіус",
+    "postfix": " м",
+    "postvalue": "кінцевому радіусу"
+   },
+   "MovementSpeedSlow": {
+    "label": "Швидкість руху",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкості руху"
+   },
+   "Damage": {
+    "label": "Шкода",
+    "postvalue": "шкоді"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   }
+  }
+ },
+ "upgrade_arctic_blast": {
+  "name": "Арктичний вибух",
+  "desc": "Випускає крижаний вибух, що завдає {g:citadel_inline_attribute:'SpiritDamage'}, <span class=\"highlight\">заморожує</span>, а потім <span class=\"highlight\">сповільнює</span> цілі, у які влучає.<br><br>У сповільнених цілей <span class=\"highlight\">заморожується відновлення витривалості</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "SpreadDuration": {
+    "postfix": " с"
+   },
+   "EndRadius": {
+    "label": "Кінцевий радіус",
+    "postfix": " м",
+    "postvalue": "кінцевому радіусу"
+   },
+   "SlowPercent": {
+    "label": "Швидкість руху",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкості руху"
+   },
+   "SlowDuration": {
+    "label": "Час сповільнення",
+    "postfix": " с",
+    "postvalue": "часу сповільнення"
+   },
+   "Damage": {
+    "label": "Шкода",
+    "postvalue": "шкоді"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "FreezeDuration": {
+    "label": "Час замороження",
+    "postfix": " с",
+    "postvalue": "часу замороження"
+   }
+  }
+ },
+ "upgrade_self_bubble": {
+  "name": "Безтілесність",
+  "desc": "Миттєво увійдіть у стан порожнечі та станьте невразливими на короткий час.",
+  "sections": {
+   "upgrade_self_bubble_desc": "Миттєво увійдіть у стан порожнечі та станьте невразливими на короткий час.",
+   "upgrade_self_bubble_desc2": "Після цього отримайте низку тимчасових посилень:"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "BuffDuration": {
+    "label": "Час посилення",
+    "postfix": " с",
+    "postvalue": "часу посилення"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "BonusSpirit": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postvalue": "духовній силі"
+   },
+   "FloatMoveSpeed": {
+    "label": "Швидкість польоту",
+    "prefix": "",
+    "postfix": " м/c",
+    "postvalue": "швидкості польоту"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   }
+  }
+ },
+ "upgrade_glitch": {
+  "name": "Заклята реліквія",
+  "desc": "Накладає на ворога прокляття з <span class=\"highlight\">перериванням, знемовленням, роззброєнням</span>, яке також не дозволяє <span class=\"highlight\">використовувати предмети</span>. <span class=\"highlight\">Усуває всі неультимативні посилення</span>.<br><br>Ваша <span class=\"highlight\">вихідна шкода</span> зменшується на час дії.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "AbilityCastRange": {
+    "label": "Дальність застосування",
+    "postfix": " м",
+    "postvalue": "дальності застосування"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Штраф шкоди",
+    "postfix": "%",
+    "postvalue": "штрафу шкоди"
+   }
+  }
+ },
+ "upgrade_arcane_extension": {
+  "name": "Подовжувач дії",
+  "desc": "Насичує вміння для збільшення його <span class=\"highlight\">тривалості</span>.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Час дії вмінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "часу дії вмінь"
+   }
+  }
+ },
+ "upgrade_imbued_duration_extender": {
+  "name": "Чудова тривалість",
+  "desc": "Збільшує <span class=\"highlight\">тривалість дії</span> умінь і предметів.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Час дії вмінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "часу дії вмінь"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   }
+  }
+ },
+ "upgrade_glass_cannon": {
+  "name": "Скляна гармата",
+  "desc": "Кожне вбивство героя дає <span class=\"highlight\">постійну швидкострільність</span> (макс. до {s:MaxStacks} разів). Смерть призводить до втрати 1 заряду.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "MaxHealthLossPercent": {
+    "label": "Макс. здоров’я",
+    "postfix": "%",
+    "postvalue": "макс. здоров’ю"
+   },
+   "BonusClipPerKill": {
+    "label": "Додача набоїв за вбивство",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі набоїв за вбивство"
+   },
+   "FireRatePerKill": {
+    "label": "Швидкострільність за вбивство",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "швидкострільності за вбивство"
+   },
+   "MaxStacks": {
+    "label": "Макс. поєднань",
+    "postvalue": "макс. поєднанням"
+   },
+   "SlowPercent": {
+    "label": "Спрацювання сповільнення від куль",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "спрацюванню сповільнення від куль"
+   },
+   "SlowDuration": {
+    "label": "Час сповільнення",
+    "postfix": " с",
+    "postvalue": "часу сповільнення"
+   }
+  }
+ },
+ "upgrade_fury_trance": {
+  "name": "Лютий транс",
+  "desc": "Дає <span class=\"highlight\">швидкострільність</span>, <span class=\"highlight\">духовний опір</span> і <span class=\"highlight\">швидкість руху</span>, а також скасовує штраф до <span class=\"highlight\">швидкості руху</span> під час стрільби, але <span class=\"highlight\">знемовлює</span> власника та <span class=\"highlight\">унеможливлює використання й відновлення витривалості</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "BulletLifestealPercent": {
+    "label": "Вампіризм від куль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "вампіризму від куль"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Швидкострільність",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   }
+  }
+ },
+ "upgrade_surging_power": {
+  "name": "Вампірський порив",
+  "desc": "Дає <span class=\"highlight\">вампіризм</span>, <span class=\"highlight\">швидкострільність</span> і <span class=\"highlight\">набої</span>. Додаткові набої не обмежуються максимальним розміром вашого магазину.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Швидкострільність",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "ActiveBonusLifesteal": {
+    "label": "Вампіризм від куль",
+    "postfix": "%",
+    "postvalue": "вампіризму від куль"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "ActiveReloadPercent": {
+    "label": "Набої",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "набоям"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "BulletLifestealPercent": {
+    "label": "Вампіризм від куль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "вампіризму від куль"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   }
+  }
+ },
+ "upgrade_boxing_glove": {
+  "name": "Життєвий удар",
+  "desc": "<span class=\"highlight\">Ближні атаки</span> власника накладають <span class=\"highlight\">сповільнення руху</span> і <span class=\"highlight\">лікують його</span> на відсоток завданої <span class=\"highlight\">шкоди ближнього бою</span>, а також на фіксовану величину. <span class=\"diminish\"><br><br>Це лікування має {s:NonHeroHealPct}% ефективності проти негероїв.<br>Зарядка у ×{s:LightMeleeCooldownMult} довша, ніж для легких ударів ближнього бою.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "SlowPercent": {
+    "label": "Швидкість руху",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкості руху"
+   },
+   "SlowDuration": {
+    "label": "Час сповільнення",
+    "postfix": " с",
+    "postvalue": "часу сповільнення"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Ближня шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ближній шкоді"
+   },
+   "LifestealHeal": {
+    "label": "Лікування за ближній удар",
+    "postvalue": "лікуванню за ближній удар"
+   },
+   "LifestealHealPercent": {
+    "label": "Лікування від ближнього удару",
+    "postfix": "%",
+    "postvalue": "лікуванню від ближнього удару"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_acolytes_glove": {
+  "name": "Духовний удар",
+  "desc": "Під час <span class=\"highlight\">легкої чи важкої ближньої атаки</span> проти героя завдає додаткової {g:citadel_inline_attribute:'SpiritDamage'} та зменшує <span class=\"highlight\">духовний опір</span> цілі.<span class=\"diminish\"><br><br>Зарядка триває довше (×{s:LightMeleeCooldownMult}) для легких ближніх ударів.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "SpiritDamage": {
+    "label": "Духовна шкода",
+    "postvalue": "духовній шкоді"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   }
+  }
+ },
+ "upgrade_spirit_snatch": {
+  "name": "Духовна крадіжка",
+  "desc": "Під час <span class=\"highlight\">легкої чи важкої ближньої атаки</span> проти героя завдає додаткової {g:citadel_inline_attribute:'SpiritDamage'} та викрадає <span class=\"highlight\">духовний опір</span> і <span class=\"highlight\">духовну силу</span>.<span class=\"diminish\"><br><br>Для легких ближніх ударів ефекти зменшено на {s:LightMeleeReduction}%.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "SpiritDamage": {
+    "label": "Духовна шкода",
+    "postvalue": "духовній шкоді"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "TechArmorGain": {
+    "label": "Викрадення духовного опору",
+    "postfix": "%",
+    "postvalue": "викраденню духовного опору"
+   },
+   "TechPowerReduction": {
+    "label": "Духовна сила",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "TechPowerGain": {
+    "label": "Викрадення духовної сили",
+    "postvalue": "викраденню духовної сили"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Ближня шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ближній шкоді"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_melee_charge": {
+  "name": "Ближній заряд",
+  "desc": "Наступна <span class=\"highlight\">важка ближня</span> атака проти ворога <span class=\"highlight\">завдає збільшеної шкоди</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Ближня шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ближній шкоді"
+   },
+   "MeleeDistanceScale": {
+    "label": "Відстань важкої ближньої атаки",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "відстані важкої ближньої атаки"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Додаткова важка шкода",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "додачі важкої шкоди"
+   }
+  }
+ },
+ "upgrade_crushing_fists": {
+  "name": "Нищівні кулаки",
+  "desc": "<span class=\"highlight\">{g:citadel_inline_attribute_icon:'MeleeDamage'}<span class=\\\"InlineAttributeName MeleeDamage\\\">ближня шкода</span></span> буде <span class=\"highlight\">відновлювати набої</span> й застосовуватиме на ворогів <span class=\"highlight\">поєднуване ослаблення опору кулям</span>. Важкий ближній удар застосовує 2 поєднання. <br><br>Якщо ціль отримує максимальну кількість поєднань, вона <span class=\"highlight\">приголомшується</span>.",
+  "sections": {
+   "upgrade_melee_charge_desc": "Наступна <span class=\"highlight\">важка ближня</span> атака проти ворога <span class=\"highlight\">завдає збільшеної шкоди</span>.",
+   "upgrade_crushing_fists_desc": "<span class=\"highlight\">{g:citadel_inline_attribute_icon:'MeleeDamage'}<span class=\\\"InlineAttributeName MeleeDamage\\\">ближня шкода</span></span> буде <span class=\"highlight\">відновлювати набої</span> й застосовуватиме на ворогів <span class=\"highlight\">поєднуване ослаблення опору кулям</span>. Важкий ближній удар застосовує 2 поєднання. <br><br>Якщо ціль отримує максимальну кількість поєднань, вона <span class=\"highlight\">приголомшується</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Ближня шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ближній шкоді"
+   },
+   "MeleeDistanceScale": {
+    "label": "Відстань важкої ближньої атаки",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "відстані важкої ближньої атаки"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Додаткова важка шкода",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "додачі важкої шкоди"
+   },
+   "MaxStacks": {
+    "label": "Макс. поєднань",
+    "postvalue": "макс. поєднанням"
+   },
+   "DebuffDuration": {
+    "label": "Час ослаблення",
+    "postfix": " с",
+    "postvalue": "часу ослаблення"
+   },
+   "StunDuration": {
+    "label": "Час приголомшення",
+    "postfix": " с",
+    "postvalue": "часу приголомшення"
+   },
+   "LightMeleeAmmo": {
+    "label": "Набої",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "набоям"
+   },
+   "HeavyMeleeMultiplier": {
+    "label": "Додача важкої ближньої атаки",
+    "postfix": "×",
+    "postvalue": "додачі важкої ближньої атаки"
+   },
+   "BulletResistReduction": {
+    "label": "Опір кулям",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   }
+  }
+ },
+ "upgrade_diviners_kevlar": {
+  "name": "Кевлар ворожбита",
+  "desc": "Після застосування <span class=\"highlight\">ультимативного вміння</span> здобуває <span class=\"highlight\">бар’єр</span> і тимчасову <span class=\"highlight\">духовну силу</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "CombatBarrier": {
+    "label": "Бар’єр",
+    "postvalue": "бар’єру"
+   },
+   "BuffDuration": {
+    "label": "Час посилення",
+    "postfix": " с",
+    "postvalue": "часу посилення"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Час дії вмінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "часу дії вмінь"
+   },
+   "UltimateCooldownReduction": {
+    "label": "Зменшення часу відновлення ульти",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Зменшення часу відновлення ульти"
+   }
+  }
+ },
+ "upgrade_resonant_healing": {
+  "name": "Сяюче відновлення",
+  "desc": "У бою <span class=\"highlight\">лікує</span> й ненадовго дає додаткову <span class=\"highlight\">швидкість руху</span> під час застосування вміння.",
+  "sections": {
+   "upgrade_mystic_regeneration_desc": "Завдаючи {g:citadel_inline_attribute:'SpiritDamage'} ворожим героям, ви отримуєте додаткове {g:citadel_inline_attribute:'Regen'} здоров’я. Поєднується, якщо шкода завдається різним героям.",
+   "upgrade_resonant_healing_desc": "У бою <span class=\"highlight\">лікує</span> й ненадовго дає додаткову <span class=\"highlight\">швидкість руху</span> під час застосування вміння."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "HealingPerCast": {
+    "postvalue": "лікуванню від застосування вміння"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "Regeneration": {
+    "label": "Відновлення",
+    "postfix": " ОЗ/с",
+    "postvalue": "відновленню"
+   },
+   "RegenerationDuration": {
+    "label": "Час відновлення здоров’я",
+    "postfix": " с",
+    "postvalue": "часу відновлення здоров’я"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_boundless_spirit": {
+  "name": "Вільний дух",
+  "labels": {
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   },
+   "TechPowerPercent": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовній силі"
+   }
+  }
+ },
+ "upgrade_burst_fire": {
+  "name": "Залпова стрільба",
+  "desc": "Влучання кулею в героя ненадовго підвищує <span class=\"highlight\">швидкострільність</span> і <span class=\"highlight\">швидкість руху</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "ActivatedFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "SlideScale": {
+    "label": "Дальність ковзання",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "дальності ковзання"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   }
+  }
+ },
+ "upgrade_endurance": {
+  "name": "Додаткове відновлення",
+  "labels": {
+   "BonusHealthRegen": {
+    "label": "Відновлення здоров’я",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню здоров‘я"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   }
+  }
+ },
+ "upgrade_magic_storm": {
+  "name": "Приплив сили",
+  "desc": "Насичує вміння <span class=\"highlight\">постійною духовною силою</span>. Коли це вміння використовується, воно дає додаткову <span class=\"highlight\">швидкість руху</span> й підтримує повну швидкість під час атак.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "ImbuedTechPower": {
+    "label": "Духовна сила насичених умінь",
+    "prefix": "{s:sign}",
+    "postvalue": "духовній силі насичених умінь"
+   },
+   "FireRateBonus": {
+    "label": "Додача швидкострільності",
+    "postfix": "%",
+    "postvalue": "додачі швидкострільності"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Час швидкості руху",
+    "postfix": " с",
+    "postvalue": "часу швидкості руху"
+   }
+  }
+ },
+ "upgrade_suppressor": {
+  "name": "Стримувач",
+  "desc": "Коли ви завдаєте {g:citadel_inline_attribute:'SpiritDamage'} ворогам, ви також зменшуєте їхню <span class=\"highlight\">швидкострільність</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "FireRateSlow": {
+    "label": "Швидкострільність",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   }
+  }
+ },
+ "upgrade_quick_silver": {
+  "name": "Жвава перезарядка",
+  "desc": "Насичене вміння під час застосування поступово накопичує заряд {g:citadel_inline_attribute:'BonusSpiritDamage'}, {g:citadel_inline_attribute:'BonusFireRate'} і <span class=\"highlight\">перезаряджання куль</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "BuffDuration": {
+    "label": "Час посилення",
+    "postfix": " с",
+    "postvalue": "часу посилення"
+   },
+   "Damage": {
+    "label": "Шкода",
+    "postvalue": "шкоді"
+   },
+   "AmmoReloadPercent": {
+    "label": "Перезаряджені кулі",
+    "postfix": "%",
+    "postvalue": "перезарядженим кулям"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Час накопичення",
+    "postfix": " с",
+    "postvalue": "часу накопичення"
+   }
+  }
+ },
+ "upgrade_ethereal_bullets": {
+  "name": "Ртутний маґнум",
+  "desc": "Насичене вміння поступово накопичує заряд {g:citadel_inline_attribute:'BonusSpiritDamage'} і {g:citadel_inline_attribute:'BonusFireRate'}, а також <span class=\"highlight\">перезаряджає кулі</span> під час застосування вміння. До наступного перезаряджання <span class=\"highlight\">кулі завдають {g:citadel_inline_attribute:'BonusSpiritDamage'}</span>, що відповідає духовній силі.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "BuffDuration": {
+    "label": "Час посилення",
+    "postfix": " с",
+    "postvalue": "часу посилення"
+   },
+   "Damage": {
+    "label": "Шкода",
+    "postvalue": "шкоді"
+   },
+   "AmmoReloadPercent": {
+    "label": "Перезаряджені кулі",
+    "postfix": "%",
+    "postvalue": "перезарядженим кулям"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Час накопичення",
+    "postfix": " с",
+    "postvalue": "часу накопичення"
+   },
+   "BulletsBonusMagicDamage": {
+    "label": "Основна шкода від куль",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "основній шкоді від куль"
+   },
+   "BonusClipSizePercent": {
+    "label": "Макс. набоїв",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "макс. набоям"
+   }
+  }
+ },
+ "upgrade_intensifying_clip": {
+  "name": "Підсилений магазин",
+  "desc": "Збільшує <span class=\"highlight\">збройову шкоду</span> в разі тривалої стрільби зі зброї.",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Макс. набоїв",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "макс. набоям"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "ShootDurationForMax": {
+    "label": "Час для максимальної шкоди",
+    "postfix": " с",
+    "postvalue": "часу для макс. шкоди"
+   },
+   "BaseAttackDamagePercentAtMaxDuration": {
+    "label": "Макс. збройова шкода",
+    "postfix": "%",
+    "postvalue": "макс. збройовій шкоді"
+   }
+  }
+ },
+ "upgrade_reinforcing_casings": {
+  "name": "Посилена стійкість",
+  "desc": "Надає <span class=\"highlight\">опір шкоді від куль</span>, коли кулі влучають у героя. <span class=\"highlight\">Кожен постріл може дати лише одне поєднання.</span>",
+  "labels": {
+   "WeaponPower": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "MaxArmorStacks": {
+    "label": "Максимальний опір кулям",
+    "postfix": "%",
+    "postvalue": "макс. опору кулям"
+   },
+   "BulletResistPerStack": {
+    "label": "Опір кулям за поєднання",
+    "postfix": "%",
+    "postvalue": "опору кулям за поєднання"
+   },
+   "BulletResistDuration": {
+    "label": "Час дії ефекту",
+    "postfix": " с",
+    "postvalue": "часу поєднання"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "BonusClipSizePercent": {
+    "label": "Макс. набоїв",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "макс. набоям"
+   }
+  }
+ },
+ "upgrade_blitz_bullets": {
+  "name": "Спритний нападник",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   }
+  }
+ },
+ "upgrade_veil_walker": {
+  "name": "Вуальне підсилення",
+  "desc": "Прохід крізь <span class=\"highlight\">космічну вуаль</span> дасть <span class=\"highlight\">непомітність</span>, <span class=\"highlight\">лікування</span> та збільшить <span class=\"highlight\">швидкість руху</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "InvisFadeToDuration": {
+    "label": "Час зникнення",
+    "postfix": " с",
+    "postvalue": "часу зникнення"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Швидкість бігу в невидимості",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу в невидимості"
+   },
+   "SpottedRadius": {
+    "label": "Радіус виявлення",
+    "postfix": " м",
+    "postvalue": "радіусу виявлення"
+   },
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "SpiritPower": {
+    "label": "Духовна сила",
+    "prefix": "+",
+    "postvalue": "духовній силі"
+   },
+   "InvisDuration": {
+    "label": "Час невидимості",
+    "postfix": " с",
+    "postvalue": "часу невидимості"
+   }
+  }
+ },
+ "upgrade_vex_barrier": {
+  "name": "Реактивний бар’єр",
+  "desc": "Ви здобуваєте <span class=\"highlight\">бар’єр</span>, коли <span class=\"highlight\">приголмшені, скуті, знерухомлені, у сні чи знемовлені</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Бар’єр",
+    "postvalue": "бар’єру"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   }
+  }
+ },
+ "upgrade_auto_cleanse": {
+  "name": "Незламність",
+  "desc": "Наступне <span class=\"highlight\">приголомшення, сковування, знерухомлення, сон, знемовлення чи страх</span> буде автоматично знято. Коли це станеться, власник отримає <span class=\"highlight\">барʼєр</span>, а <span class=\"highlight\">зарядки всіх його вмінь</span> скоротяться на {s:CooldownReductionOnProc}%.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "BulletResist": {
+    "label": "Опір кулям",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "CooldownReductionOnProc": {
+    "label": "Зменшення зарядки",
+    "prefix": "{s:sign}",
+    "postfix": " с",
+    "postvalue": "зменшенню зарядки"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Бар’єр",
+    "postvalue": "бар’єру"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   }
+  }
+ },
+ "upgrade_medic_bullets": {
+  "name": "Цілющий постріл",
+  "desc": "Наступна куля власника <span class=\"highlight\">вилікує</span> його залежно від того, в яку ціль влучить.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "Radius": {
+    "label": "Радіус",
+    "postfix": " м",
+    "postvalue": "радіусу"
+   },
+   "ProcChance": {
+    "label": "Шанс спрацювання",
+    "postfix": "%",
+    "postvalue": "шансу спрацювання"
+   },
+   "HealFromHero": {
+    "label": "Лікування від героїв",
+    "postvalue": "лікуванню від героїв"
+   },
+   "HealFromNPC": {
+    "label": "Лікування від НГП і сфер",
+    "postvalue": "лікуванню від НГП і сфер"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   }
+  }
+ },
+ "upgrade_titan_round": {
+  "name": "Титановий магазин",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Макс. набоїв",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "макс. набоям"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   }
+  }
+ },
+ "upgrade_split_shot": {
+  "name": "Роздільний постріл",
+  "desc": "Зброя отримує <span class=\"highlight\">мультипостріл</span>. <br><br> Влучання в більше ніж одного героя за атаку дає <span class=\"highlight\">поєднувану додаткову збройову шкоду</span>. <br><br><span class=\"diminish\">У ціль можна влучити лише один раз за мультипостріл.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "BonusShotsDuration": {
+    "label": "Час посилення",
+    "postfix": " с",
+    "postvalue": "часу посилення"
+   },
+   "BulletSplitShot": {
+    "label": "Мультипостріл",
+    "postvalue": "мультипострілу"
+   },
+   "WeaponDamageBonusDuration": {
+    "label": "Час дії ефекту",
+    "prefix": "",
+    "postfix": " с",
+    "postvalue": "часу поєднання"
+   },
+   "WeaponDamagePerStack": {
+    "label": "Збройова шкода за поєднання",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді за поєднання"
+   },
+   "MaxStacks": {
+    "label": "Макс. поєднань",
+    "postvalue": "макс. поєднанням"
+   }
+  }
+ },
+ "upgrade_active_reload": {
+  "name": "Дієва перезарядка",
+  "desc": "Якщо під час перезаряджання натиснути {g:citadel_binding:'Reload'} на виділеній частині, це <span class=\"highlight\">миттєво завершує перезаряджання</span> й дає <span class=\"highlight\">швидкострільність</span>, <span class=\"highlight\">вампіризм від куль</span> та <span class=\"highlight\">швидкість руху</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "BulletLifestealPercent": {
+    "label": "Вампіризм від куль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "вампіризму від куль"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "BonusClipSizePercent": {
+    "label": "Макс. набоїв",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "макс. набоям"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   }
+  }
+ },
+ "upgrade_magic_carpet": {
+  "name": "Чарівний килим",
+  "desc": "Викликає чарівний килим, на якому можна <span class=\"highlight\">літати</span>. В польоті дає імунітет до сповільнень, але будь-яка дія скасує килим. <br><span class=\"diminish\">Коли викликано килим, не можна користуватися вміннями.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "SummonDuration": {
+    "label": "Час прикликання",
+    "postfix": " с",
+    "postvalue": "часу прикликання"
+   },
+   "FlyMoveSpeed": {
+    "label": "Додаткова швидкість польоту",
+    "prefix": "+",
+    "postfix": " м/с",
+    "postvalue": "додачі швидкості польоту"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Час дії вмінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "часу дії вмінь"
+   },
+   "AirControlPercent": {
+    "label": "Керування в повітрі",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "керуванню в повітрі"
+   },
+   "GravityScale": {
+    "label": "Переміна ласо",
+    "postfix": "%",
+    "postvalue": "переміні ласо"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_spirit_burn": {
+  "name": "Духовний вогонь",
+  "desc": "Завдання значної {g:citadel_inline_attribute:'SpiritDamage'} ворогу впродовж {s:DamageThresholdDuration} с призводить до вибуху, який завдає додаткової шкоди та підпалює цього ворога. Підпалені вороги зазнають періодичної шкоди та зменшення лікування.<br><span class=\"diminish\">Окрема зарядка для кожного ворога. Через це кожну ціль можна підпалити тільки один раз за зарядку. Завдає половину шкоди негероям.</span>",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Дальність умінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "дальності вмінь"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радіус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "радіусу"
+   },
+   "DamageThreshold": {
+    "label": "Поріг шкоди",
+    "postvalue": "порогу шкоди"
+   },
+   "ExplosionDamage": {
+    "label": "Шкода вибуху",
+    "postfix": "",
+    "postvalue": "шкоді вибуху"
+   },
+   "ExplosionRadius": {
+    "label": "Радіус вибуху",
+    "postfix": " м",
+    "postvalue": "радіусу вибуху"
+   },
+   "DPS": {
+    "label": "Шкода за секунду",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "шкоді за секунду"
+   },
+   "DebuffDuration": {
+    "label": "Час ослаблення",
+    "postfix": " с",
+    "postvalue": "часу ослаблення"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Вхідне лікування",
+    "prefix": "",
+    "postfix": "%",
+    "postvalue": "вхідному лікуванню"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Вхідне лікування",
+    "postfix": "%",
+    "postvalue": "вхідному лікуванню"
+   },
+   "ImmunityDuration": {
+    "label": "Час імунітету",
+    "postfix": " с",
+    "postvalue": "часу імунітету"
+   }
+  }
+ },
+ "upgrade_ultimate_burst": {
+  "name": "Сувій блискавки",
+  "desc": "Шкода від ультимативного вміння застосовує {g:citadel_inline_attribute:'Stun'} і завдає {g:citadel_inline_attribute:'BonusSpiritDamage'} після невеликої затримки.</span>",
+  "sections": {
+   "upgrade_ultimate_burst_desc": "Шкода від ультимативного вміння застосовує {g:citadel_inline_attribute:'Stun'} і завдає {g:citadel_inline_attribute:'BonusSpiritDamage'} після невеликої затримки.</span>",
+   "upgrade_ultimate_burst_hint": "<span class=\"diminish\">Ефект спрацьовує один раз на ціль за ультимативне вміння.</span>",
+   "upgrade_ultimate_burst_upgrade": "<span class=\"highlight\">Ефекти містичного сповільнення</span>"
+  },
+  "labels": {
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "Damage": {
+    "label": "Шкода",
+    "postvalue": "шкоді"
+   },
+   "SlowPercent": {
+    "label": "Швидкість руху",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкості руху"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "StunDuration": {
+    "label": "Час приголомшення",
+    "postfix": " с",
+    "postvalue": "часу приголомшення"
+   },
+   "DelayBeforeStun": {
+    "label": "Затримка перед ефектом",
+    "postfix": " с",
+    "postvalue": "затримці перед ефектом"
+   },
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   },
+   "MovementSpeedSlow": {
+    "label": "Швидкість руху від духовної шкоди",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкості руху від духовної шкоди"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Відстань ривка",
+    "postfix": "%",
+    "postvalue": "відстані ривка"
+   }
+  }
+ },
+ "upgrade_absorbing_armor": {
+  "name": "Відьомська кольчуга",
+  "desc": "Зазнавання сильних ударів {g:citadel_inline_attribute:'SpiritDamage'} від ворога зменшує <span class=\"highlight\">час зарядки випадкового вміння</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "CooldownReductionPerHit": {
+    "label": "Зменшення зарядки за влучання",
+    "postfix": " с",
+    "postvalue": "зменшенню зарядки за влучання"
+   },
+   "CooldownReduction": {
+    "label": "Зменшення зарядки вмінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "зменшенню зарядки вмінь"
+   },
+   "DamageThreshold": {
+    "label": "Поріг шкоди",
+    "postvalue": "порогу шкоди"
+   }
+  }
+ },
+ "upgrade_healbuff": {
+  "name": "Лікувальний темп",
+  "desc": "Застосування {g:citadel_inline_attribute:'Healing'} на себе чи союзника призводить до надання цілі {g:citadel_inline_attribute:'BonusFireRate'} та {g:citadel_inline_attribute:'BonusMoveSpeed'}.<br><br><span class=\"diminish\">Не застосовується на вроджене відновлення здоров’я чи пасивний духовний вампіризм та/або вампіризм від куль</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "BuffDuration": {
+    "label": "Час посилення",
+    "postfix": " с",
+    "postvalue": "часу посилення"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "BonusHealthRegen": {
+    "label": "Відновлення здоров’я",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню здоров‘я"
+   },
+   "HealAmpCastPercent": {
+    "label": "Вихідне лікування",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "вихідному лікуванню"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   }
+  }
+ },
+ "upgrade_aprounds": {
+  "name": "Бронебій",
+  "desc": "Кулі власника отримують шанс стати неминучими та <span class=\"highlight\">пробити</span> ворогів наскрізь, <span class=\"highlight\">ігноруючи їхній опір кулям</span>.",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Швидкість куль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкості куль"
+   },
+   "ProcChance": {
+    "label": "Шанс спрацювання",
+    "postfix": "%",
+    "postvalue": "шансу спрацювання"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   }
+  }
+ },
+ "upgrade_infinite_rounds": {
+  "name": "Нескінченні набої",
+  "desc": "Дає <span class=\"highlight\">нескінченні набої</span>.",
+  "sections": {
+   "upgrade_aprounds_desc": "Кулі власника отримують шанс стати неминучими та <span class=\"highlight\">пробити</span> ворогів наскрізь, <span class=\"highlight\">ігноруючи їхній опір кулям</span>.",
+   "upgrade_infinite_rounds_desc": "Дає <span class=\"highlight\">нескінченні набої</span>."
+  },
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Швидкість куль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкості куль"
+   },
+   "ProcChance": {
+    "label": "Шанс спрацювання",
+    "postfix": "%",
+    "postvalue": "шансу спрацювання"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   }
+  }
+ },
+ "upgrade_deflecting_armor": {
+  "name": "Лати",
+  "desc": "Здобуває шанс або відбити вхідні кулі, уникаючи всієї {g:citadel_inline_attribute:'WeaponDamage'}, або уникнути <span class=\"highlight\">ефектів влучання</span> від куль.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "DeflectionPercent": {
+    "label": "Відсоток відбиття",
+    "postfix": "%",
+    "postvalue": "відсотку відбиття"
+   },
+   "BulletProcDeflectionPercent": {
+    "label": "Відсоток запобігання влучанню",
+    "postfix": "%",
+    "postvalue": "відсотку запобігання влучанню"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_spellbreaker": {
+  "name": "Чаролам",
+  "desc": "Наступне зазнавання великої {g:citadel_inline_attribute:'SpiritDamage'} суттєво зменшується.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "TechResist": {
+    "label": "Духовний опір",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "духовному опору"
+   },
+   "StatusResistancePercent": {
+    "label": "Опір ослабленню",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору ослабленню"
+   },
+   "DamageThreshold": {
+    "label": "Поріг шкоди",
+    "postvalue": "порогу шкоди"
+   },
+   "SpiritDamageReductionProc": {
+    "label": "Зменшення духовної шкоди",
+    "postfix": "%",
+    "postvalue": "зменшенню духовної шкоди"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_juggernaut": {
+  "name": "Джаґернаут",
+  "desc": "Вороги, які стріляють у власника, отримують сповільнення <span class=\"highlight\">швидкості стрільби</span>.",
+  "labels": {
+   "MeleeResistPercent": {
+    "label": "Опір ближньому бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору ближньому бою"
+   },
+   "SlowResistancePercent": {
+    "label": "Опір сповільненню",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору сповільненню"
+   },
+   "FireRateSlow": {
+    "label": "Швидкострільність",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "BonusHealthRegen": {
+    "label": "Відновлення здоров’я",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню здоров‘я"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "FireRateSlowDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   }
+  }
+ },
+ "upgrade_enchanted_holsters": {
+  "name": "Чаростріл",
+  "desc": "У бою щоразу під час застосування вміння чи предмета здобуває поєднуване посилення, яке покращує швидкострільність і перезаряджання.<br><span class=\"diminish\">Кожен заряд оновлює тривалість.</span>",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Зменшення зарядки вмінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "зменшенню зарядки вмінь"
+   },
+   "BonusFireRate": {
+    "label": "Швидкострільність",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкострільності"
+   },
+   "ReloadSpeedMultipler": {
+    "label": "Час перезаряджання",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "часу перезаряджання"
+   },
+   "BuffDuration": {
+    "label": "Час посилення",
+    "postfix": " с",
+    "postvalue": "часу посилення"
+   },
+   "MaxStacks": {
+    "label": "Макс. поєднань",
+    "postvalue": "макс. поєднанням"
+   }
+  }
+ },
+ "upgrade_weapon_backstabber": {
+  "name": "Переслідувач",
+  "desc": "Завдавання {g:citadel_inline_attribute:'WeaponDamage'} на близькій відстані відкриває рану, що дає власнику {g:citadel_inline_attribute_icon:'BonusMoveSpeed'}<span class=\\\"InlineAttributeName BonusMoveSpeed\\\">додаткову швидкість руху</span>. <br><br>Поранені вороги зазнають {g:citadel_inline_attribute:'SpiritDPS'}, зменшення {g:citadel_inline_attribute:'BulletResist'} та виявляються <span class=\"highlight\">крізь стіни</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "DPS": {
+    "label": "Шкода за секунду",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "шкоді за секунду"
+   },
+   "ProcRadius": {
+    "label": "Коротка відстань",
+    "postfix": " м",
+    "postvalue": "короткій відстані"
+   },
+   "DebuffRadius": {
+    "label": "Додатковий радіус",
+    "prefix": "",
+    "postfix": " м",
+    "postvalue": "додатковому радіусу"
+   },
+   "BulletResistReduction": {
+    "label": "Опір кулям",
+    "postfix": "%",
+    "postvalue": "опору кулям"
+   },
+   "DebuffDuration": {
+    "label": "Час ослаблення",
+    "postfix": " с",
+    "postvalue": "часу ослаблення"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "ReduceFootstepSound": {
+    "label": "Відстань чутності кроків",
+    "postfix": "%",
+    "postvalue": "відстані звуку кроків"
+   }
+  }
+ },
+ "upgrade_express_shot": {
+  "name": "Експрес-постріл",
+  "desc": "Наступна атака <span class=\"highlight\">спрацює двічі</span> у швидкій послідовності зі <span class=\"highlight\">збільшеною шкодою</span> та швидкістю кулі. Ця атака використає додатковий набій.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Швидкість куль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкості куль"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "ProcAmmoConsumed": {
+    "label": "Додатково витрачені набої",
+    "postvalue": "додатково витраченим набоям"
+   },
+   "ProcBulletVelocity": {
+    "label": "Швидкість куль",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "швидкості куль"
+   },
+   "ProcBaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "ProcBaseAttackDamagePercentAltFire": {
+    "label": "Шкода від альтернативної стрільби",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "шкоді від альтернативної стрільби"
+   }
+  }
+ },
+ "upgrade_icarus_wings": {
+  "name": "Крила серафима",
+  "desc": "У повітрі власник завдає додаткової шкоди й зазнає зменшеної шкоди. Дає можливість здійснювати <span class=\"highlight\">необмежену кількість</span> ривків у повітрі та стрибків.",
+  "labels": {
+   "AirBonusDamageGiven": {
+    "label": "Шкода в повітрі",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "шкоді в повітрі"
+   },
+   "AirBonusDamageTaken": {
+    "label": "Зазнана шкода в повітрі",
+    "postfix": "%",
+    "postvalue": "зазнаній шкоді в повітрі"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Поновлення витривалості",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "поновленню витривалості"
+   },
+   "GravityScale": {
+    "label": "Переміна ласо",
+    "postfix": "%",
+    "postvalue": "переміні ласо"
+   },
+   "AirControlPercent": {
+    "label": "Керування в повітрі",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "керуванню в повітрі"
+   },
+   "AirControlAccelPercent": {
+    "label": "Прискорення в повітрі",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "прискоренню в повітрі"
+   }
+  }
+ },
+ "upgrade_mystical_piano": {
+  "name": "Містичне піаніно",
+  "desc": "Після короткої затримки вороги в цільовій області приголомшуються, а їхня витривалість вичерпується. Після приголомшення вони зазнають тимчасового запаморочення.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "AbilityCastDelay": {
+    "label": "Затримка застосування",
+    "postfix": " с",
+    "postvalue": "затримці застосування"
+   },
+   "StunDelay": {
+    "label": "Затримка приголомшення",
+    "postfix": " с",
+    "postvalue": "затримці приголомшення"
+   },
+   "StunDuration": {
+    "label": "Час приголомшення",
+    "postfix": " с",
+    "postvalue": "часу приголомшення"
+   },
+   "DazeDuration": {
+    "label": "Час запаморочення",
+    "postfix": " с",
+    "postvalue": "часу запаморочення"
+   },
+   "Radius": {
+    "label": "Радіус",
+    "postfix": " м",
+    "postvalue": "радіусу"
+   }
+  }
+ },
+ "upgrade_nullification_aura": {
+  "name": "Вибухова ануляція",
+  "desc": "Вилучає всі посилення й не дає ворогам користуватися витривалістю та лікуванням.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "SpreadDuration": {
+    "postfix": " с"
+   },
+   "EndRadius": {
+    "label": "Кінцевий радіус",
+    "postfix": " м",
+    "postvalue": "кінцевому радіусу"
+   },
+   "Damage": {
+    "label": "Шкода",
+    "postvalue": "шкоді"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "StatusResistancePercent": {
+    "label": "Опір ослабленню",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору ослабленню"
+   }
+  }
+ },
+ "upgrade_celestial_guidance": {
+  "name": "Небесне благословення",
+  "desc": "Застосовує надзвичайно потужне очищення, яке глобально поновлює союзників.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "MinHeal": {
+    "label": "Мін. лікування",
+    "postvalue": "мін. лікуванню"
+   },
+   "HealPercentAmount": {
+    "label": "Обсяг лікування",
+    "postfix": "%",
+    "postvalue": "обсягу лікування"
+   },
+   "Radius": {
+    "label": "Радіус",
+    "postfix": " м",
+    "postvalue": "радіусу"
+   },
+   "BuffDuration": {
+    "label": "Час посилення",
+    "postfix": " с",
+    "postvalue": "часу посилення"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Поновлення витривалості",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "поновленню витривалості"
+   },
+   "BuffMoveSpeedBonus": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   }
+  }
+ },
+ "upgrade_eternal_gift": {
+  "name": "Вічний дар",
+  "desc": "Періодично дає випадкове постійне посилення показників.",
+  "sections": {
+   "upgrade_eternal_gift_desc": "Періодично дає випадкове постійне посилення показників.",
+   "upgrade_eternal_gift_respawn_desc": "Зменшує час відродження після наступної смерті."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "RespawnTime": {
+    "label": "Відродження",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "відродженню"
+   },
+   "BuffFrequency": {
+    "label": "Частота посилень",
+    "postfix": " с",
+    "postvalue": "частоті посилень"
+   }
+  }
+ },
+ "upgrade_patrons_blessing": {
+  "name": "Містичний зв’язок",
+  "desc": "Дає власнику та союзникам потужну духовну ауру. Союзники отримують зменшені значення.",
+  "sections": {
+   "upgrade_patrons_blessing_desc": "Дає власнику та союзникам потужну духовну ауру. Союзники отримують зменшені значення.",
+   "upgrade_patrons_blessing_proc_desc": "Завдавання суттєвої <span class=\"highlight\">шкоди</span> ворожому герою впродовж {s:DamageThresholdDuration} с лікує власника та союзників поблизу."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "Radius": {
+    "label": "Радіус",
+    "postfix": " м",
+    "postvalue": "радіусу"
+   },
+   "TechRangeMultiplier": {
+    "label": "Дальність умінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "дальності вмінь"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радіус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "радіусу"
+   },
+   "CooldownReduction": {
+    "label": "Зменшення зарядки вмінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "зменшенню зарядки вмінь"
+   },
+   "AllyPercentage": {
+    "label": "Союзникам",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "союзникам"
+   },
+   "HealAmount": {
+    "label": "Обсяг лікування",
+    "postvalue": "обсягу лікування"
+   },
+   "HealRadius": {
+    "label": "Радіус лікування",
+    "postfix": " м",
+    "postvalue": "радіусу лікування"
+   },
+   "DamageThreshold": {
+    "label": "Поріг шкоди",
+    "postvalue": "порогу шкоди"
+   }
+  }
+ },
+ "upgrade_eldritch_shot": {
+  "name": "Моторошний постріл",
+  "desc": "Наступна куля накладе потужне ослаблення, що зменшить вихідну шкоду, лікування та швидкість руху ворога. Також завдає {g:citadel_inline_attribute:'BonusSpiritDamage'} відповідно до поточного здоров’я цілі. <br><br>Розмір кулі збільшується й вона пробиває цілі наскрізь.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "Radius": {
+    "label": "Радіус",
+    "postfix": " м",
+    "postvalue": "радіусу"
+   },
+   "ProcChance": {
+    "label": "Шанс спрацювання",
+    "postfix": "%",
+    "postvalue": "шансу спрацювання"
+   },
+   "ProcCooldown": {
+    "label": "Макс. частота",
+    "postfix": " с",
+    "postvalue": "макс. частоті"
+   },
+   "BulletRadius": {
+    "label": "Радіус куль",
+    "postfix": " м",
+    "postvalue": "радіусу куль"
+   },
+   "DebuffDuration": {
+    "label": "Час ослаблення",
+    "postfix": " с",
+    "postvalue": "часу ослаблення"
+   },
+   "HealthPctDamage": {
+    "label": "Шкода від поточного здоров’я",
+    "postfix": "%",
+    "postvalue": "шкоді від поточного здоров’я"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Штраф шкоди",
+    "postfix": "%",
+    "postvalue": "штрафу шкоди"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Вхідне лікування",
+    "prefix": "",
+    "postfix": "%",
+    "postvalue": "вхідному лікуванню"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Вхідне лікування",
+    "postfix": "%",
+    "postvalue": "вхідному лікуванню"
+   },
+   "MovementSpeedSlow": {
+    "label": "Швидкість руху",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "швидкості руху"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Відстань ривка",
+    "postfix": "%",
+    "postvalue": "відстані ривка"
+   }
+  }
+ },
+ "upgrade_cloak_of_opportunity": {
+  "name": "Плащ нагоди",
+  "desc": "Блокує наступне ослаблення, що накладає <span class=\"highlight\">зупинку руху, приголомшення, сковування, знерухомлення, сон або страх</span>, і дає <span class=\"highlight\">нестримність</span>. Також дає <span class=\"highlight\">бар’єр</span> і додачу {g:citadel_inline_attribute:'MoveSpeed'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "CombatBarrier": {
+    "label": "Бар’єр",
+    "postvalue": "бар’єру"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "BuffDuration": {
+    "label": "Час посилення",
+    "postfix": " с",
+    "postvalue": "часу посилення"
+   },
+   "StatusImmuneDuration": {
+    "label": "Час дії нестримності",
+    "postfix": " с",
+    "postvalue": "часу дії нестримності"
+   }
+  }
+ },
+ "upgrade_runed_gauntlets": {
+  "name": "Рунні рукавиці",
+  "desc": "Щоразу після завдавання важкого ближнього удару наявні зарядки зменшуються.",
+  "sections": {
+   "upgrade_runed_gauntlets_parry_desc": "Пробиває крізь парирування.",
+   "upgrade_runed_gauntlets_desc": "Щоразу після завдавання важкого ближнього удару наявні зарядки зменшуються."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "MeleeDistanceScale": {
+    "label": "Відстань важкої ближньої атаки",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "відстані важкої ближньої атаки"
+   },
+   "MeleeResistPercent": {
+    "label": "Опір ближньому бою",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "опору ближньому бою"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Ближня шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "ближній шкоді"
+   },
+   "CooldownReductionOnHitMin": {
+    "label": "Мін. зменшення",
+    "postfix": " с",
+    "postvalue": "мін. зменшенню"
+   },
+   "CooldownReductionOnHitPct": {
+    "label": "Зменшення зарядки від влучання",
+    "postfix": "%",
+    "postvalue": "зменшенню зарядки від влучання"
+   }
+  }
+ },
+ "upgrade_electric_slippers": {
+  "name": "Електричні капці",
+  "desc": "Під час ковзання дає ухилення від куль, швидкострільність і завдає шкоди ворогам навколо. <span class=\"diminish\"><br><br>Окрема зарядка для кожної цілі.</span>",
+  "labels": {
+   "Radius": {
+    "label": "Радіус",
+    "postfix": " м",
+    "postvalue": "радіусу"
+   },
+   "ProcCooldown": {
+    "label": "Макс. частота",
+    "postfix": " с",
+    "postvalue": "макс. частоті"
+   },
+   "Damage": {
+    "label": "Шкода",
+    "postvalue": "шкоді"
+   },
+   "SlideScale": {
+    "label": "Дальність ковзання",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "дальності ковзання"
+   },
+   "EvasionWhileSliding": {
+    "label": "Ухилення під час ковзання",
+    "postfix": "%",
+    "postvalue": "ухиленню під час ковзання"
+   },
+   "Stamina": {
+    "label": "Витривалість",
+    "prefix": "{s:sign}",
+    "postvalue": "витривалості"
+   },
+   "FireRateWhileSliding": {
+    "label": "Швидкострільність під час ковзання",
+    "postfix": "%",
+    "postvalue": "швидкострільності під час ковзання"
+   }
+  }
+ },
+ "upgrade_prism_blast": {
+  "name": "Призмовий вибух",
+  "desc": "Власник входить у стан порожнечі й <span class=\"highlight\">на нього не можна націлитися чи вразити його</span> впродовж короткого проміжку часу, коли лазери вистрілюють та обертаються навколо.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "BeamLength": {
+    "label": "Довжина променя",
+    "postfix": " м",
+    "postvalue": "довжині променя"
+   },
+   "BeamWidth": {
+    "label": "Ширина променя",
+    "postfix": " м",
+    "postvalue": "ширині променя"
+   },
+   "DPS": {
+    "label": "Шкода за секунду",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "шкоді за секунду"
+   },
+   "FloatMoveSpeed": {
+    "label": "Швидкість польоту",
+    "prefix": "",
+    "postfix": " м/c",
+    "postvalue": "швидкості польоту"
+   }
+  }
+ },
+ "upgrade_unstable_concoction": {
+  "name": "Нестабільний відвар",
+  "desc": "Споживає відвар, який надає <span class=\"highlight\">нестримність</span> та збільшує <span class=\"highlight\">швидкість, здоров’я, духовну та збройову шкоду</span>. Після короткого часу <span class=\"highlight\">герой помирає й вибухає</span>, приголомшуючи ворогів довкола й завдаючи шкоди відповідно до свого максимального здоров’я. Якщо померти в такий спосіб, час відродження буде зменшено на <span class=\"highlight\">{s:RespawnTimeMod}%</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "TechPower": {
+    "label": "Духовна сила",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "духовній силі"
+   },
+   "BonusMoveSpeed": {
+    "label": "Швидкість руху",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості руху"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "MaxHPDamage": {
+    "label": "Шкода від макс. здоров’я",
+    "postfix": "%",
+    "postvalue": "шкоді від макс. здоров’я"
+   },
+   "StunDuration": {
+    "label": "Час приголомшення",
+    "postfix": " с",
+    "postvalue": "часу приголомшення"
+   },
+   "Radius": {
+    "label": "Радіус",
+    "postfix": " м",
+    "postvalue": "радіусу"
+   }
+  }
+ },
+ "upgrade_shivas_bracelet": {
+  "name": "Морозний амулет",
+  "desc": "У насиченого вміння <span class=\"highlight\">зменшується зарядка</span> й воно здобуває додаткову <span class=\"highlight\">духовну силу</span>. Коли це вміння завдає шкоди, воно <span class=\"highlight\">заморожує</span> ціль і накладає <span class=\"highlight\">додаткову шкоду</span>. <span class=\"diminish\"><br><br>Окрема зарядка для кожної цілі.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "ImbuedCooldownReduction": {
+    "label": "Зменшення зарядки насиченим умінням",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "зменшенню зарядки насиченим"
+   },
+   "ImbuedTechPower": {
+    "label": "Духовна сила насичених умінь",
+    "prefix": "{s:sign}",
+    "postvalue": "духовній силі насичених умінь"
+   },
+   "Damage": {
+    "label": "Шкода",
+    "postvalue": "шкоді"
+   },
+   "FreezeDuration": {
+    "label": "Час замороження",
+    "postfix": " с",
+    "postvalue": "часу замороження"
+   }
+  }
+ },
+ "upgrade_shadow_strike": {
+  "name": "Тіньовий удар",
+  "desc": "Здобуває <span class=\"highlight\">невидимість</span> під час <span class=\"highlight\">використання витривалості</span> без дальності виявлення. Завдавання <span class=\"highlight\">ближнього удару</span> під час невидимості дозволяє <span class=\"highlight\">викрасти опір кулям і духовний опір</span> у цілі й завдати їй <span class=\"highlight\">періодичної шкоди</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Час невидимості",
+    "postfix": " с",
+    "postvalue": "часу невидимості"
+   },
+   "InvisFadeToDuration": {
+    "label": "Час зникнення",
+    "postfix": " с",
+    "postvalue": "часу зникнення"
+   },
+   "ResistStealAmount": {
+    "label": "Викрадення опору",
+    "postfix": "%",
+    "postvalue": "викраденню опору"
+   },
+   "DPS": {
+    "label": "Шкода за секунду",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "шкоді за секунду"
+   },
+   "MaxStacks": {
+    "label": "Макс. поєднань",
+    "postvalue": "макс. поєднанням"
+   },
+   "StealDuration": {
+    "label": "Час дії викрадення",
+    "postfix": " с",
+    "postvalue": "часу дії викрадення"
+   },
+   "Stamina": {
+    "label": "Витривалість",
+    "prefix": "{s:sign}",
+    "postvalue": "витривалості"
+   },
+   "BonusHealth": {
+    "label": "Додача здоров’я",
+    "prefix": "{s:sign}",
+    "postvalue": "додачі здоров’я"
+   }
+  }
+ },
+ "upgrade_bulletshredimbue": {
+  "name": "Балістичне зачарування",
+  "desc": "Насичує вміння збільшеною <span class=\"highlight\">дальністю</span>. Завдавання шкоди цим умінням дає збільшену <span class=\"highlight\">збройову шкоду</span> за <span class=\"highlight\">влучання в окремого героя</span>. Ефект від негероїв зменшено.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Час дії",
+    "postfix": " с",
+    "postvalue": "часу дії"
+   },
+   "TechRangeMultiplier": {
+    "label": "Дальність умінь",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "дальності вмінь"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Радіус",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "радіусу"
+   },
+   "WeaponPowerPerStack": {
+    "label": "Збройова шкода за поєднання",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді за поєднання"
+   },
+   "WeaponPowerPerStackNonHero": {
+    "label": "Збройова шкода від негероїв",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді від негероїв"
+   },
+   "NonHeroStackLimit": {
+    "label": "Обмеження поєднань для негероїв",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "обмеженню поєднань для негероїв"
+   }
+  }
+ },
+ "upgrade_rechargingbullets": {
+  "name": "Перезарядний ривок",
+  "desc": "Завдання значної {g:citadel_inline_attribute:'WeaponDamage'} поновлює один заряд для <span class=\"highlight\">кожного вміння, що має заряди</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Зарядка",
+    "postfix": " с",
+    "postvalue": "зарядці"
+   },
+   "BonusClipSizePercent": {
+    "label": "Макс. набоїв",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "макс. набоям"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Збройова шкода",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "збройовій шкоді"
+   },
+   "DamageThreshold": {
+    "label": "Поріг шкоди",
+    "postvalue": "порогу шкоди"
+   },
+   "DamageWindow": {
+    "label": "Інтервал",
+    "postfix": " с",
+    "postvalue": "інтервалу"
+   }
+  }
+ },
+ "upgrade_goose_egg": {
+  "name": "Гусяче золоте яйце",
+  "desc": "Вилуплює яйце, що дає <span class=\"highlight\">душі</span> та <span class=\"highlight\">постійні посилення</span>.<br><br>Цінність яйця зростає, що довше воно у вас є.<br><br><span class=\"diminish\">Після вилуплення здобуває постійне посилення за збережені душі ({s:BonusBuffsPerGold}).",
+  "labels": {
+   "AbilityChannelTime": {
+    "label": "Час заряджання",
+    "postfix": " с",
+    "postvalue": "часу заряджання"
+   },
+   "BonusGoldPerMinute": {
+    "postvalue": "душам за хвилину"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Штраф шкоди",
+    "postfix": "%",
+    "postvalue": "штрафу шкоди"
+   },
+   "BonusSprintSpeed": {
+    "label": "Швидкість бігу",
+    "prefix": "{s:sign}",
+    "postfix": " м/c",
+    "postvalue": "швидкості бігу"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Відновлення поза боєм",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "відновленню поза боєм"
+   }
+  }
+ }
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Planche des modeles</title>
+<style>html,body{margin:0;background:#16161a;color:#ccc;font:12px sans-serif}
+#grid{display:grid;grid-template-columns:repeat(8,200px);gap:4px;padding:4px}
+figure{margin:0;background:#202026}figure canvas{display:block;width:200px;height:260px}
+figcaption{padding:2px 4px;white-space:nowrap;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"./three/build/three.module.js","three/addons/":"./three/examples/jsm/"}}</script>
+</head><body><div id="grid"></div>
+<script type="module">
+// Rend chaque modele du manifeste dans un seul renderer WebGL, puis copie l'image dans une vignette 2D.
+// Materiaux F_ADDITIVE_BLEND (extras.vmat) : rendus en melange additif, sans ecriture de profondeur.
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+const W = 400, H = 520;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+r.setSize(W, H); r.outputColorSpace = THREE.SRGBColorSpace;
+const manifest = await (await fetch('/models/manifest.json')).json();
+const grid = document.getElementById('grid');
+const loader = new GLTFLoader();
+let ok = 0, fail = 0;
+for (const [id, m] of Object.entries(manifest)) {
+  const fig = document.createElement('figure');
+  const c = document.createElement('canvas'); c.width = W; c.height = H;
+  const cap = document.createElement('figcaption'); cap.textContent = id.replace('hero_', '');
+  fig.append(c, cap); grid.append(fig);
+  try {
+    // manifeste brut (extract/models : m.glb) ou web (media/models : m.file = "models/x.glb")
+    const gltf = await loader.loadAsync('/models/' + (m.glb ?? m.file.replace(/^models\//, '')));
+    const scene = new THREE.Scene();
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x444444, 2.2));
+    const sun = new THREE.DirectionalLight(0xffffff, 2.5); sun.position.set(2, 3, 4); scene.add(sun);
+    const root = gltf.scene; scene.add(root);
+    let additive = 0;
+    root.traverse((o) => {
+      if (!o.isMesh) return;
+      for (const mat of [].concat(o.material)) {
+        // extras.blend / extras.opacity : poses par scripts/fix-glb.mjs
+        if (mat.userData?.blend === 'additive') {
+          mat.blending = THREE.AdditiveBlending; mat.depthWrite = false; mat.transparent = true;
+          mat.opacity = mat.userData.opacity ?? 1; additive++;
+        }
+      }
+    });
+    // pose : clip demande (?anim=), sinon primary_stand_idle, sinon pose de repos
+    const want = new URLSearchParams(location.search).get('anim');
+    const clip = [want, m.idle].map((n) => gltf.animations.find((a) => a.name === n)).find(Boolean);
+    if (clip) { const mix = new THREE.AnimationMixer(root); mix.clipAction(clip).play(); mix.update(0.1); root.updateMatrixWorld(true); }
+    cap.textContent += clip ? ` [${clip.name.replace(/_/g, ' ')}]` : ' [repos]';
+    const box = new THREE.Box3().setFromObject(root, true);
+    const size = box.getSize(new THREE.Vector3()), ctr = box.getCenter(new THREE.Vector3());
+    const cam = new THREE.PerspectiveCamera(30, W / H, 0.01, 10000);
+    const d = Math.max(size.y, size.x * H / W) / (2 * Math.tan(15 * Math.PI / 180)) * 1.1;
+    cam.position.set(ctr.x, ctr.y, ctr.z + d + size.z / 2); cam.lookAt(ctr);
+    r.render(scene, cam);
+    c.getContext('2d').drawImage(r.domElement, 0, 0);
+    cap.textContent += additive ? `  (+${additive} add.)` : '';
+    ok++;
+  } catch (e) { cap.textContent += ' ERREUR'; console.log('ERREUR', id, String(e)); fail++; }
+}
+document.title = `DONE ${ok} ok ${fail} echecs`;
+</script></body></html>

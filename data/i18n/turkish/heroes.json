@@ -1,0 +1,985 @@
+{
+ "hero_base": {
+  "weaponName": "Yakıcı Kelamlar"
+ },
+ "hero_inferno": {
+  "name": "Kundakçı",
+  "searchName": "Kundakçı",
+  "sortName": "Kundakçı",
+  "role": "Düşmanlarını ateşe vererek onların kül olmalarını seyreder.",
+  "playstyle": "Kundakçı, öldürücü darbeyi indirmeden önce düşmanlarını birçok farklı şekilde yakabilir. Kundakçı'nın alevli hızından hiçbir düşman kaçamaz.",
+  "lore": "Çoğu genç gibi Kundakçı da hırçın, asi ve tez canlıydı. Çoğu gencinaksine ise başka bir boyuttan gelen ve ateş üzerinde doğaüstü bir hâkimiyeti olan bir yaratıktı.  Gençliğinin küçümsenmeyecek miktarda kundakçılık, cinayet ve delil karartmayla geçmiş olduğunu söylemeye gerek bile yok. Ancak bunlar artık mazide kaldı. Artık yetişkin bir adam olan Kundakçı epey duruldu. Kaliteli canlı müziğin çaldığı bir barda çalışmaktan ve ilginç insanlarla laflamaktan gayet memnun. Yine de barda biri taşkınlık yapar ya da şiddete meylederse bir zamanlar bilediği maharetlerinin tozunu almaktan asla çekinmez.",
+  "tags": [
+   "Tutuşturucu",
+   "Patlatıcı",
+   "Patinaj"
+  ],
+  "gunTag": "Seri Atış",
+  "heroType": "Mistik",
+  "weaponName": "Yakıcı Kelamlar",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Orta Menzil"
+  ]
+ },
+ "hero_gigawatt": {
+  "name": "Yedi",
+  "searchName": "Yedi",
+  "role": "Birden fazla düşmana elektrik şoku uygular.",
+  "playstyle": "Yedi, saldırmak için en iyi zamanı beklemek konusunda uzmandır. Savaşa bir fırtına gibi girer ve düşmanlarına zincirleme elektrik yağdırır.",
+  "lore": "Dünya üzerinde mistik enerji uyandığında her şey değişti... Artık her şey mümkündü. Ancak her şeyin MÜMKÜN olması, her şeyin GEREKLİ olduğu anlamına gelmiyordu. Devlet bazı kurallar getirdi. Kanunlar koydu. Bu kanunların amacı, ABD vatandaşlarının zarar görmeden doğaüstü dünyanın faydalarından yararlanmasını sağlamaktı. Ancak kurallar, kanunlar zayıf insanlar içindi. Sınırları olan insanlar içindi. Yedi olmayan insanlar içindi.<br><br>Yedi'nin, en tehlikeli okültistlerin atıldığı yer altı zindanı Kayıp Fısıltı'ya neden düştüğüne dair sayısız dedikodu çıkmıştı ancak idam gecesinde yaşananlar şüpheye hiç yer bırakmıyordu.<br><br>7 farklı ulustan ayin üstatlarının yerleştirdiği, idam esnasında yaşanabilecek olası mistik müdahaleleri engellemek dışında aynı zamanda Yedi'nin ruhuyla bir daha hiçbir şekilde irtibata geçilememesi, onun ruhunun asla diriltilememesi veya onun gittiği yoldan gitmek için biri tarafından kullanılmaması adına bu ruhu yok etme işlevine sahip büyülü korumalar... Başarısız oldu.<br><br>Birçok tanığın olduğu bu korkunç olayda insanlar, ABD ordusunda çalışan bu çok güçlü mentalistin kafasının âdeta bir üzüm gibi patlamasına tanık oldu. Yedi'yi yakaladığı iddia edilen, Scotland Yard'ın bir numaralı doğaüstü olaylar müfettişi küle dönüşürken bir yandan insanlar çığlık atıyordu. Yedi'nin vücudu, bağlı olduğu sandalyede kıvranıyordu, efsunlu elektrik derisini yakıyordu... Ancak Yedi ölmüyordu. Gülüyordu.<br><br>Kendini bağlarından kurtarırken gülüyordu.<br><br>Onu yakalayanlar korkudan tir tir titrerken gülüyordu.<br><br>Ona işkence edenleri öldürürken gülüyordu.<br><br>Yıllarca tatmasına izin verilmeyen temiz havayı içine çekerken gülüyordu.<br><br>New York City'ye dönünce yapacağı şeyleri düşünürken de gülüyordu.",
+  "tags": [
+   "Yüksek Gerilim",
+   "Acımasız",
+   "Alan Reddi"
+  ],
+  "gunTag": "Hızlı Atış",
+  "heroType": "Mistik",
+  "weaponName": "Soğuk Hesaplar",
+  "weaponAttributes": [
+   "Hızlı Atış",
+   "Orta Menzil"
+  ]
+ },
+ "hero_hornet": {
+  "name": "İntikamcı",
+  "searchName": "İntikamcı",
+  "sortName": "İntikamcı",
+  "role": "Habersiz düşmanları uzaktan vurur.",
+  "playstyle": "İntikamcı kendi isteğiyle bir çatışmaya dâhil olabilir veya oradan uzaklaşabilir; seçtiği kurbanına saldırarak yavaş yavaş kanını akıtabilir ve ardından tek mermiyle onu öldürebilir. Haritada İntikamcı varsa, yaralı düşmanlar ondan korkmalıdır.",
+  "lore": "Salem Cadı Mahkemeleri sırasında John Hathorne'un bir kurbanı olan İntikamcı'nın ruhu, ilk Anafor (doğaüstü boyutu dünyaya getiren olay) ile ölümlülerin boyutuna döndüğünde ikinci bir yaşam şansı elde etti.<br><br>Hathorne'un torunları tarafından kurulmuş yeni bir engizisyon teşkilatı olan \"İnsanlığın Dostları\"na karşı tek başına bir savaş yürütüyor. İntikamcı, doğaüstü varlıkları Hathorne ve onun gibilere karşı savunmaya kararlı ve bu davasında arkasında gerektiği kadar leş bırakmaktan da geri durmayacak.",
+  "tags": [
+   "Keskin Nişancı",
+   "Yüksekten Uçan",
+   "Tek Atışla Öldürme"
+  ],
+  "gunTag": "Uzun Menzil",
+  "heroType": "Nişancı",
+  "weaponName": "Çekingen İntikam",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Uzun Menzil"
+  ]
+ },
+ "hero_ghost": {
+  "name": "Leydi Geist",
+  "searchName": "Leydi Geist",
+  "role": "Sağlığını feda eder, ardından sağlığını misliyle geri alır.",
+  "playstyle": "Lady Geist'in gücü yıkıcı etkiler elde etmek için sağlığını feda etmektir. Sağlığı azaldığında rakiplerinin canını çekebilir.",
+  "lore": "Leydi Jeanne Geist, bir zamanlar şehrin gözdesiydi. Fakat yıllar geçip güzelliği soldukça yüksek sosyetenin o şaşaalı günlerinden giderek uzaklaştı. Nihayetinde bir huzurevi köşesinde geçmişin görkemine dair hikâyeler anlatan düşkün bir kadına dönüştü. İşte Yemintutan tam da o günlerde kendini gösterdi. Farklı bir boyuttan gelen bu kudretli ruh, Geist'a eski görkemini geri kazanabileceği bir yol sundu: Gençliğini ona yeniden bahşedebilirdi. Tek yapması gereken, hayatta kalabilmek için yaşayanların yaşam özünü çekip almaktı.<br><br>Geist, derin bir ikilemdeydi. Cinayet işlemek tüyler ürpertici bir işti ve Yemintutan'ın asla güvenilmeyecek bir varlık olduğu su götürmez bir gerçekti. Yine de gençliğini yeniden yaşama fırsatı, elinin tersiyle itemeyeceği kadar cazipti. Böylece kafasında bir plan kurdu: Yemintutan'la bir pakt kuracak, hemen ardından onu büyüyle bağlayıp tılsımlayarak üzerindeki nüfuzunu ve hâkimiyetini dizginleyecekti. Yemintutan yine beslenecekti elbette fakat onun değil, Leydi Geist'ın belirlediği kurallarla.<br><br>Ne var ki yıllar yılları kovaladıkça tılsımın gücü zayıfladı ve Yemintutan, geçmişte hiç olmadığı kadar büyük bir açlıkla bilenmeye başladı.",
+  "tags": [
+   "Can Çalma",
+   "Kendine Hasar",
+   "Femme Fatale"
+  ],
+  "gunTag": "Tabanca",
+  "heroType": "Mistik",
+  "weaponName": "Johann'ın Hediyesi",
+  "weaponAttributes": [
+   "Orta Menzil",
+   "Güçlü Darbe"
+  ]
+ },
+ "hero_atlas": {
+  "name": "Abrams",
+  "searchName": "Abrams",
+  "role": "Çatışmanın ortasına hücum eder.",
+  "playstyle": "Savaşa en önden gidecek güce ve dayanıklılığa sahip olan Abrams, sıklıkla düşmanların arasına hücum eder ve onları dağıtır. Düşman şayet size odaklanma hatası yaparsa, arkanızdaki takım arkadaşlarınız kesintisiz bir şekilde düşman takıma saldırabilir.",
+  "lore": "Vuruşları okkalı, dik kafalı ve içkiye düşkün Dedektif Abrams, yıllardır New York soruşturma camiasının demirbaşlarından biridir. Çalınan sanat eserleri, kayıp şahıslar, ayinsel cinayetler... Abrams masasına gelen hiçbir davayı öylece kabul etmekle kalmaz, hepsini çözerdi.<br><br>Fakat eşlerini aldatanların peşinde iz sürdüğü günler, ofisinin kapısını açıp da masasının üzerinde o Kitap'ı bulduğu gün geride kaldı.<br><br>Oniks kanıyla alelacele karalanmış ve üzerinde \"Onların eline geçmesine izin verme\" yazan kısa bir not dışında hiçbir talimat bırakılmamıştı. Abrams bunun nereden çıktığını henüz çözebilmiş değil ancak evi basılmış, ofisi üç ayrı sefer talan edilmiş ve arabası kundaklanmışken burada ne haltlar döndüğünü öğrenmek artık onun için de fazlasıyla şahsi bir mesele hâline geldi.",
+  "tags": [
+   "Tank",
+   "Kavgacı",
+   "İnatçı"
+  ],
+  "gunTag": "Pompalı Tüfek",
+  "heroType": "Kavgacı",
+  "weaponName": "Dava Kapanmıştır",
+  "weaponAttributes": [
+   "Tarama",
+   "Kısa Menzil"
+  ]
+ },
+ "hero_wraith": {
+  "name": "Tayf",
+  "searchName": "Tayf",
+  "role": "Yalnız kalan hedefleri yok eder.",
+  "playstyle": "Bire bir dövüşte uzman olan Tayf, hedeflerini izole ederek onları gaddar bir şekilde ortadan kaldırır ve kimse bir karşılık veremeden oradan uzaklaşır.",
+  "lore": "Tayf'ın örgütü, New York kumar dünyasının en önemli oyuncularındandır ve herkesin bildiği bir sırdır. Ancak Tayf, verdiği hatırı sayılır rüşvetler, tehdit ve şantaj sayesinde kanunun üstünde olduğunu biliyor.",
+  "tags": [
+   "Düellocu",
+   "Ayırıcı",
+   "Telekinetik"
+  ],
+  "gunTag": "Seri Atış",
+  "heroType": "Nişancı",
+  "weaponName": "Komisyoncu",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Orta Menzil"
+  ]
+ },
+ "hero_forge": {
+  "name": "McGinnis",
+  "searchName": "McGinnis",
+  "role": "Taretleriyle savaşa yön verir.",
+  "playstyle": "İster bir katliam bölgesi yaratmak olsun ister düşman takımını bölmek olsun, McGinnis için en önemli şey yeteneklerini en doğru yerde kullanmaktır. McGinnis, takımını zor durumlardan kurtarabilir veya savaştaki pozisyonlarını sağlamlaştırabilir.",
+  "lore": "Maggie McGinnis, kendini bildi bileli bir şeyler üretmeye yatkındı. Dört yaşındayken ahşap oyuncak bloklarıyla mimari harikalar inşa ediyordu. On yaşındayken ailesinin evlilik yıl dönümü için özel bir aydınlatma düzeneği yapıp kablolarını bizzat döşedi. On beşine geldiğindeyse ölülerin ruhlarını damıtan bir makine tasarladı. Hâliyle bu sonuncusu, ahşap bloklara kıyasla biraz daha fazla ilgi gördü.<br><br>Şimdilerde Fairfax Industries'in Askerî Ar-Ge Departmanı Başkanı olan McGinnis, vaktini laboratuvarlarda değil imalat atölyesinde geçiriyor. Teoriyle falan işi olmaz. Ona göre bilim, dokunabildiğin sihirdir.",
+  "tags": [
+   "Mucit",
+   "Destek",
+   "Bozucu"
+  ],
+  "gunTag": "Ağır Silah",
+  "heroType": "Mistik",
+  "weaponName": "Hizmet Verici",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Orta Menzil"
+  ]
+ },
+ "hero_chrono": {
+  "name": "Paradoks",
+  "searchName": "Paradoks",
+  "role": "Uzayzamanı kontrol eder.",
+  "playstyle": "Uzayzamanı kontrol edebilen Paradoks, bire bir çatışmada her zaman düşmanının bir adım önündedir. Çok kilit zamanlarda, düşmanıyla yerini değiştirerek onu atmış olduğu atımlı bombanın içine, duvarına veya takım arkadaşlarının ortasına getirir.",
+  "lore": "Paradoks. Zamanın bir yadigârı ve nam salmış bir hırsızlar loncası... Bu lonca, en dokunulmaz şahıslara ve kurumlara karşı akıl almaz soygunlar tezgâhlamasıyla bilinir. Paradoks aşırdığı onca tarihi eseri, devlet sırrını ve ünlülerin babalık testlerini ne yapıyor dersiniz? Hiç kimsenin kendi ellerinden kurtulamayacağını dosta düşmana kanıtlamak için köşe başında peydahlanan sergilerde cümle âleme teşhir ediyor.<br><br>Sırra kadem basmış bu loncanın her üyesi, yüzüne bir maske geçirip loncanın adını üstlenir. Bir bakarsınız her yerdeler, bir bakarsınız hiçbir yerde. Bir şeyi kafaya koydularsa durdurulamazlar.",
+  "tags": [
+   "Hesaplı",
+   "Bozucu",
+   "Taktisyen"
+  ],
+  "gunTag": "Hızlı Atış",
+  "heroType": "Nişancı",
+  "weaponName": "Ticari Sır",
+  "weaponAttributes": [
+   "Hızlı Atış",
+   "Orta Menzil"
+  ]
+ },
+ "hero_dynamo": {
+  "name": "Dinamo",
+  "searchName": "Dinamo",
+  "role": "Düşman takımı hareketsiz bırakır.",
+  "playstyle": "Dinamo, doğru zamanı beklerken kendisinin ve ekibinin sağlığını korur. Bir takım savaşını tersine çevirmede iyi zamanlanmış ve koordine edilmiş bir tekillik kadar etkili olan çok az şey vardır.",
+  "lore": "Bir bilim insanı olarak Profesör Dynamo, her zaman meraklı biriydi. Nitekim Central Park'ta uzay ve zamanda bir yarık belirdiğinde araştırmak için olay yerine koşan ilk kişi oydu. Böylesi görkemli bir manzaranın \"hayatını değiştireceğini\" zaten tahmin ediyordu fakat kastettiği şey mecazi bir aydınlanmaydı, bedeninin atomlarına ayrılıp sönmekte olan minicik bir yıldıza dönüşmesi değil.<br><br>Yine de bedeni yok olsa bile ruhu ve bilgiye olan doyumsuz açlığı hâlâ capcanlı. Columbia Üniversitesi'nin kadrolu bir profesörü olan Dynamo, kendi tuhaf durumunu çözmeye çalışırken mevcut ders yükünü de aksatmadan sırtlanmayı sürdürüyor. Ne de olsa geleceğin parlak zihinlerine ilham olmak gibi asil bir görevi var.",
+  "tags": [
+   "Takım Oyunu",
+   "Tetikleyici",
+   "Kilit"
+  ],
+  "gunTag": "Tabanca",
+  "weaponName": "Vonnegun",
+  "weaponAttributes": [
+   "Orta Menzil",
+   "Güçlü Darbe",
+   "Atış"
+  ]
+ },
+ "hero_kelvin": {
+  "name": "Kelvin",
+  "searchName": "Kelvin",
+  "role": "Düşmanları olduğu yerde dondurur.",
+  "playstyle": "Tam zamanında yaptığı iyileştirmeler ve takım dövüşlerini bölebilme yetenekleriyle kolay bir zaferle yıkıcı bir yenilgi arasındaki farktır. Etrafta kayarak gezerken düşmanları yavaşlatabilmesi Kelvin'in takımına birçok manevra avantajı sağlar.",
+  "lore": "Ünlü bir maceracı bilim insanı olan Kelvin, bilinemez olanı araştırıp anlamayı kendine hayat gayesi edinmişti. Hâliyle Kuzey Kutbu'nda gizlenen 8. astral kapıya dair söylentiler baş gösterdiğinde yeni keşif ekibini kurmakta bir an bile gecikmedi. Döneminin en parlak zihinlerini bir araya toplayan Kelvin ve ekibi, büyük bir tantanayla yola koyuldu.<br><br>Hiçbiri geri dönmedi.<br><br>Bir buçuk yıl sonra bir balıkçı teknesi Kelvin'in donmuş bedenini buldu. Ceset, parıldayan rünlerin kazındığı bir taşa kaskatı kenetlenmişti. Mürettebat, bedeni yakından incelemek için buzu yonttuğu sırada Kelvin aniden gözlerini açınca dehşete kapıldı. Yaşam belirtilerini kontrol ettiler... Nabzı yoktu. Açık yaralarını sarmaya çalıştılar... Damarlarında kan yoktu. Yine de imkânsız bir şekilde Kelvin \"yaşıyordu\".<br><br>Keşif gezisinde yaşananlara dair hiçbir şey hatırlamayan Kelvin, hafızasındaki bu karanlığı aydınlatmaya kararlı.",
+  "tags": [
+   "Koruyucu",
+   "Kâşif",
+   "Dondurucu"
+  ],
+  "gunTag": "Güçlü Darbe",
+  "weaponName": "Sefer Sonu",
+  "weaponAttributes": [
+   "Orta Menzil",
+   "Güçlü Darbe",
+   "Atış"
+  ]
+ },
+ "hero_haze": {
+  "name": "Duman",
+  "searchName": "Duman",
+  "sortName": "Duman",
+  "role": "Gizlice yaklaşır ve mermi yağdırır.",
+  "playstyle": "Duman, bir hedefe odaklandığında bir silahlı çatışmada kendi başının çaresine bakabilir. Hiçbir şeyden haberi olmayan hedeflerin olduğu ve hasar almadığı tek taraflı saldırıları tercih eder.",
+  "lore": "Doğaüstü Vakalarla Mücadele Komitesi, CIA'i yanında şeffaf bırakacak kadar kapalı kutu bir devlet teşkilatıdır. Ülkeyi yerel kolluk kuvvetlerinin boyunu aşan tekinsiz güçlerden koruma görevi; bu DVMK bünyesindeki kadınların, erkeklerin ve diğer varlıkların omuzlarındadır.<br><br>Nam salmış Sandman Birimi'nin bir mensubu olan Haze, şahısların rüyalarına sızarak tehdit seviyelerini ölçmek ve icap ettiğinde onları ebedî bir uykuya yatırmakla görevlendirilir.",
+  "tags": [
+   "Suikastçı",
+   "Gizli",
+   "Ölümcül"
+  ],
+  "gunTag": "Seri Atış",
+  "heroType": "Suikastçı",
+  "weaponName": "Kınama ve Cezalandırma",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Kısa Menzil"
+  ]
+ },
+ "hero_astro": {
+  "name": "Holliday",
+  "searchName": "Holliday",
+  "role": "Hünerli atışlar yaparak oradan oraya zıplar.",
+  "playstyle": "Holliday keskin nişancılık becerilerine güvenir ve havaya fırlattığı şeyleri vurur. İyi nişan aldığında ağır hasar verebilir. Hareket becerileri sayesinde düşmanlarını yalnız bırakabilir veya aceleyle geri çekilmelerini sağlayabilir.",
+  "lore": "Bütün ömrünü New York'a taşınma hayaliyle tüketen insanlar vardır. Holliday onlardan biri değil. Küçük bir kasabada Şerif olmaktan gayet memnun olan Holliday, silahına yalnızca kasaba panayırındaki gösteri atışlarında el attığı sakin bir meslek hayatı sürüyordu... Derken cinayetler başladı.<br><br>Korkunç ve insanlık dışı cinayetlerdi. Bulunan cesetlerin göğüs kafesleri yarılmış, iç organları sanki kuşlar tarafından didiklenmişti. Holliday katilin izini sürdü. Medyanın \"Katil Ozan\" adını taktığı gezgin bir halk müzisyeniydi bu. Fakat onunla yüzleştiğinde katil, bir anda karga sürüsüne dönüşerek göğe karışıp uçup gitti.<br><br>Bu olay altı ay önceydi. Illinois'in iç kesimlerindeki cinayetler durulmuş olsa da Holliday soruşturmayı bırakmadı. Katil Ozan'ın New York'a gittiğine inanıyor ve onu bulduğunda o aşağılık itin canını kendi elleriyle alacak.",
+  "tags": [
+   "Usta Nişancı",
+   "Patlayıcı",
+   "Yakalayıcı"
+  ],
+  "gunTag": "Tabanca",
+  "heroType": "Nişancı",
+  "weaponName": "Doktor Tavsiyesi",
+  "weaponAttributes": [
+   "Orta Menzil",
+   "Güçlü Darbe"
+  ]
+ },
+ "hero_bebop": {
+  "name": "Bebop",
+  "searchName": "Bebop",
+  "sortName": "Bebop",
+  "role": "Düşmanı kancayla çeker, aparkatla nakavt eder.",
+  "playstyle": "Bebop, yeteneklerini birçok farklı şekilde bir araya getirerek kullanabilir. Düşman pozisyonlarını bozguna uğratarak bir dostu kurtarabilir veya aniden büyük hasar verebilir. İncelik gerektirmeyen durumlarda, devasa lazeriyle birçok sorunun üstesinden gelebilir.",
+  "lore": "Dul bir hurdalık bekçisinin ellerinden çıkan Bebop, sadece hurdalardan meydana gelmiş bir işçi değildi... Onun hiç sahip olamayacağı oğluydu. Gündüzleri birlikte demirhanede çalışıyor, akşamları caz dinliyorlardı. Tahmin edilebilir ve rahatlatıcı bir rutindi. Ancak Bebop'un yaratıcısı Bayan Shelly hastalanmıştı. Bayan Shelly Bebop'un, ilaçlarının parasını çıkarmak için geceleri yaptığı şeyleri bilse asla onaylamazdı ama öğrenmediği sürece sorun yok.",
+  "tags": [
+   "Kanca",
+   "Bomba",
+   "Yumruk"
+  ],
+  "gunTag": "Işın Silahı",
+  "heroType": "Kavgacı",
+  "weaponName": "Biraz Tevazu",
+  "weaponAttributes": [
+   "Işın Silahı",
+   "Orta Menzil"
+  ]
+ },
+ "hero_nano": {
+  "name": "Kaliko",
+  "searchName": "Kaliko",
+  "role": "Kenarda kalarak yıkıma neden olur.",
+  "playstyle": "Calico gölgeleri kullanarak avantaj elde eder, çatışmalara girip çıkarak düşmanlarını birer birer avlar.",
+  "lore": "Baxter Cemiyeti'nin bir zamanlar önde gelen üyelerinden biri olan Kaliko, canavarları ücretsiz avlamanın, insanları para karşılığı öldürmekten çok daha az kârlı bir iş olduğunu fark edince bu köklü cemiyeti terk etti.<br><br>Şimdilerde aranılan bir kiralık katil olan Calico, başkalarının hayatına son verirken kendi hayatını doyasıya yaşıyor.",
+  "tags": [
+   "Oyunbaz",
+   "Ele Avuca Sığmaz",
+   "Anlık Hasar"
+  ],
+  "gunTag": "Tarama",
+  "heroType": "Suikastçı",
+  "weaponName": "Tatlı Yalan",
+  "weaponAttributes": [
+   "Tarama",
+   "Kısa Menzil"
+  ]
+ },
+ "hero_orion": {
+  "name": "Gri Pençe",
+  "searchName": "Gri Pençe",
+  "role": "Uzun mesafeden okla hassas atışlar yapar.",
+  "playstyle": "Kurnaz bir avcı olan Gri Pençe en zorlu rakiplerini alt etmek için ölümcül isabet, tuzaklar ve akıllıca konumlanmadan oluşan kombinasyonlarını kullanır.",
+  "lore": "Baxter Cemiyeti\"nin kurucu üyelerinden Wesley Gri Pençe, yerine geçecek birini bulup yayını duvara asmaya karar verene dek yaklaşık kırk yıl boyunca insanları avlayan yaratıkların peşine düştü. Üstlendiği vazifeler yüzünden karısına ve çocuğuna neredeyse hiç vakit ayıramamıştı. Oğlunun kendi yuvasını kurduğunu görünce sevdikleriyle yeniden bağ kurmak için bunun son şansı olduğunu fark etti.<br><br>Emeklilik Wesley'e iyi gelmişti. Karısıyla kaybettiği zamanı telafi ediyor, torunlarının üzerine titriyor, her çarşamba bütün aileye kendi elleriyle yemek pişiriyordu. Mutluydu.<br><br>Derken o telefon geldi.<br><br>Yetkililer bunun anormal bir kaza olduğunu, alevlerin kimseye kaçma fırsatı bırakmadan oğlunun evini yutup kül ettiğini öne sürdü. Fakat Wesley gerçeğin bu olmadığını biliyordu. Oğlunun eşi, tek bir düşüncesiyle alevleri söndürebilen bir Ixia'lıydı. Şayet cesetleri yanmış vaziyette bulunduysa daha ortada yangın bile yokken çoktan öldürülmüş olmalıydılar.<br><br>Böylece Grey Talon yayını bir kez daha eline aldı. Bu işin sorumlularını bulduğunda görülecek kanlı bir hesabı var artık.",
+  "tags": [
+   "Nişancı",
+   "Avcı",
+   "Alan Reddi"
+  ],
+  "gunTag": "Yay",
+  "heroType": "Mistik",
+  "weaponName": "Yas Habercisi",
+  "weaponAttributes": [
+   "Orta Menzil",
+   "Güçlü Darbe",
+   "Atış"
+  ]
+ },
+ "hero_krill": {
+  "name": "Mo ve Krill",
+  "searchName": "Mo ve Krill",
+  "role": "Düşmanlarının altından çıkar.",
+  "playstyle": "Mo ve Krill, tünel kazarak neredeyse her düşmanı gafil avlayabilir. Gafil avlanan düşmanlar içinse bunun çok yıkıcı sonuçları olabilir.",
+  "lore": "Mo ve Krill, yeraltı tünelleri ağıyla farklı bölgeler arasındaki yasa dışı ticareti kolaylaştırmaya çalışan \"Tünel Sıçanları\" adlı bir örgütün üyesidir. New York yeraltı dünyasının birçok üyesi, \"Tünel Sıçanları\"nın yaptığı işe her ne kadar saygı duysa da bazen bir çete, kişisel intikamları için tünel sistemini kötüye kullanmaya çalışabiliyor... İşte bu noktada devreye giren Mo ve Krill, misafirperverliklerine saygısızlık etmenin ne gibi sonuçları olduğunu tüm şehre gösterir.",
+  "tags": [
+   "Değişimli",
+   "Tetikleyici",
+   "Kazıcı"
+  ],
+  "gunTag": "Tarama",
+  "heroType": "Kavgacı",
+  "weaponName": "Sarı Kanarya",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Tarama"
+  ]
+ },
+ "hero_shiv": {
+  "name": "Hançer",
+  "searchName": "Hançer",
+  "sortName": "Hançer",
+  "role": "Düşmanlarını kanatır, ardından öldürücü darbe vurur.",
+  "playstyle": "Hançer'in âdil olmak gibi bir derdi olmadığından, düşmanlarını zayıflatıp ardından öldürücü darbeyi vumak için vurkaç taktiklerine bel bağlar.",
+  "lore": "Uluslararası bir canavar avcısı örgütü olan \"Baxter Cemiyeti\"nin sadık bir üyesi olan Hançer, canlı varlıklara saldıran yaratıkları öldürmek için Kuzey Amerika'yı geziyor.<br><br>Biraz kaba bir mizaca ve suç geçmişine sahip olması, Cemiyet'in daha geleneksel üyelerinin ona biraz daha temkinli yaklaşmasına neden oluyor. Ancak kimse, Hançer'in ne kadar etkili bir avcı olduğunu inkâr edemez.",
+  "tags": [
+   "Öfke",
+   "Kanama",
+   "Tekrar"
+  ],
+  "gunTag": "Tarama",
+  "heroType": "Kavgacı",
+  "weaponName": "Fiyasko",
+  "weaponAttributes": [
+   "Tarama",
+   "Kısa Menzil"
+  ]
+ },
+ "hero_tengu": {
+  "name": "Sarmaşık",
+  "searchName": "Sarmaşık",
+  "role": "Şanslı bir dostla güçlü bir ikili olur.",
+  "playstyle": "Sarmaşık, düşmanları yavaşlatarak ve sersemleterek çatışmanın gidişatını değiştirebilecek yeteneklere sahiptir. Bir dosta bağlanarak kendisinin ve dostunun silahlarını güçlendirirme ve iyileştirme paylaşma konusunda oldukça etkilidir.",
+  "lore": "Taş heykel hayata gözlerini açtığında etrafında ne olup bittiğine dair hiçbir fikri yoktu... Bildiği tek şey, büyük bir insan ile küçük bir insanın hırpalandığıydı. Bunun üzerine taş heykel hemen harekete geçti ve saldırganları dehşet içinde arkalarına bile bakmadan kaçırdı. Küçük insan ona teşekkür edip adını sordu. Bir adı yoktu. Bunun üzerine ufaklık, \"Sana Sarmaşık diyeceğim,\" dedi. O sırada gövdesi boylu boyunca sarmaşıklarla kaplı olan yaratık, bu ismi biraz fazla bariz bulsa da küçük insanın hatırına bozuntuya vermemeye karar verdi.<br><br>İnsanlar, minnettarlıklarını gösterebilmek için Sarmaşık'ı evlerine davet etti, Sarmaşık da peşlerine takıldı. O gece pek çok şey öğrendi: Ailenin soyadının Arroyo, ufaklığın adının Sophia olduğunu, tabaktaki o enfes lezzete \"mofongo\" dendiğini... Fakat en önemlisi, onlara saldıranların \"Mendoza Çetesi\" olduğunu ve Arroyo'lar gibi iyi insanların canını yaktıklarını öğrendi.<br><br>Arroyo ailesinin Sarmaşık'ı bağrına basmasının üzerinden on sekiz yıl geçti. Sarmaşık bu süre zarfında Mendoza Çetesi'ni çökertmeyi ve Spanish Harlem'i onların pençesinden kurtarmayı kendine hayat gayesi edindi. Ne var ki ömrünüzü neredeyse yirmi yıl boyunca tek bir amaca adadığınızda o hedefe ulaştıktan sonra ne yapacağınızı pek kestiremezsiniz. Sarmaşık şimdi hayatında ilk kez Spanish Harlem'in dışına çıkmaya, kendi adaletini dağıtmanın ötesinde dünyanın ona neler sunabileceğini görmeye hazırlanıyor.",
+  "tags": [
+   "Takım Oyunu",
+   "Bozucu",
+   "Sağlam"
+  ],
+  "gunTag": "Seri Atış",
+  "weaponName": "Koruyucu'nun Eli",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Orta Menzil"
+  ]
+ },
+ "hero_kali": {
+  "name": "Kali",
+  "searchName": "Kali"
+ },
+ "hero_warden": {
+  "name": "Bekçi",
+  "searchName": "Bekçi",
+  "role": "Düşmanlarını zayıflatır ve ardından peşlerine düşer.",
+  "playstyle": "Ön saflarda yer alan Bekçi doğrudan savaşın ortasına dalarak rakiplerinin etkin bir şekilde savaşmasına engel olur. Ancak Bekçi'nin cesaret olarak gördüğü şeylere başkaları pervasızlık diyebilir, bu yüzden eğer dikkatli olmazsa kendisini büyük bir çıkmazın içinde bulabilir.",
+  "lore": "Çoğu insan doğaüstü güçlerin dünyaya elli yıl önce indiğini zanneder. Yanılıyorlar. Bu güçler, nesiller boyu halk anlatılarını şekillendirdi. Gölgelerden korkan insanlar var oldukça, ömrünü o gölgelerin içinde savaşmaya adayanlar da hep var oldu.<br><br>Militan simyacılardan oluşan bir soydan gelen Bekçi'nin ailesi, günün birinde mistik bir kıyameti savuşturmak zorunda kalacakları bilinciyle kuşaklar boyu eğitildi. Fakat yıllar geçtikçe öğretilen derslerin ağırlığı giderek azaldı. Bir zamanlar ciddiyetle yapılan bu uyarılar, zamanla batıl inançlı büyükanne ve büyükbabaların anlattığı eğlenceli hikâyelere dönüştü.<br><br>Central Park'taki geçit açıldığında Bekçi'nin ailesi, onlara anlatılan her şeyin doğru olduğunu ve buna zerre kadar hazırlıklı olmadıklarını fark etti. Yeni neslin rehavete kapılmasına izin vermemekte kararlı olan aile, Bekçi'yi doğumundan itibaren tek bir amaca kilitlenmiş doğaüstü bir ölüm makinesi olarak yetiştirdi: Koruyucuların dünyamıza adım atmasını ebediyen engellemek.",
+  "tags": [
+   "Tetikleyici",
+   "Korkusuz",
+   "Tek Kişilik Ordu"
+  ],
+  "gunTag": "Güçlü Darbe",
+  "heroType": "Kavgacı",
+  "weaponName": "Özgürlüğün Bedeli",
+  "weaponAttributes": [
+   "Orta Menzil",
+   "Atış"
+  ]
+ },
+ "hero_yamato": {
+  "name": "Yamato",
+  "searchName": "Yamato",
+  "role": "Ustalıkla güçlü saldırılar gerçekleştirir.",
+  "playstyle": "Yamato, hassas saldırılarla rakiplerini yok eder. Ancak saldırıları onu savunmasız bırakabileceğinden, her saldırısını bir plan ve amaç dâhilinde yapmalıdır.",
+  "lore": "犯罪組織のボスの家に生まれた花桜梨とその兄の大和にとって、<br>父の死後に「セブンスムーン」の跡目を継ぐのは自明のことでもあった。<br>そして何年もの間、かれらは対等の立場で組織を率いて利益と成功を<br>もたらし、やがてはアメリカへの進出をも目論むようになった。<br><br>思い描いていた計画は単純で、 大和がアメリカに渡って花桜梨の<br>国際的な存在感を高め、その間花桜梨は日本に残って国内を統制する、<br>といったものだった。 兄妹にとって不運だったのは、花桜梨が日本で<br>指揮をとるという計画を快く思わない部下たちがいたことだった。<br><br>そして迅速かつ暴力的な形で、反乱は発生した。大和は花桜梨を<br>守るために命を落とし、花桜梨と数人の忠実な部下たちは、<br>その大和の犠牲のおかげもあって、日本からアメリカへと<br>逃げ延びることに成功した。<br><br>アメリカに着いた花桜梨たちを出迎えたのは、本来であれば大和が<br>会う予定となっていた男であった。彼は日本人の名前になじみが<br>なかったため性別の区別がついておらず、花桜梨のことを<br>「ヤマト」と呼んだ。花桜梨は男の間違いを正そうと思ったが、<br>結局そのままにした。兄の記憶を残し続けるためにも、その名を名乗り、<br>その夢を受け継ぐことが最善の道であろうと考えたからだ。",
+  "tags": [
+   "Amansız",
+   "Akrobatik",
+   "Takipçi"
+  ],
+  "gunTag": "Tarama",
+  "heroType": "Suikastçı",
+  "weaponName": "Kardeş Ağıtı",
+  "weaponAttributes": [
+   "Tarama",
+   "Kısa Menzil"
+  ]
+ },
+ "hero_lash": {
+  "name": "Kırbaç",
+  "searchName": "Kırbaç",
+  "role": "Düşmanlarına havadan saldırarak onları ezer.",
+  "playstyle": "Kırbaç, çatışma başlatmak için uzak mesafelerden uçarak bihaber düşmanların kafasına inerek veya kendisinden kaçmaya çalışan düşmanların peşine düşerek hayatı onlara dar eder.",
+  "lore": "Jacob Kırbaç pisliğin tekidir.",
+  "tags": [
+   "Tetikleyici",
+   "Yüksekten Uçan",
+   "Kibirli"
+  ],
+  "gunTag": "Hızlı Atış",
+  "heroType": "Suikastçı",
+  "weaponName": "Boy Ölçüsü",
+  "weaponAttributes": [
+   "Hızlı Atış",
+   "Orta Menzil"
+  ]
+ },
+ "hero_viscous": {
+  "name": "Balçık",
+  "searchName": "Balçık",
+  "role": "Etrafta yuvarlanarak mermileri savuşturur.",
+  "playstyle": "Balçık, zekice kaçışlar ve stratejik iyileştirmelerle rakiplerini alt ederek, en acımasız düşman saldırılarına bile dayanabilir.",
+  "lore": "Bermuda Şeytan Üçgeni hiçbir zaman efsaneden ibaret olmadı. Atlantik Okyanusu'nun derinliklerinde yer alan bir gölge hattı bağlantı noktasıydı. Bu astral kapıdan kaçan varlıkların çoğu iyi huyluydu (Nessie gibi) ancak şimdi \"Şeytan\" olarak adlandırılan karanlık ve yırtıcı bir şey denizlerde avlanıyor, okyanus sakinlerini de dehşete düşürüyor.<br><br>Bu sakinlerden biri olan psişik bir deniz anemonu, gidişata dur demeye kararlı. Yeryüzünde dolaşabilmek için ektoplazmik ve yapışkan bir beden çağıran Balçık, Derinlikler'i aşağıda pusuya yatmış bu kadim dehşetten korumak adına var gücüyle koruyucuları yardıma çağırmaya çalışıyor.",
+  "tags": [
+   "Kaçamaklı",
+   "Bozucu",
+   "Yapışkan"
+  ],
+  "gunTag": "Atış",
+  "heroType": "Kavgacı",
+  "weaponName": "Derin Deniz Tabircisi",
+  "weaponAttributes": [
+   "Orta Menzil",
+   "Atış"
+  ]
+ },
+ "hero_gunslinger": {
+  "name": "Silah Üstadı",
+  "searchName": "Silah Üstadı"
+ },
+ "hero_yakuza": {
+  "name": "Patron",
+  "searchName": "Patron"
+ },
+ "hero_genericperson": {
+  "name": "Generic Person"
+ },
+ "hero_wrecker": {
+  "name": "Yıkımcı",
+  "searchName": "Yıkımcı",
+  "role": "Hurda toplayarak silah üretir.",
+  "playstyle": "Parça toplayan Yıkımcı askerleri parçalarına ayırabilir, düşmanlarını Yıkım Topu'yla ezebilir ve tüm düşmanlarını Durgunluk tuzağıyla yakalayabilir.",
+  "lore": "Anafor New York'u ilk vurduğunda dünyaya yeni bir mistisizm çağı getirmekle kalmadı, jeopolitik düzeni de kökten değiştirdi. CIA bünyesindeki kâhinlerin tehditleri daha güç kazanmalarına onlarca yıl varken tespit etmesinden duman altı arka odalarda yapılan okült anlaşmalara kadar, tarihi baştan yazacak sayısız savaş ve vahşetin önüne geçildi. Fakat bu, savaşların tamamen bittiği anlamına gelmiyordu. Yalnızca savaşın çehresi değişmişti.<br><br>Paranormal Askerî Şirketler ön plana çıktı. Bu gruplar, düzlem dışı yaratıkları ve çeşitli kan büyülerini harmanlayarak ülkenin gözcü kâhinleri tarafından kurulan bariyerleri aşmanın yollarını buldular. Böylece savaşa tutuşmak isteyen devletlerin gölge orduları hâline geldiler.<br><br>Yıkımcı da işte tam böyle bir asker.<br><br>Fairfax Industries'in iştiraklerinden Eldritch Tactical Solutions bünyesinde çalışan Yıkımcı, diğer askerî şirketlerin midesinin kaldırmadığı kirli işleri temizlemesiyle tanınan seçkin bir paralı askerdir.",
+  "weaponName": "Kasabın Eli",
+  "weaponAttributes": [
+   "Orta Menzil"
+  ]
+ },
+ "hero_rutger": {
+  "name": "Rutger",
+  "searchName": "Rutger"
+ },
+ "hero_synth": {
+  "name": "Sıska",
+  "searchName": "Sıska",
+  "role": "Düşmanın arka saflarına sızar ve ortalığı karıştırır.",
+  "playstyle": "Güçlü bir pompalı tüfeğe ve ince bir yapıya sahip olan Sıska, yakın dövüşlerden sağ çıkabilmek için kısa süreliğine mistik çantasına kaçar ve uçan bir pelerin aracılığıyla ışınlanır.",
+  "lore": "Fairfax Industries'in en büyük vârisi olan Arin Fairfax, on sekizinci yaş gününde vurulup ölüme terk edildiğinden beri, son beş yılını saklanarak geçirdi. Arin, onu aile şirketinin başına geçmekten kimin alıkoyduğunu bilmiyor. Fakat Fairfax Industries gibi açgözlü yılanlarla dolu bir yerde herkes şüpheli olabilir.<br><br>\"Sıska\" adını alan Arin, gerçek kimliğini saklamak için elinden geleni yapıyor. Bunu sadece kendi güvenliği için değil, aynı zamanda kendisine ailesinden bağımsız kendi öz kimliğini yaratabilmek için yapıyor.",
+  "tags": [
+   "Düzenbaz",
+   "Anlık Hasar",
+   "Kurbağalar"
+  ],
+  "gunTag": "Tarama",
+  "heroType": "Suikastçı",
+  "weaponName": "Kara Koyun",
+  "weaponAttributes": [
+   "Tarama",
+   "Kısa Menzil"
+  ]
+ },
+ "hero_thumper": {
+  "name": "Thumper",
+  "searchName": "Thumper"
+ },
+ "hero_mirage": {
+  "name": "Vaha",
+  "searchName": "Vaha",
+  "sortName": "Vaha",
+  "role": "Atışlarını zamanlar ve kaçan hedefleri yakalar.",
+  "playstyle": "Vaha, güçlü bir hortumun içine girerek düşmanları yakalayıp havaya kaldırır. Böceklerin yardımıyla birden fazla düşmana direnebilir ve nerede olursa olsun daima bir dosta yardım etmeye veya bir düşmanı cezalandırmaya hazırdır.",
+  "lore": "Cinler, modern dünyanın en çok merak uyandıran gruplarından biridir. Kontrollü dozlarda muazzam bir kudrete hükmeden Cinler, bir nesneye çekilip dinlenmeden 48 dakikadan daha uzun süre maddi bir bedende varlık gösteremezler. Hâliyle pek çok Cin, hem kendilerini taşımaları hem güvenliklerini sağlamaları hem de yoldaşlık etmeleri için insan korumalar kullanır.<br><br>Vaha da bu korumalardan biridir. Cin elçisi Nashala Dion'un maiyetinde görev alan Vaha, diplomatik bir görev için New York'tadır. Cinlerin en büyük gayesi, kendi halklarına ait egemen bir ulus kurabilmek adına Wyoming eyaletinin bir kısmını satın almak üzere ABD hükûmetiyle masaya oturup bir uzlaşmaya varabilmektir.",
+  "tags": [
+   "Koruma",
+   "Gezgin",
+   "Odaklı"
+  ],
+  "gunTag": "Tabanca",
+  "heroType": "Suikastçı",
+  "weaponName": "Tutulan Sözler",
+  "weaponAttributes": [
+   "Orta Menzil",
+   "Güçlü Darbe"
+  ]
+ },
+ "hero_slork": {
+  "name": "Fersah",
+  "searchName": "Fersah",
+  "role": "Savaşın ortasına girer ve ardından iyileşmek için saklanır.",
+  "playstyle": "Kısa menzilli bir suikastçı olan Fersah, savaşa girip çıkabilir ve uzun süreli çatışmaları kazanır.",
+  "lore": "Derinlikler'de kötü şöhretiyle bilinen bir canavar olan Fersah, kendine gizemli ve korkutucu bir hava vermekten hep keyif aldı. Asi denizcilerden ziyafetler çekerek ve selkie'lerden vergi alarak hâlinden memnundu ancak Şeytan'ın gelişiyle tüm tadı kaçıverdi zira dehşet yayma konusunda, doğanın en azılı soykırımcı gücüyle nasıl rekabet edebilirdi ki? Hiç de âdil değildi. Bir şeyler yapmalıydı. Bu yüzden Koruyucuları çağırarak her zaman Derinlikler'in en iyi avcısı olarak kalmaya çalışıyor.",
+  "weaponName": "Girdap",
+  "weaponAttributes": [
+   "Tarama",
+   "Kısa Menzil"
+  ]
+ },
+ "hero_cadence": {
+  "name": "Cadence",
+  "searchName": "Cadence"
+ },
+ "hero_targetdummy": {
+  "name": "Hedef Kuklası",
+  "weaponName": "Maket Silah"
+ },
+ "hero_bomber": {
+  "name": "Bomber",
+  "searchName": "Bomber"
+ },
+ "hero_shieldguy": {
+  "name": "Shield Guy",
+  "searchName": "Shield Guy"
+ },
+ "hero_viper": {
+  "name": "Engerek",
+  "searchName": "Engerek",
+  "role": "Düşmanların arasına sızar ve onları öldürür.",
+  "playstyle": "Güçlü (ve bir o kadar da zehirli) silahıyla Engerek, takımların arkasına sızabilir ve yüksek öncelikli hedefleri mermi fırtınalarıyla öldürebilir.",
+  "lore": "Konu yasaları çiğnemeye gelince yakayı ele vermemek bu işin en can alıcı kuralıdır. Ancak belli ki Engerek bundan bihaber. Neyse ki tutuklanmaktan daha iyi becerdiği bir şey varsa o da hapishaneden kaçmaktır.<br><br>Üç eyalet bölgesindeki tüm büyük hapishanelerde yatmış olan Engerek, sokaklarda kendisine can borcu olan ayaktakımından hayli sağlam bir çevre edindi. Kafasını koparmak isteyen ayaktakımından da en az o kadar kabarık bir çevre yaptı tabii... Fakat o, her zaman bardağın dolu tarafına bakmayı tercih ediyor.",
+  "tags": [
+   "Silahçı",
+   "Kaygan",
+   "Pat Pat"
+  ],
+  "gunTag": "Seri Atış",
+  "heroType": "Suikastçı",
+  "weaponName": "Çıngıraklı",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Kısa Menzil"
+  ]
+ },
+ "hero_vandal": {
+  "name": "Vandal",
+  "searchName": "Vandal",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Orta Menzil"
+  ]
+ },
+ "hero_magician": {
+  "name": "Sinclair",
+  "searchName": "Sinclair",
+  "sortName": "Sinclair",
+  "role": "Düşmanlarına hedef saptırır ve onları büyüler.",
+  "playstyle": "<i>Muhteşem Sinclair</i>, isteksiz asistanının yardımıyla düşmanlarını kavisli büyüler ve hızlı şimşeklerle şaşırtabilir.",
+  "lore": "Henry'nin ailesi, onun gerçek sihirle uğraşmak için fazla genç ve tez canlı olduğunu söyleyip oyalanması için eline bir deste iskambil kâğıdı tutuşturdu. El çabukluğu numaralarına doğuştan bir yatkınlığı vardı. Nitekim çok geçmeden ne mistik bir tılsıma ne de efsunlu sözlere gerek duymadan yaptığı akılalmaz illüzyonlarla okul arkadaşlarının gözlerini kamaştırmaya başladı.<br><br>Lisedeyken Savannah ile tanıştı ve ikisinin de sahne sihirbazlığına duyduğu ortak tutku, baş döndürücü ve fırtınalı bir aşkı ateşledi. Kısa sürede birbirlerine sırılsıklam âşık olup birlikte ortak bir gösteri hazırladılar. Birbirleri için yaratıldıkları gün gibi ortadaydı. Bu yüzden Henry mezuniyet balosunda Savannah'ya evlenme teklif etti ve diplomalarını aldıktan hemen sonra dünyaevine girdiler.<br><br>Bekleneceği üzere iki tarafın ailesi de bu evlilikten pek memnun kalmadı fakat Henry ve Savannah birbirlerinin ruh eşi olduğundan emindi. Bu yüzden sevgilerini ölümsüzleştirmek adına bir kan mistiğine gidip ruhlarını ebediyen birbirine mühürlettiler.<br><br>Sahnede yaşanan feci bir kaza ikisinin de canını aldığında suçun kimde olduğu anlaşılamadı. Henry, Savannah'nın sahnede durması gereken yerde olmadığını iddia ediyor, Savannah ise Henry'nin işaretini beklemeden harekete geçtiğini söylüyordu. Fakat kesin olan tek bir şey vardı: Ruhları birbirine sımsıkı bağlı kaldığı için ikisi de öbür dünyaya göçüp huzura eremedi. Şimdilerde sürekli birbirini yiyen bir çift hortlağa dönüşen Henry ve Savannah, bu ebedî bağı çözüp huzur bulmak istiyorlarsa birlikte hareket etmek zorunda.",
+  "tags": [
+   "Düzenbaz",
+   "Taklitçi",
+   "Çok Yönlü"
+  ],
+  "gunTag": "Hızlı Atış",
+  "heroType": "Mistik",
+  "weaponName": "Prestij",
+  "weaponAttributes": [
+   "Hızlı Atış",
+   "Uzun Menzil",
+   "Atış"
+  ]
+ },
+ "hero_trapper": {
+  "name": "Tuzakçı",
+  "searchName": "Tuzakçı",
+  "role": "Düşmanları tuzağa düşürür ve alanı kontrol eder.",
+  "playstyle": "Tuzakçı, savaş alanını uğursuz hayalet örümcekleriyle istila eder ve haritadaki önemli yerleri lanetler. Tuzakçı'yı boş bırakırsanız haritanın dört bir yanındaki tuzaklarla baş etmek durumunda kalırsınız.",
+  "lore": "New York Belediye Büyücüler Meclisi'nin bir çalışanı olan Tuzakçı, günlerini ruh vazoları inşa ederek, dev fareleri tuzağa düşürerek ve Dış Âlemler'den gelen istilacı türleri yakalayarak geçirmektedir. Pek heyecanlı bir iş yaptığı söylenemez ve örümceklerden de nefret eder fakat Knickerbocker sezon biletlerini almak için para gerekiyor.",
+  "weaponName": "Kamu Görevlisi",
+  "weaponAttributes": [
+   "Orta Menzil",
+   "Atış"
+  ]
+ },
+ "hero_operative": {
+  "name": "Kuzgun",
+  "searchName": "Kuzgun",
+  "role": "Sinsilik yaparak hasarını en üst düzeye çıkarır.",
+  "playstyle": "Düşmanın hareketini engelleyen ve ona bakmaya cüret edenleri cezalandıran Kuzgun, düşmanlarını arkadan bıçaklayabileceği fırsatlar yaratır.",
+  "lore": "Büyük Katerina'nın hayaleti önderliğinde Sovyet İmparatorluğu, mistisizmin hüküm sürdüğü bu cesur yeni dünyada âdeta altın çağını yaşadı. Katerina'nın daha derinlerde yatan asıl saikleri dünya sahnesinden gizlense de kesin olan tek bir şey var: Bir hayalet olarak var olmaktan nefret ediyor. Bu amaç doğrultusunda imparatorluğun istihbarat şefine tek bir emir verdi: Kendisini bir kez daha ete kemiğe büründürecek bir yol bulmak.<br><br>Görevinin peşini bir an olsun bırakmayan ve yalnızca \"Kuzgun\" adıyla bilinen bu ajan; tekinsiz kalıntıların, apokrif metinlerin ve öbür dünyanın kadim sırlarının izini sürerek dünyanın altını üstüne getirdi. Şimdilerde New York sokaklarında kol gezen Kuzgun, Katerina'nın ruhunu yeniden fâni bir bedene zincirleyecek bir yol arıyor.",
+  "weaponName": "Ölümcül Şemsiye",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Orta Menzil"
+  ]
+ },
+ "hero_vampirebat": {
+  "name": "Mina",
+  "searchName": "Mina",
+  "sortName": "Mina",
+  "lore": "Mina Ha her şeye sahipti... Zengin bir aile, seçkin okullarda geçen bir eğitim hayatı ve kendisini sıradan bir üst sınıf mensubundan hakiki bir Amerikan hanedanına terfi ettirecek görücü usulü bir izdivaç. Mutluydu.<br><br>Derken nişanlısı bir suikasta kurban gitti.<br><br>Mina gözyaşı döktü dökmesine ama nişanlısının canı için değil, elinden çalınan parlak geleceği için. Katil, düğünün bitmesini bekleyemez miydi sanki? O zaman hem rüyalarını süsleyen o şaşaalı soyadına kavuşmuş olurdu hem de kimse kimseyi seviyormuş gibi rol yapmak zorunda kalmazdı. Her şey mükemmel olabilirdi ama hayat işte, hiç adil değildi. Mina da istediğini elde edemediğinde her zaman yaptığı şeyi yaparak ailesinden durumu düzeltmesini istedi.<br><br>Bay ve Bayan Ha, kızlarını yatıştırmanın tek yolunun ona kaybettiğinden çok daha büyük bir şey sunmak olduğunu biliyordu. Ne var ki dünyanın en itibarlı ailelerinden birine gelin gitme ihtimalini gölgede bırakacak bir teklif bulmak deveye hendek atlatmaktan zordu. Büyük düşünmek zorundaydılar. Kalıpların dışına çıkmak zorundaydılar. Kızlarına ölümsüzlüğü vadetmek zorundaydılar.<br><br>Küçük bir servete mal oldu ama sonunda onu dönüştürmeye razı bir vampir buldular. Tabii ki Mina güven fonuyla birlikte sonsuz gençlik fikrini uygun buldu ve kabul etti. Acemi bir vampir olan Mina, insan olarak sahip olduğu etkinin vampir dünyasında hiçbir şey ifade etmediğini fark etti. Bu durum ilk başta canını sıksa da Mina'nın doğuştan bir meziyeti varsa o da kuralları sırf onları altüst edebilmek için ezberlemektir. Diğer vampirlerin henüz haberi yok ama çok yakında New York Vikontu o olacak.",
+  "tags": [
+   "Bezdirici",
+   "Çevik",
+   "Rahatsız Edici"
+  ],
+  "gunTag": "Tabanca",
+  "heroType": "Mistik",
+  "weaponName": "Sonradan Görme",
+  "weaponAttributes": [
+   "Hızlı Atış",
+   "Orta Menzil"
+  ]
+ },
+ "hero_drifter": {
+  "name": "Serseri",
+  "searchName": "Serseri",
+  "sortName": "Serseri",
+  "lore": "Serseri, nesillerdir isimsiz bir canavar olarak Amerika'yı dolaşıp yaşayanları avlayan kadim bir vampirdir.\n\nÇoğu vampirin aksine Serseri, gösteriş ve ünvana değer vermez, vampir yasalarını ve geleneklerini küçümser. Düzene ayak uydurmadığı için Kuzey Amerika Baronlukları'nda adı çıkmış olsa da Serseri, idamını isteyen vikontların ve kıdemli vampirlerin inadına kafasına eseni yapmaya devam ediyor...",
+  "tags": [
+   "İz Sürücü",
+   "Kana Susamış",
+   "Acımasız"
+  ],
+  "gunTag": "Tarama",
+  "heroType": "Suikastçı",
+  "weaponName": "Kızıl Pençe",
+  "weaponAttributes": [
+   "Tarama",
+   "Kısa Menzil"
+  ]
+ },
+ "hero_priest": {
+  "name": "Avcı",
+  "searchName": "Avcı",
+  "sortName": "Avcı",
+  "lore": "Aziz Benedict'in Avcıları, doğaüstü yırtıcıların yoğun olduğu bölgelere gönderilen Vatikan icazetli bir tarikattır. Sayıca az olan bu grubun hareket tarzı gözlemlemek, teşhis etmek ve yok etmektir. Metodiktirler, milimetrik hareket ederler ve topluluklarına karşı bir tehdit sezdiklerinde son derece insafsızdırlar.<br><br>Fakat \"Aziz Benedict'in Kılıcı\" olarak bilinen bu grubun arasında bile biri diğerlerinden öne çıkar: Kutsal davası adına en ağır bedelleri gözünü kırpmadan ödeyebilecek kadar taşlaşmış bir yüreğe sahip bir adam... Bu adam, bir kez daha New York'a gönderildi.",
+  "tags": [
+   "Adanmış",
+   "Silah Uzmanı",
+   "Taktiksel"
+  ],
+  "gunTag": "Arbalet",
+  "heroType": "Nişancı",
+  "weaponName": "51:20",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Orta Menzil"
+  ]
+ },
+ "hero_frank": {
+  "name": "Victor",
+  "searchName": "Victor",
+  "sortName": "Victor",
+  "lore": "Birçok insan, tüm hayatını gerçekte kim olduğunu anlamaya çalışarak geçirir. Victor için bu varoluşsal soru; morg masasında kendisini kimin, neden ve kimden yarattığına dair hiçbir fikri olmadan uyanmasıyla daha da karmaşıklaşır.\n\nŞimdi, kendisini en ufak şekilde bile tanımlayabilecek birini bulma umuduyla şehrin beş bölgesini arşınlıyor.",
+  "tags": [
+   "Beni",
+   "Asla",
+   "Öldüremezsin"
+  ],
+  "gunTag": "Tabanca",
+  "heroType": "Kavgacı",
+  "weaponName": "Memento Mori",
+  "weaponAttributes": [
+   "Orta Menzil",
+   "Atış"
+  ]
+ },
+ "hero_bookworm": {
+  "name": "Paige",
+  "searchName": "Paige",
+  "lore": "Bir sahafın kızı olan Paige, nezaketin, sihrin ve hikâyelerin değer gördüğü sevgi dolu bir evde büyüdü. Ancak Paige, ailesinin değerlerini doğal bir şekilde benimsemiş olsa da küçük kardeşi Bryce için durum böyle olmadı.\n\nAsi bir genç olan Bryce, yalnızca ailesinin bu sevimli havalarından değil, aynı zamanda tehlikeli gördükleri sihirle uğraşmasına izin vermemelerinden de rahatsızdı. Paige, onu beladan uzak tutmak için elinden geleni yapsa da çoğu ergen gibi Bryce, ablası ona iyiliği için tavsiye vermeye çalıştıkça, ondan daha da uzaklaştı.\n\nPaige Bryce'ın neden evden atıldığını bilmiyor. Bir gün kütüphaneden döndüğünde kardeşi evde değildi ve ailesi ağlıyordu.\n\nGünler haftalara, haftalar aylara, aylar yıllara döndü. Paige büyüyüp çok başarılı bir kitap kâhini oldu. Artık şehrin beş bölgesindeki kütüphanelerde hikâyeler okuyarak geçimini sağlıyordu. Ailesi Bryce'a ne olduğu konusunda sessizliğini bozmazken, Paige'in onu bulma takıntısı giderek arttı. Kardeşine ne olduğunu öğrenecek ve hiçbir insan ya da tanrı onu durduramayacak.",
+  "tags": [
+   "Yardımsever",
+   "Koruyucu",
+   "Bilgili"
+  ],
+  "gunTag": "Atış",
+  "weaponName": "Bölüm Sonu",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Uzun Menzil"
+  ]
+ },
+ "hero_boho": {
+  "name": "Boho",
+  "searchName": "Boho",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Uzun Menzil"
+  ]
+ },
+ "hero_doorman": {
+  "name": "Kapıcı",
+  "searchName": "Kapıcı",
+  "sortName": "Kapıcı",
+  "lore": "Baroness Hotel'in mütevazı kapıcısı terbiyeli ve nazik biri olsa da göründüğünden çok daha farklı.<br><br>Kapıcı, bu düzlemdeki yaşamı sadece birkaç hafta deneyimlemeyi planlıyordu fakat New York hizmet sektöründe geçirdiği sürede insanları hoşnut eden tuhaf talepleri görmek hoşuna gitti.",
+  "tags": [
+   "Kafa Karıştırıcı",
+   "Harita Kontrolü",
+   "Akıl Oyunları"
+  ],
+  "gunTag": "Tabanca",
+  "heroType": "Mistik",
+  "weaponName": "Güleryüzlü Hizmet",
+  "weaponAttributes": [
+   "Güçlü Darbe",
+   "Orta Menzil"
+  ]
+ },
+ "hero_skyrunner": {
+  "name": "Gök Yürüyen",
+  "searchName": "Gök Yürüyen",
+  "weaponAttributes": [
+   "Hızlı Atış",
+   "Orta Menzil"
+  ]
+ },
+ "hero_swan": {
+  "name": "Kuğu",
+  "searchName": "Kuğu",
+  "weaponAttributes": [
+   "Hızlı Atış",
+   "Orta Menzil"
+  ]
+ },
+ "hero_punkgoat": {
+  "name": "Billy",
+  "searchName": "Billy",
+  "sortName": "Billy",
+  "lore": "Billy fitili ateşlenmiş bir bomba gibi, bir şeye fena halde bilenmiş. Belki polislere bilenmiştir. Belki büyü mevzuatına. Belki de merkezdeki dönercinin leş servisine. (İyi olan değil, diğeri.)<br><br>Keçi kafasının sebebini sakın sormayın.",
+  "tags": [
+   "Hergele",
+   "Kaotik",
+   "G.O.A.T."
+  ],
+  "gunTag": "Kısa Menzil",
+  "heroType": "Kavgacı",
+  "weaponName": "Biquette",
+  "weaponAttributes": [
+   "Kısa Menzil"
+  ]
+ },
+ "hero_druid": {
+  "name": "Druid",
+  "searchName": "Druid"
+ },
+ "hero_graf": {
+  "name": "Graf",
+  "searchName": "Graf",
+  "tags": [
+   "Bezdirici",
+   "Çevik",
+   "Rahatsız Edici"
+  ],
+  "gunTag": "Tabanca",
+  "weaponAttributes": [
+   "Hızlı Atış",
+   "Orta Menzil"
+  ]
+ },
+ "hero_fortuna": {
+  "name": "Fortuna",
+  "searchName": "Fortuna",
+  "tags": [
+   "Düellocu",
+   "Ayırıcı",
+   "Telekinetik"
+  ],
+  "gunTag": "Tabanca",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Orta Menzil"
+  ]
+ },
+ "hero_necro": {
+  "name": "Graves",
+  "searchName": "Graves",
+  "sortName": "Graves",
+  "lore": "Nüfuzlu savunma avukatlarının kızı olan Darcy Graves; her konuşmanın bir münazaraya, münakaşaya ya da pazarlığa dönüştüğü bir evde büyüdü. Çekilecek çile değildi. Anne babası müvekkilleriyle görüşmekten ve dava dosyalarına gömülmekten kızıyla bağ kurmaya fırsat bulamasa da ölüler onu dinlemek için her daim oradaydı.<br><br>Graves mezarlıkta vakit geçirmeyi çok severdi. Kafasını toplamak ve dertlerini sesli düşünmek için sessiz bir sığınaktı burası... Fakat günün birinde, bu tek taraflı konuşmalar değişmeye başladı.<br><br>Her şey cılız bir fısıltıyla başladı. Graves'in yakınmalarına karşılık verir gibi duran bir kadın sesiydi. Merakı uyanan genç kız bu fısıltıya kulak kabarttı ve sesin yönlendirmelerini takip ederek Van Cortlandt Parkı'na gömülmüş, içi kurşun kaplı bir kutu buldu. Çoğu lise öğrencisi toprağın altından kesik bir liç eli çıkarsa aklını oynatırdı ancak Graves kesinlikle sıradan bir genç değildi. Elin tutsaklığı sona erince liçin sesi de giderek gürleşti. Hayalet, ilmini aktarabileceği bir çırak bulmak için yıllarca beklemişti ve Graves de öğrenmeye dünden razıydı.<br><br>Acemi bir ruh çağırıcı olan Darcy; yalnızca Blackmore Akademisi'ndeki ödevleriyle değil, aynı zamanda yarım kalmış işlerini halletsin diye yardımını isteyen mezarlık ahalisinin talepleriyle de boğuşmak zorunda.",
+  "tags": [
+   "Korkunç",
+   "Alan Reddi",
+   "Ruh Çağırıcı"
+  ],
+  "gunTag": "Tabanca",
+  "heroType": "Mistik",
+  "weaponName": "Öğretmen",
+  "weaponAttributes": [
+   "Işın Silahı",
+   "Kısa Menzil"
+  ]
+ },
+ "hero_fencer": {
+  "name": "Apollo",
+  "searchName": "Apollo",
+  "lore": "Güzelliği, gelenekleri ve çatışmalarıyla bilinen Kuzey Ixia, siyasal şiddetin eksik olmadığı bir yer. Bu yüzden Apollo'ya güvenliği için eğitimine New York'ta devam edeceği söylendiğinde durumun ciddiyetini hemen anladı.<br><br>Blackmore Akademisi'ndeki hayata alışmak Apollo için hiç kolay olmadı. Güya okulu Lanetli Şehir'in en parlak, en seçkin gençleriyle dolup taşacaktı ancak birkaç istisna haricinde karşısında hırçın bir vasatlık deryasından başka bir şey yoktu. Vaktini partiler ve balolar gibi beyhude heveslerle heba etmemeyi seçen Apollo, tüm enerjisini eskrim pistine verdi ve Blackmore eskrim takımının kaptanı olarak kendini amansız antrenmanlara adadı.<br><br>Yine de günün sonunda Apollo, New York hayatının o tekdüzeliğini pek dert etmiyor. Biliyor ki vakti geldiğinde babası onu eve çağıracak, o da ailesinin ata yadigârı kılıcını kuşanmaya layık olduğunu kanıtlayacak.",
+  "tags": [
+   "Becerikli",
+   "Hareket",
+   "Üstün"
+  ],
+  "gunTag": "Tarama",
+  "heroType": "Suikastçı",
+  "weaponName": "Ixia'nın Gururu",
+  "weaponAttributes": [
+   "Orta Menzil",
+   "Atış"
+  ]
+ },
+ "hero_deadpack": {
+  "name": "Ölü Adam Danny",
+  "searchName": "Ölü Adam Danny",
+  "lore": "\"Bayanlar ve baylar, şimdi sizlere kanınızı donduracak bir sır vereceğim: Fairfax Industries olarak bizim iş güvenliği hakkında zerre fikrimiz yok. Şimdi bir de bundan ÇOK DAHA sarsıcı bir şey söyleyeyim... Bu aslında harika bir şey! Burada çalıştığım süre boyunca kurşunlandım, bıçaklandım, kazığa oturtuldum, camdan aşağı fırlatıldım, havaya uçuruldum, atomlarıma ayrıldım ve kellem uçuruldu. Hem de öyle bir iki kere de değil, tam dörtzilyon kere. Doğru duydunuz, kafam o kadar çok defa kesildi ki sayısını belirtebilmek için uydurma bir kelime kullanmak zorunda kaldım.<br><br>Fakat kendimi mecazi, kimi zaman da düpedüz kelimenin tam anlamıyla cehennemin dibine sokuyorsam bir sebebi var. Çünkü işlerin nasıl sarpa sarabileceğini sadece DÜŞÜNMEK yetmez, nasıl sarpa sardığını bizzat BİLMEK zorundayız.<br><br>Birazdan tanıklık edeceğiniz gösteri son derece tehlikelidir. Bu yüzden arkanıza yaslanın. Koruyucu gözlüklerinizi takın. Fairfax Industries ve Kimera Model 1'in sizlere iftiharla sunduğu uçuş mucizesine şahitlik edin.\"<br><br><span class=\"italics\">-Danny'nin Askerî Teknoloji Fuarı'ndaki açılış konuşmasına ait bu metin dökümü, Fairfax Industries tarafından temin edilmiştir</span>",
+  "tags": [
+   "Pervasız",
+   "Yüksekten Uçan",
+   "Patlatıcı"
+  ],
+  "heroType": "Nişancı",
+  "weaponName": "Barış Getiren Kimera",
+  "weaponAttributes": [
+   "Hızlı Atış",
+   "Orta Menzil"
+  ]
+ },
+ "hero_familiar": {
+  "name": "Rem",
+  "searchName": "Rem",
+  "lore": "Rüyalar âleminden bu boyuta kazara sızmış kaçak bir yolcu olan Rem, kendini hiç uyumayan bu şehirde mahsur kalmış hâlde buldu. Merakına yenik düşen Rem ve ona kol kanat geren dostları, eve dönüş yolunu ararken New York'un beş bölgesinde dolaşırken görüldü.<br><br>Olur da bir gün iş çıkışı Mavi hatla evinize dönerken içiniz geçerse belki de lanetli şehrin en yeni sakiniyle çoktan karşılaşmış olabilirsiniz.",
+  "tags": [
+   "Yardımsever",
+   "Minik",
+   "zZzzZ"
+  ],
+  "weaponName": "Silah Hasarı",
+  "weaponAttributes": [
+   "Hızlı Atış",
+   "Orta Menzil"
+  ]
+ },
+ "hero_werewolf": {
+  "name": "Silver",
+  "searchName": "Silver",
+  "sortName": "Silver",
+  "lore": "Lilah Silver iflah olmaz. İçkinin dibine vurur, sigaranın birini söndürüp diğerini yakar, özel hayatına ise hiç girmemek en hayırlısıdır. Gelgelelim bunca kusuruna rağmen Silver, adını namlı bir ödül avcısı olarak duyurmayı bildi. Her ne kadar elde ettiği başarıları yalnızca eşsiz önsezilerine bağlamak istese de kurtkadın oluşunun da iş gördüğü su götürmez bir gerçek.",
+  "tags": [
+   "Vahşi",
+   "Dağınık",
+   "Dönüşüm"
+  ],
+  "gunTag": "Uzun Menzil",
+  "heroType": "Kavgacı",
+  "weaponName": "Köpek Tüyü",
+  "weaponAttributes": [
+   "Tarama",
+   "Orta Menzil"
+  ]
+ },
+ "hero_unicorn": {
+  "name": "Celeste",
+  "searchName": "Celeste",
+  "lore": "Sihir dolu bir dünyada bile nadir ve sıra dışı olan bazı şeyler vardır. Bu durumda bir tek boynuzlu at ne yapabilir ki? Cümle âleme kendini gösterip boynuzunun peşine düşecek kaçak avcılara davetiye mi çıkarsın? Yoksa Coney Island karnavalındaki bir gösteri çadırında, insanların onu kostümlü bir maskottan ibaret göreceği o kalabalığın ortasında mı saklansın?<br><br>\"Göz Kamaştırıcı Celeste\", yıllar içinde Coney Island'ın popüler cazibelerinden biri hâline geldi. Tezahüratlarla coşan seyircilerin alkışları güzeldi elbette fakat onu her sabah hayata bağlayan asıl şey, bu gösteri dünyasında edindiği sıcak ailesiydi:<br><br>Deniz Kızı Keruba.<br><br>Şapşal Lenny.<br><br>Tavuk Kanadı.<br><br>Ted.<br><br>Bunlar onun can ciğerleriydi. Bu yüzden içlerinden birinin kumar borcunu kapatabilmek adına ruhunun bir parçasını rehin verdiğini öğrendiğinde Celeste, gölgelerden çıkma zamanının geldiğini biliyordu. Onun ruhunu geri almak için ne gerekiyorsa yapmalıydı. Gücünü Koruyuculara açık etmek büyük bir risk miydi? Kesinlikle. Ama bu, yarının meselesiydi... Ailesininse yardıma tam da bugün ihtiyacı vardı.",
+  "tags": [
+   "Şovmen",
+   "Oyunbozan",
+   "Göz Kamaştırıcı"
+  ],
+  "gunTag": "Hızlı Atış",
+  "heroType": "Mistik",
+  "weaponName": "Karnaval Hayatı",
+  "weaponAttributes": [
+   "Orta Menzil",
+   "Atış",
+   "Sekme"
+  ]
+ },
+ "hero_opera": {
+  "name": "Opera",
+  "searchName": "Opera",
+  "weaponName": "Opera Silahı"
+ },
+ "hero_testhero": {
+  "searchName": "Kaliko",
+  "tags": [
+   "Oyunbaz",
+   "Ele Avuca Sığmaz",
+   "Anlık Hasar"
+  ],
+  "gunTag": "Tarama",
+  "heroType": "Suikastçı",
+  "weaponAttributes": [
+   "Tarama",
+   "Kısa Menzil"
+  ]
+ },
+ "hero_ratking": {
+  "name": "Fare Kral",
+  "searchName": "Fare Kral",
+  "lore": "New York Warrens'ın efsanevi hükümdarı Fare Kral; tebaasından boy, kuvvet ve hırs açısından sivrilir. Yer altında saklanmaktan bıkan kral, New York caddelerini gezen haşere ilaçlama arabalarından (ya da farelerin deyimiyle insan ölüm ekiplerinden) korkmadan tebaasıyla birlikte yeryüzünde yürüyebilecekleri bir geleceğe dair şu cesur hayalini dile getirdi.<br><br>1. Adım: Long Island'ı ele geçirmek<br>2. Adım: Long Island'ı Farenya'nın yeni hükümdar ulusu ilan etmek<br>3. Adım: Yeni fare ütopyasından ayrılmamakta direten her insanı infaz etmek<br><br>Ancak bu plan ne kadar sağlam olsa da farelerin kralı, işini şansa bırakmak istemedi. Bu yüzden de tasarısını güvenceye almak için koruyucuyu çağırmaya karar verdi.",
+  "tags": [
+   "Kavgacı",
+   "Soylu",
+   "Kararlı"
+  ],
+  "gunTag": "Tarama",
+  "heroType": "Kavgacı",
+  "weaponName": "Hükümdar Fermanı",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Tarama"
+  ]
+ },
+ "hero_chessmaster": {
+  "name": "Solomon",
+  "searchName": "Solomon",
+  "lore": "Her şeyin baş döndürücü bir hızla aktığı bu dünyada Solomon, durup çevresine kulak vermekten gayet memnun. İçtenliği ve iyi öğütleriyle tanınan Solomon; kendini turistlerin, suçluların ve sanayi devlerinin karşısında satranç masasında otururken bulmuştur. Fakat rakibi kim olursa olsun Solomon hiç istifini bozmaz. Çünkü onun için satranç, bir oyundan çok daha fazlasıdır. Satranç, herkesi eşitleyen bir güçtür. Hayatın her kesiminden insanla adil bir zeminde bağ kurmasının yoludur.",
+  "tags": [
+   "Stratejist",
+   "Odaklı",
+   "Şah Mat"
+  ],
+  "gunTag": "Atış",
+  "heroType": "Mistik",
+  "weaponName": "Alehin'in Silahı",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Uzun Menzil"
+  ]
+ },
+ "hero_artist": {
+  "name": "Violet",
+  "searchName": "Violet",
+  "lore": "Violet, on iki yaşındayken Lanetli Şehir'e göç etti. New York'a alışmak belirli bir kültür şokunu beraberinde getirse de şehrin o baş döndürücü ışıltısına kapılması uzun sürmedi.   Kendini sanata adayan Violet'ın bu tutkusu, onu çoğu akranının fersah fersah ötesinde başarılara taşıdı.<br><br>Önce, sanat okuluna tam burslu girdi.<br><br>Ardından üçüncü sınıftayken MOMA'nın genç sanatçıları taçlandıran prestijli etkinliği \"Cüretkârlar Galerisi\"ne kabul edildi.<br><br>Nereden bakılırsa bakılsın yaşına göre harikalar yaratıyordu ancak bir fiyasko olarak ölüp gitme korkusunu, içini kemiren o varoluşsal dehşeti bir türlü söküp atamadı. Güzel sanatlar dünyasında ticari başarının yalnızca iyi olmaktan ibaret olmadığını çok iyi biliyor. Mesele harika olmak bile değil. Asıl mesele doğru zamanda, doğru kişi tarafından fark edilmek.  İşte bu yüzden gözünü Ritüel'e dikti. Kendi yeteneğini allayıp pullamak için değil, dünyaya neler yapabileceğini kanıtlayacak fırsatı yakalayabilmek için.",
+  "tags": [
+   "Hırslı",
+   "Çevik",
+   "Yaratıcı"
+  ],
+  "gunTag": "Atış",
+  "heroType": "Mistik",
+  "weaponName": "Yaratıcı Çözümler",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Uzun Menzil"
+  ]
+ },
+ "hero_nurse": {
+  "name": "Hemşire Harrow",
+  "searchName": "Hemşire Harrow",
+  "lore": "Marble Hill Musallat Koğuşu'nun saygıdeğer demirbaşlarından Hemşire Harrow, tüm hayatını doğaüstü musallatın yarattığı korkularla savaşmaya adamıştır. Şefkâti, haşinliği ve soğukkanlı pragmatizmi karakterinde bir araya getiren Harrow; bazı hastaları tarafından bir azize olarak anılırken bazıları tarafındansa zalim bir gardiyan olarak görülür. Muhtemelen ikisi de doğru.<br><br>Ancak akli dengesi yerinde olan her insan Harrow'un, hastalarının acısını neden ve nasıl sağlık çantasında tuttuğunu sorgulasa da tedavi yöntemlerinin sonuçları karşısında ağızlarını açıp tek kelime edemezler. Tabii ne kadar acımasız olsalar da...",
+  "tags": [
+   "Katı",
+   "Korkutucu",
+   "Kurtarıcı"
+  ],
+  "gunTag": "Atış",
+  "weaponName": "Mavi Kod",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Uzun Menzil"
+  ]
+ },
+ "hero_baba": {
+  "name": "Nene",
+  "searchName": "Nene",
+  "lore": "Lanetli Şehir'in birçok sakininin, hayatlarının bir noktasında deneyimlemeyi umduğu birkaç şey vardır.<br><br>Bir Broadway gösterisi izlemek.<br>Noel sezonunda Rockefeller Center'da buz pateni yapmak.<br>Bir de Central Park'taki Güvercin Hanımı tarafından azarlanmak.<br><br>Çünkü Nene, parktaki ruh güvercinlerini besleyen yaşlı bir kadından çok daha fazlasıdır. O, şehrin değişmezidir. New York şehrinin efsanelerine işlenmiş bir doğa kuvvetidir. Yağmur çamur dinlemeden son 50 yıl boyunca her gün aynı bankta oturduğu doğru mu? Belki. Gerçekten Soho Cadılar Meclisi'nin lideri mi? Kim bilebilir. Ancak kesin olan bir şey var. O bir New Yorklu ve bir avuç turistin güç peşinde koşturup durarak Manhattan'ı yerle yeksan etmesini öylece oturup izlemeyecek.",
+  "tags": [
+   "Kıkır Kıkır",
+   "Boncuk Boncuk",
+   "Nazarlı"
+  ],
+  "gunTag": "Ağır Silah",
+  "heroType": "Mistik",
+  "weaponName": "Bunko Gecesi Özel Seti",
+  "weaponAttributes": [
+   "Seri Atış",
+   "Uzun Menzil"
+  ]
+ }
+}

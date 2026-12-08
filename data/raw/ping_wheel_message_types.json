@@ -1,0 +1,11 @@
+{
+ "generic_data_type": "CitadelPingWheelMessagesVDATA_t",
+ "m_mapPingMessages": {
+  "CITADEL_PING_WHEEL_POSTGAME": [
+   "Good Game (Post Game) - All Chat",
+   "Good Job (Post Game) - All Chat",
+   "Thanks (Post Game) - All Chat",
+   "Well Played (Post Game) - All Chat"
+  ]
+ }
+}

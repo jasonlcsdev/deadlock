@@ -1,0 +1,6330 @@
+{
+ "upgrade_clip_size": {
+  "name": "Caricatore esteso",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Munizioni max",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di munizioni max"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   }
+  }
+ },
+ "upgrade_non_player_bonus": {
+  "name": "Cartucce anti-mostro",
+  "labels": {
+   "NonPlayerBonusWeaponPower": {
+    "label": "Danni da arma vs PNG",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma vs PNG"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   },
+   "NonPlayerBulletResist": {
+    "label": "Resistenza balistica vs PNG",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica vs PNG"
+   }
+  }
+ },
+ "upgrade_non_player_bonus_sacrifice": {
+  "name": "Sacrificio cultista",
+  "desc": "Prendi di mira un PNG nemico e lo consumi per <span class=\"highlight\">{s:BonusSoulsPct}% di anime bonus</span>, conferendo un potente buff di lunga durata.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "Danni da arma vs PNG",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma vs PNG"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   },
+   "NonPlayerBulletResist": {
+    "label": "Resistenza balistica vs PNG",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica vs PNG"
+   },
+   "BonusSoulsPct": {
+    "label": "Anime bonus",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di anime bonus"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "BonusAbilityCharges": {
+    "label": "Cariche bonus per le abilità",
+    "prefix": "{s:sign}",
+    "postvalue": "cariche bonus per le abilità"
+   },
+   "TechRangeMultiplier": {
+    "label": "Gittata delle abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di gittata delle abilità"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Raggio",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di raggio"
+   }
+  }
+ },
+ "upgrade_chain_lightning": {
+  "name": "Pallottole Tesla",
+  "desc": "Le tue pallottole hanno una probabilità di <span class=\"highlight\">fulminare</span> il tuo bersaglio. La <span class=\"highlight\">scossa</span> salterà su un nemico vicino.",
+  "labels": {
+   "ProcCooldown": {
+    "label": "Frequenza max",
+    "postfix": " s",
+    "postvalue": "di frequenza max"
+   },
+   "DamagePerChain": {
+    "label": "Danni da shock",
+    "postvalue": "danni da shock"
+   },
+   "BonusPerChain": {
+    "label": "Danni da rimbalzo",
+    "postvalue": "danni da rimbalzo"
+   },
+   "ChainRadius": {
+    "label": "Raggio del rimbalzo",
+    "postfix": " m",
+    "postvalue": "di raggio del rimbalzo"
+   },
+   "ProcChance": {
+    "label": "Probabilità di attivazione",
+    "postfix": "%",
+    "postvalue": "di probabilità di attivazione"
+   },
+   "ChainCount": {
+    "label": "Rimbalzi max",
+    "postvalue": "rimbalzi max"
+   }
+  }
+ },
+ "upgrade_capacitor": {
+  "name": "Condensatore",
+  "desc": "Lanci un proiettile che infligge <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'} danni spirituali</span>, applica un forte rallentamento che svanisce nel tempo, <span class=\"highlight\">impedisce l'uso della stamina</span> e <span class=\"highlight\">silenzia</span> gli <span class=\"highlight\">oggetti e le abilità basati sul movimento</span>.",
+  "sections": {
+   "upgrade_chain_lightning_desc": "Le tue pallottole hanno una probabilità di <span class=\"highlight\">fulminare</span> il tuo bersaglio. La <span class=\"highlight\">scossa</span> salterà su un nemico vicino.",
+   "upgrade_capacitor_desc": "Lanci un proiettile che infligge <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'} danni spirituali</span>, applica un forte rallentamento che svanisce nel tempo, <span class=\"highlight\">impedisce l'uso della stamina</span> e <span class=\"highlight\">silenzia</span> gli <span class=\"highlight\">oggetti e le abilità basati sul movimento</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "ProcCooldown": {
+    "label": "Frequenza max",
+    "postfix": " s",
+    "postvalue": "di frequenza max"
+   },
+   "DamagePerChain": {
+    "label": "Danni da shock",
+    "postvalue": "danni da shock"
+   },
+   "BonusPerChain": {
+    "label": "Danni da rimbalzo",
+    "postvalue": "danni da rimbalzo"
+   },
+   "ChainRadius": {
+    "label": "Raggio del rimbalzo",
+    "postfix": " m",
+    "postvalue": "di raggio del rimbalzo"
+   },
+   "ProcChance": {
+    "label": "Probabilità di attivazione",
+    "postfix": "%",
+    "postvalue": "di probabilità di attivazione"
+   },
+   "ChainCount": {
+    "label": "Rimbalzi max",
+    "postvalue": "rimbalzi max"
+   },
+   "Damage": {
+    "label": "Danni",
+    "postvalue": "danni"
+   },
+   "MaxSlowPercent": {
+    "label": "Velocità di movimento max",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di vel. di movimento max"
+   },
+   "SlowDuration": {
+    "label": "Durata del rallentamento",
+    "postfix": " s",
+    "postvalue": "di rallentamento"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   }
+  }
+ },
+ "upgrade_hollow_point_rounds": {
+  "name": "Punta cava",
+  "desc": "Quando sei <span class=\"highlight\">sopra {s:LifeThreshold}% di salute</span>, infliggi <span class=\"highlight\">danni da arma</span> aggiuntivi e le tue pallottole riducono la <span class=\"highlight\">resistenza balistica</span> del nemico.",
+  "labels": {
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "BulletArmorReduction": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "DebuffDuration": {
+    "label": "Durata debuff",
+    "postfix": " s",
+    "postvalue": "di durata debuff"
+   }
+  }
+ },
+ "upgrade_pristine_emblem": {
+  "name": "Fuoco d'apertura",
+  "desc": "I tuoi attacchi infliggono <span class=\"highlight\">danni da arma</span> aggiuntivi contro i <span class=\"highlight\">nemici con più di {s:EnemyLifeThreshold}% di salute</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "EnemyLifeThreshold": {
+    "postfix": "%"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Velocità balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di velocità balistica"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "BaseAttackDamagePercentBonus": {
+    "label": "Danni da arma",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   }
+  }
+ },
+ "upgrade_high_velocity_mag": {
+  "name": "Cartucce ad alta velocità",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Velocità balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di velocità balistica"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   }
+  }
+ },
+ "upgrade_lifestrike_gauntlets": {
+  "name": "Prosciug. salute corpo a corpo",
+  "desc": "Il tuo prossimo <span class=\"highlight\">attacco</span> corpo a corpo <span class=\"highlight\">ti guarisce</span>. <span class=\"diminish\"><br><br>Questa guarigione è efficace per il {s:NonHeroHealPct}% contro i non eroi. <br>Il tempo di ricarica è {s:LightMeleeCooldownMult} volte più lungo per i colpi corpo a corpo leggeri.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Danni corpo a corpo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni corpo a corpo"
+   },
+   "LifestrikeHeal": {
+    "label": "Guarigione (colpi corpo a corpo)",
+    "postvalue": "di guarigione (colpi corpo a corpo)"
+   }
+  }
+ },
+ "upgrade_melee_rebuttal": {
+  "name": "Obiezione",
+  "desc": "Con una <span class=\"highlight\">parata</span> riuscita contro un eroe nemico <span class=\"highlight\">guarisci</span> dei danni bloccati dalla parata e li restituisci al bersaglio, inoltre ottieni temporaneamente <span class=\"highlight\">danni</span> aumentati.",
+  "labels": {
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "ParryCooldownReduction": {
+    "label": "Tempo di ricarica della parata",
+    "prefix": "-",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica della parata"
+   },
+   "BuffDuration": {
+    "label": "Durata buff",
+    "postfix": " s",
+    "postvalue": "di durata buff"
+   },
+   "BonusDamagePercent": {
+    "label": "Danni bonus",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni bonus"
+   },
+   "ParrySuccessHealPercentage": {
+    "label": "Danni parati come guarigione",
+    "postfix": "%",
+    "postvalue": "di danni parati come guarigione"
+   },
+   "MeleeResistPercent": {
+    "label": "Resistenza corpo a corpo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza corpo a corpo"
+   }
+  }
+ },
+ "upgrade_counterspell": {
+  "name": "Contro-incantesimo",
+  "desc": "La tua prossima parata <span class=\"highlight\">ti protegge dai danni e dagli effetti delle abilità e degli oggetti nemici</span>. Con una parata spirituale andata a buon fine, ottieni {g:citadel_inline_attribute:'Heal'}, {g:citadel_inline_attribute:'MoveSpeed'} e {g:citadel_inline_attribute:'Spirit'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "SpiritPower": {
+    "label": "Potere spirituale",
+    "prefix": "+",
+    "postvalue": "di potere spirituale"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "BuffDuration": {
+    "label": "Durata buff",
+    "postfix": " s",
+    "postvalue": "di durata buff"
+   },
+   "SpellParryDuration": {
+    "label": "Durata della parata spirituale",
+    "postfix": " s",
+    "postvalue": "di durata della parata spirituale"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "SpiritPowerInnate": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "HealOnSuccess": {
+    "label": "Guarigione",
+    "postvalue": "di guarigione"
+   }
+  }
+ },
+ "upgrade_weighted_shots": {
+  "name": "Spari ponderati",
+  "desc": "I tuoi proiettili causano un <span class=\"highlight\">rallentamento del movimento</span> ai nemici.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "StatusResistancePercent": {
+    "label": "Resistenza ai debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza ai debuff"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Recupero della stamina",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di recupero della stamina"
+   },
+   "SlowPercent": {
+    "label": "Velocità di movimento",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di velocità di movimento"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Distanza dello scatto",
+    "postfix": "%",
+    "postvalue": "di distanza dello scatto"
+   },
+   "SlowDuration": {
+    "label": "Durata del rallentamento",
+    "postfix": " s",
+    "postvalue": "di rallentamento"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   }
+  }
+ },
+ "upgrade_close_range": {
+  "name": "Tiro ravvicinato",
+  "desc": "Infliggi <span class=\"highlight\">danni da arma</span> aggiuntivi quando sei a <span class=\"highlight\">distanza ravvicinata</span> dal tuo bersaglio.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Distanza massima",
+    "postfix": " m",
+    "postvalue": "di distanza massima"
+   },
+   "MeleeResistPercent": {
+    "label": "Resistenza corpo a corpo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza corpo a corpo"
+   }
+  }
+ },
+ "upgrade_long_range": {
+  "name": "Lungo raggio",
+  "desc": "Infliggi <span class=\"highlight\">danni da arma</span> aggiuntivi quando sei <span class=\"highlight\">oltre una distanza minima</span> dal tuo bersaglio.",
+  "labels": {
+   "LongRangeBonusWeaponPower": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "Distanza min",
+    "postfix": " m",
+    "postvalue": "di distanza min"
+   },
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   },
+   "BonusAttackRangePercent": {
+    "label": "Distanza di attenuazione dei danni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di distanza di attenuazione dei danni"
+   }
+  }
+ },
+ "upgrade_slowing_bullets": {
+  "name": "Pallottole rallentanti",
+  "desc": "Le tue pallottole causano un <span class=\"highlight\">rallentamento del movimento</span> ai nemici.",
+  "labels": {
+   "SlowPercent": {
+    "label": "Velocità di movimento",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di velocità di movimento"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Distanza dello scatto",
+    "postfix": "%",
+    "postvalue": "di distanza dello scatto"
+   },
+   "SlowDuration": {
+    "label": "Durata del rallentamento",
+    "postfix": " s",
+    "postvalue": "di rallentamento"
+   }
+  }
+ },
+ "upgrade_inhibitor": {
+  "name": "Inibitore",
+  "desc": "Le tue pallottole si accumulano per ridurre i <span class=\"highlight\">danni inflitti</span> dal bersaglio e applicano una <span class=\"highlight\">riduzione della guarigione</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "DebuffDuration": {
+    "label": "Durata debuff",
+    "postfix": " s",
+    "postvalue": "di durata debuff"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Penalità per danni",
+    "postfix": "%",
+    "postvalue": "di penalità per danni"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Guarigione ricevuta",
+    "postfix": "%",
+    "postvalue": "di guarigione ricevuta"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Guarigione ricevuta",
+    "postfix": "%",
+    "postvalue": "di guarigione ricevuta"
+   }
+  }
+ },
+ "upgrade_tech_defense_shredders": {
+  "name": "Trita-spirito",
+  "desc": "Le tue pallottole applicano un debuff che riduce la <span class=\"highlight\">resistenza spirituale</span> del bersaglio e conferisce a te e ai tuoi alleati <span class=\"highlight\">prosciugamento della salute spirituale</span> contro di esso.",
+  "labels": {
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "DebuffDuration": {
+    "label": "Durata debuff",
+    "postfix": " s",
+    "postvalue": "di durata debuff"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Prosciug. salute spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di prosciug. salute spirituale"
+   }
+  }
+ },
+ "upgrade_dps_aura": {
+  "name": "Aura eroica",
+  "desc": "Conferisce <span class=\"highlight\">resistenza balistica</span> alle unità amiche vicine.",
+  "sections": {
+   "upgrade_dps_aura_desc": "Conferisce <span class=\"highlight\">resistenza balistica</span> alle unità amiche vicine.",
+   "upgrade_dps_aura_active_desc": "Conferisce <span class=\"highlight\">{g:citadel_inline_attribute:'MoveSpeed'}</span> e <span class=\"highlight\">{g:citadel_inline_attribute:'FireRate'}</span> a te e agli alleati vicini. <span class=\"highlight\">Gli scagnozzi</span> ricevono un valore doppio."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "Radius": {
+    "label": "Raggio",
+    "postfix": " m",
+    "postvalue": "di raggio"
+   },
+   "ActiveRadius": {
+    "label": "Raggio attivo",
+    "postfix": " m",
+    "postvalue": "di raggio attivo"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   }
+  }
+ },
+ "upgrade_targeted_silence": {
+  "name": "Onda del silenzio",
+  "desc": "Lanci un proiettile che si espande, <span class=\"highlight\">silenzia</span> i nemici per un breve periodo e infligge danni da impatto. <br><br><span class=\"diminish\">Il silenziamento non interrompe la canalizzazione delle abilità.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "Damage": {
+    "label": "Danni",
+    "postvalue": "danni"
+   }
+  }
+ },
+ "upgrade_proc_silence": {
+  "name": "Silenziatore",
+  "desc": "Le tue pallottole causano un <span class=\"highlight\">silenziamento</span>. Le vittime sono immuni per <span class=\"highlight\">{s:ImmunityDuration} s</span> dopo la scadenza del silenziamento.",
+  "sections": {
+   "upgrade_proc_silence_debuff_desc": "Le tue pallottole riducono i <span class=\"highlight\">danni spirituali inflitti</span> dal bersaglio.",
+   "upgrade_proc_silence_desc": "Le tue pallottole causano un <span class=\"highlight\">silenziamento</span>. Le vittime sono immuni per <span class=\"highlight\">{s:ImmunityDuration} s</span> dopo la scadenza del silenziamento."
+  },
+  "labels": {
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "TechDamageReduction": {
+    "label": "Riduzione dei danni spirituali",
+    "postfix": "%",
+    "postvalue": "di riduzione dei danni spirituali"
+   },
+   "SilenceDuration": {
+    "label": "Durata del silenziamento",
+    "postfix": " s",
+    "postvalue": "di durata silenziamento"
+   },
+   "DebuffDuration": {
+    "label": "Durata debuff",
+    "postfix": " s",
+    "postvalue": "di durata debuff"
+   },
+   "ImmunityDuration": {
+    "label": "Durata dell'immunità",
+    "postfix": " s",
+    "postvalue": "di durata dell'immunità"
+   }
+  }
+ },
+ "upgrade_berserker": {
+  "name": "Furia",
+  "desc": "I tuoi <span class=\"highlight\">danni da arma</span> aumentano man mano che continui a subire danni.",
+  "labels": {
+   "DamageDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "DamageToStack": {
+    "label": "Danni subiti per istanza",
+    "postvalue": "danni subiti per istanza"
+   },
+   "WeaponPowerPerStack": {
+    "label": "Danni da arma per istanza",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma per istanza"
+   },
+   "MaxStacks": {
+    "label": "Istanze max",
+    "postvalue": "istanze max"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   }
+  }
+ },
+ "upgrade_fervor": {
+  "name": "Frenesia",
+  "desc": "Mentre sei <span class=\"highlight\">al di sotto di {s:LowHealthThreshold}% di salute</span>, ottieni statistiche bonus per un certo periodo e i debuff esistenti su di te sono ridotti.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "LowHealthThreshold": {
+    "label": "Soglia di salute",
+    "postfix": "%",
+    "postvalue": "di soglia di salute"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "BulletLifestealPercent": {
+    "label": "Prosciugamento balistico salute",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di prosciug. balistico salute"
+   },
+   "FervorMovespeed": {
+    "label": "Velocità di movimento",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "FervorFireRate": {
+    "label": "Cadenza di fuoco",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "FervorStatusResistancePercent": {
+    "label": "Resistenza ai debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza ai debuff"
+   }
+  }
+ },
+ "upgrade_siphon_bullets": {
+  "name": "Pallottole drenanti",
+  "desc": "I tuoi proiettili <span class=\"highlight\">prosciugano temporaneamente la salute max</span> dei nemici. I nemici riacquistano la salute rubata allo scadere del debuff.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "MaxStacks": {
+    "label": "Istanze max",
+    "postvalue": "istanze max"
+   },
+   "StealDuration": {
+    "label": "Durata del prosciugamento",
+    "postfix": " s",
+    "postvalue": "di durata del prosciugamento"
+   },
+   "ProcCooldown": {
+    "label": "Frequenza max",
+    "postfix": " s",
+    "postvalue": "di frequenza max"
+   },
+   "HealthStealPctHero": {
+    "label": "Prosciug. salute max",
+    "postfix": "%",
+    "postvalue": "di prosciug. salute max"
+   }
+  }
+ },
+ "upgrade_headshot_booster": {
+  "name": "Amp. colpi alla testa",
+  "desc": "Il tuo prossimo <span class=\"highlight\">colpo alla testa</span> contro un eroe nemico infligge {g:citadel_inline_attribute:'BonusWeaponDamage'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Danni bonus per colpo alla testa",
+    "prefix": "{s:sign}",
+    "postvalue": "danni bonus per colpo alla testa"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "ProcChance": {
+    "label": "Probabilità di attivazione",
+    "postfix": "%",
+    "postvalue": "di probabilità di attivazione"
+   }
+  }
+ },
+ "upgrade_headshot_booster2": {
+  "name": "Colpo alla testa sfiancante",
+  "desc": "Sferrare un <span class=\"highlight\">colpo alla testa</span> riduce la loro <span class=\"highlight\">resistenza balistica</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "BulletResistReduction": {
+    "label": "Resistenza balistica",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "DebuffDuration": {
+    "label": "Durata debuff",
+    "postfix": " s",
+    "postvalue": "di durata debuff"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_sharpshooter": {
+  "name": "Tiratore scelto",
+  "desc": "Infliggi <span class=\"highlight\">danni da arma</span> aggiuntivi quando ti trovi <span class=\"highlight\">oltre una distanza minima</span> dal tuo bersaglio.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "LongRangeBonusWeaponPower": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "Distanza min",
+    "postfix": " m",
+    "postvalue": "di distanza min"
+   },
+   "BonusAttackRangePercent": {
+    "label": "Distanza di attenuazione dei danni",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di distanza di attenuazione dei danni"
+   },
+   "BonusZoomPercent": {
+    "label": "Zoom dell'arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di zoom dell'arma"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Velocità balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di velocità balistica"
+   }
+  }
+ },
+ "upgrade_headhunter": {
+  "name": "Cacciatore di teste",
+  "desc": "Se il tuo prossimo <span class=\"highlight\">colpo alla testa</span> contro un eroe nemico infligge {g:citadel_inline_attribute:'BonusWeaponDamage'}, applichi una {g:citadel_inline_attribute:'Heal'} a te stesso e guadagni brevemente {g:citadel_inline_attribute:'BonusMoveSpeed'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Danni bonus per colpo alla testa",
+    "prefix": "{s:sign}",
+    "postvalue": "danni bonus per colpo alla testa"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "HealPercentPerHeadshot": {
+    "label": "Guarigione per colpo alla testa",
+    "postfix": "%",
+    "postvalue": "di guarigione per colpo alla testa"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Durata della velocità di movimento",
+    "postfix": " s",
+    "postvalue": "di durata della velocità di movimento"
+   },
+   "ProcChance": {
+    "label": "Probabilità di attivazione",
+    "postfix": "%",
+    "postvalue": "di probabilità di attivazione"
+   }
+  }
+ },
+ "upgrade_spellslinger_headshots": {
+  "name": "Lacera-spirito",
+  "desc": "Le tue pallottole applicano un debuff che riduce la <span class=\"highlight\">resistenza spirituale</span> del bersaglio e conferisce a te e ai tuoi alleati <span class=\"highlight\">prosciugamento della salute spirituale</span> contro di esso.",
+  "sections": {
+   "upgrade_spellslinger_headshots_part1_desc": "Le tue pallottole applicano un debuff che riduce la <span class=\"highlight\">resistenza spirituale</span> del bersaglio e conferisce a te e ai tuoi alleati <span class=\"highlight\">prosciugamento della salute spirituale</span> contro di esso.",
+   "upgrade_spellslinger_headshots_part2_desc": "I <span class=\"highlight\">colpi alla testa</span> contro un bersaglio ne riducono ulteriormente la <span class=\"highlight\">resistenza spirituale</span>."
+  },
+  "labels": {
+   "ProcCooldown": {
+    "label": "Frequenza max",
+    "postfix": " s",
+    "postvalue": "di frequenza max"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "MaxStacks": {
+    "label": "Istanze max",
+    "postvalue": "istanze max"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Prosciug. salute spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di prosciug. salute spirituale"
+   },
+   "MagicResistReduction": {
+    "label": "Resistenza spirituale con colpi alla testa",
+    "postfix": "%",
+    "postvalue": "di resist. spirituale con colpi alla testa"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "DebuffDuration": {
+    "label": "Durata debuff",
+    "postfix": " s",
+    "postvalue": "di durata debuff"
+   }
+  }
+ },
+ "upgrade_banshee_slugs": {
+  "name": "Colpo alla testa invalidante",
+  "desc": "Sferrare un <span class=\"highlight\">colpo alla testa</span> ridurrà la sua <span class=\"highlight\">resistenza balistica, resistenza spirituale e guarigione ricevuta</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "BulletResistReduction": {
+    "label": "Resistenza balistica",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "MagicResistReduction": {
+    "label": "Resistenza spirituale",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Guarigione ricevuta",
+    "postfix": "%",
+    "postvalue": "di guarigione ricevuta"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Guarigione ricevuta",
+    "postfix": "%",
+    "postvalue": "di guarigione ricevuta"
+   },
+   "DebuffDuration": {
+    "label": "Durata debuff",
+    "postfix": " s",
+    "postvalue": "di durata debuff"
+   }
+  }
+ },
+ "upgrade_crackshot": {
+  "name": "Sparo mistico",
+  "desc": "La tua prossima pallottola infligge {g:citadel_inline_attribute:'SpiritDamage'} bonus.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "Radius": {
+    "label": "Raggio",
+    "postfix": " m",
+    "postvalue": "di raggio"
+   },
+   "ProcChance": {
+    "label": "Probabilità di attivazione",
+    "postfix": "%",
+    "postvalue": "di probabilità di attivazione"
+   },
+   "ProcCooldown": {
+    "label": "Frequenza max",
+    "postfix": " s",
+    "postvalue": "di frequenza max"
+   },
+   "ProcBonusMagicDamage": {
+    "label": "Danni spirituali",
+    "prefix": "{s:sign}",
+    "postvalue": "danni spirituali"
+   },
+   "SpiritPower": {
+    "label": "Potere spirituale",
+    "prefix": "+",
+    "postvalue": "di potere spirituale"
+   }
+  }
+ },
+ "upgrade_critshot": {
+  "name": "Colpo di fortuna",
+  "desc": "Le tue pallottole hanno la possibilità di essere potenziate, così da infliggere <span class=\"highlight\">danni da arma bonus</span> quando vanno a segno.<br><span class=\"diminish\">I danni bonus non possono essere critici.</span>",
+  "labels": {
+   "Radius": {
+    "label": "Raggio",
+    "postfix": " m",
+    "postvalue": "di raggio"
+   },
+   "ProcChance": {
+    "label": "Probabilità di attivazione",
+    "postfix": "%",
+    "postvalue": "di probabilità di attivazione"
+   },
+   "CritDamagePercent": {
+    "label": "Danni da arma bonus",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di danni da arma bonus"
+   },
+   "BonusClipSizePercent": {
+    "label": "Munizioni max",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di munizioni max"
+   }
+  }
+ },
+ "upgrade_close_quarter_combat": {
+  "name": "Bruciapelo",
+  "desc": "Quando sei <span class=\"highlight\">a distanza ravvicinata</span> dal tuo bersaglio, i tuoi <span class=\"highlight\">danni da arma</span> aumentano e le tue pallottole <span class=\"highlight\">riducono la velocità di movimento</span>.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "SlowPercent": {
+    "label": "Velocità di movimento",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di velocità di movimento"
+   },
+   "SlowDuration": {
+    "label": "Durata del rallentamento",
+    "postfix": " s",
+    "postvalue": "di rallentamento"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Distanza massima",
+    "postfix": " m",
+    "postvalue": "di distanza massima"
+   },
+   "MeleeResistPercent": {
+    "label": "Resistenza corpo a corpo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza corpo a corpo"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_toxic_bullets": {
+  "name": "Pallottole tossiche",
+  "desc": "Le tue pallottole causano il <span class=\"highlight\">sanguinamento</span> dei nemici, facendo sì che perdano una <span class=\"highlight\">percentuale</span> della loro <span class=\"highlight\">salute max</span> nel tempo. Riduce anche la <span class=\"highlight\">guarigione ricevuta</span> dal bersaglio sanguinante.",
+  "labels": {
+   "DotHealthPercent": {
+    "label": "Danni da sanguinamento",
+    "postfix": "% danni al secondo",
+    "postvalue": "di danni da sanguinamento"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Guarigione ricevuta",
+    "postfix": "%",
+    "postvalue": "di guarigione ricevuta"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Guarigione ricevuta",
+    "postfix": "%",
+    "postvalue": "di guarigione ricevuta"
+   }
+  }
+ },
+ "upgrade_ricochet": {
+  "name": "Rimbalzo",
+  "desc": "Le tue pallottole <span class=\"highlight\">rimbalzano</span> sui nemici vicini al bersaglio, <span class=\"highlight\">applicando eventuali modificatori</span> e <span class=\"highlight\">infliggendo una percentuale dei danni originali.</span>",
+  "labels": {
+   "RicochetDamagePercent": {
+    "label": "Danni da rimbalzo",
+    "postfix": "%",
+    "postvalue": "danni da rimbalzo"
+   },
+   "RicochetRadius": {
+    "label": "Gittata del rimbalzo",
+    "postfix": " m",
+    "postvalue": "di gittata del rimbalzo"
+   },
+   "RicochetTargets": {
+    "label": "Bersagli del rimbalzo",
+    "postvalue": "bersagli del rimbalzo"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   }
+  }
+ },
+ "upgrade_health": {
+  "name": "Salute extra",
+  "labels": {
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_vampire": {
+  "name": "Prosciug. balistico salute",
+  "labels": {
+   "BulletLifestealPercent": {
+    "label": "Prosciugamento balistico salute",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di prosciug. balistico salute"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   }
+  }
+ },
+ "upgrade_debuff_reducer": {
+  "name": "Riduttore debuff",
+  "desc": "Riduce la <span class=\"highlight\">durata</span> di tutti gli effetti negativi applicati su di te.",
+  "labels": {
+   "StatusResistancePercent": {
+    "label": "Resistenza ai debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza ai debuff"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_reduce_debuff_duration": {
+  "name": "Dissipatore di magie",
+  "desc": "<span class=\"highlight\">Elimina tutti gli effetti negativi non della ultimate</span> attualmente applicati su di te. Se vengono rimossi degli effetti, <span class=\"highlight\">guarisci</span> e ottieni <span class=\"highlight\">velocità di movimento bonus</span>. <br>Non può essere usata mentre hai subito uno <span class=\"highlight\">stordimento</span> o stai <span class=\"highlight\">dormendo</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "BuffDuration": {
+    "label": "Durata buff",
+    "postfix": " s",
+    "postvalue": "di durata buff"
+   },
+   "HealOnActivate": {
+    "label": "Guarigione",
+    "postvalue": "di guarigione"
+   }
+  }
+ },
+ "upgrade_tech_purge": {
+  "name": "Resilienza spirituale",
+  "desc": "Quando il livello di salute è inferiore a <span class=\"highlight\">{s:HealthThreshold}%</span>, ottieni resistenza spirituale aggiuntiva.",
+  "labels": {
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   }
+  }
+ },
+ "upgrade_improved_bullet_armor": {
+  "name": "Resilienza balistica",
+  "desc": "Quando il livello di salute è inferiore a <span class=\"highlight\">{s:HealthThreshold}%</span>, ottieni <span class=\"highlight\">resistenza balistica</span> aggiuntiva.",
+  "labels": {
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   }
+  }
+ },
+ "upgrade_metal_skin": {
+  "name": "Pelle metallica",
+  "desc": "Diventi <span class=\"highlight\">immune alle pallottole</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "ActiveMoveSpeedPenalty": {
+    "label": "Penalità velocità di mov. attiva",
+    "postfix": " m/s",
+    "postvalue": "di penalità velocità di mov. attiva"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Distanza dello scatto",
+    "postfix": "%",
+    "postvalue": "di distanza dello scatto"
+   },
+   "GravityScale": {
+    "label": "Scala di gravità",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di scala di gravità"
+   }
+  }
+ },
+ "upgrade_healing_booster": {
+  "name": "Potenziatore di guarigione",
+  "desc": "Aumenta l'efficacia della tua <span class=\"highlight\">guarigione</span>.",
+  "labels": {
+   "HealAmpCastPercent": {
+    "label": "Guarigione concessa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di guarigione concessa"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   }
+  }
+ },
+ "upgrade_chonky": {
+  "name": "Forza d'animo",
+  "desc": "Dopo non aver subito danni per un certo periodo, ottieni rigenerazione della salute.",
+  "sections": {
+   "upgrade_chonky_desc": "Dopo non aver subito danni per un certo periodo, ottieni rigenerazione della salute.",
+   "upgrade_chonky_high_health_passive_desc": "Quando sei <span class=\"highlight\">sopra il {s:HealthThreshold}% di salute</span>, ottieni <span class=\"highlight\">velocità di movimento</span> bonus."
+  },
+  "labels": {
+   "RestoreDelay": {
+    "label": "Ritardo del recupero",
+    "prefix": "{s:sign}",
+    "postfix": " s",
+    "postvalue": "di ritardo del recupero"
+   },
+   "HealLifePercentOutOfCombat": {
+    "label": "Rigenerazione della salute max",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di rigen. salute max"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_damage_recycler": {
+  "name": "Sanguisuga",
+  "desc": "Riduce l'effetto della <span class=\"highlight\">riduzione della guarigione</span> applicata dal nemico.",
+  "labels": {
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Prosciug. salute spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di prosciug. salute spirituale"
+   },
+   "BulletLifestealPercent": {
+    "label": "Prosciugamento balistico salute",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di prosciug. balistico salute"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_sprint_booster": {
+  "name": "Stivali da corsa",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   }
+  }
+ },
+ "upgrade_trophy_collector": {
+  "name": "Collezionista di trofei",
+  "desc": "Ogni volta che metti a segno un <span class=\"highlight\">assist o un'uccisione</span>, ottieni <span class=\"highlight\">sprint</span>, <span class=\"highlight\">gittata delle abilità</span> e <span class=\"highlight\">generazione passiva di anime</span>. Questo effetto si accumula e persiste anche dopo la morte.",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   },
+   "StackingBonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   },
+   "StackingTechRangeMultiplier": {
+    "label": "Gittata delle abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di gittata delle abilità"
+   },
+   "StackingGoldPerMinute": {
+    "label": "Anime al minuto",
+    "postvalue": "anime al minuto"
+   },
+   "MaxStacks": {
+    "label": "Istanze max",
+    "postvalue": "istanze max"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "Danni da arma vs PNG",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma vs PNG"
+   }
+  }
+ },
+ "upgrade_cardio_calibrator": {
+  "name": "Velocità persistente",
+  "desc": "Riduce l'effetto del <span class=\"highlight\">rallentamento del movimento</span> provocato dai nemici.",
+  "labels": {
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "SlowResistancePercent": {
+    "label": "Resistenza al rallentamento",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza al rallentamento"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   }
+  }
+ },
+ "upgrade_superior_stamina": {
+  "name": "Destrezza totale",
+  "desc": "Consente un uso aggiuntivo di <span class=\"highlight\">salto aereo</span> o <span class=\"highlight\">scatto aereo</span> prima dell'atterraggio.",
+  "labels": {
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "di stamina"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Recupero della stamina",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di recupero della stamina"
+   },
+   "AirMoveIncreasePercent": {
+    "label": "Distanza del salto/scatto aereo",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di distanza del salto/scatto aereo"
+   }
+  }
+ },
+ "upgrade_rapid_rounds": {
+  "name": "Cartucce rapide",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   }
+  }
+ },
+ "upgrade_improved_stamina": {
+  "name": "Stamina extra",
+  "labels": {
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "di stamina"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Recupero della stamina",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di recupero della stamina"
+   }
+  }
+ },
+ "upgrade_bullet_armor_reduction_aura": {
+  "name": "Aura del cacciatore",
+  "desc": "Riduce la <span class=\"highlight\">resistenza balistica e la cadenza di fuoco</span> dei nemici vicini. Se c'è un solo eroe nemico vicino, questo <span class=\"highlight\">effetto è raddoppiato</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "Radius": {
+    "label": "Raggio",
+    "postfix": " m",
+    "postvalue": "di raggio"
+   },
+   "BulletArmorReduction": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "FireRateSlow": {
+    "label": "Cadenza di fuoco",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   }
+  }
+ },
+ "upgrade_grit": {
+  "name": "Tenacia",
+  "desc": "Ottieni una <span class=\"highlight\">barriera</span> per un breve periodo.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "CombatBarrier": {
+    "label": "Barriera",
+    "postvalue": "di barriera"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   },
+   "BarrierDuration": {
+    "label": "Durata della barriera",
+    "postfix": " s",
+    "postvalue": "di durata della barriera"
+   }
+  }
+ },
+ "upgrade_weapon_shielding": {
+  "name": "Protezione balistica",
+  "desc": "Ottieni una <span class=\"highlight\">barriera</span> ogni volta che subisci {g:citadel_inline_attribute:'WeaponDamage'} significativi da eroi nemici in un breve periodo di tempo.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "DamageWindow": {
+    "label": "Intervallo di tempo",
+    "postfix": " s",
+    "postvalue": "di intervallo di tempo"
+   },
+   "DamageThreshold": {
+    "label": "Soglia dei danni",
+    "postvalue": "di soglia dei danni"
+   },
+   "CombatBarrier": {
+    "label": "Barriera",
+    "postvalue": "di barriera"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   },
+   "BarrierDuration": {
+    "label": "Durata della barriera",
+    "postfix": " s",
+    "postvalue": "di durata della barriera"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   }
+  }
+ },
+ "upgrade_spirit_bubble": {
+  "name": "Protezione spirituale",
+  "desc": "Ottieni una <span class=\"highlight\">barriera</span> ogni volta che subisci {g:citadel_inline_attribute:'SpiritDamage'} significativi da eroi nemici in un breve periodo di tempo.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "DamageWindow": {
+    "label": "Intervallo di tempo",
+    "postfix": " s",
+    "postvalue": "di intervallo di tempo"
+   },
+   "DamageThreshold": {
+    "label": "Soglia dei danni",
+    "postvalue": "di soglia dei danni"
+   },
+   "CombatBarrier": {
+    "label": "Barriera",
+    "postvalue": "di barriera"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   },
+   "BarrierDuration": {
+    "label": "Durata della barriera",
+    "postfix": " s",
+    "postvalue": "di durata della barriera"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   }
+  }
+ },
+ "upgrade_regenerating_bullet_shield": {
+  "name": "Giubbotto da battaglia",
+  "desc": "Mentre sei <span class=\"highlight\">sopra {s:LifeThreshold}% di salute</span>, ottieni <span class=\"highlight\">{g:citadel_inline_attribute:'WeaponDamage'}</span> e <span class=\"highlight\">{g:citadel_inline_attribute:'BonusFireRate'}</span>.",
+  "labels": {
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   }
+  }
+ },
+ "upgrade_magic_shield": {
+  "name": "Emblema dell'incantatore",
+  "desc": "Mentre sei <span class=\"highlight\">sopra {s:LifeThreshold}% di salute</span>, ottieni <span class=\"highlight\">{g:citadel_inline_attribute:'Spirit'}</span> bonus e <span class=\"highlight\">riduzione del tempo di ricarica</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "CooldownReduction": {
+    "label": "Riduzione tempo di ricarica abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di riduzione tempo di ricarica abilità"
+   }
+  }
+ },
+ "upgrade_improved_spirit": {
+  "name": "Spirito extra",
+  "labels": {
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   }
+  }
+ },
+ "upgrade_mystic_regeneration": {
+  "name": "Rigenerazione mistica",
+  "desc": "Infliggere {g:citadel_inline_attribute:'SpiritDamage'} agli eroi nemici ti conferisce {g:citadel_inline_attribute:'Regen'} bonus. Si accumula quando infliggi danni a eroi diversi.",
+  "labels": {
+   "Regeneration": {
+    "label": "Rigenerazione",
+    "postfix": " PS/s",
+    "postvalue": "di rigenerazione"
+   },
+   "RegenerationDuration": {
+    "label": "Durata della rigenerazione",
+    "postfix": " s",
+    "postvalue": "di durata della rigenerazione"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_soaring_spirit": {
+  "name": "Spirito migliorato",
+  "labels": {
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   }
+  }
+ },
+ "upgrade_tech_overflow": {
+  "name": "Traboccamento spirituale",
+  "desc": "Ottieni <span class=\"highlight\">cadenza di fuoco</span>, <span class=\"highlight\">potere spirituale</span> e <span class=\"highlight\">prosciugamento della salute spirituale</span> bonus quando <span class=\"highlight\">carichi l'effetto</span> sparando agli eroi.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Prosciug. salute spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di prosciug. salute spirituale"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "BonusSpirit": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "BonusSpiritLifesteal": {
+    "label": "Prosciug. salute spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di prosciug. salute spirituale"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Durata dell'abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di durata delle abilità"
+   }
+  }
+ },
+ "upgrade_return_fire": {
+  "name": "Fuoco di risposta",
+  "desc": "<span class=\"highlight\">Spari automaticamente una pallottola</span> verso qualsiasi aggressore che ti danneggia con le sue abilità o armi.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "BulletDamageReflectedPct": {
+    "label": "Danni balistici restituiti",
+    "postfix": "%",
+    "postvalue": "di danni balistici restituiti"
+   },
+   "SpiritDamageReflectedPct": {
+    "label": "Danni spirituali restituiti",
+    "postfix": "%",
+    "postvalue": "di danni spirituali restituiti"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   }
+  }
+ },
+ "upgrade_tech_range": {
+  "name": "Espansione maggiore",
+  "desc": "Aumenta la <span class=\"highlight\">gittata</span> e il <span class=\"highlight\">raggio d'effetto</span> delle tue abilità e dei tuoi oggetti.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Gittata delle abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di gittata delle abilità"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Raggio",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di raggio"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   }
+  }
+ },
+ "upgrade_magic_reach": {
+  "name": "Espansione mistica",
+  "desc": "Infondi un'abilità per aumentarne la <span class=\"highlight\">gittata</span> e il <span class=\"highlight\">raggio d'effetto</span>.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Gittata delle abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di gittata delle abilità"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Raggio",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di raggio"
+   }
+  }
+ },
+ "upgrade_extra_charge": {
+  "name": "Carica extra",
+  "labels": {
+   "BonusAbilityCharges": {
+    "label": "Cariche bonus per le abilità",
+    "prefix": "{s:sign}",
+    "postvalue": "cariche bonus per le abilità"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Potere spirituale bonus per abilità con cariche",
+    "prefix": "+",
+    "postvalue": "di potere spirituale bonus per abilità con cariche"
+   }
+  }
+ },
+ "upgrade_health_stealing_magic": {
+  "name": "Prosciug. salute spirituale",
+  "labels": {
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Prosciug. salute spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di prosciug. salute spirituale"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_bullet_resist_shredder": {
+  "name": "Spirito perforante",
+  "desc": "Riduci la <span class=\"highlight\">resistenza balistica</span> dei nemici quando infliggi {g:citadel_inline_attribute:'SpiritDamage'}.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "BulletArmorReduction": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   }
+  }
+ },
+ "upgrade_mystic_reverb": {
+  "name": "Riverbero mistico",
+  "desc": "Infondi un'abilità con <span class=\"highlight\">prosciugamento della salute</span> e per applicare <span class=\"highlight\">rallentamento</span> a un bersaglio colpito e infliggi una <span class=\"highlight\">percentuale aggiuntiva dei danni inflitti</span> ai nemici attorno al bersaglio dopo un breve ritardo.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "TechDamagePercent": {
+    "postvalue": "di danni"
+   },
+   "DelayDuration": {
+    "postvalue": "di durata del ritardo"
+   },
+   "Radius": {
+    "label": "Raggio",
+    "postfix": " m",
+    "postvalue": "di raggio"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Prosciug. salute spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di prosciug. salute spirituale"
+   },
+   "ImbueAbilityLifesteal": {
+    "label": "Prosciugamento della salute infuso",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di prosciugamento della salute infuso"
+   },
+   "MovementSpeedSlow": {
+    "label": "Velocità di movimento",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di velocità di movimento"
+   },
+   "MaxHealthDamage": {
+    "label": "Danni bonus in base ai PS attuali",
+    "postfix": "%",
+    "postvalue": "danni bonus in base ai PS attuali"
+   }
+  }
+ },
+ "upgrade_magic_burst": {
+  "name": "Esplosione mistica",
+  "desc": "Nel tempo si carica di {g:citadel_inline_attribute:'BonusSpiritDamage'}, facendo sì che le abilità che infliggono più di <span class=\"highlight\">{s:MinimumDamage}</span> danni infliggano danni aggiuntivi.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "Damage": {
+    "label": "Danni bonus",
+    "postvalue": "danni bonus"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Tempo di carica",
+    "postfix": " s",
+    "postvalue": "di tempo di carica"
+   }
+  }
+ },
+ "upgrade_magic_shock": {
+  "name": "Anticarro",
+  "desc": "Nel tempo si carica di {g:citadel_inline_attribute:'BonusSpiritDamage'}, facendo sì che le abilità che infliggono più di <span class=\"highlight\">{s:MinimumDamage}</span> danni infliggano danni aggiuntivi. <span class=\"highlight\">Ignora la resistenza spirituale.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "CurrentHealthDamage": {
+    "label": "Danni bonus in base ai PS attuali",
+    "postfix": "%",
+    "postvalue": "danni bonus in base ai PS attuali"
+   },
+   "Damage": {
+    "label": "Danni",
+    "postvalue": "danni"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Tempo di carica",
+    "postfix": " s",
+    "postvalue": "di tempo di carica"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_magic_vulnerability": {
+  "name": "Vulnerabilità mistica",
+  "desc": "Quando un nemico subisce {g:citadel_inline_attribute:'SpiritDamage'}, la sua {g:citadel_inline_attribute:'SpiritResist'} si riduce.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   }
+  }
+ },
+ "upgrade_healbane": {
+  "name": "Flagella-cure",
+  "desc": "I tuoi {g:citadel_inline_attribute:'SpiritDamage'} riducono la <span class=\"highlight\">guarigione ricevuta</span> dal nemico. Se un eroe nemico muore sotto questo effetto, ricevi una guarigione notevole.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Guarigione ricevuta",
+    "postfix": "%",
+    "postvalue": "di guarigione ricevuta"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Guarigione ricevuta",
+    "postfix": "%",
+    "postvalue": "di guarigione ricevuta"
+   },
+   "HealOnKill": {
+    "label": "Guarigione per eroe ucciso",
+    "postvalue": "di guarigione per eroe ucciso"
+   }
+  }
+ },
+ "upgrade_magic_slow": {
+  "name": "Rallentamento mistico",
+  "desc": "Quando il bersaglio subisce {g:citadel_inline_attribute:'SpiritDamage'}, la sua <span class=\"highlight\">velocità di movimento</span> viene ridotta.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "MovementSpeedSlow": {
+    "label": "Velocità di movimento",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di velocità di movimento"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Distanza dello scatto",
+    "postfix": "%",
+    "postvalue": "di distanza dello scatto"
+   },
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_escalating_exposure": {
+  "name": "Esposizione crescente",
+  "desc": "Infliggere {g:citadel_inline_attribute:'SpiritDamage'} applica un'istanza di <span class=\"highlight\">amplificazione spirituale</span> che aumenta i {g:citadel_inline_attribute:'SpiritDamage'} che infliggi al bersaglio.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "ProcCooldown": {
+    "label": "Frequenza max per bersaglio",
+    "postfix": " s",
+    "postvalue": "di frequenza max per bersaglio"
+   },
+   "MagicIncreasePerStack": {
+    "label": "Ampl. spirituale per istanza",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di ampl. spirituale per istanza"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "MaxStacks": {
+    "label": "Istanze max",
+    "postvalue": "istanze max"
+   },
+   "TechArmorDamageReduction": {
+    "label": "Resistenza spirituale ai danni spirituali",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale ai danni spirituali"
+   }
+  }
+ },
+ "upgrade_rapid_recharge": {
+  "name": "Ricarica rapida",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Riduzione tempo tra cariche",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di riduzione tempo tra cariche"
+   },
+   "BonusAbilityCharges": {
+    "label": "Cariche bonus per le abilità",
+    "prefix": "{s:sign}",
+    "postvalue": "cariche bonus per le abilità"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Riduzione tempo di ricarica abilità caricate",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di riduzione tempo di ricarica abilità caricate"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Potere spirituale bonus per abilità con cariche",
+    "prefix": "+",
+    "postvalue": "di potere spirituale bonus per abilità con cariche"
+   }
+  }
+ },
+ "upgrade_omnicharge_pendant": {
+  "name": "Sigillo dell'omnicarica",
+  "desc": "Infondi qualsiasi abilità attiva non ultimate con <span class=\"highlight\">cariche bonus per le abilità</span>. Le abilità già caricate ricevono cariche bonus aggiuntive.",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Riduzione tempo tra cariche",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di riduzione tempo tra cariche"
+   },
+   "BonusAbilityCharges": {
+    "label": "Abilità con cariche",
+    "prefix": "{s:sign}",
+    "postvalue": "abilità con cariche"
+   },
+   "BonusAbilityChargesNonCharge": {
+    "label": "Abilità senza cariche",
+    "prefix": "{s:sign}",
+    "postvalue": "abilità senza cariche"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Riduzione tempo di ricarica abilità caricate",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di riduzione tempo di ricarica abilità caricate"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Potere spirituale bonus per abilità con cariche",
+    "prefix": "+",
+    "postvalue": "di potere spirituale bonus per abilità con cariche"
+   }
+  }
+ },
+ "upgrade_magic_tempo": {
+  "name": "Tempo di ricarica compresso",
+  "desc": "Infondi un'abilità per ridurne il <span class=\"highlight\">tempo di ricarica</span>.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Riduzione tempo di ricarica abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di riduzione tempo di ricarica abilità"
+   }
+  }
+ },
+ "upgrade_cooldown_reduction": {
+  "name": "Ricarica suprema",
+  "desc": "Riduce il <span class=\"highlight\">tempo di ricarica</span> delle tue abilità.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Riduzione tempo di ricarica abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di riduzione tempo di ricarica abilità"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   }
+  }
+ },
+ "upgrade_transcendent_cooldown": {
+  "name": "Tempo di ricarica trascendentale",
+  "desc": "Riduce il <span class=\"highlight\">tempo di ricarica</span> delle tue abilità e dei tuoi oggetti.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Riduzione tempo di ricarica abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di riduzione tempo di ricarica abilità"
+   },
+   "ItemCooldownReduction": {
+    "label": "Riduzione tempo di ricarica oggetti",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di riduz. tempo di ricarica oggetti"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   }
+  }
+ },
+ "upgrade_containment": {
+  "name": "Anatema rallentante",
+  "desc": "<span class=\"highlight\">Rallenta il movimento</span> del bersaglio nemico. Inoltre ne <span class=\"highlight\">silenzia</span> gli <span class=\"highlight\">oggetti e le abilità basati sul movimento</span>.<br><span class=\"diminish\">Aumenta la gravità del bersaglio.<br>Non ha effetto sull'uso della stamina del bersaglio.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "SlowPercent": {
+    "label": "Velocità di movimento",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di velocità di movimento"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Distanza dello scatto",
+    "postfix": "%",
+    "postvalue": "di distanza dello scatto"
+   },
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   }
+  }
+ },
+ "upgrade_spirit_sap": {
+  "name": "Avvizza-spirito",
+  "desc": "Prendi di mira un nemico per <span class=\"highlight\">ridurne la resistenza spirituale</span> e il <span class=\"highlight\">potere spirituale</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "MagicResistReduction": {
+    "label": "Resistenza spirituale",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "TechPowerReduction": {
+    "label": "Potere spirituale",
+    "postvalue": "di potere spirituale"
+   }
+  }
+ },
+ "upgrade_focus_lens": {
+  "name": "Lente focale",
+  "desc": "Bersagli un nemico per <span class=\"highlight\">silenziarlo</span>. Una parte di <span class=\"highlight\">tutti i danni inflitti</span> durante il silenziamento viene applicata al bersaglio alla fine del silenziamento.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "PercentDamage": {
+    "label": "Danni al termine",
+    "postfix": "%",
+    "postvalue": "di danni al termine"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "MagicResistReduction": {
+    "label": "Resistenza spirituale",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "TechPowerReduction": {
+    "label": "Potere spirituale",
+    "postvalue": "di potere spirituale"
+   },
+   "ResistReductionDuration": {
+    "label": "Durata riduzione resistenza",
+    "postfix": " s",
+    "postvalue": "di riduzione della resistenza"
+   }
+  }
+ },
+ "upgrade_withering_whip": {
+  "name": "Canna arrugginita",
+  "desc": "Bersagli un nemico per ridurne la <span class=\"highlight\">cadenza di fuoco</span> e la <span class=\"highlight\">resistenza balistica</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "Damage": {
+    "label": "Danni",
+    "postvalue": "danni"
+   },
+   "FireRateSlow": {
+    "label": "Cadenza di fuoco",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   },
+   "BulletArmorReduction": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   }
+  }
+ },
+ "upgrade_greater_withering_whip": {
+  "name": "Anatema disarmante",
+  "desc": "<span class=\"highlight\">Disarmi</span> un bersaglio nemico e ne riduci la <span class=\"highlight\">resistenza balistica</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "BulletArmorReduction": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   }
+  }
+ },
+ "upgrade_rescue_beam": {
+  "name": "Raggio di soccorso",
+  "desc": "<span class=\"highlight\">Guarisce</span> un eroe alleato bersaglio e te stesso per una percentuale della <span class=\"highlight\">salute max</span>. Durante la guarigione, puoi <span class=\"highlight\">attirare</span> una volta il bersaglio verso di te. Può essere usata su di sé.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityChannelTime": {
+    "label": "Durata canalizzazione",
+    "postfix": " s",
+    "postvalue": "di canalizzazione"
+   },
+   "HealPercentAmount": {
+    "label": "Guarigione",
+    "postfix": "%",
+    "postvalue": "di guarigione"
+   },
+   "HealInterval": {
+    "label": "Intervallo di guarigione",
+    "postfix": " s",
+    "postvalue": "di intervallo di guarigione"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   },
+   "SelfModifier": {
+    "postfix": "%"
+   },
+   "TechRangeMultiplier": {
+    "label": "Gittata delle abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di gittata delle abilità"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Raggio",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di raggio"
+   }
+  }
+ },
+ "upgrade_rupture": {
+  "name": "Decadimento",
+  "desc": "Infliggi <span class=\"highlight\">danni nel tempo</span> a un bersaglio, infliggendo danni in base alla sua salute attuale.<br>I danni inflitti da Decadimento non sono letali e non attivano gli oggetti.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Guarigione ricevuta",
+    "postfix": "%",
+    "postvalue": "di guarigione ricevuta"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Guarigione ricevuta",
+    "postfix": "%",
+    "postvalue": "di guarigione ricevuta"
+   },
+   "DotHealthPercent": {
+    "label": "Danni da sanguinamento",
+    "postfix": "% danni al secondo",
+    "postvalue": "di danni da sanguinamento"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_discord": {
+  "name": "Flagello",
+  "desc": "Applichi <span class=\"highlight\">resistenza spirituale</span>, <span class=\"highlight\">resistenza ai debuff</span> e un'aura su un bersaglio amico che infligge <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'} danni spirituali</span> ai nemici proporzionalmente alla loro salute massima. I debuff già presenti sul bersaglio vengono ridotti.<br>Può essere usata su se stessi.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "MaxHealthPercentAsDPS": {
+    "label": "Salute max al secondo",
+    "postfix": "%",
+    "postvalue": "di salute max al secondo"
+   },
+   "AuraRadius": {
+    "label": "Raggio dell'aura",
+    "postfix": " m",
+    "postvalue": "di raggio dell'aura"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "CombatBarrier": {
+    "label": "Barriera",
+    "postvalue": "di barriera"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "StatusResistancePercent": {
+    "label": "Resistenza ai debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza ai debuff"
+   }
+  }
+ },
+ "upgrade_target_stun": {
+  "name": "K.O.",
+  "desc": "Applichi <span class=\"highlight\">stordimento</span> dopo <span class=\"highlight\">{s:StunDelay} s</span>. La durata dello stordimento aumenta contro i bersagli <span class=\"highlight\">in aria</span>.<br><br><span class=\"diminish\">Aumenta la gravità del bersaglio per la durata dello stordimento.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "StunDelay": {
+    "label": "Ritardo dello stordimento",
+    "postfix": " s",
+    "postvalue": "di ritardo dello stordimento"
+   },
+   "StunDuration": {
+    "label": "Durata dello stordimento",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "TechRangeMultiplier": {
+    "label": "Gittata delle abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di gittata delle abilità"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Raggio",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di raggio"
+   }
+  }
+ },
+ "upgrade_phantom_strike": {
+  "name": "Colpo occulto",
+  "desc": "<span class=\"highlight\">Ti teletrasporti</span> su un bersaglio nemico e lo atterri. Infliggi <span class=\"highlight\">danni</span>, riduci la sua <span class=\"highlight\">velocità di movimento</span> e lo <span class=\"highlight\">disarmi</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "SlowPercent": {
+    "label": "Velocità di movimento",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di velocità di movimento"
+   },
+   "SlowDuration": {
+    "label": "Durata debuff",
+    "postfix": " s",
+    "postvalue": "di durata debuff"
+   },
+   "ImpactDamage": {
+    "label": "Danni da impatto",
+    "postvalue": "danni da impatto"
+   }
+  }
+ },
+ "upgrade_warp_stone": {
+  "name": "Pietra proiettante",
+  "desc": "<span class=\"highlight\">Ti teletrasporta</span> in linea retta e ti fa ottenere <span class=\"highlight\">resistenza balistica</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata del teletrasporto",
+    "postfix": " m",
+    "postvalue": "di gittata del teletrasporto"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "CasterBuffDuration": {
+    "label": "Durata buff",
+    "postfix": " s",
+    "postvalue": "di durata buff"
+   }
+  }
+ },
+ "upgrade_aoe_root": {
+  "name": "Rete vortice",
+  "desc": "Lanci una granata <span class=\"highlight\">del vuoto</span>, attirando tutti i nemici in una piccola area e applicando <span class=\"highlight\">Anatema rallentante</span>. <span class=\"diminish\"><br><br>L'uso alternativo bersaglia direttamente l'unità.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "CaptureRadius": {
+    "label": "Raggio di cattura",
+    "postfix": " m",
+    "postvalue": "di raggio di cattura"
+   },
+   "TetherDuration": {
+    "label": "Durata vincolo",
+    "postfix": " s",
+    "postvalue": "di durata vincolo"
+   },
+   "TetherRadius": {
+    "postfix": " m"
+   },
+   "SlowPercent": {
+    "label": "Velocità di movimento",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di velocità di movimento"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Distanza dello scatto",
+    "postfix": "%",
+    "postvalue": "di distanza dello scatto"
+   },
+   "TechRangeMultiplier": {
+    "label": "Gittata delle abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di gittata delle abilità"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Raggio",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di raggio"
+   },
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   }
+  }
+ },
+ "upgrade_ability_refresher": {
+  "name": "Rinnovo",
+  "desc": "<span class=\"highlight\">Azzera il tempo di ricarica</span> di tutte le tue abilità e <span class=\"highlight\">ripristina tutte le tue cariche</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   }
+  }
+ },
+ "upgrade_ability_power_shard": {
+  "name": "Frammento di eco",
+  "desc": "<span class=\"highlight\">Azzera il tempo di ricarica</span> dell'abilità non ultimate infusa.<br><br>Il tempo di ricarica di questo oggetto aumenta di una quantità pari al <span class=\"highlight\">tempo di ricarica dell'abilità infusa</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "ImbuedCooldownMultiplier": {
+    "label": "Tempo di ricarica abilità infuse",
+    "postfix": "%",
+    "postvalue": "di tempo di ricarica abilità infuse"
+   }
+  }
+ },
+ "upgrade_tech_damage_pulse": {
+  "name": "Battito del tormento",
+  "desc": "Infligge periodicamente {g:citadel_inline_attribute:'SpiritDamage'} ai due nemici più vicini.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "DamagePulseAmount": {
+    "label": "Danni da impulso",
+    "postvalue": "di danni da impulso"
+   },
+   "DamagePulseRadius": {
+    "label": "Raggio dell'impulso",
+    "postfix": " m",
+    "postvalue": "di raggio dell'impulso"
+   },
+   "MeleeResistPercent": {
+    "label": "Resistenza corpo a corpo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza corpo a corpo"
+   }
+  }
+ },
+ "upgrade_cheat_death": {
+  "name": "Inganna-morte",
+  "desc": "Quando subisci danni letali, diventi invece <span class=\"highlight\">temporaneamente immune alla morte</span> e <span class=\"highlight\">rimuovi tutti i debuff non di stordimento</span>. <br><br>Mentre sei immune alla morte, infliggi <span class=\"highlight\">danni ridotti</span> e ricevi una <span class=\"highlight\">guarigione ridotta</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "DeathImmunityDuration": {
+    "label": "Immunità alla morte",
+    "postfix": " s",
+    "postvalue": "di immunità alla morte"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "DeathImmunityDamageReduction": {
+    "label": "Riduzione dei danni",
+    "postfix": "%",
+    "postvalue": "di riduzione dei danni"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Guarigione ricevuta",
+    "postfix": "%",
+    "postvalue": "di guarigione ricevuta"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Guarigione ricevuta",
+    "postfix": "%",
+    "postvalue": "di guarigione ricevuta"
+   }
+  }
+ },
+ "upgrade_cloaking_device_active": {
+  "name": "Tessuto d'ombra",
+  "desc": "Ottieni <span class=\"highlight\">Stealth</span>. Ogni volta che subisci danni mentre sei in modalità Stealth, la tua posizione sarà rivelata brevemente.",
+  "sections": {
+   "upgrade_cloaking_device_active_desc": "Ottieni <span class=\"highlight\">Stealth</span>. Ogni volta che subisci danni mentre sei in modalità Stealth, la tua posizione sarà rivelata brevemente.",
+   "upgrade_cloaking_device_active_ambush_desc": "<br>Attaccare o usare un'abilità metterà fine alla modalità Stealth e darà inizio a un'<span class=\"highlight\">imboscata</span>, conferendoti temporaneamente <span class=\"highlight\">danni da arma</span> e <span class=\"highlight\">potere spirituale</span> bonus."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata della modalità stealth",
+    "postfix": " s",
+    "postvalue": "di durata della modalità stealth"
+   },
+   "InvisFadeToDuration": {
+    "label": "Tempo di dissolvenza",
+    "postfix": " s",
+    "postvalue": "di tempo di dissolvenza"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Vel. sprint con invisibilità",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di vel. sprint con invisibilità"
+   },
+   "SpottedRadius": {
+    "label": "Raggio di rilevamento",
+    "postfix": " m",
+    "postvalue": "di raggio di rilevamento"
+   },
+   "AmbushDuration": {
+    "label": "Durata dell'agguato",
+    "postfix": " s",
+    "postvalue": "di durata dell'agguato"
+   },
+   "AmbushBuildUpDuration": {
+    "label": "Tempo per imboscata completa",
+    "postfix": " s",
+    "postvalue": "di tempo per imboscata completa"
+   },
+   "AmbushBonusWeaponDamage": {
+    "label": "Danni da arma",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "AmbushBonusTechPower": {
+    "label": "Potere spirituale dell'agguato",
+    "prefix": "+",
+    "postvalue": "di potere spirituale dell'agguato"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   },
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   }
+  }
+ },
+ "upgrade_rocket_booster": {
+  "name": "Balzo maestoso",
+  "desc": "<span class=\"highlight\">Ti lanci</span> in alto e ottieni una <span class=\"highlight\">barriera</span>. Mentre sei in aria, puoi usare ancora l'abilità attiva per scendere più velocemente.<br><br><span class=\"diminish\">Non può essere usata per {s:InterruptCooldown} s se un eroe nemico ti attacca.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "InterruptCooldown": {
+    "label": "Interruz. tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di interruz. tempo di ricarica"
+   },
+   "AirControlPercent": {
+    "label": "Controllo aereo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di controllo aereo"
+   },
+   "AirControlPercentBarrier": {
+    "label": "Controllo aereo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di controllo aereo"
+   },
+   "SlamDownRadius": {
+    "postfix": " m"
+   },
+   "SlowPercent": {
+    "label": "Velocità di movimento",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di velocità di movimento"
+   },
+   "SlowDuration": {
+    "label": "Durata del rallentamento",
+    "postfix": " s",
+    "postvalue": "di rallentamento"
+   },
+   "CombatBarrier": {
+    "label": "Barriera",
+    "postvalue": "di barriera"
+   },
+   "BarrierDuration": {
+    "label": "Durata della barriera",
+    "postfix": " s",
+    "postvalue": "di durata della barriera"
+   }
+  }
+ },
+ "upgrade_health_nova": {
+  "name": "Nova curativa",
+  "desc": "<span class=\"highlight\">Guarisci</span> il tuo eroe e gli alleati vicini.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "TotalHealthRegen": {
+    "label": "Rigenerazione PS totali",
+    "postvalue": "di rigenerazione PS totali"
+   },
+   "RegenDuration": {
+    "label": "Durata della rigenerazione",
+    "postfix": " s",
+    "postvalue": "di durata della rigenerazione"
+   },
+   "AuraRadius": {
+    "label": "Raggio dell'aura",
+    "postfix": " m",
+    "postvalue": "di raggio dell'aura"
+   },
+   "SpiritPower": {
+    "label": "Potere spirituale",
+    "prefix": "+",
+    "postvalue": "di potere spirituale"
+   },
+   "TechRangeMultiplier": {
+    "label": "Gittata delle abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di gittata delle abilità"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Raggio",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di raggio"
+   }
+  }
+ },
+ "upgrade_restorative_locket": {
+  "name": "Medaglione rigenerante",
+  "desc": "Quando un nemico usa un'abilità entro {s:Radius} m da te, accumuli un'<span class=\"highlight\">istanza di recupero</span>. <br><br>Consuma tutte le istanze per <span class=\"highlight\">curarti</span> e recuperare <span class=\"highlight\">fino a {s:MaxStaminaRestore} di stamina</span> in base al numero di istanze che possiedi.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "Radius": {
+    "label": "Raggio",
+    "postfix": " m",
+    "postvalue": "di raggio"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "HealPerStack": {
+    "label": "Guarigione per istanza",
+    "postvalue": "di guarigione per istanza"
+   },
+   "MaxStacks": {
+    "label": "Istanze max",
+    "postvalue": "istanze max"
+   },
+   "MinStaminaRestore": {
+    "label": "Recupero stamina min",
+    "postvalue": "di recupero stamina min"
+   },
+   "MaxStaminaRestore": {
+    "label": "Recupero stamina max",
+    "postvalue": "di recupero stamina max"
+   }
+  }
+ },
+ "upgrade_health_stimpak": {
+  "name": "Rito curativo",
+  "desc": "Conferisce <span class=\"highlight\">rigenerazione</span> e <span class=\"highlight\">velocità sprint</span> al bersaglio. Viene dissipata se subisci danni da giocatori o obiettivi nemici. Può essere usata su di sé.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "TotalHealthRegen": {
+    "label": "Rigenerazione PS totali",
+    "postvalue": "di rigenerazione PS totali"
+   },
+   "RegenDuration": {
+    "label": "Durata della rigenerazione",
+    "postfix": " s",
+    "postvalue": "di durata della rigenerazione"
+   },
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   }
+  }
+ },
+ "upgrade_shrink_ray": {
+  "name": "Raggio restringente",
+  "desc": "Riduce la <span class=\"highlight\">dimensione del modello</span> e conferisce <span class=\"highlight\">velocità di movimento</span> al bersaglio. Consente l'<span class=\"highlight\">utilizzo dei tunnel</span> in questa modalità. Può essere usata su di sé.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "ShrinkDuration": {
+    "label": "Durata del restringimento",
+    "postfix": " s",
+    "postvalue": "di restringimento"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Scala del modello",
+    "postfix": "%",
+    "postvalue": "di scala del modello"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   }
+  }
+ },
+ "upgrade_infuser": {
+  "name": "Infusore",
+  "desc": "Ottieni <span class=\"highlight\">prosciugamento della salute spirituale</span> e <span class=\"highlight\">potere spirituale</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "BonusSpirit": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Prosciug. salute spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di prosciug. salute spirituale"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "AbilityLifestealPercentHeroPassive": {
+    "label": "Prosciug. salute spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di prosciug. salute spirituale"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   }
+  }
+ },
+ "upgrade_guardian_ward": {
+  "name": "Egida sentinella",
+  "desc": "Fornisci al bersaglio una <span class=\"highlight\">barriera</span> e <span class=\"highlight\">velocità di movimento</span> temporanea. <span class=\"diminish\"><br>Può essere usata su di sé.<br>Il tempo di ricarica si dimezza quando viene utilizzata su qualcun altro.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   },
+   "BuffDuration": {
+    "label": "Durata buff",
+    "postfix": " s",
+    "postvalue": "di durata buff"
+   },
+   "GuardianWardCombatBarrier": {
+    "label": "Barriera",
+    "postvalue": "di barriera"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "TechRangeMultiplier": {
+    "label": "Gittata delle abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di gittata delle abilità"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Raggio",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di raggio"
+   }
+  }
+ },
+ "upgrade_divine_barrier": {
+  "name": "Barriera divina",
+  "desc": "<span class=\"highlight\">Rimuovi dal bersaglio tutti i debuff non di stordimento</span> e gli conferisci una <span class=\"highlight\">barriera</span> e <span class=\"highlight\">velocità di movimento</span> aumentata. <span class=\"diminish\"><br>Può essere usata su di sé. Il tempo di ricarica si dimezza quando viene utilizzata su qualcun altro.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   },
+   "BuffDuration": {
+    "label": "Durata buff",
+    "postfix": " s",
+    "postvalue": "di durata buff"
+   },
+   "CombatBarrier": {
+    "label": "Barriera",
+    "postvalue": "di barriera"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "TechRangeMultiplier": {
+    "label": "Gittata delle abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di gittata delle abilità"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Raggio",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di raggio"
+   }
+  }
+ },
+ "upgrade_thermal_detonator": {
+  "name": "Fuoco alchemico",
+  "desc": "Lanci una fialetta che esplode al contatto, creando un'area che infligge {g:citadel_inline_attribute:'SpiritDamage'} <span class=\"highlight\">al secondo</span> crescenti e riduce la <span class=\"highlight\">resistenza balistica</span> dei nemici.<br><br>Infligge {s:NonHeroReductionPercent}% di danni in meno ai non eroi.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "DPS": {
+    "label": "Danni al secondo",
+    "postvalue": "danni al secondo"
+   },
+   "DPSMax": {
+    "label": "Danni al secondo max",
+    "postvalue": "danni al secondo max"
+   },
+   "Radius": {
+    "label": "Raggio",
+    "postfix": " m",
+    "postvalue": "di raggio"
+   },
+   "BulletArmorReduction": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "SpiritPower": {
+    "label": "Potere spirituale",
+    "prefix": "+",
+    "postvalue": "di potere spirituale"
+   }
+  }
+ },
+ "upgrade_blood_tribute": {
+  "name": "Tributo di sangue",
+  "desc": "Attiva/disattiva: sacrifica continuamente la salute per migliorare {g:citadel_inline_attribute:'FireRate'}, <span class=\"highlight\">resistenza ai debuff</span> e <span class=\"highlight\">velocità di movimento</span>.",
+  "labels": {
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "HealthDrainedPerSecond": {
+    "label": "Prosciugamento della salute",
+    "postfix": "/s",
+    "postvalue": "di prosciugamento della salute"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "StatusResistancePercent": {
+    "label": "Resistenza ai debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza ai debuff"
+   },
+   "InnateStatusResistancePercent": {
+    "label": "Resistenza ai debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza ai debuff"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   }
+  }
+ },
+ "upgrade_fleetfoot_boots": {
+  "name": "Pieveloce",
+  "desc": "Rimuove la riduzione della <span class=\"highlight\">velocità di movimento</span> mentre spari.",
+  "sections": {
+   "upgrade_fleetfoot_boots_passive_desc": "Rimuove la riduzione della <span class=\"highlight\">velocità di movimento</span> mentre spari.",
+   "upgrade_fleetfoot_boots_active_desc": "Ottieni <span class=\"highlight\">velocità di movimento</span> e <span class=\"highlight\">resistenza al rallentamento</span> bonus."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "SlideScale": {
+    "label": "Distanza della scivolata",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di distanza della scivolata"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "SlowResistancePercent": {
+    "label": "Resistenza al rallentamento",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza al rallentamento"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   }
+  }
+ },
+ "upgrade_kinetic_sash": {
+  "name": "Scatto cinetico",
+  "desc": "Quando esegui un <span class=\"highlight\">salto con scatto</span> ottieni <span class=\"highlight\">cadenza di fuoco</span> e <span class=\"highlight\">munizioni</span> bonus fino alla prossima ricarica. Dura fino a {s:AbilityDuration} s.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "BonusClipSize": {
+    "label": "Munizioni temporanee",
+    "prefix": "{s:sign}",
+    "postvalue": "munizioni temporanee"
+   },
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "di stamina"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Recupero della stamina",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di recupero della stamina"
+   }
+  }
+ },
+ "upgrade_arcane_surge": {
+  "name": "Sbalzo arcano",
+  "desc": "Dopo aver eseguito un <span class=\"highlight\">salto con scatto</span>, l'<span class=\"highlight\">abilità successiva che usi</span> entro {s:ArcaneSurgeWindow} s avrà <span class=\"highlight\">gittata, durata</span> e <span class=\"highlight\">potere spirituale</span> bonus.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Finestra di utilizzo",
+    "postfix": " s",
+    "postvalue": "di finestra di utilizzo"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Durata dell'abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di durata delle abilità"
+   },
+   "SpiritPower": {
+    "label": "Potere spirituale",
+    "prefix": "+",
+    "postvalue": "di potere spirituale"
+   },
+   "TechRadiusMultiplierBuff": {
+    "label": "Raggio",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di raggio"
+   },
+   "TechRangeMultiplierBuff": {
+    "label": "Gittata delle abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di gittata delle abilità"
+   },
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "di stamina"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Recupero della stamina",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di recupero della stamina"
+   }
+  }
+ },
+ "upgrade_unstoppable": {
+  "name": "Inarrestabile",
+  "desc": "Sopprimi temporaneamente gli <span class=\"highlight\">effetti negativi</span> e diventi <span class=\"highlight\">immune</span> a <span class=\"highlight\">stordimento, silenziamento, sonno, radicamento e disarmo</span>. <br>Non può essere utilizzata mentre hai subito uno <span class=\"highlight\">stordimento</span> o <span class=\"highlight\">stai dormendo</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "StatusResistancePercent": {
+    "label": "Resistenza ai debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza ai debuff"
+   }
+  }
+ },
+ "upgrade_colossus": {
+  "name": "Colosso",
+  "desc": "Aumenti <span class=\"highlight\">le tue dimensioni</span>, aumentando la tua {g:citadel_inline_attribute:'BulletResist'}, {g:citadel_inline_attribute:'SpiritResist'} e i tuoi {g:citadel_inline_attribute:'MeleeDamage'}. <br><br>I nemici vicini subiscono {g:citadel_inline_attribute:'Slow'} e la loro <span class=\"highlight\">velocità dello scatto</span> è ridotta.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "BonusBaseHealth": {
+    "label": "Salute di base",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di salute di base"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "BuffBulletResist": {
+    "label": "Resistenza balistica",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "BuffTechResist": {
+    "label": "Resistenza spirituale",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "SlowPercent": {
+    "label": "Velocità di movimento",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di velocità di movimento"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Distanza dello scatto",
+    "postfix": "%",
+    "postvalue": "di distanza dello scatto"
+   },
+   "Radius": {
+    "label": "Raggio",
+    "postfix": " m",
+    "postvalue": "di raggio"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Scala del modello",
+    "postfix": "%",
+    "postvalue": "di scala del modello"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Danni corpo a corpo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni corpo a corpo"
+   }
+  }
+ },
+ "upgrade_cold_front": {
+  "name": "Fronte glaciale",
+  "desc": "Scateni un'esplosione di ghiaccio che si espande, infligge {g:citadel_inline_attribute:'SpiritDamage'} e <span class=\"highlight\">rallenta</span> i bersagli che colpisce.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "SpreadDuration": {
+    "postfix": " s"
+   },
+   "EndRadius": {
+    "label": "Raggio finale",
+    "postfix": " m",
+    "postvalue": "di raggio finale"
+   },
+   "MovementSpeedSlow": {
+    "label": "Velocità di movimento",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di velocità di movimento"
+   },
+   "Damage": {
+    "label": "Danni",
+    "postvalue": "danni"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   }
+  }
+ },
+ "upgrade_arctic_blast": {
+  "name": "Esplosione polare",
+  "desc": "Scateni un'esplosione di ghiaccio che si estende, infligge {g:citadel_inline_attribute:'SpiritDamage'} e <span class=\"highlight\">Congelamento</span> per poi <span class=\"highlight\">rallentare</span> i bersagli colpiti, congelandone inoltre la <span class=\"highlight\">rigenerazione di stamina</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "SpreadDuration": {
+    "postfix": " s"
+   },
+   "EndRadius": {
+    "label": "Raggio finale",
+    "postfix": " m",
+    "postvalue": "di raggio finale"
+   },
+   "SlowPercent": {
+    "label": "Velocità di movimento",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di velocità di movimento"
+   },
+   "SlowDuration": {
+    "label": "Durata del rallentamento",
+    "postfix": " s",
+    "postvalue": "di rallentamento"
+   },
+   "Damage": {
+    "label": "Danni",
+    "postvalue": "danni"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "FreezeDuration": {
+    "label": "Durata del congelamento",
+    "postfix": " s",
+    "postvalue": "di durata del congelamento"
+   }
+  }
+ },
+ "upgrade_self_bubble": {
+  "name": "Forma eterea",
+  "desc": "Entri istantaneamente nel vuoto e diventi invulnerabile per un breve periodo.",
+  "sections": {
+   "upgrade_self_bubble_desc": "Entri istantaneamente nel vuoto e diventi invulnerabile per un breve periodo.",
+   "upgrade_self_bubble_desc2": "Successivamente ottieni una serie di buff temporanei:"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "BuffDuration": {
+    "label": "Durata buff",
+    "postfix": " s",
+    "postvalue": "di durata buff"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "BonusSpirit": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "FloatMoveSpeed": {
+    "label": "Velocità di fluttuazione",
+    "postfix": " m/s",
+    "postvalue": "di velocità di fluttuazione"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   }
+  }
+ },
+ "upgrade_glitch": {
+  "name": "Reliquia maledetta",
+  "desc": "Maledice un nemico, <span class=\"highlight\">interrompendolo, silenziandolo, disarmandolo</span> e <span class=\"highlight\">impedendone l'uso degli oggetti</span>. <span class=\"highlight\">Rimuove tutti i buff non ultimate</span>.<br><br>I tuoi <span class=\"highlight\">danni inflitti</span> sono ridotti per tutta la durata dell'abilità.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "AbilityCastRange": {
+    "label": "Gittata di uso",
+    "postfix": " m",
+    "postvalue": "di gittata d'uso"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Penalità per danni",
+    "postfix": "%",
+    "postvalue": "di penalità per danni"
+   }
+  }
+ },
+ "upgrade_arcane_extension": {
+  "name": "Estendi-durata",
+  "desc": "Infondi un'abilità per aumentarne la <span class=\"highlight\">durata</span>.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Durata dell'abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di durata delle abilità"
+   }
+  }
+ },
+ "upgrade_imbued_duration_extender": {
+  "name": "Durata suprema",
+  "desc": "Aumenta la <span class=\"highlight\">durata</span> delle tue abilità e dei tuoi oggetti.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Durata dell'abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di durata delle abilità"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   }
+  }
+ },
+ "upgrade_glass_cannon": {
+  "name": "Cannone di vetro",
+  "desc": "Ogni eroe ucciso conferisce <span class=\"highlight\">cadenza di fuoco permanente</span> (fino a un massimo di {s:MaxStacks} volte). Se muori perdi 1 istanza.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "MaxHealthLossPercent": {
+    "label": "PS max",
+    "postfix": "%",
+    "postvalue": "di PS max"
+   },
+   "BonusClipPerKill": {
+    "label": "Munizioni bonus per uccisione",
+    "prefix": "{s:sign}",
+    "postvalue": "di munizioni bonus per uccisione"
+   },
+   "FireRatePerKill": {
+    "label": "Cadenza di fuoco per uccisione",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco per uccisione"
+   },
+   "MaxStacks": {
+    "label": "Istanze max",
+    "postvalue": "istanze max"
+   },
+   "SlowPercent": {
+    "label": "Rallentamento balistico",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di rallentamento balistico"
+   },
+   "SlowDuration": {
+    "label": "Durata del rallentamento",
+    "postfix": " s",
+    "postvalue": "di rallentamento"
+   }
+  }
+ },
+ "upgrade_fury_trance": {
+  "name": "Trance furiosa",
+  "desc": "Conferisce <span class=\"highlight\">cadenza di fuoco</span>, <span class=\"highlight\">resistenza spirituale</span> e <span class=\"highlight\">velocità di movimento</span>, oltre a rimuovere la riduzione di <span class=\"highlight\">velocità di movimento</span> mentre fai fuoco, ma ti <span class=\"highlight\">silenzia</span> e <span class=\"highlight\">disabilita l'uso e la rigenerazione della stamina</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "BulletLifestealPercent": {
+    "label": "Prosciugamento balistico salute",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di prosciug. balistico salute"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   }
+  }
+ },
+ "upgrade_surging_power": {
+  "name": "Slancio vampiresco",
+  "desc": "Conferisce <span class=\"highlight\">prosciugamento della salute</span> e un aumento di <span class=\"highlight\">cadenza di fuoco</span> e <span class=\"highlight\">munizioni</span>. Queste munizioni aggiuntive non sono limitate dalla dimensione massima del caricatore.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "ActiveBonusLifesteal": {
+    "label": "Prosciug. balistico salute",
+    "postfix": "%",
+    "postvalue": "di prosciug. balistico salute"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "ActiveReloadPercent": {
+    "label": "Munizioni",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di munizioni"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "BulletLifestealPercent": {
+    "label": "Prosciugamento balistico salute",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di prosciug. balistico salute"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   }
+  }
+ },
+ "upgrade_boxing_glove": {
+  "name": "Colpo fortificante",
+  "desc": "Il tuo <span class=\"highlight\">attacco corpo a corpo</span> applica un <span class=\"highlight\">rallentamento del movimento</span> e <span class=\"highlight\">ti guarisce</span> per una percentuale dei <span class=\"highlight\">danni corpo a corpo</span> inflitti più un valore fisso. <span class=\"diminish\"><br><br>Questa guarigione è efficace per il {s:NonHeroHealPct}% contro i non eroi. <br>Il tempo di ricarica è {s:LightMeleeCooldownMult} volte più lungo per i colpi corpo a corpo leggeri.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "SlowPercent": {
+    "label": "Velocità di movimento",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di velocità di movimento"
+   },
+   "SlowDuration": {
+    "label": "Durata del rallentamento",
+    "postfix": " s",
+    "postvalue": "di rallentamento"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Danni corpo a corpo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni corpo a corpo"
+   },
+   "LifestealHeal": {
+    "label": "Guarigione (colpi corpo a corpo)",
+    "postvalue": "di guarigione (colpi corpo a corpo)"
+   },
+   "LifestealHealPercent": {
+    "label": "Guarigione (colpi corpo a corpo)",
+    "postfix": "%",
+    "postvalue": "di guarigione (colpi corpo a corpo)"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_acolytes_glove": {
+  "name": "Colpo spirituale",
+  "desc": "Quando sferri un attacco <span class=\"highlight\">corpo a corpo leggero o pesante</span> contro un eroe, infliggi {g:citadel_inline_attribute:'SpiritDamage'} extra con l'attacco e riduci la <span class=\"highlight\">resistenza spirituale</span> del bersaglio.<span class=\"diminish\"><br><br>Il tempo di ricarica è {s:LightMeleeCooldownMult}x più lungo per i colpi corpo a corpo leggeri.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "SpiritDamage": {
+    "label": "Danni spirituali",
+    "postvalue": "danni spirituali"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   }
+  }
+ },
+ "upgrade_spirit_snatch": {
+  "name": "Furto spirituale",
+  "desc": "Quando sferri un attacco <span class=\"highlight\">corpo a corpo leggero o pesante</span> contro un eroe, infliggi {g:citadel_inline_attribute:'SpiritDamage'} aggiuntivi con l'attacco e ne prosciughi la <span class=\"highlight\">resistenza spirituale</span> e il <span class=\"highlight\">potere spirituale</span>.<span class=\"diminish\"><br><br>Gli effetti sono ridotti di {s:LightMeleeReduction}% per i colpi corpo a corpo leggeri.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "SpiritDamage": {
+    "label": "Danni spirituali",
+    "postvalue": "danni spirituali"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "TechArmorGain": {
+    "label": "Furto di resistenza spirituale",
+    "postfix": "%",
+    "postvalue": "furto di resistenza spirituale"
+   },
+   "TechPowerReduction": {
+    "label": "Potere spirituale",
+    "postvalue": "di potere spirituale"
+   },
+   "TechPowerGain": {
+    "label": "Furto di potere spirituale",
+    "postvalue": "furto di potere spirituale"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Danni corpo a corpo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni corpo a corpo"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_melee_charge": {
+  "name": "Colpo caricato",
+  "desc": "Il tuo prossimo attacco <span class=\"highlight\">corpo a corpo pesante</span> contro un nemico <span class=\"highlight\">infligge danni aumentati</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Danni corpo a corpo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni corpo a corpo"
+   },
+   "MeleeDistanceScale": {
+    "label": "Distanza attacco corpo a corpo pesante",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di distanza attacco corpo a corpo pesante"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Danni pesanti bonus",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di danni pesanti bonus"
+   }
+  }
+ },
+ "upgrade_crushing_fists": {
+  "name": "Pugni frantumanti",
+  "desc": "I tuoi <span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span><span class=\"highlight\"> ripristineranno le munizioni</span> e applicheranno un <span class=\"highlight\">debuff cumulabile alla resistenza balistica</span> sui nemici. Gli attacchi corpo a corpo pesanti applicano 2 istanze.<br><br>Se il bersaglio raggiunge il numero massimo di istanze, verrà <span class=\"highlight\">stordito</span>.",
+  "sections": {
+   "upgrade_melee_charge_desc": "Il tuo prossimo attacco <span class=\"highlight\">corpo a corpo pesante</span> contro un nemico <span class=\"highlight\">infligge danni aumentati</span>.",
+   "upgrade_crushing_fists_desc": "I tuoi <span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span><span class=\"highlight\"> ripristineranno le munizioni</span> e applicheranno un <span class=\"highlight\">debuff cumulabile alla resistenza balistica</span> sui nemici. Gli attacchi corpo a corpo pesanti applicano 2 istanze.<br><br>Se il bersaglio raggiunge il numero massimo di istanze, verrà <span class=\"highlight\">stordito</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Danni corpo a corpo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni corpo a corpo"
+   },
+   "MeleeDistanceScale": {
+    "label": "Distanza attacco corpo a corpo pesante",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di distanza attacco corpo a corpo pesante"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Danni pesanti bonus",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di danni pesanti bonus"
+   },
+   "MaxStacks": {
+    "label": "Istanze max",
+    "postvalue": "istanze max"
+   },
+   "DebuffDuration": {
+    "label": "Durata debuff",
+    "postfix": " s",
+    "postvalue": "di durata debuff"
+   },
+   "StunDuration": {
+    "label": "Durata dello stordimento",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "LightMeleeAmmo": {
+    "label": "Munizioni",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di munizioni"
+   },
+   "HeavyMeleeMultiplier": {
+    "label": "Bonus attacco corpo a corpo pesante",
+    "postfix": "x",
+    "postvalue": "di bonus attacco corpo a corpo pesante"
+   },
+   "BulletResistReduction": {
+    "label": "Resistenza balistica",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   }
+  }
+ },
+ "upgrade_diviners_kevlar": {
+  "name": "Kevlar dell'indovino",
+  "desc": "Dopo aver utilizzato l'<span class=\"highlight\">abilità ultimate</span> ottieni una <span class=\"highlight\">barriera</span> e del <span class=\"highlight\">potere spirituale</span> temporaneo.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "CombatBarrier": {
+    "label": "Barriera",
+    "postvalue": "di barriera"
+   },
+   "BuffDuration": {
+    "label": "Durata buff",
+    "postfix": " s",
+    "postvalue": "di durata buff"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Durata dell'abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di durata delle abilità"
+   },
+   "UltimateCooldownReduction": {
+    "label": "Riduzione del tempo di ricarica dell'ultimate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di riduzione del tempo di ricarica dell'ultimate"
+   }
+  }
+ },
+ "upgrade_resonant_healing": {
+  "name": "Rigenerazione splendente",
+  "desc": "Durante il combattimento, <span class=\"highlight\">guarisci</span> e ottieni <span class=\"highlight\">velocità di movimento</span> bonus per un breve periodo quando usi un'abilità.",
+  "sections": {
+   "upgrade_mystic_regeneration_desc": "Infliggere {g:citadel_inline_attribute:'SpiritDamage'} agli eroi nemici ti conferisce {g:citadel_inline_attribute:'Regen'} bonus. Si accumula quando infliggi danni a eroi diversi.",
+   "upgrade_resonant_healing_desc": "Durante il combattimento, <span class=\"highlight\">guarisci</span> e ottieni <span class=\"highlight\">velocità di movimento</span> bonus per un breve periodo quando usi un'abilità."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "HealingPerCast": {
+    "postvalue": "di guarigione all'uso di abilità"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "Regeneration": {
+    "label": "Rigenerazione",
+    "postfix": " PS/s",
+    "postvalue": "di rigenerazione"
+   },
+   "RegenerationDuration": {
+    "label": "Durata della rigenerazione",
+    "postfix": " s",
+    "postvalue": "di durata della rigenerazione"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_boundless_spirit": {
+  "name": "Spirito sconfinato",
+  "labels": {
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   },
+   "TechPowerPercent": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di potere spirituale"
+   }
+  }
+ },
+ "upgrade_burst_fire": {
+  "name": "Raffica",
+  "desc": "Guadagni brevemente <span class=\"highlight\">cadenza di fuoco</span> e <span class=\"highlight\">velocità di movimento</span> quando una delle tue pallottole colpisce un eroe.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "ActivatedFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "SlideScale": {
+    "label": "Distanza della scivolata",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di distanza della scivolata"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   }
+  }
+ },
+ "upgrade_endurance": {
+  "name": "Rigenerazione extra",
+  "labels": {
+   "BonusHealthRegen": {
+    "label": "Rigenerazione della salute",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigen. salute"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   }
+  }
+ },
+ "upgrade_magic_storm": {
+  "name": "Picco di potenza",
+  "desc": "Infondi a un'abilità <span class=\"highlight\">potere spirituale permanente</span>. Quando quell'abilità viene usata, ottieni <span class=\"highlight\">velocità di movimento</span> bonus e mantieni la velocità massima mentre attacchi.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "ImbuedTechPower": {
+    "label": "Potere spirituale delle abilità infuse",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale delle abilità infuse"
+   },
+   "FireRateBonus": {
+    "label": "Cadenza di fuoco bonus",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco bonus"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Durata della velocità di movimento",
+    "postfix": " s",
+    "postvalue": "di durata della velocità di movimento"
+   }
+  }
+ },
+ "upgrade_suppressor": {
+  "name": "Soppressore",
+  "desc": "Quando infliggi {g:citadel_inline_attribute:'SpiritDamage'} ai nemici, riduci anche la loro <span class=\"highlight\">cadenza di fuoco</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "FireRateSlow": {
+    "label": "Cadenza di fuoco",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   }
+  }
+ },
+ "upgrade_quick_silver": {
+  "name": "Ricarica flash",
+  "desc": "La tua abilità infusa si carica nel tempo con {g:citadel_inline_attribute:'BonusSpiritDamage'}, {g:citadel_inline_attribute:'BonusFireRate'} e <span class=\"highlight\">ricarica le pallottole</span> durante l'uso.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "BuffDuration": {
+    "label": "Durata buff",
+    "postfix": " s",
+    "postvalue": "di durata buff"
+   },
+   "Damage": {
+    "label": "Danni",
+    "postvalue": "danni"
+   },
+   "AmmoReloadPercent": {
+    "label": "Pallottole ricaricate",
+    "postfix": "%",
+    "postvalue": "di pallottole ricaricate"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Tempo di carica",
+    "postfix": " s",
+    "postvalue": "di tempo di carica"
+   }
+  }
+ },
+ "upgrade_ethereal_bullets": {
+  "name": "Magnum mercuriale",
+  "desc": "La tua abilità infusa si carica nel tempo con {g:citadel_inline_attribute:'BonusSpiritDamage'}, {g:citadel_inline_attribute:'BonusFireRate'} e <span class=\"highlight\">ricarica le pallottole</span> durante l'uso. Fino alla prossima ricarica, le tue <span class=\"highlight\">pallottole infliggono {g:citadel_inline_attribute:'BonusSpiritDamage'}</span> in base al tuo potere spirituale.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "BuffDuration": {
+    "label": "Durata buff",
+    "postfix": " s",
+    "postvalue": "di durata buff"
+   },
+   "Damage": {
+    "label": "Danni",
+    "postvalue": "danni"
+   },
+   "AmmoReloadPercent": {
+    "label": "Pallottole ricaricate",
+    "postfix": "%",
+    "postvalue": "di pallottole ricaricate"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Tempo di carica",
+    "postfix": " s",
+    "postvalue": "di tempo di carica"
+   },
+   "BulletsBonusMagicDamage": {
+    "label": "Danni balistici di base",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di danni balistici di base"
+   },
+   "BonusClipSizePercent": {
+    "label": "Munizioni max",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di munizioni max"
+   }
+  }
+ },
+ "upgrade_intensifying_clip": {
+  "name": "Caricatore esponenziale",
+  "desc": "Aumenta i <span class=\"highlight\">danni da arma</span> se fai fuoco costantemente con la tua arma.",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Munizioni max",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di munizioni max"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "ShootDurationForMax": {
+    "label": "Tempo per i danni max",
+    "postfix": " s",
+    "postvalue": "di tempo per i danni max"
+   },
+   "BaseAttackDamagePercentAtMaxDuration": {
+    "label": "Danni max da arma",
+    "postfix": "%",
+    "postvalue": "di danni max da arma"
+   }
+  }
+ },
+ "upgrade_reinforcing_casings": {
+  "name": "Resistenza crescente",
+  "desc": "Conferisce <span class=\"highlight\">resistenza balistica</span> quando i tuoi proiettili colpiscono un eroe. <span class=\"highlight\">Ogni sparo fornisce una sola istanza.</span>",
+  "labels": {
+   "WeaponPower": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "MaxArmorStacks": {
+    "label": "Resistenza balistica max",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica max"
+   },
+   "BulletResistPerStack": {
+    "label": "Resistenza balistica per istanza",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica per istanza"
+   },
+   "BulletResistDuration": {
+    "label": "Durata dell'istanza",
+    "postfix": " s",
+    "postvalue": "di durata dell'istanza"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "BonusClipSizePercent": {
+    "label": "Munizioni max",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di munizioni max"
+   }
+  }
+ },
+ "upgrade_blitz_bullets": {
+  "name": "Attacco rapido",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   }
+  }
+ },
+ "upgrade_veil_walker": {
+  "name": "Passo felpato",
+  "desc": "Attraversare un <span class=\"highlight\">velo cosmico</span> ti conferisce <span class=\"highlight\">Stealth</span>, <span class=\"highlight\">guarigione</span> e <span class=\"highlight\">velocità di movimento</span> aumentata.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "InvisFadeToDuration": {
+    "label": "Tempo di dissolvenza",
+    "postfix": " s",
+    "postvalue": "di tempo di dissolvenza"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Vel. sprint con invisibilità",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di vel. sprint con invisibilità"
+   },
+   "SpottedRadius": {
+    "label": "Raggio di rilevamento",
+    "postfix": " m",
+    "postvalue": "di raggio di rilevamento"
+   },
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "SpiritPower": {
+    "label": "Potere spirituale",
+    "prefix": "+",
+    "postvalue": "di potere spirituale"
+   },
+   "InvisDuration": {
+    "label": "Durata dell'invisibilità",
+    "postfix": " s",
+    "postvalue": "di durata dell'invisibilità"
+   }
+  }
+ },
+ "upgrade_vex_barrier": {
+  "name": "Barriera reattiva",
+  "desc": "Ottieni una <span class=\"highlight\">barriera</span> quando sei sotto l'effetto di <span class=\"highlight\">stordimento, incatenamento, immobilizzazione, sonno o silenziamento</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Barriera",
+    "postvalue": "di barriera"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   }
+  }
+ },
+ "upgrade_auto_cleanse": {
+  "name": "Indomabile",
+  "desc": "Il prossimo <span class=\"highlight\">stordimento, incatenamento, immobilizzazione, sonno, silenziamento o paura</span> viene automaticamente dissipato. Quando ciò accade, ottieni una <span class=\"highlight\">barriera</span> e tutti i tuoi <span class=\"highlight\">tempi di ricarica delle abilità</span> vengono ridotti di {s:CooldownReductionOnProc}%.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "BulletResist": {
+    "label": "Resistenza balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "CooldownReductionOnProc": {
+    "label": "Riduzione tempo di ricarica",
+    "prefix": "{s:sign}",
+    "postfix": " s",
+    "postvalue": "di riduzione tempo di ricarica"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Barriera",
+    "postvalue": "di barriera"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   }
+  }
+ },
+ "upgrade_medic_bullets": {
+  "name": "Sparo curativo",
+  "desc": "La tua prossima pallottola <span class=\"highlight\">ti guarisce</span> in base al bersaglio che colpisci.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "Radius": {
+    "label": "Raggio",
+    "postfix": " m",
+    "postvalue": "di raggio"
+   },
+   "ProcChance": {
+    "label": "Probabilità di attivazione",
+    "postfix": "%",
+    "postvalue": "di probabilità di attivazione"
+   },
+   "HealFromHero": {
+    "label": "Guarigione dagli eroi",
+    "postvalue": "di guarigione dagli eroi"
+   },
+   "HealFromNPC": {
+    "label": "Guarigione dai PNG/sfere",
+    "postvalue": "di guarigione dai PNG/sfere"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   }
+  }
+ },
+ "upgrade_titan_round": {
+  "name": "Caricatore titanico",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Munizioni max",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di munizioni max"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   }
+  }
+ },
+ "upgrade_split_shot": {
+  "name": "Sparo diviso",
+  "desc": "La tua arma spara <span class=\"highlight\">colpi multipli</span>. <br><br> Colpire più di un eroe per attacco conferirà <span class=\"highlight\">danni balistici bonus cumulabili</span>. <br><br><span class=\"diminish\">I bersagli possono essere colpiti solo una volta per colpo multiplo.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "BonusShotsDuration": {
+    "label": "Durata buff",
+    "postfix": " s",
+    "postvalue": "di durata buff"
+   },
+   "BulletSplitShot": {
+    "label": "Colpi multipli dell'arma",
+    "postvalue": "colpi multipli dell'arma"
+   },
+   "WeaponDamageBonusDuration": {
+    "label": "Durata dell'istanza",
+    "postfix": " s",
+    "postvalue": "di durata dell'istanza"
+   },
+   "WeaponDamagePerStack": {
+    "label": "Danni da arma per istanza",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di danni da arma per istanza"
+   },
+   "MaxStacks": {
+    "label": "Istanze max",
+    "postvalue": "istanze max"
+   }
+  }
+ },
+ "upgrade_active_reload": {
+  "name": "Ricarica attiva",
+  "desc": "Se premi {g:citadel_binding:'Reload'} quando l'indicatore è nella parte evidenziata mentre ricarichi, <span class=\"highlight\">terminerai istantaneamente la ricarica</span> e otterrai <span class=\"highlight\">cadenza di fuoco</span>, <span class=\"highlight\">prosciugamento balistico della salute</span> e <span class=\"highlight\">velocità di movimento</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "BulletLifestealPercent": {
+    "label": "Prosciugamento balistico salute",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di prosciug. balistico salute"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "BonusClipSizePercent": {
+    "label": "Munizioni max",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di munizioni max"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   }
+  }
+ },
+ "upgrade_magic_carpet": {
+  "name": "Tappeto magico",
+  "desc": "Evochi un Tappeto magico che <span class=\"highlight\">ti farà volare</span> via. Mentre voli sei immune ai rallentamenti e compiendo qualsiasi azione perderai il tappeto. <span class=\"diminish\"><br>Non puoi usare le abilità mentre il tappeto viene evocato.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "SummonDuration": {
+    "label": "Durata dell'evocazione",
+    "postfix": " s",
+    "postvalue": "di durata dell'evocazione"
+   },
+   "FlyMoveSpeed": {
+    "label": "Velocità di volo bonus",
+    "prefix": "+",
+    "postfix": " m/s",
+    "postvalue": "di velocità di volo bonus"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Durata dell'abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di durata delle abilità"
+   },
+   "AirControlPercent": {
+    "label": "Controllo aereo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di controllo aereo"
+   },
+   "GravityScale": {
+    "label": "Scala di gravità",
+    "postfix": "%",
+    "postvalue": "di scala di gravità"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_spirit_burn": {
+  "name": "Rogo spirituale",
+  "desc": "Infliggere {g:citadel_inline_attribute:'SpiritDamage'} significativi a un nemico entro {s:DamageThresholdDuration} s provoca un'esplosione che infligge danni e ustioni a quel nemico. Mentre bruciano, i nemici subiscono danni nel tempo e sono soggetti a guarigione ridotta.<br><span class=\"diminish\">Il tempo di ricarica è per nemico, quindi ogni bersaglio può bruciare solo una volta per tempo di ricarica. I danni inflitti ai non eroi sono dimezzati.</span>",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Gittata delle abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di gittata delle abilità"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Raggio",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di raggio"
+   },
+   "DamageThreshold": {
+    "label": "Soglia dei danni",
+    "postvalue": "di soglia dei danni"
+   },
+   "ExplosionDamage": {
+    "label": "Danni da esplosione",
+    "postvalue": "danni da esplosione"
+   },
+   "ExplosionRadius": {
+    "label": "Raggio dell'esplosione",
+    "postfix": " m",
+    "postvalue": "di raggio dell'esplosione"
+   },
+   "DPS": {
+    "label": "Danni al secondo",
+    "postvalue": "danni al secondo"
+   },
+   "DebuffDuration": {
+    "label": "Durata debuff",
+    "postfix": " s",
+    "postvalue": "di durata debuff"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Guarigione ricevuta",
+    "postfix": "%",
+    "postvalue": "di guarigione ricevuta"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Guarigione ricevuta",
+    "postfix": "%",
+    "postvalue": "di guarigione ricevuta"
+   },
+   "ImmunityDuration": {
+    "label": "Durata dell'immunità",
+    "postfix": " s",
+    "postvalue": "di durata dell'immunità"
+   }
+  }
+ },
+ "upgrade_ultimate_burst": {
+  "name": "Pergamena fulminante",
+  "desc": "I danni inflitti dalla tua ultimate applicano {g:citadel_inline_attribute:'Stun'} e infliggono {g:citadel_inline_attribute:'BonusSpiritDamage'} dopo un breve ritardo.</span>",
+  "sections": {
+   "upgrade_ultimate_burst_desc": "I danni inflitti dalla tua ultimate applicano {g:citadel_inline_attribute:'Stun'} e infliggono {g:citadel_inline_attribute:'BonusSpiritDamage'} dopo un breve ritardo.</span>",
+   "upgrade_ultimate_burst_hint": "<span class=\"diminish\">Questo effetto può attivarsi solo una volta per bersaglio per ultimate.</span>",
+   "upgrade_ultimate_burst_upgrade": "<span class=\"highlight\">Effetti di Rallentamento mistico</span>"
+  },
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "Damage": {
+    "label": "Danni",
+    "postvalue": "danni"
+   },
+   "SlowPercent": {
+    "label": "Velocità di movimento",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di velocità di movimento"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "StunDuration": {
+    "label": "Durata dello stordimento",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "DelayBeforeStun": {
+    "label": "Ritardo prima dell'effetto",
+    "postfix": " s",
+    "postvalue": "di ritardo prima dell'effetto"
+   },
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   },
+   "MovementSpeedSlow": {
+    "label": "Velocità di movimento con danni spirituali",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di velocità di movimento con danni spirituali"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Distanza dello scatto",
+    "postfix": "%",
+    "postvalue": "di distanza dello scatto"
+   }
+  }
+ },
+ "upgrade_absorbing_armor": {
+  "name": "Patto stregato",
+  "desc": "Subire quantità ingenti di {g:citadel_inline_attribute:'SpiritDamage'} da un nemico riduce il <span class=\"highlight\">tempo di ricarica di un'abilità casuale</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "CooldownReductionPerHit": {
+    "label": "Riduzione tempo di ricarica per impatto",
+    "postfix": " s",
+    "postvalue": "di riduzione tempo di ricarica per impatto"
+   },
+   "CooldownReduction": {
+    "label": "Riduzione tempo di ricarica abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di riduzione tempo di ricarica abilità"
+   },
+   "DamageThreshold": {
+    "label": "Soglia dei danni",
+    "postvalue": "di soglia dei danni"
+   }
+  }
+ },
+ "upgrade_healbuff": {
+  "name": "Ritmo curativo",
+  "desc": "Applicare {g:citadel_inline_attribute:'Heal'} su di te o su un alleato conferisce al bersaglio {g:citadel_inline_attribute:'BonusFireRate'} e {g:citadel_inline_attribute:'BonusMoveSpeed'}.<br><br><span class=\"diminish\">Non si applica sulla rigenerazione innata o sul prosciug. passivo della salute dalle pallottole/prosciug. passivo della salute spirituale.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "BuffDuration": {
+    "label": "Durata buff",
+    "postfix": " s",
+    "postvalue": "di durata buff"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "BonusHealthRegen": {
+    "label": "Rigenerazione della salute",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigen. salute"
+   },
+   "HealAmpCastPercent": {
+    "label": "Guarigione concessa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di guarigione concessa"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   }
+  }
+ },
+ "upgrade_aprounds": {
+  "name": "Perfora-armatura",
+  "desc": "Le tue pallottole hanno la possibilità di diventare impossibili da schivare, <span class=\"highlight\">trafiggendo</span> i nemici e <span class=\"highlight\">ignorando la loro resistenza balistica</span>.",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Velocità balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di velocità balistica"
+   },
+   "ProcChance": {
+    "label": "Probabilità di attivazione",
+    "postfix": "%",
+    "postvalue": "di probabilità di attivazione"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   }
+  }
+ },
+ "upgrade_infinite_rounds": {
+  "name": "Scorta inesauribile",
+  "desc": "Ottieni munizioni <span class=\"highlight\">infinite</span>.",
+  "sections": {
+   "upgrade_aprounds_desc": "Le tue pallottole hanno la possibilità di diventare impossibili da schivare, <span class=\"highlight\">trafiggendo</span> i nemici e <span class=\"highlight\">ignorando la loro resistenza balistica</span>.",
+   "upgrade_infinite_rounds_desc": "Ottieni munizioni <span class=\"highlight\">infinite</span>."
+  },
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Velocità balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di velocità balistica"
+   },
+   "ProcChance": {
+    "label": "Probabilità di attivazione",
+    "postfix": "%",
+    "postvalue": "di probabilità di attivazione"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   }
+  }
+ },
+ "upgrade_deflecting_armor": {
+  "name": "Armatura corazzata",
+  "desc": "Ottieni la possibilità di deviare i proiettili in arrivo, ignorando del tutto i {g:citadel_inline_attribute:'WeaponDamage'} o impedendo tutti gli <span class=\"highlight\">effetti di contatto</span> delle pallottole.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "DeflectionPercent": {
+    "label": "Probabilità di deviazione",
+    "postfix": "%",
+    "postvalue": "di probabilità di deviazione"
+   },
+   "BulletProcDeflectionPercent": {
+    "label": "Probabilità di prevenire effetti",
+    "postfix": "%",
+    "postvalue": "di probabilità di prevenire effetti"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_spellbreaker": {
+  "name": "Rompi-incantesimo",
+  "desc": "La prossima istanza di {g:citadel_inline_attribute:'SpiritDamage'} elevati che subisci è significativamente ridotta.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "TechResist": {
+    "label": "Resistenza spirituale",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza spirituale"
+   },
+   "StatusResistancePercent": {
+    "label": "Resistenza ai debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza ai debuff"
+   },
+   "DamageThreshold": {
+    "label": "Soglia dei danni",
+    "postvalue": "di soglia dei danni"
+   },
+   "SpiritDamageReductionProc": {
+    "label": "Riduzione dei danni spirituali",
+    "postfix": "%",
+    "postvalue": "di riduzione dei danni spirituali"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_juggernaut": {
+  "name": "Juggernaut",
+  "desc": "La <span class=\"highlight\">cadenza di fuoco</span> dei nemici che ti sparano è ridotta.",
+  "labels": {
+   "MeleeResistPercent": {
+    "label": "Resistenza corpo a corpo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza corpo a corpo"
+   },
+   "SlowResistancePercent": {
+    "label": "Resistenza al rallentamento",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza al rallentamento"
+   },
+   "FireRateSlow": {
+    "label": "Cadenza di fuoco",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "BonusHealthRegen": {
+    "label": "Rigenerazione della salute",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigen. salute"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "FireRateSlowDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   }
+  }
+ },
+ "upgrade_enchanted_holsters": {
+  "name": "Lancia-incantesimi",
+  "desc": "In combattimento, ogni volta che usi un'abilità o un oggetto, ottieni un buff cumulabile che migliora la cadenza di fuoco e la velocità di ricarica. <br><span class=\"diminish\">Ogni istanza ne aggiorna la durata.</span>",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Riduzione tempo di ricarica abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di riduzione tempo di ricarica abilità"
+   },
+   "BonusFireRate": {
+    "label": "Cadenza di fuoco",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco"
+   },
+   "ReloadSpeedMultipler": {
+    "label": "Tempo di ricarica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di tempo di ricarica"
+   },
+   "BuffDuration": {
+    "label": "Durata buff",
+    "postfix": " s",
+    "postvalue": "di durata buff"
+   },
+   "MaxStacks": {
+    "label": "Istanze max",
+    "postvalue": "istanze max"
+   }
+  }
+ },
+ "upgrade_weapon_backstabber": {
+  "name": "Stalker",
+  "desc": "Infliggere {g:citadel_inline_attribute:'WeaponDamage'} a breve distanza apre una ferita e ti conferisce {g:citadel_inline_attribute:'BonusMoveSpeed'}. <br><br>I nemici feriti subiscono {g:citadel_inline_attribute:'SpiritDPS'}, hanno {g:citadel_inline_attribute:'BulletResist'} ridotta e vengono rivelati <span class=\"highlight\">attraverso le pareti</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "DPS": {
+    "label": "Danni al secondo",
+    "postvalue": "danni al secondo"
+   },
+   "ProcRadius": {
+    "label": "Distanza massima",
+    "postfix": " m",
+    "postvalue": "di distanza massima"
+   },
+   "DebuffRadius": {
+    "label": "Raggio bonus",
+    "postfix": " m",
+    "postvalue": "di raggio bonus"
+   },
+   "BulletResistReduction": {
+    "label": "Resistenza balistica",
+    "postfix": "%",
+    "postvalue": "di resistenza balistica"
+   },
+   "DebuffDuration": {
+    "label": "Durata debuff",
+    "postfix": " s",
+    "postvalue": "di durata debuff"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "ReduceFootstepSound": {
+    "label": "Distanza del rumore dei passi",
+    "postfix": "%",
+    "postvalue": "di distanza del rumore dei passi"
+   }
+  }
+ },
+ "upgrade_express_shot": {
+  "name": "Sparo celere",
+  "desc": "Il tuo prossimo attacco <span class=\"highlight\">sparerà due volte</span> in rapida successione, con <span class=\"highlight\">danni</span> e velocità aumentati. Questo attacco consuma munizioni extra.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Velocità balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di velocità balistica"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "ProcAmmoConsumed": {
+    "label": "Munizioni extra consumate",
+    "postvalue": "di munizioni extra consumate"
+   },
+   "ProcBulletVelocity": {
+    "label": "Velocità balistica",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di velocità balistica"
+   },
+   "ProcBaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "ProcBaseAttackDamagePercentAltFire": {
+    "label": "Danni del fuoco alternativo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni del fuoco alternativo"
+   }
+  }
+ },
+ "upgrade_icarus_wings": {
+  "name": "Ali di Icaro",
+  "desc": "Quando sei in aria, infliggi più danni e subisci danni ridotti. Consente scatti e salti aerei <span class=\"highlight\">illimitati</span>.",
+  "labels": {
+   "AirBonusDamageGiven": {
+    "label": "Danni in aria",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni in aria"
+   },
+   "AirBonusDamageTaken": {
+    "label": "Danni in aria subiti",
+    "postfix": "%",
+    "postvalue": "di danni in aria subiti"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Recupero della stamina",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di recupero della stamina"
+   },
+   "GravityScale": {
+    "label": "Scala di gravità",
+    "postfix": "%",
+    "postvalue": "di scala di gravità"
+   },
+   "AirControlPercent": {
+    "label": "Controllo aereo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di controllo aereo"
+   },
+   "AirControlAccelPercent": {
+    "label": "Accelerazione aerea",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di accelerazione aerea"
+   }
+  }
+ },
+ "upgrade_mystical_piano": {
+  "name": "Pianoforte mistico",
+  "desc": "Dopo un breve ritardo, i nemici nell'area bersaglio saranno storditi e la loro stamina si esaurirà. Dopo lo stordimento saranno temporaneamente disorientati.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "AbilityCastDelay": {
+    "label": "Ritardo di uso",
+    "postfix": " s",
+    "postvalue": "di ritardo di uso"
+   },
+   "StunDelay": {
+    "label": "Ritardo dello stordimento",
+    "postfix": " s",
+    "postvalue": "di ritardo dello stordimento"
+   },
+   "StunDuration": {
+    "label": "Durata dello stordimento",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "DazeDuration": {
+    "label": "Durata del disorientamento",
+    "postfix": " s",
+    "postvalue": "di durata del disorientamento"
+   },
+   "Radius": {
+    "label": "Raggio",
+    "postfix": " m",
+    "postvalue": "di raggio"
+   }
+  }
+ },
+ "upgrade_nullification_aura": {
+  "name": "Impulso annichilente",
+  "desc": "Rimuove tutti i buff positivi e previene l'uso della stamina e gli effetti di guarigione sui nemici.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "SpreadDuration": {
+    "postfix": " s"
+   },
+   "EndRadius": {
+    "label": "Raggio finale",
+    "postfix": " m",
+    "postvalue": "di raggio finale"
+   },
+   "Damage": {
+    "label": "Danni",
+    "postvalue": "danni"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "StatusResistancePercent": {
+    "label": "Resistenza ai debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza ai debuff"
+   }
+  }
+ },
+ "upgrade_celestial_guidance": {
+  "name": "Benedizione celeste",
+  "desc": "Applica una dissipazione estremamente potente che ricarica tutti i tuoi alleati.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "MinHeal": {
+    "label": "Guarigione min",
+    "postvalue": "di guarigione min"
+   },
+   "HealPercentAmount": {
+    "label": "Guarigione",
+    "postfix": "%",
+    "postvalue": "di guarigione"
+   },
+   "Radius": {
+    "label": "Raggio",
+    "postfix": " m",
+    "postvalue": "di raggio"
+   },
+   "BuffDuration": {
+    "label": "Durata buff",
+    "postfix": " s",
+    "postvalue": "di durata buff"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Recupero della stamina",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di recupero della stamina"
+   },
+   "BuffMoveSpeedBonus": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   }
+  }
+ },
+ "upgrade_eternal_gift": {
+  "name": "Dono eterno",
+  "desc": "Ottieni periodicamente un buff casuale delle statistiche permanenti.",
+  "sections": {
+   "upgrade_eternal_gift_desc": "Ottieni periodicamente un buff casuale delle statistiche permanenti.",
+   "upgrade_eternal_gift_respawn_desc": "Riduce il tempo di ricomparsa alla tua prossima morte."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "RespawnTime": {
+    "label": "Tempo di ricomparsa",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di tempo di ricomparsa"
+   },
+   "BuffFrequency": {
+    "label": "Frequenza del buff",
+    "postfix": " s",
+    "postvalue": "di frequenza del buff"
+   }
+  }
+ },
+ "upgrade_patrons_blessing": {
+  "name": "Condotto mistico",
+  "desc": "Fornisce a te e ai tuoi alleati una potente aura focalizzata sullo spirito. I valori dell'aura sono ridotti sugli alleati.",
+  "sections": {
+   "upgrade_patrons_blessing_desc": "Fornisce a te e ai tuoi alleati una potente aura focalizzata sullo spirito. I valori dell'aura sono ridotti sugli alleati.",
+   "upgrade_patrons_blessing_proc_desc": "Infliggere <span class=\"highlight\">danni</span> significativi a un eroe nemico entro {s:DamageThresholdDuration} s fa sì che curi te stesso e gli alleati vicini."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "Radius": {
+    "label": "Raggio",
+    "postfix": " m",
+    "postvalue": "di raggio"
+   },
+   "TechRangeMultiplier": {
+    "label": "Gittata delle abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di gittata delle abilità"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Raggio",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di raggio"
+   },
+   "CooldownReduction": {
+    "label": "Riduzione tempo di ricarica abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di riduzione tempo di ricarica abilità"
+   },
+   "AllyPercentage": {
+    "label": "Percentuale alleati",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di percentuale alleati"
+   },
+   "HealAmount": {
+    "label": "Guarigione",
+    "postvalue": "di guarigione"
+   },
+   "HealRadius": {
+    "label": "Raggio di guarigione",
+    "postfix": " m",
+    "postvalue": "di raggio di guarigione"
+   },
+   "DamageThreshold": {
+    "label": "Soglia dei danni",
+    "postvalue": "di soglia dei danni"
+   }
+  }
+ },
+ "upgrade_eldritch_shot": {
+  "name": "Sparo terrificante",
+  "desc": "Il tuo prossimo proiettile applica un potente debuff che riduce i danni inflitti, la guarigione e la velocità di movimento del nemico. Inoltre infligge {g:citadel_inline_attribute:'BonusSpiritDamage'} in base alla salute attuale del bersaglio. <br><br>La pallottola è più grande e attraversa i bersagli.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "Radius": {
+    "label": "Raggio",
+    "postfix": " m",
+    "postvalue": "di raggio"
+   },
+   "ProcChance": {
+    "label": "Probabilità di attivazione",
+    "postfix": "%",
+    "postvalue": "di probabilità di attivazione"
+   },
+   "ProcCooldown": {
+    "label": "Frequenza max",
+    "postfix": " s",
+    "postvalue": "di frequenza max"
+   },
+   "BulletRadius": {
+    "label": "Raggio del proiettile",
+    "postfix": " m",
+    "postvalue": "di raggio del proiettile"
+   },
+   "DebuffDuration": {
+    "label": "Durata debuff",
+    "postfix": " s",
+    "postvalue": "di durata debuff"
+   },
+   "HealthPctDamage": {
+    "label": "Danni in base ai PS attuali",
+    "postfix": "%",
+    "postvalue": "di danni in base ai PS attuali"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Penalità per danni",
+    "postfix": "%",
+    "postvalue": "di penalità per danni"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Guarigione ricevuta",
+    "postfix": "%",
+    "postvalue": "di guarigione ricevuta"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Guarigione ricevuta",
+    "postfix": "%",
+    "postvalue": "di guarigione ricevuta"
+   },
+   "MovementSpeedSlow": {
+    "label": "Velocità di movimento",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "di velocità di movimento"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Distanza dello scatto",
+    "postfix": "%",
+    "postvalue": "di distanza dello scatto"
+   }
+  }
+ },
+ "upgrade_cloak_of_opportunity": {
+  "name": "Mantello dell'opportunità",
+  "desc": "Blocchi il prossimo debuff che applicherebbe <span class=\"highlight\">blocco del movimento, stordimento, incatenamento, immobilizzazione, sonno o paura</span> e diventi <span class=\"highlight\">Inarrestabile</span>. Ottieni anche una <span class=\"highlight\">barriera</span> e un bonus alla {g:citadel_inline_attribute:'MoveSpeed'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "CombatBarrier": {
+    "label": "Barriera",
+    "postvalue": "di barriera"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "BuffDuration": {
+    "label": "Durata buff",
+    "postfix": " s",
+    "postvalue": "di durata buff"
+   },
+   "StatusImmuneDuration": {
+    "label": "Durata Inarrestabile",
+    "postfix": " s",
+    "postvalue": "Inarrestabile"
+   }
+  }
+ },
+ "upgrade_runed_gauntlets": {
+  "name": "Guanti runici",
+  "desc": "Ogni volta che sferri un attacco corpo a corpo pesante, i tuoi tempi di ricarica esistenti si riducono.",
+  "sections": {
+   "upgrade_runed_gauntlets_parry_desc": "Ignora le parate.",
+   "upgrade_runed_gauntlets_desc": "Ogni volta che sferri un attacco corpo a corpo pesante, i tuoi tempi di ricarica esistenti si riducono."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "MeleeDistanceScale": {
+    "label": "Distanza attacco corpo a corpo pesante",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di distanza attacco corpo a corpo pesante"
+   },
+   "MeleeResistPercent": {
+    "label": "Resistenza corpo a corpo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di resistenza corpo a corpo"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Danni corpo a corpo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni corpo a corpo"
+   },
+   "CooldownReductionOnHitMin": {
+    "label": "Riduzione min",
+    "postfix": " s",
+    "postvalue": "di riduzione min"
+   },
+   "CooldownReductionOnHitPct": {
+    "label": "Riduzione tempo di ricarica all'impatto",
+    "postfix": "%",
+    "postvalue": "di riduzione tempo di ricarica all'impatto"
+   }
+  }
+ },
+ "upgrade_electric_slippers": {
+  "name": "Pantofole elettriche",
+  "desc": "Quando scivoli, eviti i proiettili, aumenti la cadenza di fuoco e infliggi danni ai nemici intorno a te. <span class=\"diminish\"><br><br>Il tempo di ricarica è per bersaglio.</span>",
+  "labels": {
+   "Radius": {
+    "label": "Raggio",
+    "postfix": " m",
+    "postvalue": "di raggio"
+   },
+   "ProcCooldown": {
+    "label": "Frequenza max",
+    "postfix": " s",
+    "postvalue": "di frequenza max"
+   },
+   "Damage": {
+    "label": "Danni",
+    "postvalue": "danni"
+   },
+   "SlideScale": {
+    "label": "Distanza della scivolata",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "di distanza della scivolata"
+   },
+   "EvasionWhileSliding": {
+    "label": "Elusività durante la scivolata",
+    "postfix": "%",
+    "postvalue": "di elusività durante la scivolata"
+   },
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "di stamina"
+   },
+   "FireRateWhileSliding": {
+    "label": "Cadenza di fuoco durante la scivolata",
+    "postfix": "%",
+    "postvalue": "di cadenza di fuoco durante la scivolata"
+   }
+  }
+ },
+ "upgrade_prism_blast": {
+  "name": "Esplosione prismatica",
+  "desc": "Entri nel vuoto e diventi <span class=\"highlight\">non bersagliabile e invincibile</span> per un breve periodo, durante il quale dei laser esplodono e ruotano intorno a te.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "BeamLength": {
+    "label": "Lunghezza del raggio",
+    "postfix": " m",
+    "postvalue": "di lunghezza del raggio"
+   },
+   "BeamWidth": {
+    "label": "Larghezza del raggio",
+    "postfix": " m",
+    "postvalue": "di larghezza del raggio"
+   },
+   "DPS": {
+    "label": "Danni al secondo",
+    "postvalue": "danni al secondo"
+   },
+   "FloatMoveSpeed": {
+    "label": "Velocità di fluttuazione",
+    "postfix": " m/s",
+    "postvalue": "di velocità di fluttuazione"
+   }
+  }
+ },
+ "upgrade_unstable_concoction": {
+  "name": "Intruglio instabile",
+  "desc": "Consumi un intruglio che ti conferisce <span class=\"highlight\">Inarrestabile</span> e <span class=\"highlight\">velocità, salute, spirito e danni da arma</span> aumentati. Dopo un breve periodo <span class=\"highlight\">muori ed esplodi</span>, stordendo i nemici vicini e infliggendo danni basati sulla tua salute massima. Morendo in questo modo il tuo tempo di ricomparsa viene ridotto di <span class=\"highlight\">{s:RespawnTimeMod}%</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "TechPower": {
+    "label": "Potere spirituale",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale"
+   },
+   "BonusMoveSpeed": {
+    "label": "Velocità di movimento",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità di movimento"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "MaxHPDamage": {
+    "label": "Danni in base ai PS max",
+    "postfix": "%",
+    "postvalue": "di danni in base ai PS max"
+   },
+   "StunDuration": {
+    "label": "Durata dello stordimento",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "Radius": {
+    "label": "Raggio",
+    "postfix": " m",
+    "postvalue": "di raggio"
+   }
+  }
+ },
+ "upgrade_shivas_bracelet": {
+  "name": "Amuleto del gelo",
+  "desc": "L'abilità infusa ha <span class=\"highlight\">tempo di ricarica ridotto</span> e ottiene <span class=\"highlight\">potere spirituale</span>. Quando l'abilità infligge danni, <span class=\"highlight\">congela</span> il bersaglio e infligge <span class=\"highlight\">danni bonus</span>. <span class=\"diminish\"><br><br>Il tempo di ricarica è per bersaglio.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "ImbuedCooldownReduction": {
+    "label": "Riduzione tempo di ricarica abilità infuse",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di riduzione tempo di ricarica abilità infuse"
+   },
+   "ImbuedTechPower": {
+    "label": "Potere spirituale delle abilità infuse",
+    "prefix": "{s:sign}",
+    "postvalue": "di potere spirituale delle abilità infuse"
+   },
+   "Damage": {
+    "label": "Danni",
+    "postvalue": "danni"
+   },
+   "FreezeDuration": {
+    "label": "Durata del congelamento",
+    "postfix": " s",
+    "postvalue": "di durata del congelamento"
+   }
+  }
+ },
+ "upgrade_shadow_strike": {
+  "name": "Colpo ombra",
+  "desc": "Diventi <span class=\"highlight\">invisibile</span> quando <span class=\"highlight\">usi la stamina</span> senza distanza di rilevamento. Sferrare un <span class=\"highlight\">attacco corpo a corpo</span> mentre sei invisibile ti farà <span class=\"highlight\">rubare resistenza balistica e spirituale</span> al bersaglio e infliggere <span class=\"highlight\">danni nel tempo</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durata dell'invisibilità",
+    "postfix": " s",
+    "postvalue": "di durata dell'invisibilità"
+   },
+   "InvisFadeToDuration": {
+    "label": "Tempo di dissolvenza",
+    "postfix": " s",
+    "postvalue": "di tempo di dissolvenza"
+   },
+   "ResistStealAmount": {
+    "label": "Resistenza rubata",
+    "postfix": "%",
+    "postvalue": "di resistenza rubata"
+   },
+   "DPS": {
+    "label": "Danni al secondo",
+    "postvalue": "danni al secondo"
+   },
+   "MaxStacks": {
+    "label": "Istanze max",
+    "postvalue": "istanze max"
+   },
+   "StealDuration": {
+    "label": "Durata del prosciugamento",
+    "postfix": " s",
+    "postvalue": "di durata del prosciugamento"
+   },
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "di stamina"
+   },
+   "BonusHealth": {
+    "label": "PS bonus",
+    "prefix": "{s:sign}",
+    "postvalue": "PS bonus"
+   }
+  }
+ },
+ "upgrade_bulletshredimbue": {
+  "name": "Incantesimo balistico",
+  "desc": "Infondi un'abilità aumentandone il <span class=\"highlight\">raggio</span>. Infliggere danni con questa abilità ti conferisce un aumento dei <span class=\"highlight\">danni da arma</span> per ogni <span class=\"highlight\">eroe diverso colpito</span>. Ha effetto ridotto sui non eroi.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durata",
+    "postfix": " s",
+    "postvalue": "di durata"
+   },
+   "TechRangeMultiplier": {
+    "label": "Gittata delle abilità",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di gittata delle abilità"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Raggio",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di raggio"
+   },
+   "WeaponPowerPerStack": {
+    "label": "Danni da arma per istanza",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma per istanza"
+   },
+   "WeaponPowerPerStackNonHero": {
+    "label": "Danni da arma vs non eroi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma vs non eroi"
+   },
+   "NonHeroStackLimit": {
+    "label": "Limite di istanze per non eroi",
+    "postvalue": "di limite di istanze per non eroi"
+   }
+  }
+ },
+ "upgrade_rechargingbullets": {
+  "name": "Ricarica express",
+  "desc": "Infliggi {g:citadel_inline_attribute:'WeaponDamage'} significativi e ripristini una carica per <span class=\"highlight\">ciascuna delle tue abilità ricaricate</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Tempo di ricarica",
+    "postfix": " s",
+    "postvalue": "di tempo di ricarica"
+   },
+   "BonusClipSizePercent": {
+    "label": "Munizioni max",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di munizioni max"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Danni da arma",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "di danni da arma"
+   },
+   "DamageThreshold": {
+    "label": "Soglia dei danni",
+    "postvalue": "di soglia dei danni"
+   },
+   "DamageWindow": {
+    "label": "Intervallo di tempo",
+    "postfix": " s",
+    "postvalue": "di intervallo di tempo"
+   }
+  }
+ },
+ "upgrade_goose_egg": {
+  "name": "Uovo dorato",
+  "desc": "Fai schiudere l'uovo, ottenendo <span class=\"highlight\">anime</span> e <span class=\"highlight\">buff permanenti</span>.<br><br>Il valore dell'uovo aumenta quanto più a lungo lo trattieni.<br><br><span class=\"diminish\">Ottieni un buff permanente per ogni {s:BonusBuffsPerGold} anime accumulate quando si schiude.",
+  "labels": {
+   "AbilityChannelTime": {
+    "label": "Durata canalizzazione",
+    "postfix": " s",
+    "postvalue": "di canalizzazione"
+   },
+   "BonusGoldPerMinute": {
+    "postvalue": "anime al minuto"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Penalità per danni",
+    "postfix": "%",
+    "postvalue": "di penalità per danni"
+   },
+   "BonusSprintSpeed": {
+    "label": "Velocità sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/s",
+    "postvalue": "di velocità sprint"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Rigenerazione fuori dal combattimento",
+    "prefix": "{s:sign}",
+    "postvalue": "di rigenerazione fuori dal combattimento"
+   }
+  }
+ }
+}

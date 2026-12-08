@@ -1,0 +1,6413 @@
+{
+ "upgrade_clip_size": {
+  "name": "Extended Magazine",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Max Ammo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Max Ammo"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   }
+  }
+ },
+ "upgrade_non_player_bonus": {
+  "name": "Monster Rounds",
+  "labels": {
+   "NonPlayerBonusWeaponPower": {
+    "label": "Weapon Damage vs. NPCs",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage vs. NPCs"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   },
+   "NonPlayerBulletResist": {
+    "label": "Bullet Resist vs. NPCs",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist vs. NPCs"
+   }
+  }
+ },
+ "upgrade_non_player_bonus_sacrifice": {
+  "name": "Cultist Sacrifice",
+  "desc": "Target an enemy NPC and consume it for <span class=\"highlight\">{s:BonusSoulsPct}% Bonus Souls</span> and grants a powerful long lasting buff.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "Weapon Damage vs. NPCs",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage vs. NPCs"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   },
+   "NonPlayerBulletResist": {
+    "label": "Bullet Resist vs. NPCs",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist vs. NPCs"
+   },
+   "BonusSoulsPct": {
+    "label": "Bonus Souls",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Bonus Souls"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "BonusAbilityCharges": {
+    "label": "Bonus Ability Charges",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Ability Charges"
+   },
+   "TechRangeMultiplier": {
+    "label": "Ability Range",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Range"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_chain_lightning": {
+  "name": "Tesla Bullets",
+  "desc": "Your bullets have a chance to <span class=\"highlight\">shock</span> your target. The <span class=\"highlight\">shock</span> will jump to a nearby enemy.",
+  "labels": {
+   "ProcCooldown": {
+    "label": "Max Frequency",
+    "postfix": "s",
+    "postvalue": "Max Frequency"
+   },
+   "DamagePerChain": {
+    "label": "Shock Damage",
+    "postvalue": "Shock Damage"
+   },
+   "BonusPerChain": {
+    "label": "Damage on Jump",
+    "postvalue": "Damage on Jump"
+   },
+   "ChainRadius": {
+    "label": "Jump Radius",
+    "postfix": "m",
+    "postvalue": "Jump Radius"
+   },
+   "ProcChance": {
+    "label": "Proc Chance",
+    "postfix": "%",
+    "postvalue": "Proc Chance"
+   },
+   "ChainCount": {
+    "label": "Max Jumps",
+    "postvalue": "Max Jumps"
+   }
+  }
+ },
+ "upgrade_capacitor": {
+  "name": "Capacitor",
+  "desc": "Launch a projectile that deals <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}damage</span>, applies a strong slow that recovers over time, <span class=\"highlight\">prevents Stamina usage</span> and <span class=\"highlight\">Silences</span> their <span class=\"highlight\">movement-based items and abilities</span>.",
+  "sections": {
+   "upgrade_chain_lightning_desc": "Your bullets have a chance to <span class=\"highlight\">shock</span> your target. The <span class=\"highlight\">shock</span> will jump to a nearby enemy.",
+   "upgrade_capacitor_desc": "Launch a projectile that deals <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}damage</span>, applies a strong slow that recovers over time, <span class=\"highlight\">prevents Stamina usage</span> and <span class=\"highlight\">Silences</span> their <span class=\"highlight\">movement-based items and abilities</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "ProcCooldown": {
+    "label": "Max Frequency",
+    "postfix": "s",
+    "postvalue": "Max Frequency"
+   },
+   "DamagePerChain": {
+    "label": "Shock Damage",
+    "postvalue": "Shock Damage"
+   },
+   "BonusPerChain": {
+    "label": "Damage on Jump",
+    "postvalue": "Damage on Jump"
+   },
+   "ChainRadius": {
+    "label": "Jump Radius",
+    "postfix": "m",
+    "postvalue": "Jump Radius"
+   },
+   "ProcChance": {
+    "label": "Proc Chance",
+    "postfix": "%",
+    "postvalue": "Proc Chance"
+   },
+   "ChainCount": {
+    "label": "Max Jumps",
+    "postvalue": "Max Jumps"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "MaxSlowPercent": {
+    "label": "Max Move Speed",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Max Move Speed"
+   },
+   "SlowDuration": {
+    "label": "Slow Duration",
+    "postfix": "s",
+    "postvalue": "Slow Duration"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   }
+  }
+ },
+ "upgrade_hollow_point_rounds": {
+  "name": "Hollow Point",
+  "desc": "When you are <span class=\"highlight\">above {s:LifeThreshold}% health</span>, deal additional <span class=\"highlight\">Weapon Damage</span> and your bullets reduce enemy <span class=\"highlight\">Bullet Resist</span>.",
+  "labels": {
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BulletArmorReduction": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "DebuffDuration": {
+    "label": "Debuff Duration",
+    "postfix": "s",
+    "postvalue": "Debuff Duration"
+   }
+  }
+ },
+ "upgrade_pristine_emblem": {
+  "name": "Opening Rounds",
+  "desc": "Your attacks have additional <span class=\"highlight\">Weapon Damage</span> against <span class=\"highlight\">enemies above {s:EnemyLifeThreshold}% health</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "EnemyLifeThreshold": {
+    "postfix": "%"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Bullet Velocity",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Velocity"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "BaseAttackDamagePercentBonus": {
+    "label": "Weapon Damage",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   }
+  }
+ },
+ "upgrade_high_velocity_mag": {
+  "name": "High-Velocity Rounds",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Bullet Velocity",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Velocity"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   }
+  }
+ },
+ "upgrade_lifestrike_gauntlets": {
+  "name": "Melee Lifesteal",
+  "desc": "Your next <span class=\"highlight\">Melee</span> attack <span class=\"highlight\">heals you</span>. <span class=\"diminish\"><br><br>This heal is {s:NonHeroHealPct}% effective vs non-heroes. <br>Cooldown is {s:LightMeleeCooldownMult}x as long for Light Melee hits.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Melee Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Melee Damage"
+   },
+   "LifestrikeHeal": {
+    "label": "Heal on Melee Hit",
+    "postvalue": "Heal on Melee Hit"
+   }
+  }
+ },
+ "upgrade_melee_rebuttal": {
+  "name": "Rebuttal",
+  "desc": "On a successful <span class=\"highlight\">Parry</span> against an enemy Hero, <span class=\"highlight\">Heal</span> yourself for the damage parried and returns that damage to the target, and temporarily gain increased <span class=\"highlight\">damage.</span>",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "ParryCooldownReduction": {
+    "label": "Parry Cooldown",
+    "prefix": "-",
+    "postfix": "s",
+    "postvalue": "Parry Cooldown"
+   },
+   "BuffDuration": {
+    "label": "Buff Duration",
+    "postfix": "s",
+    "postvalue": "Buff Duration"
+   },
+   "BonusDamagePercent": {
+    "label": "Bonus Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bonus Damage"
+   },
+   "ParrySuccessHealPercentage": {
+    "label": "Damage Parried as Heal",
+    "postfix": "%",
+    "postvalue": "Damage Parried as Heal"
+   },
+   "MeleeResistPercent": {
+    "label": "Melee Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Melee Resist"
+   }
+  }
+ },
+ "upgrade_counterspell": {
+  "name": "Counterspell",
+  "desc": "Your next parry <span class=\"highlight\">protects you from the damage and effects of enemy abilities and items</span>. On a successful spell parry {g:citadel_inline_attribute:'Heal'} and gain {g:citadel_inline_attribute:'MoveSpeed'} and {g:citadel_inline_attribute:'Spirit'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "SpiritPower": {
+    "label": "Spirit Power",
+    "prefix": "+",
+    "postvalue": "Spirit Power"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   },
+   "BuffDuration": {
+    "label": "Buff Duration",
+    "postfix": "s",
+    "postvalue": "Buff Duration"
+   },
+   "SpellParryDuration": {
+    "label": "Spell Parry Duration",
+    "postfix": "s",
+    "postvalue": "Spell Parry Duration"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "SpiritPowerInnate": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirit Power"
+   },
+   "HealOnSuccess": {
+    "label": "Healing",
+    "postvalue": "Healing"
+   }
+  }
+ },
+ "upgrade_weighted_shots": {
+  "name": "Weighted Shots",
+  "desc": "Your bullets build up a <span class=\"highlight\">Movement Slow</span> on enemies.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "StatusResistancePercent": {
+    "label": "Debuff Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Debuff Resist"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Stamina Recovery",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Stamina Recovery"
+   },
+   "SlowPercent": {
+    "label": "Move Speed",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Move Speed"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Dash Distance",
+    "postfix": "%",
+    "postvalue": "Dash Distance"
+   },
+   "SlowDuration": {
+    "label": "Slow Duration",
+    "postfix": "s",
+    "postvalue": "Slow Duration"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   }
+  }
+ },
+ "upgrade_close_range": {
+  "name": "Close Quarters",
+  "desc": "Deal additional <span class=\"highlight\">Weapon Damage</span> when in <span class=\"highlight\">close range</span> to your target.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Close Range",
+    "postfix": "m",
+    "postvalue": "Close Range"
+   },
+   "MeleeResistPercent": {
+    "label": "Melee Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Melee Resist"
+   }
+  }
+ },
+ "upgrade_long_range": {
+  "name": "Long Range",
+  "desc": "Deal additional <span class=\"highlight\">Weapon Damage</span> when <span class=\"highlight\">beyond a minimum distance</span> from your target.",
+  "labels": {
+   "LongRangeBonusWeaponPower": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "Min. Distance",
+    "postfix": "m",
+    "postvalue": "Min. Distance"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   },
+   "BonusAttackRangePercent": {
+    "label": "Weapon Fall-off Range",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Fall-off Range"
+   }
+  }
+ },
+ "upgrade_slowing_bullets": {
+  "name": "Slowing Bullets",
+  "desc": "Your bullets build up a <span class=\"highlight\">Movement Slow</span> on enemies.",
+  "labels": {
+   "SlowPercent": {
+    "label": "Move Speed",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Move Speed"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Dash Distance",
+    "postfix": "%",
+    "postvalue": "Dash Distance"
+   },
+   "SlowDuration": {
+    "label": "Slow Duration",
+    "postfix": "s",
+    "postvalue": "Slow Duration"
+   }
+  }
+ },
+ "upgrade_inhibitor": {
+  "name": "Inhibitor",
+  "desc": "Your bullets build up to reduce the target's <span class=\"highlight\">outgoing damage</span> and apply <span class=\"highlight\">healing reduction</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "DebuffDuration": {
+    "label": "Debuff Duration",
+    "postfix": "s",
+    "postvalue": "Debuff Duration"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Damage Penalty",
+    "postfix": "%",
+    "postvalue": "Damage Penalty"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Incoming Healing",
+    "prefix": "",
+    "postfix": "%",
+    "postvalue": "Incoming Healing"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Incoming Healing",
+    "postfix": "%",
+    "postvalue": "Incoming Healing"
+   }
+  }
+ },
+ "upgrade_tech_defense_shredders": {
+  "name": "Spirit Shredder",
+  "desc": "Your bullets apply a debuff that reduces the <span class=\"highlight\">Spirit Resist</span> of the target and grants you and your allies <span class=\"highlight\">Spirit Lifesteal</span> against them.",
+  "labels": {
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "DebuffDuration": {
+    "label": "Debuff Duration",
+    "postfix": "s",
+    "postvalue": "Debuff Duration"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Spirit Lifesteal",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Lifesteal"
+   }
+  }
+ },
+ "upgrade_dps_aura": {
+  "name": "Heroic Aura",
+  "desc": "Provides <span class=\"highlight\">Bullet Resist</span> to nearby friendly units.",
+  "sections": {
+   "upgrade_dps_aura_desc": "Provides <span class=\"highlight\">Bullet Resist</span> to nearby friendly units.",
+   "upgrade_dps_aura_active_desc": "Provides <span class=\"highlight\">{g:citadel_inline_attribute:'MoveSpeed'}</span> and <span class=\"highlight\">{g:citadel_inline_attribute:'FireRate'}</span> to you and nearby allies. <span class=\"highlight\">Minions</span> get double value."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": "m",
+    "postvalue": "Radius"
+   },
+   "ActiveRadius": {
+    "label": "Active Radius",
+    "postfix": "m",
+    "postvalue": "Active Radius"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Move Speed"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   }
+  }
+ },
+ "upgrade_targeted_silence": {
+  "name": "Silence Wave",
+  "desc": "Launch an expanding projectile which <span class=\"highlight\">Silences</span> enemies for a short duration and deals impact damage. <br><br><span class=\"diminish\">Silence does not interrupt channeling abilities.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   }
+  }
+ },
+ "upgrade_proc_silence": {
+  "name": "Silencer",
+  "desc": "Your bullets build up to a <span class=\"highlight\">Silence</span>. Victims are immune to the build up for <span class=\"highlight\">{s:ImmunityDuration}s</span> after silence expires.",
+  "sections": {
+   "upgrade_proc_silence_debuff_desc": "Your bullets reduce the target's <span class=\"highlight\">outgoing spirit damage</span>.",
+   "upgrade_proc_silence_desc": "Your bullets build up to a <span class=\"highlight\">Silence</span>. Victims are immune to the build up for <span class=\"highlight\">{s:ImmunityDuration}s</span> after silence expires."
+  },
+  "labels": {
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "TechDamageReduction": {
+    "label": "Spirit Damage Reduction",
+    "postfix": "%",
+    "postvalue": "Spirit Damage Reduction"
+   },
+   "SilenceDuration": {
+    "label": "Silence Duration",
+    "postfix": "s",
+    "postvalue": "Silence Duration"
+   },
+   "DebuffDuration": {
+    "label": "Debuff Duration",
+    "postfix": "s",
+    "postvalue": "Debuff Duration"
+   },
+   "ImmunityDuration": {
+    "label": "Immunity Duration",
+    "postfix": "s",
+    "postvalue": "Immunity Duration"
+   }
+  }
+ },
+ "upgrade_berserker": {
+  "name": "Berserker",
+  "desc": "Your <span class=\"highlight\">Weapon Damage</span> increases as you take sustained damage.",
+  "labels": {
+   "DamageDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "DamageToStack": {
+    "label": "Damage taken to Stack",
+    "postvalue": "Damage taken to Stack"
+   },
+   "WeaponPowerPerStack": {
+    "label": "Weapon Damage per Stack",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage per Stack"
+   },
+   "MaxStacks": {
+    "label": "Max Stacks",
+    "postvalue": "Max Stacks"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   }
+  }
+ },
+ "upgrade_fervor": {
+  "name": "Frenzy",
+  "desc": "While you are <span class=\"highlight\">below {s:LowHealthThreshold}% health</span>, you gain stat bonuses for a duration and existing debuffs on you are reduced.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "LowHealthThreshold": {
+    "label": "Health Threshold",
+    "postfix": "%",
+    "postvalue": "Health Threshold"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "BulletLifestealPercent": {
+    "label": "Bullet Lifesteal",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Lifesteal"
+   },
+   "FervorMovespeed": {
+    "label": "Move Speed",
+    "postfix": " m/s",
+    "postvalue": "Move Speed"
+   },
+   "FervorFireRate": {
+    "label": "Fire Rate",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "FervorStatusResistancePercent": {
+    "label": "Debuff Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Debuff Resist"
+   }
+  }
+ },
+ "upgrade_siphon_bullets": {
+  "name": "Siphon Bullets",
+  "desc": "Your bullets temporarily <span class=\"highlight\">steal Max HP</span> from enemies. Enemies regain their stolen health when the debuff expires.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "MaxStacks": {
+    "label": "Max Stacks",
+    "postvalue": "Max Stacks"
+   },
+   "StealDuration": {
+    "label": "Steal Duration",
+    "postfix": "s",
+    "postvalue": "Steal Duration"
+   },
+   "ProcCooldown": {
+    "label": "Max Frequency",
+    "postfix": "s",
+    "postvalue": "Max Frequency"
+   },
+   "HealthStealPctHero": {
+    "label": "Max HP Steal",
+    "postfix": "%",
+    "postvalue": "Max HP Steal"
+   }
+  }
+ },
+ "upgrade_headshot_booster": {
+  "name": "Headshot Booster",
+  "desc": "Your next <span class=\"highlight\">headshot</span> against an enemy Hero deals {g:citadel_inline_attribute:'BonusWeaponDamage'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Head Shot Bonus Damage",
+    "prefix": "{s:sign}",
+    "postvalue": "Head Shot Bonus Damage"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "ProcChance": {
+    "label": "Proc Chance",
+    "postfix": "%",
+    "postvalue": "Proc Chance"
+   }
+  }
+ },
+ "upgrade_headshot_booster2": {
+  "name": "Weakening Headshot",
+  "desc": "Landing a <span class=\"highlight\">Headshot</span> reduces their <span class=\"highlight\">Bullet Resist</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "BulletResistReduction": {
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "DebuffDuration": {
+    "label": "Debuff Duration",
+    "postfix": "s",
+    "postvalue": "Debuff Duration"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_sharpshooter": {
+  "name": "Sharpshooter",
+  "desc": "Deal additional <span class=\"highlight\">Weapon Damage</span> when <span class=\"highlight\">beyond a minimum distance</span> from your target.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "LongRangeBonusWeaponPower": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "Min. Distance",
+    "postfix": "m",
+    "postvalue": "Min. Distance"
+   },
+   "BonusAttackRangePercent": {
+    "label": "Weapon Fall-off Range",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Fall-off Range"
+   },
+   "BonusZoomPercent": {
+    "label": "Weapon Zoom",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Zoom"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Bullet Velocity",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Velocity"
+   }
+  }
+ },
+ "upgrade_headhunter": {
+  "name": "Headhunter",
+  "desc": "Your next <span class=\"highlight\">headshot</span> against an enemy Hero deals {g:citadel_inline_attribute:'BonusWeaponDamage'}, {g:citadel_inline_attribute:'Heal'} you, and briefly grants {g:citadel_inline_attribute:'BonusMoveSpeed'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Head Shot Bonus Damage",
+    "prefix": "{s:sign}",
+    "postvalue": "Head Shot Bonus Damage"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "HealPercentPerHeadshot": {
+    "label": "Heal Per Headshot",
+    "postfix": "%",
+    "postvalue": "Heal Per Headshot"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Move Speed Duration",
+    "postfix": "s",
+    "postvalue": "Move Speed Duration"
+   },
+   "ProcChance": {
+    "label": "Proc Chance",
+    "postfix": "%",
+    "postvalue": "Proc Chance"
+   }
+  }
+ },
+ "upgrade_spellslinger_headshots": {
+  "name": "Spirit Rend",
+  "desc": "Your bullets apply a debuff that reduces the <span class=\"highlight\">Spirit Resist</span> of the target and grants you and your allies <span class=\"highlight\">Spirit Lifesteal</span> against them.",
+  "sections": {
+   "upgrade_spellslinger_headshots_part1_desc": "Your bullets apply a debuff that reduces the <span class=\"highlight\">Spirit Resist</span> of the target and grants you and your allies <span class=\"highlight\">Spirit Lifesteal</span> against them.",
+   "upgrade_spellslinger_headshots_part2_desc": "Landing <span class=\"highlight\">headshots</span> against the target reduces their <span class=\"highlight\">Spirit Resist</span> further."
+  },
+  "labels": {
+   "ProcCooldown": {
+    "label": "Max Frequency",
+    "postfix": "s",
+    "postvalue": "Max Frequency"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "MaxStacks": {
+    "label": "Max Stacks",
+    "postvalue": "Max Stacks"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Spirit Lifesteal",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Lifesteal"
+   },
+   "MagicResistReduction": {
+    "label": "Spirit Resist on Headshot",
+    "postfix": "%",
+    "postvalue": "Spirit Resist on Headshot"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "DebuffDuration": {
+    "label": "Debuff Duration",
+    "postfix": "s",
+    "postvalue": "Debuff Duration"
+   }
+  }
+ },
+ "upgrade_banshee_slugs": {
+  "name": "Crippling Headshot",
+  "desc": "Landing a <span class=\"highlight\">Headshot</span> will reduce their <span class=\"highlight\">Bullet, Spirit Resist, and Incoming Healing</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BulletResistReduction": {
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "MagicResistReduction": {
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Incoming Healing",
+    "prefix": "",
+    "postfix": "%",
+    "postvalue": "Incoming Healing"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Incoming Healing",
+    "postfix": "%",
+    "postvalue": "Incoming Healing"
+   },
+   "DebuffDuration": {
+    "label": "Debuff Duration",
+    "postfix": "s",
+    "postvalue": "Debuff Duration"
+   }
+  }
+ },
+ "upgrade_crackshot": {
+  "name": "Mystic Shot",
+  "desc": "Your next bullet deals bonus {g:citadel_inline_attribute:'SpiritDamage'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": "m",
+    "postvalue": "Radius"
+   },
+   "ProcChance": {
+    "label": "Proc Chance",
+    "postfix": "%",
+    "postvalue": "Proc Chance"
+   },
+   "ProcCooldown": {
+    "label": "Max Frequency",
+    "postfix": "s",
+    "postvalue": "Max Frequency"
+   },
+   "ProcBonusMagicDamage": {
+    "label": "Spirit Damage",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirit Damage"
+   },
+   "SpiritPower": {
+    "label": "Spirit Power",
+    "prefix": "+",
+    "postvalue": "Spirit Power"
+   }
+  }
+ },
+ "upgrade_critshot": {
+  "name": "Lucky Shot",
+  "desc": "Your bullets have a chance to be empowered, causing them to deal <span class=\"highlight\">bonus weapon damage</span> on hit.<br><span class=\"diminish\">Bonus damage cannot Crit.</span>",
+  "labels": {
+   "Radius": {
+    "label": "Radius",
+    "postfix": "m",
+    "postvalue": "Radius"
+   },
+   "ProcChance": {
+    "label": "Proc Chance",
+    "postfix": "%",
+    "postvalue": "Proc Chance"
+   },
+   "CritDamagePercent": {
+    "label": "Bonus Weapon Damage",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Bonus Weapon Damage"
+   },
+   "BonusClipSizePercent": {
+    "label": "Max Ammo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Max Ammo"
+   }
+  }
+ },
+ "upgrade_close_quarter_combat": {
+  "name": "Point Blank",
+  "desc": "When in <span class=\"highlight\">close range</span> to your target, gain <span class=\"highlight\">Weapon Damage</span> and your bullets apply a <span class=\"highlight\">Movement Slow</span>.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "SlowPercent": {
+    "label": "Move Speed",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Move Speed"
+   },
+   "SlowDuration": {
+    "label": "Slow Duration",
+    "postfix": "s",
+    "postvalue": "Slow Duration"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Close Range",
+    "postfix": "m",
+    "postvalue": "Close Range"
+   },
+   "MeleeResistPercent": {
+    "label": "Melee Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Melee Resist"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_toxic_bullets": {
+  "name": "Toxic Bullets",
+  "desc": "Your bullets build up a <span class=\"highlight\">Bleed</span> on enemies, causing them to lose a <span class=\"highlight\">percentage</span> of their <span class=\"highlight\">Max Health</span> over time. Also reduces <span class=\"highlight\">Incoming Healing</span> on the bleeding target.",
+  "labels": {
+   "DotHealthPercent": {
+    "label": "Bleed Damage",
+    "postfix": "% DPS",
+    "postvalue": "Bleed Damage"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Incoming Healing",
+    "prefix": "",
+    "postfix": "%",
+    "postvalue": "Incoming Healing"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Incoming Healing",
+    "postfix": "%",
+    "postvalue": "Incoming Healing"
+   }
+  }
+ },
+ "upgrade_ricochet": {
+  "name": "Ricochet",
+  "desc": "Your bullets will <span class=\"highlight\">ricochet</span> on enemies near your target, <span class=\"highlight\">applying any bullet procs</span> and <span class=\"highlight\">dealing a percentage of the original damage.</span>",
+  "labels": {
+   "RicochetDamagePercent": {
+    "label": "Ricochet Damage",
+    "postfix": "%",
+    "postvalue": "Ricochet Damage"
+   },
+   "RicochetRadius": {
+    "label": "Ricochet Range",
+    "postfix": "m",
+    "postvalue": "Ricochet Range"
+   },
+   "RicochetTargets": {
+    "label": "Ricochet Targets",
+    "postvalue": "Ricochet Targets"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   }
+  }
+ },
+ "upgrade_health": {
+  "name": "Extra Health",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_vampire": {
+  "name": "Bullet Lifesteal",
+  "labels": {
+   "BulletLifestealPercent": {
+    "label": "Bullet Lifesteal",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Lifesteal"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   }
+  }
+ },
+ "upgrade_debuff_reducer": {
+  "name": "Debuff Reducer",
+  "desc": "Reduces the <span class=\"highlight\">duration</span> of all negative effects applied to you.",
+  "labels": {
+   "StatusResistancePercent": {
+    "label": "Debuff Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Debuff Resist"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_reduce_debuff_duration": {
+  "name": "Dispel Magic",
+  "desc": "<span class=\"highlight\">Purge all non-ultimate negative effects</span> currently applied to you. If any effects were removed, <span class=\"highlight\">heal yourself</span> and gain a <span class=\"highlight\">move speed bonus</span>. <br><span class=\"diminish\">Cannot be used while Stunned or Slept.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Move Speed"
+   },
+   "BuffDuration": {
+    "label": "Buff Duration",
+    "postfix": "s",
+    "postvalue": "Buff Duration"
+   },
+   "HealOnActivate": {
+    "label": "Heal Amount",
+    "postvalue": "Heal Amount"
+   }
+  }
+ },
+ "upgrade_tech_purge": {
+  "name": "Spirit Resilience",
+  "desc": "When below <span class=\"highlight\">{s:HealthThreshold}% health</span>, gain additional Spirit Resist.",
+  "labels": {
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   }
+  }
+ },
+ "upgrade_improved_bullet_armor": {
+  "name": "Bullet Resilience",
+  "desc": "When below <span class=\"highlight\">{s:HealthThreshold}% health</span>, gain additional <span class=\"highlight\">Bullet Resist</span>.",
+  "labels": {
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   }
+  }
+ },
+ "upgrade_metal_skin": {
+  "name": "Metal Skin",
+  "desc": "Become <span class=\"highlight\">immune to bullets</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "ActiveMoveSpeedPenalty": {
+    "label": "Active Movespeed Penalty",
+    "postfix": "m",
+    "postvalue": "Active Movespeed Penalty"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Dash Distance",
+    "postfix": "%",
+    "postvalue": "Dash Distance"
+   },
+   "GravityScale": {
+    "label": "Gravity Scale",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Gravity Scale"
+   }
+  }
+ },
+ "upgrade_healing_booster": {
+  "name": "Healing Booster",
+  "desc": "Increases the effectiveness of your <span class=\"highlight\">healing</span>.",
+  "labels": {
+   "HealAmpCastPercent": {
+    "label": "Outgoing Healing",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Outgoing Healing"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   }
+  }
+ },
+ "upgrade_chonky": {
+  "name": "Fortitude",
+  "desc": "After not taking damage for a period, gain health regen.",
+  "sections": {
+   "upgrade_chonky_desc": "After not taking damage for a period, gain health regen.",
+   "upgrade_chonky_high_health_passive_desc": "When you are <span class=\"highlight\">above {s:HealthThreshold}% health</span>, you have bonus <span class=\"highlight\">Move Speed</span>."
+  },
+  "labels": {
+   "RestoreDelay": {
+    "label": "Restore Delay",
+    "prefix": "{s:sign}",
+    "postfix": " s",
+    "postvalue": "Restore Delay"
+   },
+   "HealLifePercentOutOfCombat": {
+    "label": "Max Health Regen",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Max Health Regen"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_damage_recycler": {
+  "name": "Leech",
+  "desc": "Reduces the effect of enemy applied <span class=\"highlight\">healing reduction</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Spirit Lifesteal",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Lifesteal"
+   },
+   "BulletLifestealPercent": {
+    "label": "Bullet Lifesteal",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Lifesteal"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_sprint_booster": {
+  "name": "Sprint Boots",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   }
+  }
+ },
+ "upgrade_trophy_collector": {
+  "name": "Trophy Collector",
+  "desc": "Whenever you score an <span class=\"highlight\">assist or kill</span>, gain extra <span class=\"highlight\">sprint</span>, <span class=\"highlight\">ability range</span> and <span class=\"highlight\">passive soul generation</span>. This effect stacks and persists through death.",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   },
+   "StackingBonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   },
+   "StackingTechRangeMultiplier": {
+    "label": "Ability Range",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Range"
+   },
+   "StackingGoldPerMinute": {
+    "label": "Souls per Minute",
+    "postvalue": "Souls per Minute"
+   },
+   "MaxStacks": {
+    "label": "Max Stacks",
+    "postvalue": "Max Stacks"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "Weapon Damage vs. NPCs",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage vs. NPCs"
+   }
+  }
+ },
+ "upgrade_cardio_calibrator": {
+  "name": "Enduring Speed",
+  "desc": "Reduces the effect of enemy <span class=\"highlight\">Move Speed</span> penalties.",
+  "labels": {
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   },
+   "SlowResistancePercent": {
+    "label": "Slow Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Slow Resist"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   }
+  }
+ },
+ "upgrade_superior_stamina": {
+  "name": "Stamina Mastery",
+  "desc": "Allows an additional use of <span class=\"highlight\">Air Jump</span> or <span class=\"highlight\">Air Dash</span> before landing.",
+  "labels": {
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "Stamina"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Stamina Recovery",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Stamina Recovery"
+   },
+   "AirMoveIncreasePercent": {
+    "label": "Air Jump/Dash Distance",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Air Jump/Dash Distance"
+   }
+  }
+ },
+ "upgrade_rapid_rounds": {
+  "name": "Rapid Rounds",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   }
+  }
+ },
+ "upgrade_improved_stamina": {
+  "name": "Extra Stamina",
+  "labels": {
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "Stamina"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Stamina Recovery",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Stamina Recovery"
+   }
+  }
+ },
+ "upgrade_bullet_armor_reduction_aura": {
+  "name": "Hunter's Aura",
+  "desc": "Reduces nearby enemies' <span class=\"highlight\">Bullet Resist and Fire Rate</span>. If there is only one enemy hero nearby, this <span class=\"highlight\">effect is doubled</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": "m",
+    "postvalue": "Radius"
+   },
+   "BulletArmorReduction": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "FireRateSlow": {
+    "label": "Fire Rate",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   }
+  }
+ },
+ "upgrade_grit": {
+  "name": "Grit",
+  "desc": "Gain a <span class=\"highlight\">Barrier</span> for a short duration.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "CombatBarrier": {
+    "label": "Barrier",
+    "postvalue": "Barrier"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   },
+   "BarrierDuration": {
+    "label": "Barrier Duration",
+    "postfix": "s",
+    "postvalue": "Barrier Duration"
+   }
+  }
+ },
+ "upgrade_weapon_shielding": {
+  "name": "Weapon Shielding",
+  "desc": "Gain a <span class=\"highlight\">Barrier</span> whenever you take significant {g:citadel_inline_attribute:'WeaponDamage'} from enemy Heroes in a small time frame.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "DamageWindow": {
+    "label": "Time Frame",
+    "postfix": "s",
+    "postvalue": "Time Frame"
+   },
+   "DamageThreshold": {
+    "label": "Damage Threshold",
+    "postvalue": "Damage Threshold"
+   },
+   "CombatBarrier": {
+    "label": "Barrier",
+    "postvalue": "Barrier"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   },
+   "BarrierDuration": {
+    "label": "Barrier Duration",
+    "postfix": "s",
+    "postvalue": "Barrier Duration"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   }
+  }
+ },
+ "upgrade_spirit_bubble": {
+  "name": "Spirit Shielding",
+  "desc": "Gain a <span class=\"highlight\">Barrier</span> whenever you take significant {g:citadel_inline_attribute:'SpiritDamage'} from enemy Heroes in a small time frame.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "DamageWindow": {
+    "label": "Time Frame",
+    "postfix": "s",
+    "postvalue": "Time Frame"
+   },
+   "DamageThreshold": {
+    "label": "Damage Threshold",
+    "postvalue": "Damage Threshold"
+   },
+   "CombatBarrier": {
+    "label": "Barrier",
+    "postvalue": "Barrier"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   },
+   "BarrierDuration": {
+    "label": "Barrier Duration",
+    "postfix": "s",
+    "postvalue": "Barrier Duration"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   }
+  }
+ },
+ "upgrade_regenerating_bullet_shield": {
+  "name": "Battle Vest",
+  "desc": "While you are <span class=\"highlight\">above {s:LifeThreshold}% health</span>, gain <span class=\"highlight\">{g:citadel_inline_attribute:'WeaponDamage'}</span> and <span class=\"highlight\">{g:citadel_inline_attribute:'BonusFireRate'}</span>.",
+  "labels": {
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   }
+  }
+ },
+ "upgrade_magic_shield": {
+  "name": "Enchanter's Emblem",
+  "desc": "While you are <span class=\"highlight\">above {s:LifeThreshold}% health</span>, gain bonus <span class=\"highlight\">{g:citadel_inline_attribute:'Spirit'}</span> and <span class=\"highlight\">Cooldown Reduction</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "CooldownReduction": {
+    "label": "Ability Cooldown Reduction",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Cooldown Reduction"
+   }
+  }
+ },
+ "upgrade_improved_spirit": {
+  "name": "Extra Spirit",
+  "labels": {
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   }
+  }
+ },
+ "upgrade_mystic_regeneration": {
+  "name": "Mystic Regeneration",
+  "desc": "Dealing {g:citadel_inline_attribute:'SpiritDamage'} to enemy Heroes grants you Bonus {g:citadel_inline_attribute:'Regen'}. Stacks when dealing damage to different heroes.",
+  "labels": {
+   "Regeneration": {
+    "label": "Regeneration",
+    "postfix": " HP/s",
+    "postvalue": "Regeneration"
+   },
+   "RegenerationDuration": {
+    "label": "Regeneration Duration",
+    "postfix": "s",
+    "postvalue": "Regeneration Duration"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_soaring_spirit": {
+  "name": "Improved Spirit",
+  "labels": {
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   }
+  }
+ },
+ "upgrade_tech_overflow": {
+  "name": "Spiritual Overflow",
+  "desc": "Gain bonus <span class=\"highlight\">Fire Rate</span>, <span class=\"highlight\">Spirit Power</span> and <span class=\"highlight\">Spirit Lifesteal</span> by <span class=\"highlight\">charging up</span> when shooting heroes.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Spirit Lifesteal",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Lifesteal"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "BonusSpirit": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirit Power"
+   },
+   "BonusSpiritLifesteal": {
+    "label": "Spirit Lifesteal",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Lifesteal"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Ability Duration",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Duration"
+   }
+  }
+ },
+ "upgrade_return_fire": {
+  "name": "Return Fire",
+  "desc": "Automatically <span class=\"highlight\">fire a bullet</span> towards any attacker who damages you with their abilities or weapon.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "BulletDamageReflectedPct": {
+    "label": "Bullet Damage Returned",
+    "postfix": "%",
+    "postvalue": "Bullet Damage Returned"
+   },
+   "SpiritDamageReflectedPct": {
+    "label": "Spirit Damage Returned",
+    "postfix": "%",
+    "postvalue": "Spirit Damage Returned"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   }
+  }
+ },
+ "upgrade_tech_range": {
+  "name": "Greater Expansion",
+  "desc": "Increases the <span class=\"highlight\">range</span> and <span class=\"highlight\">effect radius</span> of your abilities and items.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Ability Range",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Range"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   }
+  }
+ },
+ "upgrade_magic_reach": {
+  "name": "Mystic Expansion",
+  "desc": "Imbue an ability to increase its <span class=\"highlight\">range</span> and <span class=\"highlight\">effect radius</span>.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Ability Range",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Range"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_extra_charge": {
+  "name": "Extra Charge",
+  "labels": {
+   "BonusAbilityCharges": {
+    "label": "Bonus Ability Charges",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Ability Charges"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Bonus Spirit Power for Charged Abilities",
+    "prefix": "+",
+    "postvalue": "Bonus Spirit Power for Charged Abilities"
+   }
+  }
+ },
+ "upgrade_health_stealing_magic": {
+  "name": "Spirit Lifesteal",
+  "labels": {
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Spirit Lifesteal",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Lifesteal"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_bullet_resist_shredder": {
+  "name": "Bullet Resist Shredder",
+  "desc": "Reduces <span class=\"highlight\">Bullet Resist</span> on enemies when you deal {g:citadel_inline_attribute:'SpiritDamage'}.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "BulletArmorReduction": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   }
+  }
+ },
+ "upgrade_mystic_reverb": {
+  "name": "Mystic Reverb",
+  "desc": "Imbue an ability with <span class=\"highlight\">Lifesteal</span> and to apply <span class=\"highlight\">slow</span> on a hit target and deal an <span class=\"highlight\">additional percentage of the damage dealt</span> to enemies around the target after a short delay.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "TechDamagePercent": {
+    "postvalue": "Damage"
+   },
+   "DelayDuration": {
+    "postvalue": "Delay Duration"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": "m",
+    "postvalue": "Radius"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Spirit Lifesteal",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Lifesteal"
+   },
+   "ImbueAbilityLifesteal": {
+    "label": "Imbued Lifesteal",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Imbued Lifesteal"
+   },
+   "MovementSpeedSlow": {
+    "label": "Move Speed",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Move Speed"
+   },
+   "MaxHealthDamage": {
+    "label": "Current Health Bonus Damage",
+    "postfix": "%",
+    "postvalue": "Current Health Bonus Damage"
+   }
+  }
+ },
+ "upgrade_magic_burst": {
+  "name": "Mystic Burst",
+  "desc": "Charges up over time with {g:citadel_inline_attribute:'BonusSpiritDamage'}, causing abilities dealing more than <span class=\"highlight\">{s:MinimumDamage}</span> damage to deal additional damage.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "Damage": {
+    "label": "Bonus Damage",
+    "postvalue": "Bonus Damage"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Charge-Up Time",
+    "postfix": "s",
+    "postvalue": "Charge-Up Time"
+   }
+  }
+ },
+ "upgrade_magic_shock": {
+  "name": "Tankbuster",
+  "desc": "Charges up over time with {g:citadel_inline_attribute:'BonusSpiritDamage'}, causing abilities dealing more than <span class=\"highlight\">{s:MinimumDamage}</span> damage to deal additional damage. <span class=\"highlight\">Ignores Spirit Resistance.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "CurrentHealthDamage": {
+    "label": "Current Health Bonus Damage",
+    "postfix": "%",
+    "postvalue": "Current Health Bonus Damage"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Charge-Up Time",
+    "postfix": "s",
+    "postvalue": "Charge-Up Time"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_magic_vulnerability": {
+  "name": "Mystic Vulnerability",
+  "desc": "When an enemy takes {g:citadel_inline_attribute:'SpiritDamage'}, they have their {g:citadel_inline_attribute:'SpiritResist'} reduced.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   }
+  }
+ },
+ "upgrade_healbane": {
+  "name": "Healbane",
+  "desc": "Your {g:citadel_inline_attribute:'SpiritDamage'} reduces the enemy's <span class=\"highlight\">Incoming Healing</span>. If an enemy hero dies under this effect, you receive a large heal.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Incoming Healing",
+    "prefix": "",
+    "postfix": "%",
+    "postvalue": "Incoming Healing"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Incoming Healing",
+    "postfix": "%",
+    "postvalue": "Incoming Healing"
+   },
+   "HealOnKill": {
+    "label": "Heal On Hero Kill",
+    "postvalue": "Heal On Hero Kill"
+   }
+  }
+ },
+ "upgrade_magic_slow": {
+  "name": "Mystic Slow",
+  "desc": "When the target takes {g:citadel_inline_attribute:'SpiritDamage'}, they have their <span class=\"highlight\">Move Speed</span> reduced.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "MovementSpeedSlow": {
+    "label": "Move Speed",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Move Speed"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Dash Distance",
+    "postfix": "%",
+    "postvalue": "Dash Distance"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_escalating_exposure": {
+  "name": "Escalating Exposure",
+  "desc": "Dealing {g:citadel_inline_attribute:'SpiritDamage'} applies a stacking <span class=\"highlight\">Spirit Amp</span> that increases your {g:citadel_inline_attribute:'SpiritDamage'} to the target.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "ProcCooldown": {
+    "label": "Max Frequency Per Target",
+    "postfix": "s",
+    "postvalue": "Max Frequency Per Target"
+   },
+   "MagicIncreasePerStack": {
+    "label": "Spirit Amp per Stack",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Amp per Stack"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "MaxStacks": {
+    "label": "Max Stacks",
+    "postvalue": "Max Stacks"
+   },
+   "TechArmorDamageReduction": {
+    "label": "Spirit Resist On Spirit Damage",
+    "postfix": "%",
+    "postvalue": "Spirit Resist On Spirit Damage"
+   }
+  }
+ },
+ "upgrade_rapid_recharge": {
+  "name": "Rapid Recharge",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Faster Time Between Charges",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Faster Time Between Charges"
+   },
+   "BonusAbilityCharges": {
+    "label": "Bonus Ability Charges",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Ability Charges"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Cooldown Reduction For Charged Abilities",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Cooldown Reduction For Charged Abilities"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Bonus Spirit Power for Charged Abilities",
+    "prefix": "+",
+    "postvalue": "Bonus Spirit Power for Charged Abilities"
+   }
+  }
+ },
+ "upgrade_omnicharge_pendant": {
+  "name": "Omnicharge Signet",
+  "desc": "Imbue any active non-ultimate ability with <span class=\"highlight\">Bonus Ability Charges</span>. Already charged abilities receive more bonus charges.",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Faster Time Between Charges",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Faster Time Between Charges"
+   },
+   "BonusAbilityCharges": {
+    "label": "Charged Ability",
+    "prefix": "{s:sign}",
+    "postvalue": "Charged Ability"
+   },
+   "BonusAbilityChargesNonCharge": {
+    "label": "Non Charged Ability",
+    "prefix": "{s:sign}",
+    "postvalue": "Non Charged Ability"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Cooldown Reduction For Charged Abilities",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Cooldown Reduction For Charged Abilities"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Bonus Spirit Power for Charged Abilities",
+    "prefix": "+",
+    "postvalue": "Bonus Spirit Power for Charged Abilities"
+   }
+  }
+ },
+ "upgrade_magic_tempo": {
+  "name": "Compress Cooldown",
+  "desc": "Imbue an ability to reduce its <span class=\"highlight\">Cooldown</span>.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Ability Cooldown Reduction",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Cooldown Reduction"
+   }
+  }
+ },
+ "upgrade_cooldown_reduction": {
+  "name": "Superior Cooldown",
+  "desc": "Reduces the <span class=\"highlight\">Cooldown</span> of your abilities.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Ability Cooldown Reduction",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Cooldown Reduction"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   }
+  }
+ },
+ "upgrade_transcendent_cooldown": {
+  "name": "Transcendent Cooldown",
+  "desc": "Reduces the <span class=\"highlight\">Cooldown</span> of your abilities and items.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Ability Cooldown Reduction",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Cooldown Reduction"
+   },
+   "ItemCooldownReduction": {
+    "label": "Item Cooldown Reduction",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Item Cooldown Reduction"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   }
+  }
+ },
+ "upgrade_containment": {
+  "name": "Slowing Hex",
+  "desc": "<span class=\"highlight\">Slows movement</span> of enemy target. Also <span class=\"highlight\">Silences</span> their <span class=\"highlight\">movement-based items and abilities</span>.<br><span class=\"diminish\">Increases the target's gravity.<br>Does not affect target's stamina usage.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "SlowPercent": {
+    "label": "Move Speed",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Move Speed"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Dash Distance",
+    "postfix": "%",
+    "postvalue": "Dash Distance"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   }
+  }
+ },
+ "upgrade_spirit_sap": {
+  "name": "Spirit Sap",
+  "desc": "Target an enemy to <span class=\"highlight\">reduce their Spirit Resist</span> and <span class=\"highlight\">Spirit Power</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "MagicResistReduction": {
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "TechPowerReduction": {
+    "label": "Spirit Power",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   }
+  }
+ },
+ "upgrade_focus_lens": {
+  "name": "Focus Lens",
+  "desc": "Target an enemy to <span class=\"highlight\">Silence</span> them. A portion of <span class=\"highlight\">all damage dealt</span> during the silence gets applied to the target when the silence wears off.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "PercentDamage": {
+    "label": "Damage On Expire",
+    "postfix": "%",
+    "postvalue": "Damage On Expire"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "MagicResistReduction": {
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "TechPowerReduction": {
+    "label": "Spirit Power",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "ResistReductionDuration": {
+    "label": "Resist Reduction Duration",
+    "postfix": "s",
+    "postvalue": "Resist Reduction Duration"
+   }
+  }
+ },
+ "upgrade_withering_whip": {
+  "name": "Rusted Barrel",
+  "desc": "Target an enemy to reduce their <span class=\"highlight\">Fire Rate</span> and <span class=\"highlight\">Bullet Resistance</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "FireRateSlow": {
+    "label": "Fire Rate",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   },
+   "BulletArmorReduction": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   }
+  }
+ },
+ "upgrade_greater_withering_whip": {
+  "name": "Disarming Hex",
+  "desc": "<span class=\"highlight\">Disarms</span> enemy target and reduces their <span class=\"highlight\">Bullet Resist</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BulletArmorReduction": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   }
+  }
+ },
+ "upgrade_rescue_beam": {
+  "name": "Rescue Beam",
+  "desc": "<span class=\"highlight\">Heals</span> a target allied hero and yourself for a percentage of <span class=\"highlight\">Max Health</span>. Once while healing, you can <span class=\"highlight\">Pull</span> the target towards you. Can be self-cast.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityChannelTime": {
+    "label": "Channel Duration",
+    "postfix": "s",
+    "postvalue": "Channel Duration"
+   },
+   "HealPercentAmount": {
+    "label": "Heal Amount",
+    "postfix": "%",
+    "postvalue": "Heal Amount"
+   },
+   "HealInterval": {
+    "label": "Heal Interval",
+    "postfix": "s",
+    "postvalue": "Heal Interval"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   },
+   "SelfModifier": {
+    "postfix": "%"
+   },
+   "TechRangeMultiplier": {
+    "label": "Ability Range",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Range"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_rupture": {
+  "name": "Decay",
+  "desc": "Inflict <span class=\"highlight\">damage over time</span> to a target, dealing damage based on their current health.<br>Decay's damage is non-lethal and does not apply item procs.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Incoming Healing",
+    "prefix": "",
+    "postfix": "%",
+    "postvalue": "Incoming Healing"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Incoming Healing",
+    "postfix": "%",
+    "postvalue": "Incoming Healing"
+   },
+   "DotHealthPercent": {
+    "label": "Bleed Damage",
+    "postfix": "% DPS",
+    "postvalue": "Bleed Damage"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_discord": {
+  "name": "Scourge",
+  "desc": "Apply <span class=\"highlight\">Spirit Resist</span>, <span class=\"highlight\">Debuff Resist</span> and an aura on a friendly target that deals <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}damage</span> to enemies proportional to their max health. Existing debuffs on the target are reduced.<br>Can be self cast.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "MaxHealthPercentAsDPS": {
+    "label": "Max Health per second",
+    "postfix": "%",
+    "postvalue": "Max Health per second"
+   },
+   "AuraRadius": {
+    "label": "Aura Radius",
+    "postfix": "m",
+    "postvalue": "Aura Radius"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "CombatBarrier": {
+    "label": "Barrier",
+    "postvalue": "Barrier"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "StatusResistancePercent": {
+    "label": "Debuff Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Debuff Resist"
+   }
+  }
+ },
+ "upgrade_target_stun": {
+  "name": "Knockdown",
+  "desc": "Apply a <span class=\"highlight\">Stun</span> after <span class=\"highlight\">{s:StunDelay}s</span>. Stun duration is increased against <span class=\"highlight\">airborne</span> targets.<br><br><span class=\"diminish\">Increases the target's gravity for the duration of the stun.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "StunDelay": {
+    "label": "Stun Delay",
+    "postfix": "s",
+    "postvalue": "Stun Delay"
+   },
+   "StunDuration": {
+    "label": "Stun Duration",
+    "postfix": "s",
+    "postvalue": "Stun Duration"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "TechRangeMultiplier": {
+    "label": "Ability Range",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Range"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_phantom_strike": {
+  "name": "Phantom Strike",
+  "desc": "<span class=\"highlight\">Teleport</span> to an enemy target and pull them to the ground. Dealing <span class=\"highlight\">damage</span>, <span class=\"highlight\">Move speed</span> reduction and <span class=\"highlight\">Disarm</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "SlowPercent": {
+    "label": "Move Speed",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Move Speed"
+   },
+   "SlowDuration": {
+    "label": "Debuff Duration",
+    "postfix": "s",
+    "postvalue": "Debuff Duration"
+   },
+   "ImpactDamage": {
+    "label": "Impact Damage",
+    "postvalue": "Impact Damage"
+   }
+  }
+ },
+ "upgrade_warp_stone": {
+  "name": "Warp Stone",
+  "desc": "<span class=\"highlight\">Teleport</span> straight ahead, gaining <span class=\"highlight\">Bullet Resist</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Teleport Range",
+    "postfix": "m",
+    "postvalue": "Teleport Range"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "CasterBuffDuration": {
+    "label": "Buff Duration",
+    "postfix": "s",
+    "postvalue": "Buff Duration"
+   }
+  }
+ },
+ "upgrade_aoe_root": {
+  "name": "Vortex Web",
+  "desc": "Throw a <span class=\"highlight\">vacuum</span> grenade, pulling all enemies into a small area and applying <span class=\"highlight\">Slowing Hex</span>.  <span class=\"diminish\"><br><br>Alt Cast to Target Unit Directly.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "CaptureRadius": {
+    "label": "Capture Radius",
+    "postfix": "m",
+    "postvalue": "Capture Radius"
+   },
+   "TetherDuration": {
+    "label": "Tether Duration",
+    "postfix": "s",
+    "postvalue": "Tether Duration"
+   },
+   "TetherRadius": {
+    "postfix": "m"
+   },
+   "SlowPercent": {
+    "label": "Move Speed",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Move Speed"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Dash Distance",
+    "postfix": "%",
+    "postvalue": "Dash Distance"
+   },
+   "TechRangeMultiplier": {
+    "label": "Ability Range",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Range"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   }
+  }
+ },
+ "upgrade_ability_refresher": {
+  "name": "Refresher",
+  "desc": "<span class=\"highlight\">Reset the cooldown</span> of all your abilities and <span class=\"highlight\">restore all your charges</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   }
+  }
+ },
+ "upgrade_ability_power_shard": {
+  "name": "Echo Shard",
+  "desc": "<span class=\"highlight\">Reset the cooldown</span> of the imbued non-ultimate ability.<br><br>This item's cooldown is increased by <span class=\"highlight\">the cooldown of the imbued ability</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "ImbuedCooldownMultiplier": {
+    "label": "Imbued Ability Cooldown",
+    "postfix": "%",
+    "postvalue": "Imbued Ability Cooldown"
+   }
+  }
+ },
+ "upgrade_tech_damage_pulse": {
+  "name": "Torment Pulse",
+  "desc": "Periodically deals {g:citadel_inline_attribute:'SpiritDamage'} to the closest two enemies nearby.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "DamagePulseAmount": {
+    "label": "Pulse Damage",
+    "postvalue": "Pulse Damage"
+   },
+   "DamagePulseRadius": {
+    "label": "Pulse Radius",
+    "postfix": "m",
+    "postvalue": "Pulse Radius"
+   },
+   "MeleeResistPercent": {
+    "label": "Melee Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Melee Resist"
+   }
+  }
+ },
+ "upgrade_cheat_death": {
+  "name": "Cheat Death",
+  "desc": "When you would take lethal damage, instead become <span class=\"highlight\">temporarily death immune</span> and <span class=\"highlight\">remove all non-stun debuffs</span>. <br><br>While death immune, you deal <span class=\"highlight\">reduced damage</span> and have <span class=\"highlight\">reduced healing</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "DeathImmunityDuration": {
+    "label": "Death Immunity Duration",
+    "postfix": "s",
+    "postvalue": "Death Immunity Duration"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "DeathImmunityDamageReduction": {
+    "label": "Damage Reduction",
+    "postfix": "%",
+    "postvalue": "Damage Reduction"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Incoming Healing",
+    "prefix": "",
+    "postfix": "%",
+    "postvalue": "Incoming Healing"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Incoming Healing",
+    "postfix": "%",
+    "postvalue": "Incoming Healing"
+   }
+  }
+ },
+ "upgrade_cloaking_device_active": {
+  "name": "Shadow Weave",
+  "desc": "Become <span class=\"highlight\">Stealthed</span>. Whenever you take damage while Stealthed you get briefly revealed.",
+  "sections": {
+   "upgrade_cloaking_device_active_desc": "Become <span class=\"highlight\">Stealthed</span>. Whenever you take damage while Stealthed you get briefly revealed.",
+   "upgrade_cloaking_device_active_ambush_desc": "<br>Attacking or using an ability will end your stealth and start an <span class=\"highlight\">ambush</span>, temporarily granting you bonus <span class=\"highlight\">Weapon Damage</span> and <span class=\"highlight\">Spirit Power</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Stealth Duration",
+    "postfix": "s",
+    "postvalue": "Stealth Duration"
+   },
+   "InvisFadeToDuration": {
+    "label": "Fade Time",
+    "postfix": "s",
+    "postvalue": "Fade Time"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Invis Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Invis Sprint Speed"
+   },
+   "SpottedRadius": {
+    "label": "Spot Radius",
+    "postfix": "m",
+    "postvalue": "Spot Radius"
+   },
+   "AmbushDuration": {
+    "label": "Ambush Duration",
+    "postfix": "s",
+    "postvalue": "Ambush Duration"
+   },
+   "AmbushBuildUpDuration": {
+    "label": "Time to Full Ambush",
+    "postfix": "s",
+    "postvalue": "Time to Full Ambush"
+   },
+   "AmbushBonusWeaponDamage": {
+    "label": "Ambush Weapon Damage",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Ambush Weapon Damage"
+   },
+   "AmbushBonusTechPower": {
+    "label": "Ambush Spirit Power",
+    "prefix": "+",
+    "postvalue": "Ambush Spirit Power"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   }
+  }
+ },
+ "upgrade_rocket_booster": {
+  "name": "Majestic Leap",
+  "desc": "<span class=\"highlight\">Launch yourself</span> high into the air and grant yourself a <span class=\"highlight\">Barrier</span>. While in the air, you can use the active again to drop down faster.<br><br><span class=\"diminish\">Cannot be used for {s:InterruptCooldown}s if attacked by enemy Hero.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "InterruptCooldown": {
+    "label": "Interrupt Cooldown",
+    "postfix": "s",
+    "postvalue": "Interrupt Cooldown"
+   },
+   "AirControlPercent": {
+    "label": "Air Control",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Air Control"
+   },
+   "AirControlPercentBarrier": {
+    "label": "Air Control",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Air Control"
+   },
+   "SlamDownRadius": {
+    "postfix": "m"
+   },
+   "SlowPercent": {
+    "label": "Move Speed",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Move Speed"
+   },
+   "SlowDuration": {
+    "label": "Slow Duration",
+    "postfix": "s",
+    "postvalue": "Slow Duration"
+   },
+   "CombatBarrier": {
+    "label": "Barrier",
+    "postvalue": "Barrier"
+   },
+   "BarrierDuration": {
+    "label": "Barrier Duration",
+    "postfix": "s",
+    "postvalue": "Barrier Duration"
+   }
+  }
+ },
+ "upgrade_health_nova": {
+  "name": "Healing Nova",
+  "desc": "<span class=\"highlight\">Heal</span> yourself and nearby allies.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "TotalHealthRegen": {
+    "label": "Total HP Regen",
+    "postvalue": "Total HP Regen"
+   },
+   "RegenDuration": {
+    "label": "Regen Duration",
+    "postfix": "s",
+    "postvalue": "Regen Duration"
+   },
+   "AuraRadius": {
+    "label": "Aura Radius",
+    "postfix": "m",
+    "postvalue": "Aura Radius"
+   },
+   "SpiritPower": {
+    "label": "Spirit Power",
+    "prefix": "+",
+    "postvalue": "Spirit Power"
+   },
+   "TechRangeMultiplier": {
+    "label": "Ability Range",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Range"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_restorative_locket": {
+  "name": "Restorative Locket",
+  "desc": "When an enemy uses an ability within {s:Radius}m range from you, store one <span class=\"highlight\">Restoration Stack</span>. <br><br>Consume all stacks to <span class=\"highlight\">heal yourself</span> and replenish <span class=\"highlight\">up to {s:MaxStaminaRestore} stamina</span> based on how many stacks you have.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": "m",
+    "postvalue": "Radius"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "HealPerStack": {
+    "label": "Heal Per Stack",
+    "postvalue": "Heal Per Stack"
+   },
+   "MaxStacks": {
+    "label": "Max Stacks",
+    "postvalue": "Max Stacks"
+   },
+   "MinStaminaRestore": {
+    "label": "Min Stamina Restore",
+    "postvalue": "Min Stamina Restore"
+   },
+   "MaxStaminaRestore": {
+    "label": "Max Stamina Restore",
+    "postvalue": "Max Stamina Restore"
+   }
+  }
+ },
+ "upgrade_health_stimpak": {
+  "name": "Healing Rite",
+  "desc": "Grant <span class=\"highlight\">Regen</span> and <span class=\"highlight\">Sprint Speed</span> to the target. Gets dispelled if you take damage from enemy players or objectives. Can be self-cast.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "TotalHealthRegen": {
+    "label": "Total HP Regen",
+    "postvalue": "Total HP Regen"
+   },
+   "RegenDuration": {
+    "label": "Regen Duration",
+    "postfix": "s",
+    "postvalue": "Regen Duration"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   }
+  }
+ },
+ "upgrade_shrink_ray": {
+  "name": "Shrink Ray",
+  "desc": "Reduces <span class=\"highlight\">Model Size</span> and grants <span class=\"highlight\">Move Speed</span> to the target. Allows <span class=\"highlight\">usage of tunnels</span> in this mode. Can be self-cast.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "ShrinkDuration": {
+    "label": "Shrink Duration",
+    "postfix": "s",
+    "postvalue": "Shrink Duration"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Model Scale",
+    "postfix": "%",
+    "postvalue": "Model Scale"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   }
+  }
+ },
+ "upgrade_infuser": {
+  "name": "Infuser",
+  "desc": "Gain <span class=\"highlight\">Spirit Lifesteal</span> and <span class=\"highlight\">Spirit Power</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BonusSpirit": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirit Power"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Spirit Lifesteal",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Lifesteal"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "AbilityLifestealPercentHeroPassive": {
+    "label": "Spirit Lifesteal",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Lifesteal"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   }
+  }
+ },
+ "upgrade_guardian_ward": {
+  "name": "Guardian Ward",
+  "desc": "Provide the target with a <span class=\"highlight\">Barrier</span> and temporary <span class=\"highlight\">Move Speed</span>. <span class=\"diminish\"><br>Can be self-cast.<br>Cooldown is reduced by half when cast on someone else.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   },
+   "BuffDuration": {
+    "label": "Buff Duration",
+    "postfix": "s",
+    "postvalue": "Buff Duration"
+   },
+   "GuardianWardCombatBarrier": {
+    "label": "Barrier",
+    "postvalue": "Barrier"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   },
+   "TechRangeMultiplier": {
+    "label": "Ability Range",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Range"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_divine_barrier": {
+  "name": "Divine Barrier",
+  "desc": "<span class=\"highlight\">Remove all non-stun debuffs</span> from the target and provide them with a <span class=\"highlight\">Barrier</span> and <span class=\"highlight\">Move Speed</span>. <span class=\"diminish\"><br>Can be self-cast. Cooldown is reduced by half when cast on someone else.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   },
+   "BuffDuration": {
+    "label": "Buff Duration",
+    "postfix": "s",
+    "postvalue": "Buff Duration"
+   },
+   "CombatBarrier": {
+    "label": "Barrier",
+    "postvalue": "Barrier"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   },
+   "TechRangeMultiplier": {
+    "label": "Ability Range",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Range"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_thermal_detonator": {
+  "name": "Alchemical Fire",
+  "desc": "Throw a flask that explodes on contact, creating an area that does increasing {g:citadel_inline_attribute:'SpiritDamage'} <span class=\"highlight\">per second</span> and reduces enemy <span class=\"highlight\">Bullet Resist</span>.<br><br>{s:NonHeroReductionPercent}% less effective vs non-heroes.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "DPS": {
+    "label": "Damage Per Second",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Damage Per Second"
+   },
+   "DPSMax": {
+    "label": "Max DPS",
+    "postvalue": "Max DPS"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": "m",
+    "postvalue": "Radius"
+   },
+   "BulletArmorReduction": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "SpiritPower": {
+    "label": "Spirit Power",
+    "prefix": "+",
+    "postvalue": "Spirit Power"
+   }
+  }
+ },
+ "upgrade_blood_tribute": {
+  "name": "Blood Tribute",
+  "desc": "Toggle: Continually sacrifice Health to improve {g:citadel_inline_attribute:'FireRate'}, <span class=\"highlight\">Debuff Resistance</span> and <span class=\"highlight\">Move Speed</span>. ",
+  "labels": {
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "HealthDrainedPerSecond": {
+    "label": "Health Drain",
+    "postfix": "/s",
+    "postvalue": "Health Drain"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "StatusResistancePercent": {
+    "label": "Debuff Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Debuff Resist"
+   },
+   "InnateStatusResistancePercent": {
+    "label": "Debuff Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Debuff Resist"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   }
+  }
+ },
+ "upgrade_fleetfoot_boots": {
+  "name": "Fleetfoot",
+  "desc": "Removes the <span class=\"highlight\">Move Speed</span> penalty while shooting.",
+  "sections": {
+   "upgrade_fleetfoot_boots_passive_desc": "Removes the <span class=\"highlight\">Move Speed</span> penalty while shooting.",
+   "upgrade_fleetfoot_boots_active_desc": "Gain bonus <span class=\"highlight\">Move Speed</span> and <span class=\"highlight\">Slow Resistance</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Move Speed"
+   },
+   "SlideScale": {
+    "label": "Slide Distance",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Slide Distance"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "SlowResistancePercent": {
+    "label": "Slow Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Slow Resist"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   }
+  }
+ },
+ "upgrade_kinetic_sash": {
+  "name": "Kinetic Dash",
+  "desc": "When you <span class=\"highlight\">Dash-Jump</span> you gain <span class=\"highlight\">Fire Rate</span> and bonus <span class=\"highlight\">Ammo</span> until your next reload. Lasts up to {s:AbilityDuration}s.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "BonusClipSize": {
+    "label": "Temporary Ammo",
+    "prefix": "{s:sign}",
+    "postvalue": "Temporary Ammo"
+   },
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "Stamina"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Stamina Recovery",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Stamina Recovery"
+   }
+  }
+ },
+ "upgrade_arcane_surge": {
+  "name": "Arcane Surge",
+  "desc": "After you <span class=\"highlight\">Dash-Jump</span>, the <span class=\"highlight\">next ability you use</span> within {s:ArcaneSurgeWindow}s will have bonus <span class=\"highlight\">Range, Duration,</span> and <span class=\"highlight\">Spirit Power</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Cast Window",
+    "postfix": "s",
+    "postvalue": "Cast Window"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Ability Duration",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Duration"
+   },
+   "SpiritPower": {
+    "label": "Spirit Power",
+    "prefix": "+",
+    "postvalue": "Spirit Power"
+   },
+   "TechRadiusMultiplierBuff": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   },
+   "TechRangeMultiplierBuff": {
+    "label": "Ability Range",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Range"
+   },
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "Stamina"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Stamina Recovery",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Stamina Recovery"
+   }
+  }
+ },
+ "upgrade_unstoppable": {
+  "name": "Unstoppable",
+  "desc": "Temporarily suppress <span class=\"highlight\">negative status effects</span> and become <span class=\"highlight\">immune</span> to <span class=\"highlight\">Stun, Silence, Sleep, Root, and Disarm</span>. <br>Cannot be used while <span class=\"highlight\">Stunned</span> or <span class=\"highlight\">Slept</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "StatusResistancePercent": {
+    "label": "Debuff Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Debuff Resist"
+   }
+  }
+ },
+ "upgrade_colossus": {
+  "name": "Colossus",
+  "desc": "Grow <span class=\"highlight\">larger in size</span>, gaining {g:citadel_inline_attribute:'BulletResist'}, {g:citadel_inline_attribute:'SpiritResist'}, and {g:citadel_inline_attribute:'MeleeDamage'}. <br><br>Nearby enemies suffer from {g:citadel_inline_attribute:'Slow'} and have reduced <span class=\"highlight\">dash speed</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "BonusBaseHealth": {
+    "label": "Base Health",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Base Health"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "BuffBulletResist": {
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "BuffTechResist": {
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "SlowPercent": {
+    "label": "Move Speed",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Move Speed"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Dash Distance",
+    "postfix": "%",
+    "postvalue": "Dash Distance"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": "m",
+    "postvalue": "Radius"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Model Scale",
+    "postfix": "%",
+    "postvalue": "Model Scale"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Melee Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Melee Damage"
+   }
+  }
+ },
+ "upgrade_cold_front": {
+  "name": "Cold Front",
+  "desc": "Release an expanding ice blast that deals {g:citadel_inline_attribute:'SpiritDamage'} and <span class=\"highlight\">Slows</span> targets it hits.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "SpreadDuration": {
+    "postfix": "s"
+   },
+   "EndRadius": {
+    "label": "End Radius",
+    "postfix": "m",
+    "postvalue": "End Radius"
+   },
+   "MovementSpeedSlow": {
+    "label": "Move Speed",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Move Speed"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   }
+  }
+ },
+ "upgrade_arctic_blast": {
+  "name": "Arctic Blast",
+  "desc": "Release an expanding ice blast that deals {g:citadel_inline_attribute:'SpiritDamage'}, <span class=\"highlight\">Freezing</span> and then <span class=\"highlight\">Slowing</span> targets it hits.<br><br>Slowed targets have their <span class=\"highlight\">stamina regen frozen</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "SpreadDuration": {
+    "postfix": "s"
+   },
+   "EndRadius": {
+    "label": "End Radius",
+    "postfix": "m",
+    "postvalue": "End Radius"
+   },
+   "SlowPercent": {
+    "label": "Move Speed",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Move Speed"
+   },
+   "SlowDuration": {
+    "label": "Slow Duration",
+    "postfix": "s",
+    "postvalue": "Slow Duration"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "FreezeDuration": {
+    "label": "Freeze Duration",
+    "postfix": "s",
+    "postvalue": "Freeze Duration"
+   }
+  }
+ },
+ "upgrade_self_bubble": {
+  "name": "Ethereal Shift",
+  "desc": "Instantly enter a void state and become Invulnerable for a short duration.",
+  "sections": {
+   "upgrade_self_bubble_desc": "Instantly enter a void state and become Invulnerable for a short duration.",
+   "upgrade_self_bubble_desc2": "Afterwards, gain a variety of temporary buffs:"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "BuffDuration": {
+    "label": "Buff Duration",
+    "postfix": "s",
+    "postvalue": "Buff Duration"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "BonusSpirit": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postvalue": "Spirit Power"
+   },
+   "FloatMoveSpeed": {
+    "label": "Float Speed",
+    "prefix": "",
+    "postfix": " m",
+    "postvalue": "Float Speed"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   }
+  }
+ },
+ "upgrade_glitch": {
+  "name": "Cursed Relic",
+  "desc": "Curses an enemy - <span class=\"highlight\">interrupting, Silencing, Disarming</span>, and <span class=\"highlight\">preventing item usage</span>. <span class=\"highlight\">Removes all non-ultimate buffs</span>.<br><br>Your own <span class=\"highlight\">Damage Output</span> is reduced for the duration.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "AbilityCastRange": {
+    "label": "Cast Range",
+    "postfix": "m",
+    "postvalue": "Cast Range"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Damage Penalty",
+    "postfix": "%",
+    "postvalue": "Damage Penalty"
+   }
+  }
+ },
+ "upgrade_arcane_extension": {
+  "name": "Duration Extender",
+  "desc": "Imbue an ability to increase its <span class=\"highlight\">Duration</span>.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Ability Duration",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Duration"
+   }
+  }
+ },
+ "upgrade_imbued_duration_extender": {
+  "name": "Superior Duration",
+  "desc": "Increases the <span class=\"highlight\">duration</span> of your abilities and items.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Ability Duration",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Duration"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   }
+  }
+ },
+ "upgrade_glass_cannon": {
+  "name": "Glass Cannon",
+  "desc": "Each hero kill grants <span class=\"highlight\">permanent Fire Rate</span> (up to a max of {s:MaxStacks} times). Death results in the loss of 1 stack.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "MaxHealthLossPercent": {
+    "label": "Max Health",
+    "postfix": "%",
+    "postvalue": "Max Health"
+   },
+   "BonusClipPerKill": {
+    "label": "Bonus Ammo Per Kill",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Ammo Per Kill"
+   },
+   "FireRatePerKill": {
+    "label": "Fire Rate per Kill",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Fire Rate per Kill"
+   },
+   "MaxStacks": {
+    "label": "Max Stacks",
+    "postvalue": "Max Stacks"
+   },
+   "SlowPercent": {
+    "label": "Bullet Slow Proc",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Bullet Slow Proc"
+   },
+   "SlowDuration": {
+    "label": "Slow Duration",
+    "postfix": "s",
+    "postvalue": "Slow Duration"
+   }
+  }
+ },
+ "upgrade_fury_trance": {
+  "name": "Fury Trance",
+  "desc": "Grants <span class=\"highlight\">Fire Rate</span>, <span class=\"highlight\">Spirit Resistance</span> and <span class=\"highlight\">Move Speed</span>, and removes the <span class=\"highlight\">Move Speed</span> penalty while shooting, but <span class=\"highlight\">Silences</span> you and <span class=\"highlight\">disables stamina usage and regeneration</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "BulletLifestealPercent": {
+    "label": "Bullet Lifesteal",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Lifesteal"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Fire Rate",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Move Speed"
+   }
+  }
+ },
+ "upgrade_surging_power": {
+  "name": "Vampiric Burst",
+  "desc": "Grants <span class=\"highlight\">Lifesteal</span>, <span class=\"highlight\">Fire Rate</span>, and <span class=\"highlight\">Ammo</span>. This added Ammo is not limited by your max magazine size.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Fire Rate",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "ActiveBonusLifesteal": {
+    "label": "Bullet Lifesteal",
+    "postfix": "%",
+    "postvalue": "Bullet Lifesteal"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "ActiveReloadPercent": {
+    "label": "Ammo",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Ammo"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "BulletLifestealPercent": {
+    "label": "Bullet Lifesteal",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Lifesteal"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   }
+  }
+ },
+ "upgrade_boxing_glove": {
+  "name": "Lifestrike",
+  "desc": "Your <span class=\"highlight\">Melee Attack</span> applies <span class=\"highlight\">Movement Slow</span> and <span class=\"highlight\">heals you</span> for a percentage of the <span class=\"highlight\">Melee Damage</span> dealt plus a fixed amount. <span class=\"diminish\"><br><br>This heal is {s:NonHeroHealPct}% effective vs non-heroes. <br>Cooldown is {s:LightMeleeCooldownMult}x as long for Light Melee hits.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "SlowPercent": {
+    "label": "Move Speed",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Move Speed"
+   },
+   "SlowDuration": {
+    "label": "Slow Duration",
+    "postfix": "s",
+    "postvalue": "Slow Duration"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Melee Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Melee Damage"
+   },
+   "LifestealHeal": {
+    "label": "Heal on Melee Hit",
+    "postvalue": "Heal on Melee Hit"
+   },
+   "LifestealHealPercent": {
+    "label": "Melee Hit Heal",
+    "postfix": "%",
+    "postvalue": "Melee Hit Heal"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_acolytes_glove": {
+  "name": "Spirit Strike",
+  "desc": "When you perform a <span class=\"highlight\">Light or Heavy Melee</span> attack against a hero, deal extra {g:citadel_inline_attribute:'SpiritDamage'} with the attack and reduce the target's <span class=\"highlight\">Spirit Resist</span>.<span class=\"diminish\"><br><br>Cooldown is {s:LightMeleeCooldownMult}x longer for Light Melee hits.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "SpiritDamage": {
+    "label": "Spirit Damage",
+    "postvalue": "Spirit Damage"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   }
+  }
+ },
+ "upgrade_spirit_snatch": {
+  "name": "Spirit Snatch",
+  "desc": "When you perform a <span class=\"highlight\">Light or Heavy Melee</span> attack against a hero, the attack deals extra {g:citadel_inline_attribute:'SpiritDamage'} and steals <span class=\"highlight\">Spirit Resist</span> and <span class=\"highlight\">Spirit Power</span>.<span class=\"diminish\"><br><br>Effects are reduced by {s:LightMeleeReduction}% for Light Melee hits.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "SpiritDamage": {
+    "label": "Spirit Damage",
+    "postvalue": "Spirit Damage"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "TechArmorGain": {
+    "label": "Spirit Resist Steal",
+    "postfix": "%",
+    "postvalue": "Spirit Resist Steal"
+   },
+   "TechPowerReduction": {
+    "label": "Spirit Power",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "TechPowerGain": {
+    "label": "Spirit Power Steal",
+    "postvalue": "Spirit Power Steal"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Melee Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Melee Damage"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_melee_charge": {
+  "name": "Melee Charge",
+  "desc": "Your next <span class=\"highlight\">Heavy Melee</span> attack against an enemy <span class=\"highlight\">deals increased damage</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Melee Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Melee Damage"
+   },
+   "MeleeDistanceScale": {
+    "label": "Heavy Melee Distance",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Heavy Melee Distance"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Bonus Heavy Damage",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Bonus Heavy Damage"
+   }
+  }
+ },
+ "upgrade_crushing_fists": {
+  "name": "Crushing Fists",
+  "desc": "Your <span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span> will <span class=\"highlight\">restore ammo</span> and apply a <span class=\"highlight\">stacking bullet resist debuff</span> on enemies. Heavy melee applies 2 stacks. <br><br>If the target reaches max stacks, they will be <span class=\"highlight\">stunned</span>.",
+  "sections": {
+   "upgrade_melee_charge_desc": "Your next <span class=\"highlight\">Heavy Melee</span> attack against an enemy <span class=\"highlight\">deals increased damage</span>.",
+   "upgrade_crushing_fists_desc": "Your <span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span> will <span class=\"highlight\">restore ammo</span> and apply a <span class=\"highlight\">stacking bullet resist debuff</span> on enemies. Heavy melee applies 2 stacks. <br><br>If the target reaches max stacks, they will be <span class=\"highlight\">stunned</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Melee Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Melee Damage"
+   },
+   "MeleeDistanceScale": {
+    "label": "Heavy Melee Distance",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Heavy Melee Distance"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Bonus Heavy Damage",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Bonus Heavy Damage"
+   },
+   "MaxStacks": {
+    "label": "Max Stacks",
+    "postvalue": "Max Stacks"
+   },
+   "DebuffDuration": {
+    "label": "Debuff Duration",
+    "postfix": "s",
+    "postvalue": "Debuff Duration"
+   },
+   "StunDuration": {
+    "label": "Stun Duration",
+    "postfix": "s",
+    "postvalue": "Stun Duration"
+   },
+   "LightMeleeAmmo": {
+    "label": "Ammo",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Ammo"
+   },
+   "HeavyMeleeMultiplier": {
+    "label": "Heavy Melee Bonus",
+    "postfix": "x",
+    "postvalue": "Heavy Melee Bonus"
+   },
+   "BulletResistReduction": {
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   }
+  }
+ },
+ "upgrade_diviners_kevlar": {
+  "name": "Diviner's Kevlar",
+  "desc": "Upon casting an <span class=\"highlight\">ultimate ability</span> gain a <span class=\"highlight\">Barrier</span> and temporary <span class=\"highlight\">Spirit Power</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "CombatBarrier": {
+    "label": "Barrier",
+    "postvalue": "Barrier"
+   },
+   "BuffDuration": {
+    "label": "Buff Duration",
+    "postfix": "s",
+    "postvalue": "Buff Duration"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Ability Duration",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Duration"
+   },
+   "UltimateCooldownReduction": {
+    "label": "Ultimate Cooldown Reduction",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ultimate Cooldown Reduction"
+   }
+  }
+ },
+ "upgrade_resonant_healing": {
+  "name": "Radiant Regeneration",
+  "desc": "While in-combat, <span class=\"highlight\">Heal</span> and gain bonus <span class=\"highlight\">Movement Speed</span> for a short duration when you cast an ability.",
+  "sections": {
+   "upgrade_mystic_regeneration_desc": "Dealing {g:citadel_inline_attribute:'SpiritDamage'} to enemy Heroes grants you Bonus {g:citadel_inline_attribute:'Regen'}. Stacks when dealing damage to different heroes.",
+   "upgrade_resonant_healing_desc": "While in-combat, <span class=\"highlight\">Heal</span> and gain bonus <span class=\"highlight\">Movement Speed</span> for a short duration when you cast an ability."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "HealingPerCast": {
+    "postvalue": "Healing on Ability Cast"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   },
+   "Regeneration": {
+    "label": "Regeneration",
+    "postfix": " HP/s",
+    "postvalue": "Regeneration"
+   },
+   "RegenerationDuration": {
+    "label": "Regeneration Duration",
+    "postfix": "s",
+    "postvalue": "Regeneration Duration"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_boundless_spirit": {
+  "name": "Boundless Spirit",
+  "labels": {
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   },
+   "TechPowerPercent": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Power"
+   }
+  }
+ },
+ "upgrade_burst_fire": {
+  "name": "Burst Fire",
+  "desc": "Briefly gain <span class=\"highlight\">Fire Rate</span> and <span class=\"highlight\">Move Speed</span> when one of your bullets hits a hero.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "ActivatedFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "SlideScale": {
+    "label": "Slide Distance",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Slide Distance"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   }
+  }
+ },
+ "upgrade_endurance": {
+  "name": "Extra Regen",
+  "labels": {
+   "BonusHealthRegen": {
+    "label": "Health Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Health Regen"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   }
+  }
+ },
+ "upgrade_magic_storm": {
+  "name": "Surge of Power",
+  "desc": "Imbue an ability with <span class=\"highlight\">permanent Spirit Power</span>. When that ability is used, gain bonus <span class=\"highlight\">Move Speed</span> and maintain full speed while attacking.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "ImbuedTechPower": {
+    "label": "Imbued Ability Spirit Power",
+    "prefix": "{s:sign}",
+    "postvalue": "Imbued Ability Spirit Power"
+   },
+   "FireRateBonus": {
+    "label": "Fire Rate Bonus",
+    "postfix": "%",
+    "postvalue": "Fire Rate Bonus"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Move Speed Duration",
+    "postfix": "s",
+    "postvalue": "Move Speed Duration"
+   }
+  }
+ },
+ "upgrade_suppressor": {
+  "name": "Suppressor",
+  "desc": "When you deal {g:citadel_inline_attribute:'SpiritDamage'} to enemies, you also reduce their <span class=\"highlight\">Fire Rate</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "FireRateSlow": {
+    "label": "Fire Rate",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   }
+  }
+ },
+ "upgrade_quick_silver": {
+  "name": "Quicksilver Reload",
+  "desc": "Your imbued ability charges up over time with {g:citadel_inline_attribute:'BonusSpiritDamage'}, {g:citadel_inline_attribute:'BonusFireRate'}, and <span class=\"highlight\">reloads bullets</span> on use.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "BuffDuration": {
+    "label": "Buff Duration",
+    "postfix": "s",
+    "postvalue": "Buff Duration"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "AmmoReloadPercent": {
+    "label": "Bullets Reloaded",
+    "postfix": "%",
+    "postvalue": "Bullets Reloaded"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Charge-Up Time",
+    "postfix": "s",
+    "postvalue": "Charge-Up Time"
+   }
+  }
+ },
+ "upgrade_ethereal_bullets": {
+  "name": "Mercurial Magnum",
+  "desc": "Your imbued ability charges up over time with {g:citadel_inline_attribute:'BonusSpiritDamage'}, {g:citadel_inline_attribute:'BonusFireRate'}, and <span class=\"highlight\">reloads bullets</span> on use. Until your next reload, your <span class=\"highlight\">bullets deal {g:citadel_inline_attribute:'BonusSpiritDamage'}</span> based on your Spirit Power.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "BuffDuration": {
+    "label": "Buff Duration",
+    "postfix": "s",
+    "postvalue": "Buff Duration"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "AmmoReloadPercent": {
+    "label": "Bullets Reloaded",
+    "postfix": "%",
+    "postvalue": "Bullets Reloaded"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Charge-Up Time",
+    "postfix": "s",
+    "postvalue": "Charge-Up Time"
+   },
+   "BulletsBonusMagicDamage": {
+    "label": "Base Bullet Damage",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Base Bullet Damage"
+   },
+   "BonusClipSizePercent": {
+    "label": "Max Ammo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Max Ammo"
+   }
+  }
+ },
+ "upgrade_intensifying_clip": {
+  "name": "Intensifying Magazine",
+  "desc": "Increases <span class=\"highlight\">Weapon Damage</span> as you continuously fire your weapon.",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Max Ammo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Max Ammo"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "ShootDurationForMax": {
+    "label": "Time for Max Damage",
+    "postfix": "s",
+    "postvalue": "Time for Max Damage"
+   },
+   "BaseAttackDamagePercentAtMaxDuration": {
+    "label": "Max Weapon Damage",
+    "postfix": "%",
+    "postvalue": "Max Weapon Damage"
+   }
+  }
+ },
+ "upgrade_reinforcing_casings": {
+  "name": "Escalating Resilience",
+  "desc": "Grants <span class=\"highlight\">Bullet Resist</span> when your bullets hit a hero. <span class=\"highlight\">Each shot can only grant one stack.</span>",
+  "labels": {
+   "WeaponPower": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "MaxArmorStacks": {
+    "label": "Max Bullet Resist",
+    "postfix": "%",
+    "postvalue": "Max Bullet Resist"
+   },
+   "BulletResistPerStack": {
+    "label": "Bullet Resist per Stack",
+    "postfix": "%",
+    "postvalue": "Bullet Resist per Stack"
+   },
+   "BulletResistDuration": {
+    "label": "Stack Duration",
+    "postfix": "s",
+    "postvalue": "Stack Duration"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BonusClipSizePercent": {
+    "label": "Max Ammo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Max Ammo"
+   }
+  }
+ },
+ "upgrade_blitz_bullets": {
+  "name": "Swift Striker",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   }
+  }
+ },
+ "upgrade_veil_walker": {
+  "name": "Veil Walker",
+  "desc": "Walking through a <span class=\"highlight\">cosmic veil</span> grants you <span class=\"highlight\">Stealth</span>, <span class=\"highlight\">Heal</span> and increased <span class=\"highlight\">Move Speed</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "InvisFadeToDuration": {
+    "label": "Fade Time",
+    "postfix": "s",
+    "postvalue": "Fade Time"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Invis Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Invis Sprint Speed"
+   },
+   "SpottedRadius": {
+    "label": "Spot Radius",
+    "postfix": "m",
+    "postvalue": "Spot Radius"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "SpiritPower": {
+    "label": "Spirit Power",
+    "prefix": "+",
+    "postvalue": "Spirit Power"
+   },
+   "InvisDuration": {
+    "label": "Invisibility Duration",
+    "postfix": "s",
+    "postvalue": "Invisibility Duration"
+   }
+  }
+ },
+ "upgrade_vex_barrier": {
+  "name": "Reactive Barrier",
+  "desc": "Gain a <span class=\"highlight\">Barrier</span> when you are <span class=\"highlight\">Stunned, Chained, Immobilized, Slept or Silenced</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Barrier",
+    "postvalue": "Barrier"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   }
+  }
+ },
+ "upgrade_auto_cleanse": {
+  "name": "Indomitable",
+  "desc": "The next <span class=\"highlight\">Stun, Chain, Immobilize, Sleep, Silence or Fear</span> is automatically cleansed. When this happens, you gain a <span class=\"highlight\">barrier</span> and all your <span class=\"highlight\">ability cooldowns</span> get reduced by {s:CooldownReductionOnProc}%.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "BulletResist": {
+    "label": "Bullet Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "CooldownReductionOnProc": {
+    "label": "Cooldown Reduction",
+    "prefix": "{s:sign}",
+    "postfix": "s",
+    "postvalue": "Cooldown Reduction"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Barrier",
+    "postvalue": "Barrier"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   }
+  }
+ },
+ "upgrade_medic_bullets": {
+  "name": "Restorative Shot",
+  "desc": "Your next bullet will <span class=\"highlight\">heal</span> you based on what target you hit.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": "m",
+    "postvalue": "Radius"
+   },
+   "ProcChance": {
+    "label": "Proc Chance",
+    "postfix": "%",
+    "postvalue": "Proc Chance"
+   },
+   "HealFromHero": {
+    "label": "Healing From Heroes",
+    "postvalue": "Healing From Heroes"
+   },
+   "HealFromNPC": {
+    "label": "Healing From NPCs / Orbs",
+    "postvalue": "Healing From NPCs / Orbs"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   }
+  }
+ },
+ "upgrade_titan_round": {
+  "name": "Titanic Magazine",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Max Ammo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Max Ammo"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   }
+  }
+ },
+ "upgrade_split_shot": {
+  "name": "Split Shot",
+  "desc": "Make your weapon fire <span class=\"highlight\">multishot</span>. <br><br> Hitting more than one Hero per attack will grant a <span class=\"highlight\">stacking weapon damage bonus</span>. <br><br><span class=\"diminish\">Targets can only be hit once per multishot.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "BonusShotsDuration": {
+    "label": "Buff Duration",
+    "postfix": "s",
+    "postvalue": "Buff Duration"
+   },
+   "BulletSplitShot": {
+    "label": "Weapon Multishot",
+    "postvalue": "Weapon Multishot"
+   },
+   "WeaponDamageBonusDuration": {
+    "label": "Stack Duration",
+    "prefix": "",
+    "postfix": "s",
+    "postvalue": "Stack Duration"
+   },
+   "WeaponDamagePerStack": {
+    "label": "Weapon Damage per Stack",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Weapon Damage per Stack"
+   },
+   "MaxStacks": {
+    "label": "Max Stacks",
+    "postvalue": "Max Stacks"
+   }
+  }
+ },
+ "upgrade_active_reload": {
+  "name": "Active Reload",
+  "desc": "While reloading, pressing {g:citadel_binding:'Reload'} during the highlighted portion will <span class=\"highlight\">instantly finish your reload</span> and grant you <span class=\"highlight\">Fire Rate</span>, <span class=\"highlight\">Bullet Lifesteal</span> and <span class=\"highlight\">Move Speed</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "BulletLifestealPercent": {
+    "label": "Bullet Lifesteal",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Lifesteal"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "BonusClipSizePercent": {
+    "label": "Max Ammo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Max Ammo"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   }
+  }
+ },
+ "upgrade_magic_carpet": {
+  "name": "Magic Carpet",
+  "desc": "Summon a Magic Carpet that will <span class=\"highlight\">fly</span> you away. While flying you are immune to slows and doing any action will dismiss the carpet. <span class=\"diminish\"><br>Cannot use abilities while the carpet is being summoned.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "SummonDuration": {
+    "label": "Summon Duration",
+    "postfix": "s",
+    "postvalue": "Summon Duration"
+   },
+   "FlyMoveSpeed": {
+    "label": "Bonus Fly Speed",
+    "prefix": "+",
+    "postfix": "m",
+    "postvalue": "Bonus Fly Speed"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Ability Duration",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Duration"
+   },
+   "AirControlPercent": {
+    "label": "Air Control",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Air Control"
+   },
+   "GravityScale": {
+    "label": "Gravity Scale",
+    "postfix": "%",
+    "postvalue": "Gravity Scale"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_spirit_burn": {
+  "name": "Spirit Burn",
+  "desc": "Dealing significant {g:citadel_inline_attribute:'SpiritDamage'} to an enemy within {s:DamageThresholdDuration}s causes an explosion dealing damage and a burn to that enemy. While burning, enemies take damage over time and receive reduced healing.<br><span class=\"diminish\">The cooldown is per enemy, so each target can only be burned once per cooldown. Deals half-damage on non-heroes.</span>",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Ability Range",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Range"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   },
+   "DamageThreshold": {
+    "label": "Damage Threshold",
+    "postvalue": "Damage Threshold"
+   },
+   "ExplosionDamage": {
+    "label": "Explosion Damage",
+    "postfix": "",
+    "postvalue": "Explosion Damage"
+   },
+   "ExplosionRadius": {
+    "label": "Explosion Radius",
+    "postfix": "m",
+    "postvalue": "Explosion Radius"
+   },
+   "DPS": {
+    "label": "Damage Per Second",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Damage Per Second"
+   },
+   "DebuffDuration": {
+    "label": "Debuff Duration",
+    "postfix": "s",
+    "postvalue": "Debuff Duration"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Incoming Healing",
+    "prefix": "",
+    "postfix": "%",
+    "postvalue": "Incoming Healing"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Incoming Healing",
+    "postfix": "%",
+    "postvalue": "Incoming Healing"
+   },
+   "ImmunityDuration": {
+    "label": "Immunity Duration",
+    "postfix": "s",
+    "postvalue": "Immunity Duration"
+   }
+  }
+ },
+ "upgrade_ultimate_burst": {
+  "name": "Lightning Scroll",
+  "desc": "Damage from your ultimate applies a {g:citadel_inline_attribute:'Stun'} and deals {g:citadel_inline_attribute:'BonusSpiritDamage'} after a short delay.</span>",
+  "sections": {
+   "upgrade_ultimate_burst_desc": "Damage from your ultimate applies a {g:citadel_inline_attribute:'Stun'} and deals {g:citadel_inline_attribute:'BonusSpiritDamage'} after a short delay.</span>",
+   "upgrade_ultimate_burst_hint": "<span class=\"diminish\">This effect can only trigger once per target per ultimate.</span>",
+   "upgrade_ultimate_burst_upgrade": "<span class=\"highlight\">Mystic Slow effects</span>"
+  },
+  "labels": {
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "SlowPercent": {
+    "label": "Move Speed",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Move Speed"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "StunDuration": {
+    "label": "Stun Duration",
+    "postfix": "s",
+    "postvalue": "Stun Duration"
+   },
+   "DelayBeforeStun": {
+    "label": "Delay Before Effect",
+    "postfix": "s",
+    "postvalue": "Delay Before Effect"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   },
+   "MovementSpeedSlow": {
+    "label": "Move Speed on Spirit Damage",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Move Speed on Spirit Damage"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Dash Distance",
+    "postfix": "%",
+    "postvalue": "Dash Distance"
+   }
+  }
+ },
+ "upgrade_absorbing_armor": {
+  "name": "Witchmail",
+  "desc": "Taking heavy hits of {g:citadel_inline_attribute:'SpiritDamage'} from an enemy reduces a <span class=\"highlight\">random ability cooldown</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "CooldownReductionPerHit": {
+    "label": "Cooldown Reduction per Hit",
+    "postfix": "s",
+    "postvalue": "Cooldown Reduction per Hit"
+   },
+   "CooldownReduction": {
+    "label": "Ability Cooldown Reduction",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Cooldown Reduction"
+   },
+   "DamageThreshold": {
+    "label": "Damage Threshold",
+    "postvalue": "Damage Threshold"
+   }
+  }
+ },
+ "upgrade_healbuff": {
+  "name": "Healing Tempo",
+  "desc": "Applying {g:citadel_inline_attribute:'Heal'} to yourself or an ally grants the target {g:citadel_inline_attribute:'BonusFireRate'} and {g:citadel_inline_attribute:'BonusMoveSpeed'}.<br><br><span class=\"diminish\">Does not apply on innate Regen or passive Bullet/Spirit Lifesteals.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "BuffDuration": {
+    "label": "Buff Duration",
+    "postfix": "s",
+    "postvalue": "Buff Duration"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "BonusHealthRegen": {
+    "label": "Health Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Health Regen"
+   },
+   "HealAmpCastPercent": {
+    "label": "Outgoing Healing",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Outgoing Healing"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   }
+  }
+ },
+ "upgrade_aprounds": {
+  "name": "Armor Piercer",
+  "desc": "Your Bullets have a chance to become unavoidable, <span class=\"highlight\">piercing through</span> enemies and <span class=\"highlight\">ignoring their Bullet Resistance</span>.",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Bullet Velocity",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Velocity"
+   },
+   "ProcChance": {
+    "label": "Proc Chance",
+    "postfix": "%",
+    "postvalue": "Proc Chance"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   }
+  }
+ },
+ "upgrade_infinite_rounds": {
+  "name": "Infinite Rounds",
+  "desc": "You have <span class=\"highlight\">infinite</span> ammo.",
+  "sections": {
+   "upgrade_aprounds_desc": "Your Bullets have a chance to become unavoidable, <span class=\"highlight\">piercing through</span> enemies and <span class=\"highlight\">ignoring their Bullet Resistance</span>.",
+   "upgrade_infinite_rounds_desc": "You have <span class=\"highlight\">infinite</span> ammo."
+  },
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Bullet Velocity",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Velocity"
+   },
+   "ProcChance": {
+    "label": "Proc Chance",
+    "postfix": "%",
+    "postvalue": "Proc Chance"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   }
+  }
+ },
+ "upgrade_deflecting_armor": {
+  "name": "Plated Armor",
+  "desc": "Gain a chance to either deflect incoming bullets, preventing all {g:citadel_inline_attribute:'WeaponDamage'} or prevent all <span class=\"highlight\">on-hit effects</span> from bullets.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "DeflectionPercent": {
+    "label": "Deflection Percent",
+    "postfix": "%",
+    "postvalue": "Deflection Percent"
+   },
+   "BulletProcDeflectionPercent": {
+    "label": "On-Hit Prevention Percent",
+    "postfix": "%",
+    "postvalue": "On-Hit Prevention Percent"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_spellbreaker": {
+  "name": "Spellbreaker",
+  "desc": "The next instance of high {g:citadel_inline_attribute:'SpiritDamage'} you take is significantly reduced.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "TechResist": {
+    "label": "Spirit Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Spirit Resist"
+   },
+   "StatusResistancePercent": {
+    "label": "Debuff Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Debuff Resist"
+   },
+   "DamageThreshold": {
+    "label": "Damage Threshold",
+    "postvalue": "Damage Threshold"
+   },
+   "SpiritDamageReductionProc": {
+    "label": "Spirit Damage Reduction",
+    "postfix": "%",
+    "postvalue": "Spirit Damage Reduction"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_juggernaut": {
+  "name": "Juggernaut",
+  "desc": "Enemies that shoot you have their <span class=\"highlight\">Fire Rate</span> slowed.",
+  "labels": {
+   "MeleeResistPercent": {
+    "label": "Melee Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Melee Resist"
+   },
+   "SlowResistancePercent": {
+    "label": "Slow Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Slow Resist"
+   },
+   "FireRateSlow": {
+    "label": "Fire Rate",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "BonusHealthRegen": {
+    "label": "Health Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Health Regen"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   },
+   "FireRateSlowDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   }
+  }
+ },
+ "upgrade_enchanted_holsters": {
+  "name": "Spellslinger",
+  "desc": "While in-combat whenever you cast an ability or item, gain a stacking buff that improves fire rate and reload speed. <br><span class=\"diminish\">Each stack refreshes the duration.</span>",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Ability Cooldown Reduction",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Cooldown Reduction"
+   },
+   "BonusFireRate": {
+    "label": "Fire Rate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Fire Rate"
+   },
+   "ReloadSpeedMultipler": {
+    "label": "Reload Time",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Reload Time"
+   },
+   "BuffDuration": {
+    "label": "Buff Duration",
+    "postfix": "s",
+    "postvalue": "Buff Duration"
+   },
+   "MaxStacks": {
+    "label": "Max Stacks",
+    "postvalue": "Max Stacks"
+   }
+  }
+ },
+ "upgrade_weapon_backstabber": {
+  "name": "Stalker",
+  "desc": "Dealing {g:citadel_inline_attribute:'WeaponDamage'} at close range opens a wound and grants you {g:citadel_inline_attribute:'BonusMoveSpeed'}. <br><br>Wounded enemies take {g:citadel_inline_attribute:'SpiritDPS'}, have reduced {g:citadel_inline_attribute:'BulletResist'}, and are revealed <span class=\"highlight\">through walls</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "DPS": {
+    "label": "Damage Per Second",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Damage Per Second"
+   },
+   "ProcRadius": {
+    "label": "Close Range",
+    "postfix": "m",
+    "postvalue": "Close Range"
+   },
+   "DebuffRadius": {
+    "label": "Bonus Radius",
+    "prefix": "",
+    "postfix": "m",
+    "postvalue": "Bonus Radius"
+   },
+   "BulletResistReduction": {
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "postvalue": "Bullet Resist"
+   },
+   "DebuffDuration": {
+    "label": "Debuff Duration",
+    "postfix": "s",
+    "postvalue": "Debuff Duration"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   },
+   "ReduceFootstepSound": {
+    "label": "Footstep Sound Distance",
+    "postfix": "%",
+    "postvalue": "Footstep Sound Distance"
+   }
+  }
+ },
+ "upgrade_express_shot": {
+  "name": "Express Shot",
+  "desc": "Your next attack will <span class=\"highlight\">fire twice</span> in quick succession with <span class=\"highlight\">increased damage</span> and velocity. This attack consumes extra ammo.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Bullet Velocity",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Velocity"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "ProcAmmoConsumed": {
+    "label": "Extra Ammo Consumed",
+    "postfix": "",
+    "postvalue": "Extra Ammo Consumed"
+   },
+   "ProcBulletVelocity": {
+    "label": "Bullet Velocity",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bullet Velocity"
+   },
+   "ProcBaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "ProcBaseAttackDamagePercentAltFire": {
+    "label": "Secondary Fire Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Secondary Fire Weapon Damage"
+   }
+  }
+ },
+ "upgrade_icarus_wings": {
+  "name": "Seraphim Wings",
+  "desc": "When Airborne, You deal more damage and take reduced damage. Allows <span class=\"highlight\">unlimited</span> Air Dash and Jumping.",
+  "labels": {
+   "AirBonusDamageGiven": {
+    "label": "In Air Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "In Air Damage"
+   },
+   "AirBonusDamageTaken": {
+    "label": "In Air Damage Received",
+    "postfix": "%",
+    "postvalue": "In Air Damage Received"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Stamina Recovery",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Stamina Recovery"
+   },
+   "GravityScale": {
+    "label": "Gravity Scale",
+    "postfix": "%",
+    "postvalue": "Gravity Scale"
+   },
+   "AirControlPercent": {
+    "label": "Air Control",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Air Control"
+   },
+   "AirControlAccelPercent": {
+    "label": "Air Acceleration",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Air Acceleration"
+   }
+  }
+ },
+ "upgrade_mystical_piano": {
+  "name": "Mystical Piano",
+  "desc": "After a short delay, enemies in the target area will be stunned and have their stamina depleted. After the stun they will be temporarily dazed.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "AbilityCastDelay": {
+    "label": "Cast Delay",
+    "postfix": "s",
+    "postvalue": "Cast Delay"
+   },
+   "StunDelay": {
+    "label": "Stun Delay",
+    "postfix": "s",
+    "postvalue": "Stun Delay"
+   },
+   "StunDuration": {
+    "label": "Stun Duration",
+    "postfix": "s",
+    "postvalue": "Stun Duration"
+   },
+   "DazeDuration": {
+    "label": "Daze Duration",
+    "postfix": "s",
+    "postvalue": "Daze Duration"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": "m",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_nullification_aura": {
+  "name": "Nullification Burst",
+  "desc": "Removes any positive buffs and prevents stamina usage and healing effects on enemies.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "SpreadDuration": {
+    "postfix": "s"
+   },
+   "EndRadius": {
+    "label": "End Radius",
+    "postfix": "m",
+    "postvalue": "End Radius"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "StatusResistancePercent": {
+    "label": "Debuff Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Debuff Resist"
+   }
+  }
+ },
+ "upgrade_celestial_guidance": {
+  "name": "Celestial Blessing",
+  "desc": "Applies an extremely powerful cleanse that replenishes your allies globally.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "MinHeal": {
+    "label": "Min. Heal",
+    "postvalue": "Min. Heal"
+   },
+   "HealPercentAmount": {
+    "label": "Heal Amount",
+    "postfix": "%",
+    "postvalue": "Heal Amount"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": "m",
+    "postvalue": "Radius"
+   },
+   "BuffDuration": {
+    "label": "Buff Duration",
+    "postfix": "s",
+    "postvalue": "Buff Duration"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Stamina Recovery",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Stamina Recovery"
+   },
+   "BuffMoveSpeedBonus": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Move Speed"
+   }
+  }
+ },
+ "upgrade_eternal_gift": {
+  "name": "Eternal Gift",
+  "desc": "Periodically gain a random permanent stat buff.",
+  "sections": {
+   "upgrade_eternal_gift_desc": "Periodically gain a random permanent stat buff.",
+   "upgrade_eternal_gift_respawn_desc": "Reduces your next death's respawn timer."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "RespawnTime": {
+    "label": "Respawn Time",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Respawn Time"
+   },
+   "BuffFrequency": {
+    "label": "Buff Frequency",
+    "postfix": "s",
+    "postvalue": "Buff Frequency"
+   }
+  }
+ },
+ "upgrade_patrons_blessing": {
+  "name": "Mystic Conduit",
+  "desc": "Provides yourself and allies with a powerful spirit focused aura. Has reduced values on allies.",
+  "sections": {
+   "upgrade_patrons_blessing_desc": "Provides yourself and allies with a powerful spirit focused aura. Has reduced values on allies.",
+   "upgrade_patrons_blessing_proc_desc": "Dealing significant <span class=\"highlight\">Damage</span> to an enemy Hero within {s:DamageThresholdDuration}s causes you to heal yourself and nearby allies."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": "m",
+    "postvalue": "Radius"
+   },
+   "TechRangeMultiplier": {
+    "label": "Ability Range",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Range"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   },
+   "CooldownReduction": {
+    "label": "Ability Cooldown Reduction",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Cooldown Reduction"
+   },
+   "AllyPercentage": {
+    "label": "Ally Percentage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ally Percentage"
+   },
+   "HealAmount": {
+    "label": "Heal Amount",
+    "postvalue": "Heal Amount"
+   },
+   "HealRadius": {
+    "label": "Heal Radius",
+    "postfix": "m",
+    "postvalue": "Heal Radius"
+   },
+   "DamageThreshold": {
+    "label": "Damage Threshold",
+    "postvalue": "Damage Threshold"
+   }
+  }
+ },
+ "upgrade_eldritch_shot": {
+  "name": "Haunting Shot",
+  "desc": "Your next bullet applies a powerful debuff reducing the enemy's damage output, healing and movement speed. It also deals {g:citadel_inline_attribute:'BonusSpiritDamage'} based on the target's current Health. <br><br>The bullet is larger and penetrates through targets.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": "m",
+    "postvalue": "Radius"
+   },
+   "ProcChance": {
+    "label": "Proc Chance",
+    "postfix": "%",
+    "postvalue": "Proc Chance"
+   },
+   "ProcCooldown": {
+    "label": "Max Frequency",
+    "postfix": "s",
+    "postvalue": "Max Frequency"
+   },
+   "BulletRadius": {
+    "label": "Bullet Radius",
+    "postfix": "m",
+    "postvalue": "Bullet Radius"
+   },
+   "DebuffDuration": {
+    "label": "Debuff Duration",
+    "postfix": "s",
+    "postvalue": "Debuff Duration"
+   },
+   "HealthPctDamage": {
+    "label": "Current Health Damage",
+    "postfix": "%",
+    "postvalue": "Current Health Damage"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Damage Penalty",
+    "postfix": "%",
+    "postvalue": "Damage Penalty"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Incoming Healing",
+    "prefix": "",
+    "postfix": "%",
+    "postvalue": "Incoming Healing"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Incoming Healing",
+    "postfix": "%",
+    "postvalue": "Incoming Healing"
+   },
+   "MovementSpeedSlow": {
+    "label": "Move Speed",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Move Speed"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Dash Distance",
+    "postfix": "%",
+    "postvalue": "Dash Distance"
+   }
+  }
+ },
+ "upgrade_cloak_of_opportunity": {
+  "name": "Cloak of Opportunity",
+  "desc": "Block the next debuff that would apply <span class=\"highlight\">movement lock, Stun, Chained, Immobilize, Sleep, or Fear</span> and become <span class=\"highlight\">Unstoppable</span>. Also gain a <span class=\"highlight\">Barrier</span> and bonus {g:citadel_inline_attribute:'MoveSpeed'}",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "CombatBarrier": {
+    "label": "Barrier",
+    "postvalue": "Barrier"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   },
+   "BuffDuration": {
+    "label": "Buff Duration",
+    "postfix": "s",
+    "postvalue": "Buff Duration"
+   },
+   "StatusImmuneDuration": {
+    "label": "Unstoppable Duration",
+    "postfix": "s",
+    "postvalue": "Unstoppable Duration"
+   }
+  }
+ },
+ "upgrade_runed_gauntlets": {
+  "name": "Runed Gauntlets",
+  "desc": "Every time you land a heavy melee, your existing cooldowns get reduced.",
+  "sections": {
+   "upgrade_runed_gauntlets_parry_desc": "Pierces through parry.",
+   "upgrade_runed_gauntlets_desc": "Every time you land a heavy melee, your existing cooldowns get reduced."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "MeleeDistanceScale": {
+    "label": "Heavy Melee Distance",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Heavy Melee Distance"
+   },
+   "MeleeResistPercent": {
+    "label": "Melee Resist",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Melee Resist"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Melee Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Melee Damage"
+   },
+   "CooldownReductionOnHitMin": {
+    "label": "Min Reduction",
+    "postfix": "s",
+    "postvalue": "Min Reduction"
+   },
+   "CooldownReductionOnHitPct": {
+    "label": "Cooldown Reduction on Hit",
+    "postfix": "%",
+    "postvalue": "Cooldown Reduction on Hit"
+   }
+  }
+ },
+ "upgrade_electric_slippers": {
+  "name": "Electric Slippers",
+  "desc": "When sliding, evade bullets, gain fire rate and deal damage to enemies around you. <span class=\"diminish\"><br><br>Cooldown is per target.</span>",
+  "labels": {
+   "Radius": {
+    "label": "Radius",
+    "postfix": "m",
+    "postvalue": "Radius"
+   },
+   "ProcCooldown": {
+    "label": "Max Frequency",
+    "postfix": "s",
+    "postvalue": "Max Frequency"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "SlideScale": {
+    "label": "Slide Distance",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Slide Distance"
+   },
+   "EvasionWhileSliding": {
+    "label": "Evasion While Sliding",
+    "postfix": "%",
+    "postvalue": "Evasion While Sliding"
+   },
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "Stamina"
+   },
+   "FireRateWhileSliding": {
+    "label": "Fire Rate While Sliding",
+    "postfix": "%",
+    "postvalue": "Fire Rate While Sliding"
+   }
+  }
+ },
+ "upgrade_prism_blast": {
+  "name": "Prism Blast",
+  "desc": "You enter a void state and become <span class=\"highlight\">untargetable and invincible</span> for a short duration, during which lasers blast out and rotate around you.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "BeamLength": {
+    "label": "Beam Length",
+    "postfix": "m",
+    "postvalue": "Beam Length"
+   },
+   "BeamWidth": {
+    "label": "Beam Width",
+    "postfix": "m",
+    "postvalue": "Beam Width"
+   },
+   "DPS": {
+    "label": "Damage Per Second",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Damage Per Second"
+   },
+   "FloatMoveSpeed": {
+    "label": "Float Speed",
+    "prefix": "",
+    "postfix": " m",
+    "postvalue": "Float Speed"
+   }
+  }
+ },
+ "upgrade_unstable_concoction": {
+  "name": "Unstable Concoction",
+  "desc": "Consume a concoction that grants you <span class=\"highlight\">Unstoppable</span> and increased <span class=\"highlight\">speed, health, spirit and weapon damage</span>. After a short duration <span class=\"highlight\">you die and explode</span>, stunning nearby enemies and dealing damage based on your maximum health. Dying this way reduces your respawn time by <span class=\"highlight\">{s:RespawnTimeMod}%</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "TechPower": {
+    "label": "Spirit Power",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Spirit Power"
+   },
+   "BonusMoveSpeed": {
+    "label": "Move Speed",
+    "prefix": "{s:sign}",
+    "postfix": " m",
+    "postvalue": "Move Speed"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "MaxHPDamage": {
+    "label": "Max Health Damage",
+    "postfix": "%",
+    "postvalue": "Max Health Damage"
+   },
+   "StunDuration": {
+    "label": "Stun Duration",
+    "postfix": "s",
+    "postvalue": "Stun Duration"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": "m",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_shivas_bracelet": {
+  "name": "Frostbite Charm",
+  "desc": "Imbued ability has its <span class=\"highlight\">Cooldown reduced</span> and gains <span class=\"highlight\">Spirit Power</span>. When the ability deals damage, <span class=\"highlight\">freeze</span> the target and apply <span class=\"highlight\">bonus damage</span>. <span class=\"diminish\"><br><br>Cooldown is per target.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "ImbuedCooldownReduction": {
+    "label": "Imbued Ability Cooldown Reduction",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Imbued Ability Cooldown Reduction"
+   },
+   "ImbuedTechPower": {
+    "label": "Imbued Ability Spirit Power",
+    "prefix": "{s:sign}",
+    "postvalue": "Imbued Ability Spirit Power"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "FreezeDuration": {
+    "label": "Freeze Duration",
+    "postfix": "s",
+    "postvalue": "Freeze Duration"
+   }
+  }
+ },
+ "upgrade_shadow_strike": {
+  "name": "Shadow Strike",
+  "desc": "Go <span class=\"highlight\">Invisible</span> on <span class=\"highlight\">Stamina use</span> with no detection range. Doing a <span class=\"highlight\">melee attack</span> while invisible will cause you to <span class=\"highlight\">steal bullet and spirit resistance</span> from them and deal <span class=\"highlight\">damage over time</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Invisibility Duration",
+    "postfix": "s",
+    "postvalue": "Invisibility Duration"
+   },
+   "InvisFadeToDuration": {
+    "label": "Fade Time",
+    "postfix": "s",
+    "postvalue": "Fade Time"
+   },
+   "ResistStealAmount": {
+    "label": "Resist Stolen",
+    "postfix": "%",
+    "postvalue": "Resist Stolen"
+   },
+   "DPS": {
+    "label": "Damage Per Second",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Damage Per Second"
+   },
+   "MaxStacks": {
+    "label": "Max Stacks",
+    "postvalue": "Max Stacks"
+   },
+   "StealDuration": {
+    "label": "Steal Duration",
+    "postfix": "s",
+    "postvalue": "Steal Duration"
+   },
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "Stamina"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_bulletshredimbue": {
+  "name": "Ballistic Enchantment",
+  "desc": "Imbue an ability with increased <span class=\"highlight\">range</span>. Dealing damage with that ability grants you increased <span class=\"highlight\">weapon damage</span> per <span class=\"highlight\">unique hero hit</span>. Has reduced effect on non-heroes.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Duration",
+    "postfix": "s",
+    "postvalue": "Duration"
+   },
+   "TechRangeMultiplier": {
+    "label": "Ability Range",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Ability Range"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   },
+   "WeaponPowerPerStack": {
+    "label": "Weapon Damage per Stack",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage per Stack"
+   },
+   "WeaponPowerPerStackNonHero": {
+    "label": "Non-Hero Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Non-Hero Weapon Damage"
+   },
+   "NonHeroStackLimit": {
+    "label": "Non-Hero Stack Limit",
+    "prefix": "",
+    "postfix": "",
+    "postvalue": "Non-Hero Stack Limit"
+   }
+  }
+ },
+ "upgrade_rechargingbullets": {
+  "name": "Recharging Rush",
+  "desc": "Dealing significant {g:citadel_inline_attribute:'WeaponDamage'} replenishes a charge for <span class=\"highlight\">each of your charged abilities</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": "s",
+    "postvalue": "Cooldown"
+   },
+   "BonusClipSizePercent": {
+    "label": "Max Ammo",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Max Ammo"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Weapon Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Weapon Damage"
+   },
+   "DamageThreshold": {
+    "label": "Damage Threshold",
+    "postvalue": "Damage Threshold"
+   },
+   "DamageWindow": {
+    "label": "Time Frame",
+    "postfix": "s",
+    "postvalue": "Time Frame"
+   }
+  }
+ },
+ "upgrade_goose_egg": {
+  "name": "Golden Goose Egg",
+  "desc": "Hatch the egg, gaining <span class=\"highlight\">souls</span> and <span class=\"highlight\">permanent buffs</span>.<br><br>The value of the egg grows the longer you hold onto it.<br><br><span class=\"diminish\">Gain a permanent buff per {s:BonusBuffsPerGold} Souls accrued when hatched.",
+  "labels": {
+   "AbilityChannelTime": {
+    "label": "Channel Duration",
+    "postfix": "s",
+    "postvalue": "Channel Duration"
+   },
+   "BonusGoldPerMinute": {
+    "postvalue": "Soul Value per Minute"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Damage Penalty",
+    "postfix": "%",
+    "postvalue": "Damage Penalty"
+   },
+   "BonusSprintSpeed": {
+    "label": "Sprint Speed",
+    "prefix": "{s:sign}",
+    "postfix": "m",
+    "postvalue": "Sprint Speed"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Out of Combat Regen",
+    "prefix": "{s:sign}",
+    "postfix": "",
+    "postvalue": "Out of Combat Regen"
+   }
+  }
+ }
+}

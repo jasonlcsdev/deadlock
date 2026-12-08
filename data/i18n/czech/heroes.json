@@ -1,0 +1,1051 @@
+{
+ "hero_base": {
+  "weaponName": "Žhavé výstřely"
+ },
+ "hero_inferno": {
+  "name": "Infernus",
+  "nameGender": "ma",
+  "searchName": "Infernus",
+  "sortName": "Infernus",
+  "role": "Zapaluje nepřátele a sleduje, jak hoří",
+  "playstyle": "Infernus si své nepřátele vždy nejprve předehřeje průběžným poškozením, aby následně jako divoká jiskra vlétl přímo mezi ně a zažehl smrtící požár, před kterým nikdo neunikne.",
+  "lore": "Jako většina teenagerů, také Infernus byl divoký, vzpurný a impulzivní. Jenže na rozdíl od většiny teenagerů byl zároveň stvořením z jiné sféry a vlastníkem nadpřirozených ohnivých schopností. Jistě netřeba dodávat, že jeho mládí bylo vlivem toho plné žhářství, vražd a likvidace důkazů. Ale co bylo, to bylo. Nyní je Infernus dospělý a značně se zklidnil – je spokojený s prací v baru se živou hudbou a zajímavými návštěvníky. Na druhou stranu platí, že když se někdo ze štamgastů rozhodne pro násilí, Infernus nemá problém oprášit své dlouho pilované dovednosti.",
+  "tags": [
+   "Žhář",
+   "Živoucí bomba",
+   "Rychlý"
+  ],
+  "gunTag": "Rychlá střelba",
+  "heroType": "Mystikové",
+  "weaponName": "Žhavé výstřely",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_gigawatt": {
+  "name": "Seven",
+  "nameGender": "ma",
+  "searchName": "Seven",
+  "role": "Elektrizuje zástupy nepřátel naráz",
+  "playstyle": "Seven je letní bouře, která čeká za horami, aby se následně v mžiku přelila do údolí a spustila ničivou bleskovou show.",
+  "lore": "Když se na Zemi probudila mystická energie, celý svět se změnil... najednou bylo možné vše. Ale jen protože něco JE možné, ještě neznamená, že by to MĚLO BÝT možné. A tak vláda vytvořila pravidla. Zákony. Způsoby, jak si občané USA mohli v bezpečí užívat výhod nadpřirozena. Jenže pravidla a zákony jsou pro slabé lidi. Pro omezené lidi. Pro lidi, kteří nejsou Seven.<br><br>O tom, co Seven provedl, že ho zavřeli do Ztraceného šepotu, žaláře pro nejnebezpečnější okultisty, kolují stále jenom zvěsti. O tom, co se stalo v noc jeho popravy, však není pochyb.<br><br>Runy připravené nejmocnějšími ritualisty ze sedmi různých zemí... runy navržené nejen k ochraně popravy před mystickými vlivy, ale také k roztrhání duše hříšníka, aby ji už nikdo nemohl kontaktovat, oživit nebo jakkoli jinak použít pro následování v jeho stopách... ty všechny runy selhaly.<br><br>Diváci s hrůzou přihlíželi, jak hlava nejsilnějšího mentalisty najatého americkou armádou pukla jako rozšlápnutý hrozen. S řevem poté utíkali, když se přední okultní vyšetřovatel Scotland Yardu, který Sevena údajně zajal, rozpadl na popel. Seven se celou tu dobu kroutil a svíjel v křesle, jeho kůže vzplanuvší od starodávné elektřiny... ale nezemřel. Ne, on se smál.<br><br>Smál se, když přetrhal pouta a osvobodil se.<br><br>Smál se, když se před ním žalářníci krčili strachy.<br><br>Smál se, když masakroval své trýznitele.<br><br>Smál se, když znovu okusil čerstvý vzduch, který mu byl roky upírán.<br><br>A smál se, když pomyslel na to, co udělá, až se dostane do New Yorku.",
+  "tags": [
+   "Vysoké napětí",
+   "Bez slitování",
+   "Kontrola mapy"
+  ],
+  "gunTag": "Střelba na dávky",
+  "heroType": "Mystikové",
+  "weaponName": "Chladný kalkul",
+  "weaponAttributes": [
+   "Střelba na dávky",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_hornet": {
+  "name": "Vindicta",
+  "nameGender": "f",
+  "searchName": "Vindicta",
+  "sortName": "Vindicta",
+  "role": "Odstřeluje nic netušící nepřátele",
+  "playstyle": "Vindicta je schopna zaútočit kdykoli a odkudkoli, takže jakmile se nachází na mapě, všichni ranění nepřátelé by se měli mít na pozoru – dost možná už na ně posílá svoji vránu nebo jim míří na hlavu.",
+  "lore": "Vindicta, oběť Johna Hathorna během čarodějnických procesů v Salemu, dostala druhou šanci na život, když byla její duše navrácena do říše smrtelníků během prvního Maelstromu (události, která představila nadpřirozeno široké veřejnosti).<br><br>Nyní tedy na vlastní pěst vede válku proti „Přátelům lidstva“, neoinkvizici založené Hathornovými potomky, aby před nimi a jim podobnými uchránila nadpřirozené osoby... nehledě na počet mrtvol, které za ní zůstávají.",
+  "tags": [
+   "Odstřelovačka",
+   "Nadhled",
+   "Vrána"
+  ],
+  "gunTag": "Na velkou vzdálenost",
+  "heroType": "Ostrostřelci",
+  "weaponName": "Pozorovatelova pomsta",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Na velkou vzdálenost"
+  ]
+ },
+ "hero_ghost": {
+  "name": "Lady Geist",
+  "nameGender": "f",
+  "searchName": "Lady Geist",
+  "role": "Udílí poškození za cenu svého zdraví",
+  "playstyle": "Zdrojem síly Lady Geist je její vlastní zdraví, neboť výměnou za něj je schopna udílet devastující poškození. A když jí zdraví náhodou dojde, bez zeptání si ho přivlastní od svých soupeřů.",
+  "lore": "Lady Jeanne Geist bývala zamlada klenotem města. Jak ale čas plynul a její krása bledla, každým dnem se víc a víc vzdalovala od vyšších kruhů, až z ní nakonec zůstala jenom zesláblá žena vyprávějící v domově důchodců příběhy o své minulé slávě. A právě tehdy se jí zjevil Příslibce, mocný duch z jiné sféry, který jí nabídl způsob, jak získat zpět, o co přišla – jak obnovit své mládí výměnou za to, že bude sát životní esenci jiných.<br><br>Geist byla rozpolcená. Nechtěla se stát vražedkyní a Příslibce se jí nezdál jako důvěryhodná entita... jenže druhá šance prožít mládí byla příliš lákavá na to, aby si ji nechala ujít. Vymyslela proto plán. Po uzavření paktu s Příslibcem jej spoutala a seslala na něj zaklínadlo omezující jeho moc nad ní, takže zůstal nasycen, ale podmínky určovala ona.<br><br>Roky se nicméně od této chvíle stihly proměnit v dekády, zaklínadlo zesláblo a Příslibce hladoví víc než kdy předtím...",
+  "tags": [
+   "Vampirismus",
+   "Zdraví jako zbraň",
+   "Femme fatale"
+  ],
+  "gunTag": "Pistole",
+  "heroType": "Mystikové",
+  "weaponName": "Dar od Johanna",
+  "weaponAttributes": [
+   "Na střední vzdálenost",
+   "Vysoké poškození"
+  ]
+ },
+ "hero_atlas": {
+  "name": "Abrams",
+  "nameGender": "ma",
+  "searchName": "Abrams",
+  "role": "Neohroženě nabíhá do boje",
+  "playstyle": "Abrams je díky svému mohutnému tělu schopen vést útoky z předních linií a nabíháním mezi nepřátele rozdělovat jejich řady. A když se do něj nepřátelé nerozvážně pustí, většinou velmi rychle zjistí, že Abrams je pouhým předvojem.",
+  "lore": "Tvrdé pěsti, tvrdá hlava a tvrdý alkohol – tak by se dal charakterizovat detektiv Abrams, který je už dlouhé roky stálicí newyorské kriminalistické scény. Ať se jednalo o ukradené obrazy, pohřešované osoby, nebo rituální vraždy, Abrams případy nebral jenom tak... bral je, aby je vyřešil.<br><br>Ale jeho dny sledování záletných manželů skončily, když jednou přišel do své kanceláře a na stole uviděl ležet Svazek. Žádné informace a žádné pokyny, snad jen s výjimkou vzkazu naškrábaného černočernou krví: „Nedovolte, aby ho získali“.<br><br>Abrams stále nepřišel na to, od koho Svazek pochází, ale vzhledem k tomu, že od jeho přijetí se mu už někdo vloupal do bytu, třikrát mu obrátili kancelář naruby a své auto našel v plamenech, by se dalo říct, že má osobní zájem na tom zjistit, co se sakra děje.",
+  "tags": [
+   "Tank",
+   "Rváč",
+   "Tvrdohlavý"
+  ],
+  "gunTag": "Brokovnice",
+  "heroType": "Rváči",
+  "weaponName": "Uzavřený případ",
+  "weaponAttributes": [
+   "Rozdělené střely",
+   "Na malou vzdálenost"
+  ]
+ },
+ "hero_wraith": {
+  "name": "Wraith",
+  "nameGender": "f",
+  "searchName": "Wraith",
+  "role": "Popravuje osamocené nepřátele",
+  "playstyle": "Wraith je divoká karta schopná během pár okamžiků oddělit nepřítele od zbytku týmu, nemilosrdně ho zlikvidovat a teleportovat se pryč, než si toho kdokoli všimne.",
+  "lore": "Wraithina organizace, základní kámen newyorské hazardní scény, je tak otevřeným tajemstvím, jak to jenom jde. Nicméně díky nezanedbatelnému uplácení, nadbíhání a vydírání Wraith dobře ví, že stojí nad zákonem.",
+  "tags": [
+   "Duelantka",
+   "Divoká karta",
+   "Telekineze"
+  ],
+  "gunTag": "Rychlá střelba",
+  "heroType": "Ostrostřelci",
+  "weaponName": "Provize",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_forge": {
+  "name": "McGinnis",
+  "nameGender": "f",
+  "searchName": "McGinnis",
+  "role": "Svými střílnami ovládá bojiště",
+  "playstyle": "Pro McGinnis je precizní umístění vším, ať už zrovna připravuje obrannou linii ze svých střílen, rozděluje nepřátelské řady zdí, bombarduje struktury raketami, nebo léčí své spojence.",
+  "lore": "Maggie McGinnis měla vždy talent na vyrábění. Když jí byly čtyři, z kostiček stavěla světové architektonické divy. V deseti darovala rodičům k výročí vlastnoručně sestrojené osvětlovací zařízení. A v patnácti navrhnula přístroj umožňující rafinaci duší zesnulých... za což se jí právem dostalo o něco více pozornosti než za stavby z kostek.<br><br>Nyní je McGinnis vedoucí oddělení vojenského výzkumu a vývoje ve Fairfax Industries, a přestože by měla trávit čas v laboratoři, raději je v dílnách. Teorie je podle ní zkrátka nezajímavá – zato věda je magie, na kterou si může sáhnout.",
+  "tags": [
+   "Vynálezkyně",
+   "Zadní linie",
+   "Narušitelka"
+  ],
+  "gunTag": "Těžká artilerie",
+  "heroType": "Mystikové",
+  "weaponName": "Poskytnutá služba",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_chrono": {
+  "name": "Paradox",
+  "nameGender": "f",
+  "searchName": "Paradox",
+  "role": "Manipuluje s časem i prostorem",
+  "playstyle": "Paradox exceluje v soubojích jeden na jednoho, kdy je schopna nebohého soupeře zastavit v čase, přesunout v prostoru a následně ho svými pulzními granáty a zesílenou zbraní expresně poslat do zapomnění.",
+  "lore": "Paradox. Artefakt času a název notoricky známého cechu zlodějů, který si zakládá na plánování a provádění komplikovaných loupeží zaměřených na nedotknutelné jedince a instituce. A co Paradox dělá s tím nespočtem ukradených cenností, státních tajemství a testů otcovství celebrit? Vystavuje je na veřejnosti, aby celý svět viděl, že nikdo není mimo dosah.<br><br>Samotný cech je však naplno zahalen tajemstvím – každý člen musí nosit masku a jmenovat se stejně – díky tomu je Paradox všude a zároveň nikde. A když něco chce, nevyhnutelně to získá...",
+  "tags": [
+   "Vypočítavá",
+   "Narušitelka",
+   "Nadčasová"
+  ],
+  "gunTag": "Střelba na dávky",
+  "heroType": "Ostrostřelci",
+  "weaponName": "Obchodní tajemství",
+  "weaponAttributes": [
+   "Střelba na dávky",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_dynamo": {
+  "name": "Dynamo",
+  "nameGender": "ma",
+  "searchName": "Dynamo",
+  "role": "Dokáže přerušit celý nepřátelský tým",
+  "playstyle": "Dynamo udržuje sebe i své spojence při zdraví a čeká na svoji příležitost. A věř tomu, nebo ne, jen máloco dokáže tak jednostranně ovlivnit průběh týmového střetu jako dobře použitá Singularita.",
+  "lore": "Už jako vědec měl profesor Dynamo nadmíru zvídavou mysl. Když se tedy v Central Parku otevřela časoprostorová trhlina, byl první na místě, aby vše zdokumentoval. A přestože očekával, že tato zkušenost změní jeho život, myslel to spíše metaforicky, a ne tak, že jeho tělo bude rozloženo na atomy a z něj zůstane maličká umírající hvězda.<br><br>Ale i když přišel o své tělo, jeho duše a touha po poznání žijí dál – Dynamo se tedy snaží zjistit více o svém aktuálním stavu a zároveň pokračuje v učení na Columbia College, kde, jak by to sám popsal, má přeci budoucí mozky, pro které je inspirací.",
+  "tags": [
+   "Týmový hráč",
+   "Iniciátor",
+   "Držák"
+  ],
+  "gunTag": "Pistole",
+  "weaponName": "Vonnegutovka",
+  "weaponAttributes": [
+   "Na střední vzdálenost",
+   "Vysoké poškození",
+   "Projektily"
+  ]
+ },
+ "hero_kelvin": {
+  "name": "Kelvin",
+  "nameGender": "ma",
+  "searchName": "Kelvin",
+  "role": "Mrazem zpomaluje nepřátele",
+  "playstyle": "Kelvin se prohání po bojišti jako závan zimy, a zatímco svým spojencům poskytuje manévrovací výhodu nebo vždy vítané léčení, nepřátele naopak zpomaluje a hatí jejich plány na postup.",
+  "lore": "Kelvin, proslulý vědec a dobrodruh, si dal za své životní poslání prozkoumat a pochopit neznámé. Když se tedy objevily zvěsti o osmé astrální bráně ukryté kdesi v Arktidě, Kelvin pochopitelně nemeškal ani minutu, sestavil expedici a společně s nejbystřejšími mozky své generace a velkou pompou vyrazil vstříc ledovému kontinentu.<br><br>Expedice se však nikdy nevrátila.<br><br>Až o rok a půl později vylovila rybářská loď z vody zmrzlé tělo třímající v dlaních kámen posetý zářícími runami. Posádka odsekala led, aby si mrtvolu mohla lépe prohlédnout, a úžasem zkoprněla, když Kelvin otevřel oči. Zkusili zkontrolovat jeho vitální funkce... nenašli žádný pulz. Pokusili se obvázat jeho otevřené rány... nenašli žádnou krev. A přesto, ač to zní nemožně, Kelvin byl „naživu“.<br><br>Na průběh expedice si Kelvin nicméně nevzpomíná, a tak nyní změnil své životní poslání na hledání odpovědí.",
+  "tags": [
+   "Ochránce",
+   "Průzkumník",
+   "Ledově klidný"
+  ],
+  "gunTag": "Vysoké poškození",
+  "weaponName": "Konec expedice",
+  "weaponAttributes": [
+   "Na střední vzdálenost",
+   "Vysoké poškození",
+   "Projektily"
+  ]
+ },
+ "hero_haze": {
+  "name": "Haze",
+  "nameGender": "f",
+  "searchName": "Haze",
+  "sortName": "Haze",
+  "role": "Nezpozorovaná likviduje nepřátele",
+  "playstyle": "Haze preferuje jednostranné potyčky, takže nejúčinnější je, když se neviditelná připlíží k cíli, zafixuje se na něj a následně rozpoutá peklo, které jen tak někdo nepřežije.",
+  "lore": "Komise pro okultní bezpečnost a vyšetřování je vládní organizace tak utajená, že vedle ní i CIA vypadá transparentně. Dává to však rozum, jelikož na bedrech mužů, žen a entit z KOBV spočívá zodpovědnost bránit zemi před zlovolnými silami, na které místní orgány nestačí.<br><br>Haze je členkou nechvalně známé divize „uspávačů“ a běžnou náplní její práce je tak infiltrace snů zájmových osob, u nichž vyhodnocuje úroveň hrozby, a pokud je to nutné... posílá je na věčný spánek.",
+  "tags": [
+   "Vražedkyně",
+   "Neviditelná",
+   "Smrtící"
+  ],
+  "gunTag": "Rychlá střelba",
+  "heroType": "Vrahouni",
+  "weaponName": "Odsouzení a Pokání",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Na malou vzdálenost"
+  ]
+ },
+ "hero_astro": {
+  "name": "Holliday",
+  "nameGender": "f",
+  "searchName": "Holliday",
+  "role": "Skáče po mapě a sází přesné střely",
+  "playstyle": "Holliday primárně spoléhá na své pistolnické dovednosti a sestřeluje vše, co se hýbe, ať už je to na zemi, nebo ve vzduchu. A když potřebuje, může nepřítele odizolovat od zbytku stáda nebo mu překazit jeho zbabělý úprk.",
+  "lore": "Někteří lidé celý život sní o tom, že se přestěhují do New Yorku. Holliday mezi ně ale nepatří. Spokojila se s malým městem a prací šerifa, který zbraň vytahuje leda na místních slavnostech, a to ještě ke střelbě na papírové terče. Jenže pak jednoho dne začaly vraždy.<br><br>Příšerné a nelidské vraždy, jejichž oběti byly nalézány s rozervanými hrudníky a vnitřnostmi vytahanými jako od ptáků. Holliday nakonec vystopovala i vraha: potulného folkového hudebníka, kterému noviny přezdívaly „Trubadúr“. Když ho ale konfrontovala, vybuchl v hejno vran a zmizel.<br><br>To bylo před šesti měsíci, a přestože vraždy ve středním Illinois ustaly, Holliday pátrá dál. Domnívá se totiž, že Trubadúr má namířeno do New Yorku, kde si to s ním hodlá nadobro vyřídit.",
+  "tags": [
+   "Kovbojka",
+   "Výbušniny",
+   "Ruka zákona"
+  ],
+  "gunTag": "Pistole",
+  "heroType": "Ostrostřelci",
+  "weaponName": "Recepis",
+  "weaponAttributes": [
+   "Na střední vzdálenost",
+   "Vysoké poškození"
+  ]
+ },
+ "hero_bebop": {
+  "name": "Bebop",
+  "nameGender": "ma",
+  "searchName": "Bebop",
+  "sortName": "Bebop",
+  "role": "Přitahuje k sobě nepřátele i spojence",
+  "playstyle": "Bebop může řetězením svých schopností dosahovat různých výsledků – rozbíjet nepřátelské pozice, zachraňovat spojence nebo udílet dávky masivního poškození. A když mu náhodou něco nevyjde, pořád má v záloze ničivý laserový paprsek.",
+  "lore": "Bebop se pro svoji stvořitelku, ovdovělou správkyni šrotiště, stal víc než jenom robotickým dělníkem... stal se synem, kterého nemohla mít. Společně přes den třídili železo a v noci poslouchali jazz. Byla to předvídatelná, ne-li pohodlná rutina. Nyní však paní Shelly onemocněla, a aby Bebop sehnal peníze na léky, dělá v noci věci, které by jeho matka určitě neschválila. Na druhou stranu, jak praví přísloví: co oči nevidí, to srdce nebolí.",
+  "tags": [
+   "Hák",
+   "Bomba",
+   "Levý hák"
+  ],
+  "gunTag": "Paprsek",
+  "heroType": "Rváči",
+  "weaponName": "Pokorný pomocník",
+  "weaponAttributes": [
+   "Paprsek",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_nano": {
+  "name": "Calico",
+  "nameGender": "f",
+  "searchName": "Calico",
+  "role": "Zpovzdálí rozpoutává chaos",
+  "playstyle": "Calico využívá stíny ve svůj prospěch a do bojů se zapojuje pouze v nejvhodnějších chvílích, kdy větří další kořist.",
+  "lore": "Calico, svého času význačná členka Baxterovy asociace, tento vznešený řád opustila, když si uvědomila, že zabíjení monster zadarmo bylo méně výnosné než zabíjení lidí za peníze.<br><br>Nyní je žádanou nájemní vražedkyní a ukončování cizích životů naplňuje ten její.",
+  "tags": [
+   "Kočka",
+   "Mrštná",
+   "Vysoké poškození"
+  ],
+  "gunTag": "Rozdělené střely",
+  "heroType": "Vrahouni",
+  "weaponName": "Nejsladší lež",
+  "weaponAttributes": [
+   "Rozdělené střely",
+   "Na malou vzdálenost"
+  ]
+ },
+ "hero_orion": {
+  "name": "Grey Talon",
+  "nameGender": "ma",
+  "searchName": "Grey Talon",
+  "role": "Útočí z dálky, ale neméně přesně",
+  "playstyle": "Grey Talon je mazaný predátor, který kombinací smrtící přesnosti, rušivých pastí a vertikálního pohybu dokáže zdolat i ty nejsilnější soky.",
+  "lore": "Wesley Grey Talon, zakládající člen Baxterovy asociace, strávil téměř 40 let lovem příšer ohrožujících lidstvo, než se konečně rozhodl najít za sebe náhradu a složit luk. Wesley totiž vzhledem ke svým povinnostem nikdy příliš nebyl se ženou a synem, a když teď jeho potomek založil vlastní rodinu, došlo mu, že má poslední šanci vrátit se do života lidí, které miluje.<br><br>A důchod Wesleymu svědčil. Doháněl ztracený čas s manželkou. Hrál si s vnoučaty. Každou středu vařil večeři pro celou rodinu. Byl zkrátka šťastný.<br><br>Ale pak mu jednoho dne zazvonil telefon.<br><br>Policie prohlásila, že šlo o nehodu... že plameny pohltily dům jeho syna dřív, než měl kdokoli šanci uniknout. Wesley však věděl svoje. Manželka jeho syna byla Ixijka... oheň uměla uhasit pouhou myšlenkou. Takže pokud byla jejich těla nalezena ohořelá, znamenalo to, že byli mrtví už dávno předtím.<br><br>A tak Wesley znovu pozvedl svůj luk a vydal se na lov, který neskončí, dokud nedosáhne krvavého zúčtování.",
+  "tags": [
+   "Přesný",
+   "Lovec",
+   "Kontrola mapy"
+  ],
+  "gunTag": "Luk",
+  "heroType": "Mystikové",
+  "weaponName": "Předzvěst smutku",
+  "weaponAttributes": [
+   "Na střední vzdálenost",
+   "Vysoké poškození",
+   "Projektily"
+  ]
+ },
+ "hero_krill": {
+  "name": "Mo a Krill",
+  "nameGender": "ma",
+  "searchName": "Mo a Krill",
+  "role": "Podhrabávají se ke svým nepřátelům",
+  "playstyle": "Mo a Krill se díky své schopnosti zahrabat se pod zem dokáží dostat do zad téměř komukoli. A nakládačka, která pak většinou následuje, není nic pro slabé povahy.",
+  "lore": "Mo a Krill jsou členové „Tunelových krys“, skupiny, která skrze síť tunelů pomáhá s nezákonným obchodem mezi městskými částmi. A zatímco většina newyorského podsvětí respektuje práci Krys, jednou za čas se objeví gang, který chce systém tunelů zneužít k osobní mstě... a v takových chvílích přichází na scénu Mo a Krill, aby všem připomněli, co se stane, když si někdo neváží jejich pohostinnosti.",
+  "tags": [
+   "Dva v jednom",
+   "Iniciátoři",
+   "Podhrabávači"
+  ],
+  "gunTag": "Rozdělené střely",
+  "heroType": "Rváči",
+  "weaponName": "Žlutý kanárek",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Rozdělené střely"
+  ]
+ },
+ "hero_shiv": {
+  "name": "Shiv",
+  "nameGender": "ma",
+  "searchName": "Shiv",
+  "sortName": "Shiv",
+  "role": "Okamžitě zabíjí slabé kusy",
+  "playstyle": "Shiv nemá zájem o to hrát fér, což je ostatně důvod, proč své nepřátele nechává nejprve vykrvácet a teprve poté jim zasadí smrtící ránu.",
+  "lore": "Shiv je věrným členem Baxterovy asociace, mezinárodního řádu lovců příšer, který cestuje po Severní Americe a likviduje monstra ohrožující lidstvo.<br><br>A přestože jeho méně uhlazená povaha a zločinecká minulost leží v žaludku některým z tradičněji založených členů asociace, nikdo nemůže popřít jeho efektivitu.",
+  "tags": [
+   "Zuřivost",
+   "Krvácení",
+   "A znovu"
+  ],
+  "gunTag": "Rozdělené střely",
+  "heroType": "Rváči",
+  "weaponName": "Přerušená postupka",
+  "weaponAttributes": [
+   "Rozdělené střely",
+   "Na malou vzdálenost"
+  ]
+ },
+ "hero_tengu": {
+  "name": "Ivy",
+  "nameGender": "f",
+  "searchName": "Ivy",
+  "role": "Posiluje sebe i své spojence",
+  "playstyle": "Ivy je narušitelka, která omračuje a zpomaluje své nepřátele. Nejúčinnější však je, když se spojí s jedním ze svých spolubojovníků a jako posílená dvojice sdílející léčení se poté pustí do útoku.",
+  "lore": "Když chrlič ožil, neměl nejmenší tušení, co se děje... snad jen že velký člověk a malý člověk jsou v nebezpečí. Rychle proto seskočil ze střechy a útočníky odehnal. Malý člověk poté poděkoval a zeptal se chrliče na jméno. Ten ale žádné neměl. A tak malý člověk prohlásil: „Budu ti říkat Zelená Ivy.“ Chrlič, tou dobou od hlavy až k patě porostlý břečťanem, si pomyslel, že to není zrovna dvakrát vynalézavé, ale aby malému člověku udělal radost, souhlasil.<br><br>Lidé se také Ivy zeptali, jestli s nimi nechce jít domů, aby jí mohli pořádně poděkovat. A tak s nimi šla. Té noci se toho tolik naučila. Rodina se jmenovala Arroyovi. Ta maličká byla Sophia. Tomu talíři dobrot říkali mofongo. Ale co bylo nejdůležitější, dozvěděla se, že ti lidé, které odehnala, si říkali „Mendozův syndikát“, a že ubližovali ostatním... hodným lidem jako Arroyovým.<br><br>Od toho dne, kdy Arroyovi vzali Ivy k sobě domů, uplynulo už osmnáct let, během kterých si dala za cíl rozložit syndikát a osvobodit španělský Harlem z jeho spárů. Jenže jak to bývá, když někdo zasvětí tak dlouhou dobu jedinému úsilí... jakmile ho dosáhne, neví, co dělat dál. A tak se Ivy poprvé v životě připravuje opustit svoji domovskou čtvrť, aby zjistila, co jiného svět nabízí kromě samozvané spravedlnosti.",
+  "tags": [
+   "Týmová hráčka",
+   "Narušitelka",
+   "Jako kámen"
+  ],
+  "gunTag": "Rychlá střelba",
+  "weaponName": "Ochránkyně slabších",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_kali": {
+  "name": "Kali",
+  "nameGender": "ma",
+  "searchName": "Kali"
+ },
+ "hero_warden": {
+  "name": "Warden",
+  "nameGender": "ma",
+  "searchName": "Warden",
+  "role": "Oslabuje a pronásleduje své nepřátele",
+  "playstyle": "Warden je pomyslným ostřím armády a po hlavě se vrhá mezi nepřátele, které dokáže oslabit i znehybnit. Co ale Warden považuje za statečnost, by mnozí mohli označit za lehkomyslnost, takže když si nedá pozor, může se ocitnout v pořádné bryndě.",
+  "lore": "Většina lidí si myslí, že nadpřirozeno proniklo do našeho světa před 50 lety. Mýlí se. Jeho přítomnost utvářela folklór celé generace... a stejně jako existovali lidé, kteří se báli stínů, tak existovali i lidé, kteří své životy zasvětili ochraně těch druhých.<br><br>Konkrétně Wardenova rodina pocházela z linie militantních alchymistů, v níž se každý připravoval na den, kdy budou muset odvrátit mystickou apokalypsu. Ale jak čas plynul, dávná učení postupně ztrácela na nezbytnosti, a co bylo jednou považováno za seriózní varování, začalo být vnímáno jako legrační příhody vyprávěné pověrčivými prarodiči.<br><br>Když se tedy v Central Parku otevřel portál, Wardenovi rodiče si nejen uvědomili, že všechno, co se říkalo, je pravda, ale především, že na to nejsou připraveni. Proto, aby alespoň příští generace neusnula na stráži, byl Warden už od narození trénován stát se likvidátorem nadpřirozena s jediným úkolem: zabránit patronům, aby vůbec vstoupili do našeho světa.",
+  "tags": [
+   "Iniciátor",
+   "Nebojácný",
+   "Jeden proti všem"
+  ],
+  "gunTag": "Vysoké poškození",
+  "heroType": "Rváči",
+  "weaponName": "Cena svobody",
+  "weaponAttributes": [
+   "Na střední vzdálenost",
+   "Projektily"
+  ]
+ },
+ "hero_yamato": {
+  "name": "Yamato",
+  "nameGender": "f",
+  "searchName": "Yamato",
+  "role": "S finesou provádí silné útoky",
+  "playstyle": "Yamato decimuje své soupeře pomocí přesných útoků z krátké vzdálenosti. Protože se však musí ke svému cíli nejprve přiblížit, mnohdy musí po jeho likvidaci zvolit únik v podobě stínového přízraku.",
+  "lore": "犯罪組織のボスの家に生まれた花桜梨とその兄の大和にとって、<br>父の死後に「セブンスムーン」の跡目を継ぐのは自明のことでもあった。<br>そして何年もの間、かれらは対等の立場で組織を率いて利益と成功を<br>もたらし、やがてはアメリカへの進出をも目論むようになった。<br><br>思い描いていた計画は単純で、 大和がアメリカに渡って花桜梨の<br>国際的な存在感を高め、その間花桜梨は日本に残って国内を統制する、<br>といったものだった。 兄妹にとって不運だったのは、花桜梨が日本で<br>指揮をとるという計画を快く思わない部下たちがいたことだった。<br><br>そして迅速かつ暴力的な形で、反乱は発生した。大和は花桜梨を<br>守るために命を落とし、花桜梨と数人の忠実な部下たちは、<br>その大和の犠牲のおかげもあって、日本からアメリカへと<br>逃げ延びることに成功した。<br><br>アメリカに着いた花桜梨たちを出迎えたのは、本来であれば大和が<br>会う予定となっていた男であった。彼は日本人の名前になじみが<br>なかったため性別の区別がついておらず、花桜梨のことを<br>「ヤマト」と呼んだ。花桜梨は男の間違いを正そうと思ったが、<br>結局そのままにした。兄の記憶を残し続けるためにも、その名を名乗り、<br>その夢を受け継ぐことが最善の道であろうと考えたからだ。",
+  "tags": [
+   "Neúprosná",
+   "Akrobatka",
+   "Pronásledující"
+  ],
+  "gunTag": "Rozdělené střely",
+  "heroType": "Vrahouni",
+  "weaponName": "Sestřin nářek",
+  "weaponAttributes": [
+   "Rozdělené střely",
+   "Na malou vzdálenost"
+  ]
+ },
+ "hero_lash": {
+  "name": "Lash",
+  "nameGender": "ma",
+  "searchName": "Lash",
+  "role": "Zadupává své nepřátele do země",
+  "playstyle": "Lash je svým soupeřům rád nablízku, takže je schopen se k nim z dálky přitáhnout, nebo je naopak chytit svými biči a švihnutím o zem zastavit na místě, kde poté naplno poznají sílu jeho dupnutí.",
+  "lore": "Jacob Lash je hovado.",
+  "tags": [
+   "Iniciátor",
+   "Biče",
+   "Arogantní"
+  ],
+  "gunTag": "Střelba na dávky",
+  "heroType": "Vrahouni",
+  "weaponName": "Porovnání sil",
+  "weaponAttributes": [
+   "Střelba na dávky",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_viscous": {
+  "name": "Viscous",
+  "nameGender": "ma",
+  "searchName": "Viscous",
+  "role": "Kutálí se po mapě a zanechává spoušť",
+  "playstyle": "Viscous dává svým nepřátelům zabrat, protože když už si myslí, že ho zahnali do rohu, předvede jim další vlastnost svého slizu, který umí být ničivý i léčivý, ale především je vždy nadmíru nevyzpytatelný.",
+  "lore": "Bermudský trojúhelník nikdy nebyl jen mýtem – byla to astrální brána na samém dně Atlantiku, ze které povětšinou vycházeli neškodní tvorové (např. lochneska). Nyní však do oceánu proniklo cosi temného a dravého, co je zatím známo pouze jako „Nemesis“... a obyvatelé Hlubin jsou k smrti vyděšení.<br><br>Jeden z těchto obyvatelů, nadpřirozená mořská sasanka Viscous, se s tím naštěstí rozhodl něco udělat. Vytvořil si ektoplazmickou tělesnou schránku umožňující přežití na souši a nyní se ze všech sil snaží vyvolat patrona, aby mu pomohl ochránit Hlubiny před nečekaným novým nepřítelem.",
+  "tags": [
+   "Úskočný",
+   "Narušitel",
+   "Slizák"
+  ],
+  "gunTag": "Projektily",
+  "heroType": "Rváči",
+  "weaponName": "Hlubinný tlumočník",
+  "weaponAttributes": [
+   "Na střední vzdálenost",
+   "Projektily"
+  ]
+ },
+ "hero_gunslinger": {
+  "name": "Gunslinger",
+  "nameGender": "ma",
+  "searchName": "Gunslinger"
+ },
+ "hero_yakuza": {
+  "name": "Boss",
+  "nameGender": "ma",
+  "searchName": "Boss"
+ },
+ "hero_genericperson": {
+  "name": "Generic Person",
+  "nameGender": "ma"
+ },
+ "hero_wrecker": {
+  "name": "Wrecker",
+  "nameGender": "ma",
+  "searchName": "Wrecker",
+  "role": "Jako zbraně používá vše, co najde",
+  "playstyle": "Wrecker dostává svému jménu a ničí vše, co mu přijde do cesty – pěšáky recykluje na smrtící biomasu, okultisty drtí demoliční koulí a vystrašené nepřátele chytá do stáze.",
+  "lore": "Když New York poprvé zasáhl Maelstrom, nedošlo jenom k zahájení nové éry mysticismu, ale také ke změně geopolitické situace. A ať už díky tomu, že CIA začala zaměstnávat věštce odhalující hrozby desítky let dopředu, nebo že se v zakouřených místnostech uskutečnila řada tajných okultních paktů, bylo zabráněno nespočtu válek a zvěrstev, které by jinak utvářely historii. To však neznamená, že by se neválčilo... jenom se ty války změnily.<br><br>Do popředí zájmů se například dostaly paranormální vojenské organizace, které skrze bytosti existující mimo říše a rozličné krvavé rituály přišly na to, jak obejít zábrany vytvořené vládními orákuly, a stát se tak zástupci zemí usilujících o válku.<br><br>Wrecker je v těchto novodobých válkách v první linii, jelikož ho zaměstnává Eldritch Tactical Solutions (dceřiná společnost Fairfax Industries), a předchází ho reputace elitního vojáka specializovaného na špinavou práci, na kterou ostatní paranormálové nemají žaludek.",
+  "weaponName": "Šroťákova pravá ruka",
+  "weaponAttributes": [
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_rutger": {
+  "name": "Rutger",
+  "nameGender": "ma",
+  "searchName": "Rutger"
+ },
+ "hero_synth": {
+  "name": "Pocket",
+  "nameGender": "ma",
+  "searchName": "Pocket",
+  "role": "Narušuje zadní nepřátelské linie",
+  "playstyle": "Pocket sice jako zástupce lehké váhové kategorie neobstojí v přímém souboji, ale zato je díky svému tajemnému kufříku a myslícímu plášti mistrem bleskových přesunů a nečekaných útoků.",
+  "lore": "Když byl na Arina Fairfaxe, nejstaršího dědice Fairfax Industries, v den jeho 18. narozenin spáchán nepodařený atentát, rozhodl se přesunout do ústraní. Ani po pěti letech sice nezjistil, kdo se mu snaží zabránit v převzetí kontroly nad společností jeho rodičů, nicméně vzhledem k tomu, jaké hnízdo chamtivých zmijí tato společnost je, to mohl být kdokoli.<br><br>Proto si ostatně Arin zvolil nové jméno „Pocket“ a zoufale se snaží udržet svoji skutečnou identitu v tajnosti... nejen pro svoje vlastní bezpečí, ale i proto, aby se mohl stát strůjcem svého vlastního osudu, který nemá nic společného s Fairfaxovými.",
+  "tags": [
+   "Vychytralý",
+   "Vysoké poškození",
+   "Žáby"
+  ],
+  "gunTag": "Rozdělené střely",
+  "heroType": "Vrahouni",
+  "weaponName": "Černá ovce",
+  "weaponAttributes": [
+   "Rozdělené střely",
+   "Na malou vzdálenost"
+  ]
+ },
+ "hero_thumper": {
+  "name": "Thumper",
+  "nameGender": "ma",
+  "searchName": "Thumper"
+ },
+ "hero_mirage": {
+  "name": "Mirage",
+  "nameGender": "ma",
+  "searchName": "Mirage",
+  "sortName": "Mirage",
+  "role": "Plánuje své střely a nahání nepřátele",
+  "playstyle": "Mirage je všude tam, kde je ho potřeba – ať už jde o pomoc spojenci, nebo potrestání nepřítele. A když náhodou stane proti přesile, může využít své ohnivé skaraby nebo se proměnit v písečné tornádo, kterému není radno stát v cestě.",
+  "lore": "Džinové dozajista patří mezi nejzajímavější skupiny v moderním světě. Přestože disponují nezměrnou mocí, fyzickou podobu dokáží udržet nejdéle 48 minut v kuse, což je ostatně důvod, proč si většina džinů najímá lidské bodyguardy, kteří jim slouží nejen jako ochrana a doprovod, ale také jako nositelé schránek, v nichž si mohou odpočinout.<br><br>Jedním z takových bodyguardů je i Mirage, kterého si najala džinka-velvyslankyně Nashala Dion vyslaná do New Yorku na diplomatickou misi, při níž chce s americkou vládou dojednat prodej části Wyomingu, aby džinové mohli mít svůj vlastní suverénní stát.",
+  "tags": [
+   "Strážce",
+   "Cestovatel",
+   "S jasným cílem"
+  ],
+  "gunTag": "Pistole",
+  "heroType": "Vrahouni",
+  "weaponName": "Splněný slib",
+  "weaponAttributes": [
+   "Na střední vzdálenost",
+   "Vysoké poškození"
+  ]
+ },
+ "hero_slork": {
+  "name": "Fathom",
+  "nameGender": "ma",
+  "searchName": "Fathom",
+  "role": "Na chvíli zapojí do boje a zase se stáhne",
+  "playstyle": "Fathom je vrah na krátkou vzdálenost, který dokáže vyklouznout z boje a po chvíli se do něj vrátit ještě silnější. Zatímco ostatní tedy prodlužované střety nenávidí, Fathom se v nich vyžívá.",
+  "lore": "Notoricky známý ďas z Hlubin vystupující pod přezdívkou Fathom si kolem sebe rád pěstoval auru tajemna a strachu, ale jinak byl veskrze spokojený s požíráním zbloudilých námořníků a vybíráním desátků od selkií. Jenže pak se objevila Nemesis a všechno zničila. Jak se totiž může jedinec vyrovnat v rozsévání teroru genocidní síle přírody? To zkrátka není fér a Fathom tedy musel vymyslet něco, co by ho zachránilo před pádem do pomyslných hlubin obyčejnosti... Nyní už víme, že volba padla na cestu do New Yorku, kde chce vyvolat patrona a zajistit si pozici vrcholného predátora moří.",
+  "weaponName": "Vlnobití",
+  "weaponAttributes": [
+   "Rozdělené střely",
+   "Na malou vzdálenost"
+  ]
+ },
+ "hero_cadence": {
+  "name": "Cadence",
+  "nameGender": "f",
+  "searchName": "Cadence"
+ },
+ "hero_targetdummy": {
+  "name": "Cvičný terč",
+  "nameGender": "ma",
+  "weaponName": "Cvičná zbraň"
+ },
+ "hero_bomber": {
+  "name": "Bomber",
+  "nameGender": "ma",
+  "searchName": "Bomber"
+ },
+ "hero_shieldguy": {
+  "name": "Shield Guy",
+  "nameGender": "ma",
+  "searchName": "Shield Guy"
+ },
+ "hero_viper": {
+  "name": "Vyper",
+  "nameGender": "f",
+  "searchName": "Vyper",
+  "role": "Klouže se po mapě a likviduje cíle",
+  "playstyle": "Vyper je schopna vklouznout nepřátelům do zad a pomocí své smrtící zbraně (doplněné neméně smrtícím jedem) zlikvidovat prioritní cíle.",
+  "lore": "Každý ví, že když už porušuje předpisy, je důležité nenechat se chytit. Tedy každý s výjimkou Vyper. Ta však naštěstí exceluje nejen v padání do rukou zákona, ale především v následném unikání z jejich spárů.<br><br>A jelikož si odseděla nějaký čas v každém větším vězení newyorské metropolitní oblasti, vybudovala si Vyper působivou síť pouličních darebů, kteří jsou jí za to či ono zavázáni. Nevýhodou samozřejmě je, že současně si vybudovala také působivou síť pouličních darebů, kteří ji za to či ono chtějí odkráglovat... ale Vyper se snaží myslet jen na to pozitivní.",
+  "tags": [
+   "Jedy",
+   "Mrštná",
+   "Ratatata"
+  ],
+  "gunTag": "Rychlá střelba",
+  "heroType": "Vrahouni",
+  "weaponName": "Chřestýš",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Na malou vzdálenost"
+  ]
+ },
+ "hero_vandal": {
+  "name": "Vandal",
+  "nameGender": "ma",
+  "searchName": "Vandal",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_magician": {
+  "name": "Sinclair",
+  "nameGender": "ma",
+  "searchName": "Sinclair",
+  "sortName": "Sinclair",
+  "role": "Mate a pohrává si s nepřáteli",
+  "playstyle": "Sinclair má v rukávu celou řadu triků a kouzel. A když mu náhodou publikum přeroste přes hlavu, může se spolehnout na svoji pomocnici.",
+  "lore": "Když byl Henry malý, vysvětlili mu rodiče, že na skutečnou magii je příliš impulzivní, a raději mu tedy na hraní dali balíček karet. Triky mu šly přirozeně od ruky a netrvalo dlouho, než začal oslňovat své spolužáky fantastickými iluzemi, ke kterým nepotřeboval žádné mystické artefakty ani zaklínadla.<br><br>Na střední škole pak Henry potkal Savannah a vzájemná inklinace k trikové magii mezi nimi zažehla vskutku kouzelný románek, který nakonec přerostl v lásku a společné vystupování. Očividně si byli souzeni, takže na maturitním plesu Henry Savannah požádal o ruku a brzy po škole se vzali.<br><br>Rodiče ani jednoho z nich z toho nebyli dvakrát nadšení, nicméně Henry a Savannah věřili, že jsou spřízněnými dušemi. Věřili tomu dokonce natolik, že svoji lásku nechali zpečetit věčným svazkem svých opravdových duší.<br><br>Když si poté nehoda na jevišti vyžádala jejich životy, nikdo si nebyl jistý, čí to ve skutečnosti byla vina. Henry tvrdí, že Savannah stála na špatném místě. Savannah zase říká, že Henry nepočkal na její signál. Ať už to ale bylo tak či onak, dokud jsou jejich duše spojeny, ani jeden nemohou dojít klidu, takže nyní jako párek hašteřivých přízraků hledají každou příležitost, která by jejich svazek dokázala přetrhnout.",
+  "tags": [
+   "Kouzla a čáry",
+   "Imitátor",
+   "Všestranný"
+  ],
+  "gunTag": "Střelba na dávky",
+  "heroType": "Mystikové",
+  "weaponName": "Vyvrcholení",
+  "weaponAttributes": [
+   "Střelba na dávky",
+   "Na velkou vzdálenost",
+   "Projektily"
+  ]
+ },
+ "hero_trapper": {
+  "name": "Trapper",
+  "nameGender": "ma",
+  "searchName": "Trapper",
+  "role": "Chytá nepřátele do pastí",
+  "playstyle": "Trapper je schopen zamořit bojiště nejen latentním jedem, ale také spektrálními pavouky, a pokud není včas zastaven, z mapy udělá smrtící past protkanou zpomalujícími pavučinami.",
+  "lore": "Jakožto zaměstnanec newyorské obecní lóže tráví Trapper dny připravováním uren duší, lákáním obřích krys a chytáním všemožných invazivních druhů z vnějších sfér. Není to nijak zvlášť atraktivní pozice a Trapper z hloubi duše nenávidí práci s pavouky, jenže permanentky na baseball se bohužel samy nezaplatí.",
+  "weaponName": "Státní zaměstnanec",
+  "weaponAttributes": [
+   "Na střední vzdálenost",
+   "Projektily"
+  ]
+ },
+ "hero_operative": {
+  "name": "Raven",
+  "nameGender": "ma",
+  "searchName": "Raven",
+  "role": "Lstivě maximalizuje své poškození",
+  "playstyle": "Raven vidí, ale nechce být viděn, takže trestá ty, kteří se dívají jeho směrem, a nečekaně likviduje ty, kteří se jeho směrem možná ani nepodívali.",
+  "lore": "Pokud v novém světě mysticismu někdo vzkvétá, je to bezpochyby Sovětské impérium vedené přízrakem Kateřiny Veliké, jejíž hlubší motivace jsou sice mnohdy skryty před zbytkem světa, ale jedna věc je jistá všem: Kateřina opravdu není ráda duchem. Což je ostatně důvod, proč pověřila svého mistra špionáže, aby našel způsob, jak jí vrátit fyzickou podobu.<br><br>Tento agent známý pouze jako „Raven“ tak neúnavně pročesává Zemi ve snaze najít všechny prapodivné artefakty, apokryfní spisy a vědomosti ohledně života za životem, s jejichž pomocí by rád splnil přání své imperátorky a znovu spoutal její duši s tělesností.",
+  "weaponName": "Obyčejný deštník",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_vampirebat": {
+  "name": "Mina",
+  "nameGender": "f",
+  "searchName": "Mina",
+  "sortName": "Mina",
+  "lore": "Mina Ha měla všechno... bohaté rodiče, elitní vzdělání a domluvený sňatek, který by ji povznesl z „obyčejné“ vyšší třídy mezi americkou smetánku. Mina byla šťastná.<br><br>Jenže poté byl její snoubenec zavražděn.<br><br>Mina to oplakala. Ne kvůli svému snoubenci, ale kvůli tomu, že jí byla ukradena její budoucnost. Proč ten vrah nemohl počkat až po svatbě? Pak by jí zůstalo příjmení, po kterém vždy toužila, a ani by nemusela předstírat lásku. Mohlo to být perfektní, nicméně život se nezachoval fér, a tak Mina udělala to, co vždy, když něco nešlo po jejím: řekla rodičům, aby to napravili.<br><br>Pan a paní Ha věděli, že jediný způsob, jak dceru uklidnit, je nabídnout jí něco lepšího, než o co přišla... jenže možnost přivdat se do jedné z nejváženějších rodin na světě se překonává těžko. Museli myslet ve velkém. Museli myslet mimo běžné hranice. Museli své dceři slíbit nesmrtelnost.<br><br>Padlo na to malé jmění, ale nakonec se jim podařilo najít upíra, který ji byl ochoten přeměnit. Mina uznala, že myšlenka věčného mládí a svěřeneckého fondu je přijatelným plánem B, a s kousnutím souhlasila. Nyní však jako novopečená upírka zjišťuje, že vliv, který měla jako člověk, nemá ve Společenství upírů žádnou váhu... a i když ji to zpočátku štvalo, brzy si uvědomila, že tady přijde vhod její talent na obcházení pravidel. Takže ostatní upíři to ještě nevědí, ale Mina bude jednoho dne newyorskou vikomtkou.",
+  "tags": [
+   "Otravná",
+   "Hbitá",
+   "Darebačka"
+  ],
+  "gunTag": "Pistole",
+  "heroType": "Mystikové",
+  "weaponName": "Módní doplněk",
+  "weaponAttributes": [
+   "Střelba na dávky",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_drifter": {
+  "name": "Drifter",
+  "nameGender": "ma",
+  "searchName": "Drifter",
+  "sortName": "Drifter",
+  "lore": "Drifter je starověký upír beze jména, který se už celé generace potuluje po americkém venkově a hoduje na lidech.\n\nNa rozdíl od většiny upírů ho však nezajímají drahé obleky nebo tituly a zvysoka kašle na upírské zákony a tradice, takže je nepřekvapivě trnem v oku všech místních baronství. Ale zatímco vikomti a stařešinové volají po jeho odstranění, Drifter si dál dělá, co chce...",
+  "tags": [
+   "Stopař",
+   "Krvežíznivý",
+   "Krutý"
+  ],
+  "gunTag": "Rozdělené střely",
+  "heroType": "Vrahouni",
+  "weaponName": "Karmínové drápy",
+  "weaponAttributes": [
+   "Rozdělené střely",
+   "Na malou vzdálenost"
+  ]
+ },
+ "hero_priest": {
+  "name": "Venator",
+  "nameGender": "ma",
+  "searchName": "Venator",
+  "sortName": "Venator",
+  "lore": "Venatoři, někdy známí též jako Meč svatého Benedikta, jsou řád posvěcený Vatikánem, jehož členové jsou nasazováni do regionů s vysokou koncentrací nadpřirozených predátorů. Modus operandi každého z nich je metodicky pozorovat, precizně identifikovat a bez slitování likvidovat veškeré hrozby pro věřící.<br><br>A přestože jsou všichni venatoři elitními bojovníky, jeden přeci jenom vyčnívá. Člověk, který ve jménu vyššího dobra zaplatil strašlivou cenu... a který byl nyní znovu vyslán do New Yorku.",
+  "tags": [
+   "Oddaný",
+   "Expert na zbraně",
+   "Taktik"
+  ],
+  "gunTag": "Kuše",
+  "heroType": "Ostrostřelci",
+  "weaponName": "51:20",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_frank": {
+  "name": "Victor",
+  "nameGender": "ma",
+  "searchName": "Victor",
+  "sortName": "Victor",
+  "lore": "Spousta lidí stráví celý život hledáním toho, kým doopravdy jsou. Pro Victora je tahle existenciální otázka o to komplikovanější, že se nenarodil, nýbrž se jednoho dne probudil v márnici, aniž by věděl, kdo ho stvořil, proč ho stvořil a z koho ho vlastně stvořil.\n\nNyní tedy v honbě za odpověďmi pročesává New York a doufá, že potká někoho, kdo identifikuje alespoň jednu jeho část...",
+  "tags": [
+   "Nejde",
+   "Ho",
+   "Zabít"
+  ],
+  "gunTag": "Pistole",
+  "heroType": "Rváči",
+  "weaponName": "Memento mori",
+  "weaponAttributes": [
+   "Na střední vzdálenost",
+   "Projektily"
+  ]
+ },
+ "hero_bookworm": {
+  "name": "Paige",
+  "nameGender": "f",
+  "searchName": "Paige",
+  "lore": "Paige vyrůstala jako dcera obchodníka se vzácnými knihami v milující rodině, kde na prvních místech stály laskavost, magie a vypravěčství. Ale zatímco Paige přirozeně podědila hodnoty svých rodičů, její mladší bratr Bryce ne.\n\nVzpurný teenager nejenže neschvaloval „přeslazenou“ náturu své rodiny, ale také vyloženě nesnášel odmítavý postoj rodičů vůči jeho experimentování s magií, která podle nich byla příliš nebezpečná. A jak už to u teenagerů bývá, čím víc se mu jeho starší sestra snažila vysvětlovat, co je pro něj nejlepší (a že zkusila vážně vše, co ji napadlo), tím víc se od všech odvracel.\n\nPaige neví, co Bryce provedl, že byl vyhozen z domu... jen že jednou přišla z knihovny a doma našla rodiče v slzách.\n\nDny se poté změnily v týdny, týdny v měsíce a měsíce v roky a z Paige se stala nadaná bibliomantka, která se živí jako vypravěčka v knihovnách napříč pěti městskými částmi. A přestože její rodiče o osudu svého syna nikdy nepromluvili, Paigina posedlost jeho nalezením s každým dalším rokem roste. Zkrátka a dobře zjistí, co se Bryceovi stalo, i kdyby měla jít přes mrtvoly lidí a bohů.",
+  "tags": [
+   "Nápomocná",
+   "Ochránkyně",
+   "Knihomolka"
+  ],
+  "gunTag": "Projektily",
+  "weaponName": "Poslední kapitola",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Na velkou vzdálenost"
+  ]
+ },
+ "hero_boho": {
+  "name": "Boho",
+  "nameGender": "f",
+  "searchName": "Boho",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Na velkou vzdálenost"
+  ]
+ },
+ "hero_doorman": {
+  "name": "Doorman",
+  "nameGender": "ma",
+  "searchName": "Doorman",
+  "sortName": "Doorman",
+  "lore": "Je pořádný. Je zdvořilý. A přestože tak vypadá, tenhle portýr hotelu U Baronky je vším, jenom ne obyčejným.<br><br>Svoji návštěvu v této sféře Doorman původně plánoval jenom na pár týdnů, ale když zjistil, že práce v newyorském hotelnictví je skvělým způsobem, jak vidět, po čem smrtelníci skutečně touží, rozhodl se pobyt prodloužit na neurčito.",
+  "tags": [
+   "Zmatek",
+   "Kontrola mapy",
+   "Pasti"
+  ],
+  "gunTag": "Pistole",
+  "heroType": "Mystikové",
+  "weaponName": "Pětihvězdičkový servis",
+  "weaponAttributes": [
+   "Vysoké poškození",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_skyrunner": {
+  "name": "Skyrunner",
+  "nameGender": "ma",
+  "searchName": "Skyrunner",
+  "weaponAttributes": [
+   "Střelba na dávky",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_swan": {
+  "name": "Swan",
+  "nameGender": "f",
+  "searchName": "Swan",
+  "weaponAttributes": [
+   "Střelba na dávky",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_punkgoat": {
+  "name": "Billy",
+  "nameGender": "ma",
+  "searchName": "Billy",
+  "sortName": "Billy",
+  "lore": "Billy je ztělesněním nahromaděného vzteku na... něco. Možná na policajty. Možná na magické předpisy. Možná na obsluhu v bistru v centru. Ale ne v tom dobrém, v tom jiném.<br><br>Tak jako tak, není radno se ho ptát, kde přišel k té kozlí hlavě.",
+  "tags": [
+   "Pankáč",
+   "Chaotický",
+   "Kozel"
+  ],
+  "gunTag": "Na malou vzdálenost",
+  "heroType": "Rváči",
+  "weaponName": "Vlasta",
+  "weaponAttributes": [
+   "Na malou vzdálenost"
+  ]
+ },
+ "hero_druid": {
+  "name": "Druid",
+  "nameGender": "ma",
+  "searchName": "Druid"
+ },
+ "hero_graf": {
+  "name": "Graf",
+  "nameGender": "ma",
+  "searchName": "Graf",
+  "tags": [
+   "Otravná",
+   "Hbitá",
+   "Darebačka"
+  ],
+  "gunTag": "Pistole",
+  "weaponAttributes": [
+   "Střelba na dávky",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_fortuna": {
+  "name": "Fortuna",
+  "nameGender": "f",
+  "searchName": "Fortuna",
+  "tags": [
+   "Duelantka",
+   "Divoká karta",
+   "Telekineze"
+  ],
+  "gunTag": "Pistole",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_necro": {
+  "name": "Graves",
+  "nameGender": "f",
+  "searchName": "Graves",
+  "sortName": "Graves",
+  "lore": "Darcy Graves, dcera vysoce postavených obhájců a studentka Blackmorské akademie, vyrostla v domácnosti, kde byl každý rozhovor debatou, sporem nebo jednáním. Bylo to vyčerpávající. Ale zatímco její rodiče byli často zaneprázdněni schůzkami s klienty nebo jinými pracovními povinnostmi, mrtví jí vždy naslouchali.<br><br>Zprvu byly Darcyiny návštěvy hřbitova klidné a mezi náhrobky nalézala tiché místo, kde si mohla utřídit myšlenky a vyzpovídat se ze svých problémů, ale pak se jednostranné konverzace změnily...<br><br>Začalo to slabým šepotem ženy, která reagovala na Darcyiny stížnosti, a Darcy na oplátku poslouchala ji. Poslouchala ji dokonce tak moc, že podle jejích pokynů našla ve Van Cortlandtském parku olověnou schránku. A přestože většina středoškoláků by asi nerozdýchala, kdyby vykopala useknutou paži liche, Darcy nebyla jako většina středoškoláků. Hlas po osvobození zbývající končetiny také zesílil a vysvětlil, že už celé roky hledá studenta, kterému by předal své vědomosti, čemuž byla Darcy více než nakloněná.<br><br>Nyní je tedy Darcy nekromantkou v zácviku a kromě domácích úkolů plní ještě požadavky obyvatelů hřbitova, z nichž každý má své nedořešené záležitosti, se kterými potřebuje pomoc od světa živých.",
+  "tags": [
+   "Morbidní",
+   "Kontrola mapy",
+   "Nekromantka"
+  ],
+  "gunTag": "Pistole",
+  "heroType": "Mystikové",
+  "weaponName": "Mentorka",
+  "weaponAttributes": [
+   "Paprsek",
+   "Na malou vzdálenost"
+  ]
+ },
+ "hero_fencer": {
+  "name": "Apollo",
+  "nameGender": "ma",
+  "searchName": "Apollo",
+  "lore": "Severní Ixie je zemí krásy, tradic a konfliktů, které mnohdy přerůstají v brutální politické násilí. Když se proto Apollo dozvěděl, že bude v zájmu svého bezpečí poslán na školu do New Yorku, věděl, že situace je vážná.<br><br>Zvyknout si na Blackmorskou akademii ovšem nebylo pro Apolla snadné. Tahle škola měla být přeci plná těch nejlepších a nejnadanějších studentů Prokletého jablka, ale on až na pár výjimek viděl jenom oceán průměrnosti. Rozhodl se tedy neztrácet čas povrchními činnostmi jako večírky a bály a místo toho svoji energii vložil do pilného trénování šermu a vedení školního šermířského týmu.<br><br>S nudným životem v New Yorku si Apollo koneckonců hlavu příliš neláme. Dobře totiž ví, že jednou přijde čas, kdy ho otec povolá zpět domů a on bude moci ukázat, že je hoden pozvednout dědičný meč své rodiny...",
+  "tags": [
+   "Šermíř",
+   "Obratný",
+   "Lepší než ostatní"
+  ],
+  "gunTag": "Rozdělené střely",
+  "heroType": "Vrahouni",
+  "weaponName": "Chlouba Ixie",
+  "weaponAttributes": [
+   "Na střední vzdálenost",
+   "Projektily"
+  ]
+ },
+ "hero_deadpack": {
+  "name": "Deadman Danny",
+  "nameGender": "ma",
+  "searchName": "Deadman Danny",
+  "lore": "„Dámy a pánové, dovolte mi, abych vám prozradil šokující tajemství: ve Fairfax Industries nevíme zhola nic o bezpečnosti. A nyní mi dovolte, abych vám prozradil ještě něco VÍCE šokujícího... to je jedině dobře! Během svého působení ve společnosti jsem byl postřelen, pobodán, nabodnut, zbaven vnitřností, vyhozen do povětří, atomizován a sťat. A to ne jednou. Ne dvakrát. Ne třikrát. Ale čtyřikrát! Slyšíte správně, byl jsem sťat tolikrát, že mi z toho čísla jde hlava kolem!<br><br>Nicméně tímto obrazným a někdy i doslovným peklem jsem si prošel, jelikož nestačí PŘEMÝŠLET nad tím, jak se co může pokazit. My musíme VĚDĚT, jak se to pokazí.<br><br>Nyní prosím pozor. Ukázka, které se chystáte být svědky, je extrémně nebezpečná. Proto se pohodlně usaďte. Nasaďte si ochranné brýle. A žasněte nad zázrakem letu, který vám přináší společnost Fairfax Industries se svým produktem Chiméra 1. generace.“<br><br><span class=\"italics\">Tento přepis Dannyho úvodního slova z veletrhu vojenských technologií poskytla společnost Fairfax Industries</span>",
+  "tags": [
+   "Bezohledný",
+   "Jetpack",
+   "Výbušný"
+  ],
+  "heroType": "Ostrostřelci",
+  "weaponName": "Mírotvůrce (součást Chiméry)",
+  "weaponAttributes": [
+   "Střelba na dávky",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_familiar": {
+  "name": "Rem",
+  "nameGender": "ma",
+  "searchName": "Rem",
+  "lore": "Rem se k nám dostal omylem ze světa snů, a co hůř, zrovna do města, které nikdy nespí, takže o to víc by se on i jeho malí pomocníci chtěli vrátit domů.<br><br>Až ti tedy cestou z práce po modré dráze zničehonic začnou padat víčka, je dost možné, že kolem tebe prolétnul zatoulaný výplod cizí fantazie...",
+  "tags": [
+   "Nápomocný",
+   "Maličký",
+   "zZzzZ"
+  ],
+  "weaponName": "Balistické poškození",
+  "weaponAttributes": [
+   "Střelba na dávky",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_werewolf": {
+  "name": "Silver",
+  "nameGender": "f",
+  "searchName": "Silver",
+  "sortName": "Silver",
+  "lore": "Lilah Silver je troska. Pije jako duha, hulí jako tovární komín, a čím méně se ví o jejím soukromém životě, tím lépe. Navzdory všem problémům se jí však podařilo prosadit se ve světě lovců odměn, a i když by sama svoji zářnou kariéru ráda přisuzovala vrozené intuici, fakt, že je vlkodlakem, na tom má svůj nezanedbatelný podíl.",
+  "tags": [
+   "Divoká",
+   "Troska",
+   "Dvě tváře"
+  ],
+  "gunTag": "Na velkou vzdálenost",
+  "heroType": "Rváči",
+  "weaponName": "Vyprošťovák",
+  "weaponAttributes": [
+   "Rozdělené střely",
+   "Na střední vzdálenost"
+  ]
+ },
+ "hero_unicorn": {
+  "name": "Celeste",
+  "nameGender": "f",
+  "searchName": "Celeste",
+  "lore": "Dokonce i ve světě magie jsou některé věci vzácné a neobvyklé. Co má tedy udělat samička jednorožce? Oznámit svoji přítomnost celému světu a riskovat, že ji kvůli jejímu rohu budou nahánět pytláci? Nebo se skrýt všem na očích v cirkusu na Coney Islandu, kde většina návštěvníků považuje její vzhled za součást vystoupení?<br><br>Byla to snadná volba a „Oslňující Celeste“ se za roky svého působení stala vyhledávanou atrakcí tamní manéže, ale přestože ji potlesk publika těší, to, co ji skutečně žene vpřed, je rodina, kterou v cirkusu nalezla.<br><br>Mořská panna Keruba.<br><br>Hranáč Lenny.<br><br>Kuřecí muž.<br><br>Ted.<br><br>Těmhle lidem dala své srdce, a proto když se dozvěděla, že jeden z nich prodal část své duše, aby mohl splatit dluh z hazardu, Celeste neváhala vystoupit ze stínů a udělat vše, co bude v jejích silách. Může se jí odhalení své síly patronům vymstít? Samozřejmě. Ale to jsou starosti na později... její rodina potřebuje pomoc teď.",
+  "tags": [
+   "Artistka",
+   "Narušitelka",
+   "Oslňující"
+  ],
+  "gunTag": "Střelba na dávky",
+  "heroType": "Mystikové",
+  "weaponName": "Kouzelná hůlka",
+  "weaponAttributes": [
+   "Na střední vzdálenost",
+   "Projektily",
+   "Přeskakující projektily"
+  ]
+ },
+ "hero_opera": {
+  "name": "Opera",
+  "nameGender": "f",
+  "searchName": "Opera",
+  "weaponName": "Hvězda"
+ },
+ "hero_testhero": {
+  "searchName": "Calico",
+  "tags": [
+   "Kočka",
+   "Mrštná",
+   "Vysoké poškození"
+  ],
+  "gunTag": "Rozdělené střely",
+  "heroType": "Vrahouni",
+  "weaponAttributes": [
+   "Rozdělené střely",
+   "Na malou vzdálenost"
+  ]
+ },
+ "hero_ratking": {
+  "name": "Rat King",
+  "nameGender": "ma",
+  "searchName": "Rat King",
+  "lore": "Rat King, kryptický vládce newyorských nor, se nad svými poddanými tyčí velikostí, silou i ambicemi. A protože už se nechce dál jenom ukrývat pod zemí, představil světu svoji odvážnou vizi budoucnosti, v níž on a jeho poddaní mohou kráčet po povrchu beze strachu z dodávek hubitelů (neboli „lidských čet smrti“, jak jim krysy říkají), které křižují ulice New Yorku.<br><br>1. krok: Převzít kontrolu nad Long Islandem.<br>2. krok: Prohlásit Long Island za nový suverénní stát Krysánie.<br>3. krok: Popravit každého člověka, který odmítne opustit tuto krysí utopii.<br><br>Ale i když je jeho plán bezchybný, král krys stejně nechce riskovat selhání, a aby misky vah naklonil ve svůj prospěch, rozhodl se vyvolat patrona.",
+  "tags": [
+   "Agresivní",
+   "Vznešený",
+   "Houževnatý"
+  ],
+  "gunTag": "Rozdělené střely",
+  "heroType": "Rváči",
+  "weaponName": "Dekret newyorský",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Rozdělené střely"
+  ]
+ },
+ "hero_chessmaster": {
+  "name": "Solomon",
+  "nameGender": "ma",
+  "searchName": "Solomon",
+  "lore": "Navzdory tomu, jak rychle se pohybuje okolní svět, Solomon se rád zastaví a naslouchá. Nabízeje přátelské ucho a dobrou radu, se už tento šachový velmistr ocitl u stolu s turisty, zločinci i průmyslovými titány, ale bez ohledu na soupeře vždy zůstal sám sebou... pro Solomona totiž šachy nejsou pouhou hrou. Jsou nástrojem, jak se spojit s lidmi ze všech vrstev společnosti na jednom rovném hřišti.",
+  "tags": [
+   "Stratég",
+   "Šach",
+   "Mat"
+  ],
+  "gunTag": "Projektily",
+  "heroType": "Mystikové",
+  "weaponName": "Aljechinův trumf",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Na velkou vzdálenost"
+  ]
+ },
+ "hero_artist": {
+  "name": "Violet",
+  "nameGender": "f",
+  "searchName": "Violet",
+  "lore": "Violet se do Prokletého jablka přistěhovala ve 12 letech, a i když pro ni adaptace na New York znamenala jistý kulturní šok, do živoucího města se rychle zamilovala. A protože se svědomitě věnovala umění, její vášeň ji dovedla k úspěchům dalece převyšujícím většinu jejích vrstevníků.<br><br>Nejprve to bylo plné stipendium na umělecké škole.<br><br>Poté ve třeťáku zařazení do prestižní přehlídky studentů v Muzeu moderního umění s názvem „Galerie vycházejícího talentu“.<br><br>Ve všech ohledech si tedy Violet na svůj věk vede fenomenálně, ale stejně se nedokáže zbavit existenciálního strachu z toho, že zemře jako nula. Ví totiž, že komerční úspěch umělce nezávisí na tom, jestli je dobrý. Ani na tom, jestli je skvělý. Závisí na tom, být ve správnou chvíli viděn tím správným člověkem. Proto se ostatně rozhodla zúčastnit rituálu... ne aby přikrášlila svůj talent, ale aby měla šanci ukázat světu, čeho je schopná.",
+  "tags": [
+   "Ambiciózní",
+   "Hbitá",
+   "Malířka"
+  ],
+  "gunTag": "Projektily",
+  "heroType": "Mystikové",
+  "weaponName": "Kreativní řešení",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Na velkou vzdálenost"
+  ]
+ },
+ "hero_nurse": {
+  "name": "Nurse Harrow",
+  "nameGender": "f",
+  "searchName": "Nurse Harrow",
+  "lore": "Sestra Harrow, vážená členka lékařského týmu z nemocnice v Marble Hill, zasvětila svůj život boji s hrůzami nadpřirozeného posednutí, a přestože ji někteří její pacienti nazývají andělem, ostatní vidí za její kombinací péče, přísnosti a odtažitého pragmatismu samotného ďábla... a pravdu mají možná všichni.<br><br>Tak jako tak, je možné zpochybňovat, proč a jak Harrow uchovává bolest nemocných ve své brašně, ale nikdo si nedovolí zpochybňovat výsledky jejího léčebného programu. Nehledě na to, jak krutý chvílemi je.",
+  "tags": [
+   "Přísná",
+   "Děsivá",
+   "Zachránkyně"
+  ],
+  "gunTag": "Projektily",
+  "weaponName": "Modrý kód",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Na velkou vzdálenost"
+  ]
+ },
+ "hero_baba": {
+  "name": "Baba",
+  "nameGender": "f",
+  "searchName": "Baba",
+  "lore": "Existuje několik věcí, o kterých téměř každý obyvatel Prokletého jablka doufá, že je za život stihne.<br><br>Vidět představení na Broadwayi.<br>Zabruslit si o Vánocích v Rockefellerově centru.<br>A samozřejmě nechat se sprdnout holubí dámou v Central Parku.<br><br>Baba ovšem není jen tak ledajaká stařena, která v parku krmí duchy holubů... ona je stavební kámen. Síla přírody vetkaná do samotné historie New Yorku. Je pravda, že už padesát let sedává na té samé lavičce, ať už prší, nebo je parno? Možná. Je pravda, že vede lóži čarodějek ze SoHo? Kdo ví. Jedno je ale jisté... je to Newyorčanka a nehodlá nečinně přihlížet tomu, jak banda turistů v honbě za mocí srovná Manhattan se zemí.",
+  "tags": [
+   "Zákeřná",
+   "Korálky",
+   "Čarodějnice"
+  ],
+  "gunTag": "Těžká artilerie",
+  "heroType": "Mystikové",
+  "weaponName": "Čaj o půl dvanácté",
+  "weaponAttributes": [
+   "Rychlá střelba",
+   "Na velkou vzdálenost"
+  ]
+ }
+}

@@ -1,0 +1,6330 @@
+{
+ "upgrade_clip_size": {
+  "name": "Magasin Besar",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Amunisi Maks.",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Amunisi Maks."
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   }
+  }
+ },
+ "upgrade_non_player_bonus": {
+  "name": "Amunisi Monster",
+  "labels": {
+   "NonPlayerBonusWeaponPower": {
+    "label": "Damage Senjata terhadap NPC",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata terhadap NPC"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   },
+   "NonPlayerBulletResist": {
+    "label": "Pertahanan Peluru terhadap NPC",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru terhadap NPC"
+   }
+  }
+ },
+ "upgrade_non_player_bonus_sacrifice": {
+  "name": "Pengorbanan Sekte",
+  "desc": "Menargetkan NPC musuh dan menggunakan target untuk mendapatkan <span class=\"highlight\">{s:BonusSoulsPct}% Bonus Jiwa</span> dan buff yang kuat dan tahan lama.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "Damage Senjata terhadap NPC",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata terhadap NPC"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   },
+   "NonPlayerBulletResist": {
+    "label": "Pertahanan Peluru terhadap NPC",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru terhadap NPC"
+   },
+   "BonusSoulsPct": {
+    "label": "Bonus Jiwa",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Bonus Jiwa"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "BonusAbilityCharges": {
+    "label": "Bonus Isi Daya Skill",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Isi Daya Skill"
+   },
+   "TechRangeMultiplier": {
+    "label": "Jangkauan Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Jangkauan Skill"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_chain_lightning": {
+  "name": "Peluru Tesla",
+  "desc": "Pelurumu memiliki peluang untuk memberikan efek <span class=\"highlight\">kejut</span> pada target. Efek <span class=\"highlight\">kejut</span> akan memantul ke musuh terdekat.",
+  "labels": {
+   "ProcCooldown": {
+    "label": "Frekuensi Maks.",
+    "postfix": " dtk.",
+    "postvalue": "Frekuensi Maks."
+   },
+   "DamagePerChain": {
+    "label": "Damage Kejut",
+    "postvalue": "Damage Kejut"
+   },
+   "BonusPerChain": {
+    "label": "Damage saat Melompat",
+    "postvalue": "Damage saat Melompat"
+   },
+   "ChainRadius": {
+    "label": "Radius Lompatan",
+    "postfix": " m",
+    "postvalue": "Radius Lompatan"
+   },
+   "ProcChance": {
+    "label": "Peluang Aktivasi",
+    "postfix": "%",
+    "postvalue": "Peluang Aktivasi"
+   },
+   "ChainCount": {
+    "label": "Lompatan Maks.",
+    "postvalue": "Lompatan Maks."
+   }
+  }
+ },
+ "upgrade_capacitor": {
+  "name": "Kapasitor",
+  "desc": "Meluncurkan proyektil yang memberikan <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}damage</span>, menerapkan perlambatan besar yang akan pulih seiring waktu, <span class=\"highlight\">mencegah penggunaan Stamina</span> dan memberikan efek <span class=\"highlight\">Bungkam</span> terhadap <span class=\"highlight\">item dan skill berbasis gerakan</span>.",
+  "sections": {
+   "upgrade_chain_lightning_desc": "Pelurumu memiliki peluang untuk memberikan efek <span class=\"highlight\">kejut</span> pada target. Efek <span class=\"highlight\">kejut</span> akan memantul ke musuh terdekat.",
+   "upgrade_capacitor_desc": "Meluncurkan proyektil yang memberikan <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}damage</span>, menerapkan perlambatan besar yang akan pulih seiring waktu, <span class=\"highlight\">mencegah penggunaan Stamina</span> dan memberikan efek <span class=\"highlight\">Bungkam</span> terhadap <span class=\"highlight\">item dan skill berbasis gerakan</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "ProcCooldown": {
+    "label": "Frekuensi Maks.",
+    "postfix": " dtk.",
+    "postvalue": "Frekuensi Maks."
+   },
+   "DamagePerChain": {
+    "label": "Damage Kejut",
+    "postvalue": "Damage Kejut"
+   },
+   "BonusPerChain": {
+    "label": "Damage saat Melompat",
+    "postvalue": "Damage saat Melompat"
+   },
+   "ChainRadius": {
+    "label": "Radius Lompatan",
+    "postfix": " m",
+    "postvalue": "Radius Lompatan"
+   },
+   "ProcChance": {
+    "label": "Peluang Aktivasi",
+    "postfix": "%",
+    "postvalue": "Peluang Aktivasi"
+   },
+   "ChainCount": {
+    "label": "Lompatan Maks.",
+    "postvalue": "Lompatan Maks."
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "MaxSlowPercent": {
+    "label": "Kecepatan Gerakan Maks.",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Kecepatan Gerakan Maks."
+   },
+   "SlowDuration": {
+    "label": "Durasi Perlambatan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Perlambatan"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   }
+  }
+ },
+ "upgrade_hollow_point_rounds": {
+  "name": "Peluru Berongga",
+  "desc": "Saat memiliki <span class=\"highlight\">health di atas {s:LifeThreshold}%</span>, akan memberikan <span class=\"highlight\">Damage Senjata</span> tambahan dan pelurumu akan mengurangi <span class=\"highlight\">Pertahanan Peluru</span> musuh.",
+  "labels": {
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BulletArmorReduction": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "DebuffDuration": {
+    "label": "Durasi Debuff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Debuff"
+   }
+  }
+ },
+ "upgrade_pristine_emblem": {
+  "name": "Tembakan Pembuka",
+  "desc": "Seranganmu memberikan <span class=\"highlight\">Damage Senjata</span> tambahan pada musuh dengan <span class=\"highlight\">health di atas {s:EnemyLifeThreshold}%</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "EnemyLifeThreshold": {
+    "postfix": "%"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Kecepatan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kecepatan Peluru"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "BaseAttackDamagePercentBonus": {
+    "label": "Damage Senjata",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   }
+  }
+ },
+ "upgrade_high_velocity_mag": {
+  "name": "Tembakan Kecepatan Tinggi",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Kecepatan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kecepatan Peluru"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   }
+  }
+ },
+ "upgrade_lifestrike_gauntlets": {
+  "name": "Curi HP Jarak Dekat",
+  "desc": "Serangan <span class=\"highlight\">Jarak Dekat</span> selanjutnya akan <span class=\"highlight\">menyembuhkanmu</span>. <span class=\"diminish\"><br><br>Penyembuhan ini sebesar {s:NonHeroHealPct}% efektif terhadap non-hero. <br>Cooldown akan menjadi {s:LightMeleeCooldownMult} kali lebih lama untuk hit Jarak Dekat Ringan.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Damage Jarak Dekat",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Jarak Dekat"
+   },
+   "LifestrikeHeal": {
+    "label": "Penyembuhan dari Serangan Jarak Dekat",
+    "postvalue": "Penyembuhan dari Serangan Jarak Dekat"
+   }
+  }
+ },
+ "upgrade_melee_rebuttal": {
+  "name": "Serangan Balik",
+  "desc": "Saat berhasil <span class=\"highlight\">Menangkis</span> Hero musuh, <span class=\"highlight\">Menyembuhkan</span> diri sendiri sebesar damage yang ditangkis dan mengembalikan damage itu pada target, sekaligus mendapatkan <span class=\"highlight\">damage</span> yang ditingkatkan untuk sementara.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "ParryCooldownReduction": {
+    "label": "Cooldown Tangkisan",
+    "prefix": "-",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown Tangkisan"
+   },
+   "BuffDuration": {
+    "label": "Durasi Buff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Buff"
+   },
+   "BonusDamagePercent": {
+    "label": "Bonus Damage",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Bonus Damage"
+   },
+   "ParrySuccessHealPercentage": {
+    "label": "Damage yang Ditangkis sebagai Penyembuhan",
+    "postfix": "%",
+    "postvalue": "Damage yang Ditangkis sebagai Penyembuhan"
+   },
+   "MeleeResistPercent": {
+    "label": "Pertahanan Jarak Dekat",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Jarak Dekat"
+   }
+  }
+ },
+ "upgrade_counterspell": {
+  "name": "Tolak Bala",
+  "desc": "Tangkisan berikutnya akan <span class=\"highlight\"> melindungimu dari damage dan efek dari skill dan item musuh</span>. Mantra Tangkis yang berhasil akan memberikan {g:citadel_inline_attribute:'Heal'}, {g:citadel_inline_attribute:'MoveSpeed'}, dan {g:citadel_inline_attribute:'Spirit'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "SpiritPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "+",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "BuffDuration": {
+    "label": "Durasi Buff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Buff"
+   },
+   "SpellParryDuration": {
+    "label": "Durasi Mantra Tangkis",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Mantra Tangkis"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "SpiritPowerInnate": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "HealOnSuccess": {
+    "label": "Penyembuhan",
+    "postvalue": "Penyembuhan"
+   }
+  }
+ },
+ "upgrade_weighted_shots": {
+  "name": "Tembakan Berat",
+  "desc": "Pelurumu membangun <span class=\"highlight\">Perlambatan Gerakan</span> pada musuh.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "StatusResistancePercent": {
+    "label": "Pertahanan Debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Debuff"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Pemulihan Stamina",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pemulihan Stamina"
+   },
+   "SlowPercent": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Jarak Dash",
+    "postfix": "%",
+    "postvalue": "Jarak Dash"
+   },
+   "SlowDuration": {
+    "label": "Durasi Perlambatan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Perlambatan"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   }
+  }
+ },
+ "upgrade_close_range": {
+  "name": "Jarak Dekat",
+  "desc": "Memberikan <span class=\"highlight\">Damage Senjata</span> tambahan saat berada <span class=\"highlight\">dalam jarak dekat</span> dengan target.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Jarak Dekat",
+    "postfix": " m",
+    "postvalue": "Jarak Dekat"
+   },
+   "MeleeResistPercent": {
+    "label": "Pertahanan Jarak Dekat",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Jarak Dekat"
+   }
+  }
+ },
+ "upgrade_long_range": {
+  "name": "Jarak Jauh",
+  "desc": "Memberikan <span class=\"highlight\">Damage Senjata</span> tambahan saat berada <span class=\"highlight\">di luar jarak minimum</span> dari target.",
+  "labels": {
+   "LongRangeBonusWeaponPower": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "Jarak Min.",
+    "postfix": " m",
+    "postvalue": "Jarak Min."
+   },
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   },
+   "BonusAttackRangePercent": {
+    "label": "Jarak Jangkauan Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Jarak Jangkauan Senjata"
+   }
+  }
+ },
+ "upgrade_slowing_bullets": {
+  "name": "Peluru Pelambat",
+  "desc": "Pelurumu membangun <span class=\"highlight\">Perlambatan Gerakan</span> pada musuh.",
+  "labels": {
+   "SlowPercent": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Jarak Dash",
+    "postfix": "%",
+    "postvalue": "Jarak Dash"
+   },
+   "SlowDuration": {
+    "label": "Durasi Perlambatan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Perlambatan"
+   }
+  }
+ },
+ "upgrade_inhibitor": {
+  "name": "Penghambat",
+  "desc": "Peningkatan pelurumu akan mengurangi <span class=\"highlight\">kekuatan damage</span> target dan menerapkan <span class=\"highlight\">pengurangan penyembuhan</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "DebuffDuration": {
+    "label": "Durasi Debuff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Debuff"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Penalti Damage",
+    "postfix": "%",
+    "postvalue": "Penalti Damage"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Penyembuhan Diterima",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diterima"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Penyembuhan Diterima",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diterima"
+   }
+  }
+ },
+ "upgrade_tech_defense_shredders": {
+  "name": "Pencabik Spirit",
+  "desc": "Pelurumu memberikan debuff yang mengurangi <span class=\"highlight\">Pertahanan Spirit</span> target dan memberimu serta rekan timmu <span class=\"highlight\">Curi HP Spirit</span>.",
+  "labels": {
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "DebuffDuration": {
+    "label": "Durasi Debuff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Debuff"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Curi HP Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Curi HP Spirit"
+   }
+  }
+ },
+ "upgrade_dps_aura": {
+  "name": "Aura Heroik",
+  "desc": "Memberikan <span class=\"highlight\">Pertahanan Peluru</span> ke unit rekan tim terdekat.",
+  "sections": {
+   "upgrade_dps_aura_desc": "Memberikan <span class=\"highlight\">Pertahanan Peluru</span> ke unit rekan tim terdekat.",
+   "upgrade_dps_aura_active_desc": "Menyediakan <span class=\"highlight\">{g:citadel_inline_attribute:'MoveSpeed'}</span> dan <span class=\"highlight\">{g:citadel_inline_attribute:'FireRate'}</span> untukmu dan rekan tim terdekat. <span class=\"highlight\">Minion</span> mendapatkan nilai ganda."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "ActiveRadius": {
+    "label": "Radius Aktif",
+    "postfix": " m",
+    "postvalue": "Radius Aktif"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   }
+  }
+ },
+ "upgrade_targeted_silence": {
+  "name": "Gelombang Sunyi",
+  "desc": "Meluncurkan proyektil yang membesar yang memberikan efek <span class=\"highlight\">Bungkam</span> terhadap musuh untuk durasi singkat dan memberikan damage benturan. <br><br><span class=\"diminish\">Efek Bungkam tidak mengganggu skill yang sedang dilakukan.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   }
+  }
+ },
+ "upgrade_proc_silence": {
+  "name": "Peredam",
+  "desc": "Pelurumu akan memberikan efek <span class=\"highlight\">Bungkam</span>. Korban kebal dari efek tersebut selama <span class=\"highlight\">{s:ImmunityDuration} dtk.</span> setelah efek bungkam berakhir.",
+  "sections": {
+   "upgrade_proc_silence_debuff_desc": "Pelurumu mengurangi <span class=\"highlight\">kekuatan damage spirit</span> target.",
+   "upgrade_proc_silence_desc": "Pelurumu akan memberikan efek <span class=\"highlight\">Bungkam</span>. Korban kebal dari efek tersebut selama <span class=\"highlight\">{s:ImmunityDuration} dtk.</span> setelah efek bungkam berakhir."
+  },
+  "labels": {
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "TechDamageReduction": {
+    "label": "Pengurangan Damage Spirit",
+    "postfix": "%",
+    "postvalue": "Pengurangan Damage Spirit"
+   },
+   "SilenceDuration": {
+    "label": "Durasi Bungkam",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Bungkam"
+   },
+   "DebuffDuration": {
+    "label": "Durasi Debuff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Debuff"
+   },
+   "ImmunityDuration": {
+    "label": "Durasi Kebal",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Kebal"
+   }
+  }
+ },
+ "upgrade_berserker": {
+  "name": "Berserker",
+  "desc": "<span class=\"highlight\">Damage Senjata</span> meningkat saat menerima damage berkelanjutan.",
+  "labels": {
+   "DamageDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "DamageToStack": {
+    "label": "Damage yang diterima per Akumulasi",
+    "postvalue": "Damage yang diterima per Akumulasi"
+   },
+   "WeaponPowerPerStack": {
+    "label": "Damage Senjata per Akumulasi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata per Akumulasi"
+   },
+   "MaxStacks": {
+    "label": "Akumulasi Maks.",
+    "postvalue": "Akumulasi Maks."
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   }
+  }
+ },
+ "upgrade_fervor": {
+  "name": "Kegilaan",
+  "desc": "Saat <span class=\"highlight\">health di bawah {s:LowHealthThreshold}%</span>, kamu akan mendapatkan bonus stat selama beberapa waktu dan debuff saat ini akan dikurangi.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "LowHealthThreshold": {
+    "label": "Batas Health",
+    "postfix": "%",
+    "postvalue": "Batas Health"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "BulletLifestealPercent": {
+    "label": "Curi HP Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Curi HP Peluru"
+   },
+   "FervorMovespeed": {
+    "label": "Kecepatan Gerakan",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "FervorFireRate": {
+    "label": "Tingkat Tembakan",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "FervorStatusResistancePercent": {
+    "label": "Pertahanan Debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Debuff"
+   }
+  }
+ },
+ "upgrade_siphon_bullets": {
+  "name": "Peluru Perenggut",
+  "desc": "Peluru <span class=\"highlight\">mencuri Maks. HP</span> dari musuh untuk sementara. Musuh mendapatkan kembali health mereka yang dicuri saat debuff berakhir.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "MaxStacks": {
+    "label": "Akumulasi Maks.",
+    "postvalue": "Akumulasi Maks."
+   },
+   "StealDuration": {
+    "label": "Durasi Mencuri",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Mencuri"
+   },
+   "ProcCooldown": {
+    "label": "Frekuensi Maks.",
+    "postfix": " dtk.",
+    "postvalue": "Frekuensi Maks."
+   },
+   "HealthStealPctHero": {
+    "label": "Curi Maks. HP",
+    "postfix": "%",
+    "postvalue": "Curi Maks. HP"
+   }
+  }
+ },
+ "upgrade_headshot_booster": {
+  "name": "Booster Headshot",
+  "desc": "Headshot-mu <span class=\"highlight\">selanjutnya</span> ke Hero musuh memberikan {g:citadel_inline_attribute:'BonusWeaponDamage'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Bonus Damage Headshot",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Damage Headshot"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "ProcChance": {
+    "label": "Peluang Aktivasi",
+    "postfix": "%",
+    "postvalue": "Peluang Aktivasi"
+   }
+  }
+ },
+ "upgrade_headshot_booster2": {
+  "name": "Headshot Pelemah",
+  "desc": "Menembakkan <span class=\"highlight\">Headshot</span> mengurangi <span class=\"highlight\">Pertahanan Peluru</span> mereka.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "BulletResistReduction": {
+    "label": "Pertahanan Peluru",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "DebuffDuration": {
+    "label": "Durasi Debuff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Debuff"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_sharpshooter": {
+  "name": "Penembak Jitu",
+  "desc": "Memberikan <span class=\"highlight\">Damage Senjata</span> tambahan saat berada <span class=\"highlight\">di luar jarak minimum</span> dari target.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "LongRangeBonusWeaponPower": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "Jarak Min.",
+    "postfix": " m",
+    "postvalue": "Jarak Min."
+   },
+   "BonusAttackRangePercent": {
+    "label": "Jarak Jangkauan Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Jarak Jangkauan Senjata"
+   },
+   "BonusZoomPercent": {
+    "label": "Zoom Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Zoom Senjata"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Kecepatan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kecepatan Peluru"
+   }
+  }
+ },
+ "upgrade_headhunter": {
+  "name": "Pembidik Headshot",
+  "desc": "Headshot-mu <span class=\"highlight\">selanjutnya</span> ke Hero musuh memberikan {g:citadel_inline_attribute:'BonusWeaponDamage'}, {g:citadel_inline_attribute:'Heal'}, dan memberikan {g:citadel_inline_attribute:'BonusMoveSpeed'} untuk sementara waktu.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "HeadShotBonusDamage": {
+    "label": "Bonus Damage Headshot",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Damage Headshot"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "HealPercentPerHeadshot": {
+    "label": "Penyembuhan per Headshot",
+    "postfix": "%",
+    "postvalue": "Penyembuhan per Headshot"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Durasi Kecepatan Gerakan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Kecepatan Gerakan"
+   },
+   "ProcChance": {
+    "label": "Peluang Aktivasi",
+    "postfix": "%",
+    "postvalue": "Peluang Aktivasi"
+   }
+  }
+ },
+ "upgrade_spellslinger_headshots": {
+  "name": "Pencabik Spirit",
+  "desc": "Pelurumu memberikan debuff yang mengurangi <span class=\"highlight\">Pertahanan Spirit</span> target dan memberimu serta rekan timmu <span class=\"highlight\">Curi HP Spirit</span>.",
+  "sections": {
+   "upgrade_spellslinger_headshots_part1_desc": "Pelurumu memberikan debuff yang mengurangi <span class=\"highlight\">Pertahanan Spirit</span> target dan memberimu serta rekan timmu <span class=\"highlight\">Curi HP Spirit</span>.",
+   "upgrade_spellslinger_headshots_part2_desc": "<span class=\"highlight\">Headshot</span> terhadap target akan semakin mengurangi <span class=\"highlight\">Pertahanan Spirit</span> mereka."
+  },
+  "labels": {
+   "ProcCooldown": {
+    "label": "Frekuensi Maks.",
+    "postfix": " dtk.",
+    "postvalue": "Frekuensi Maks."
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "MaxStacks": {
+    "label": "Akumulasi Maks.",
+    "postvalue": "Akumulasi Maks."
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Curi HP Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Curi HP Spirit"
+   },
+   "MagicResistReduction": {
+    "label": "Pertahanan Spirit pada Headshot",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit terhadap Headshot"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "DebuffDuration": {
+    "label": "Durasi Debuff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Debuff"
+   }
+  }
+ },
+ "upgrade_banshee_slugs": {
+  "name": "Headshot Pelumpuh",
+  "desc": "Menembakkan <span class=\"highlight\">Headshot</span> akan mengurangi <span class=\"highlight\">Pertahanan Peluru, Pertahanan Spirit, dan Penyembuhan Diterima</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BulletResistReduction": {
+    "label": "Pertahanan Peluru",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "MagicResistReduction": {
+    "label": "Pertahanan Spirit",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Penyembuhan Diterima",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diterima"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Penyembuhan Diterima",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diterima"
+   },
+   "DebuffDuration": {
+    "label": "Durasi Debuff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Debuff"
+   }
+  }
+ },
+ "upgrade_crackshot": {
+  "name": "Tembakan Mistis",
+  "desc": "Peluru berikutnya memberikan bonus {g:citadel_inline_attribute:'SpiritDamage'}.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "ProcChance": {
+    "label": "Peluang Aktivasi",
+    "postfix": "%",
+    "postvalue": "Peluang Aktivasi"
+   },
+   "ProcCooldown": {
+    "label": "Frekuensi Maks.",
+    "postfix": " dtk.",
+    "postvalue": "Frekuensi Maks."
+   },
+   "ProcBonusMagicDamage": {
+    "label": "Damage Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Damage Spirit"
+   },
+   "SpiritPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "+",
+    "postvalue": "Kekuatan Spirit"
+   }
+  }
+ },
+ "upgrade_critshot": {
+  "name": "Tembakan Keberuntungan",
+  "desc": "Pelurumu memiliki peluang untuk diperkuat, memberikan <span class=\"highlight\">bonus damage senjata</span> saat mengenai musuh.<br><span class=\"diminish\">bonus damage tidak dapat memberikan status Kritis.</span>",
+  "labels": {
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "ProcChance": {
+    "label": "Peluang Aktivasi",
+    "postfix": "%",
+    "postvalue": "Peluang Aktivasi"
+   },
+   "CritDamagePercent": {
+    "label": "Bonus Damage Senjata",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Bonus Damage Senjata"
+   },
+   "BonusClipSizePercent": {
+    "label": "Amunisi Maks.",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Amunisi Maks."
+   }
+  }
+ },
+ "upgrade_close_quarter_combat": {
+  "name": "Point Blank",
+  "desc": "Saat berada <span class=\"highlight\">dalam jarak dekat</span> dengan targetmu, mendapatkan <span class=\"highlight\">Damage Senjata</span> dan pelurumu memberikan <span class=\"highlight\">Perlambatan Gerakan</span>.",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "SlowPercent": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "SlowDuration": {
+    "label": "Durasi Perlambatan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Perlambatan"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "Jarak Dekat",
+    "postfix": " m",
+    "postvalue": "Jarak Dekat"
+   },
+   "MeleeResistPercent": {
+    "label": "Pertahanan Jarak Dekat",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Jarak Dekat"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_toxic_bullets": {
+  "name": "Peluru Beracun",
+  "desc": "Pelurumu meningkatkan <span class=\"highlight\">Pendarahan</span> pada musuh yang menyebabkan mereka kehilangan <span class=\"highlight\">sebagian %</span> <span class=\"highlight\">Health Maks.</span> mereka dari waktu ke waktu. Juga mengurangi <span class=\"highlight\">Penyembuhan Diterima</span> pada target yang terkena pendarahan.",
+  "labels": {
+   "DotHealthPercent": {
+    "label": "Damage Pendarahan",
+    "postfix": "% DPS",
+    "postvalue": "Damage Pendarahan"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Penyembuhan Diterima",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diterima"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Penyembuhan Diterima",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diterima"
+   }
+  }
+ },
+ "upgrade_ricochet": {
+  "name": "Pantulan",
+  "desc": "Pelurumu akan <span class=\"highlight\">memantul</span> ke musuh di dekat targetmu, menerapkan <span class=\"highlight\">aktivasi peluru apa pun</span> dan <span class=\"highlight\">memberikan sebagian % dari damage asli.</span>",
+  "labels": {
+   "RicochetDamagePercent": {
+    "label": "Damage Pantulan",
+    "postfix": "%",
+    "postvalue": "Damage Pantulan"
+   },
+   "RicochetRadius": {
+    "label": "Jangkauan Pantulan",
+    "postfix": " m",
+    "postvalue": "Jangkauan Pantulan"
+   },
+   "RicochetTargets": {
+    "label": "Target Pantulan",
+    "postvalue": "Target Pantulan"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   }
+  }
+ },
+ "upgrade_health": {
+  "name": "Health Ekstra",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_vampire": {
+  "name": "Curi HP Peluru",
+  "labels": {
+   "BulletLifestealPercent": {
+    "label": "Curi HP Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Curi HP Peluru"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   }
+  }
+ },
+ "upgrade_debuff_reducer": {
+  "name": "Pengurang Debuff",
+  "desc": "Mengurangi <span class=\"highlight\">durasi</span> semua efek negatif yang kamu terima.",
+  "labels": {
+   "StatusResistancePercent": {
+    "label": "Pertahanan Debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Debuff"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_reduce_debuff_duration": {
+  "name": "Penghilang Sihir",
+  "desc": "<span class=\"highlight\">Menghapus semua efek negatif non-ultimate</span> yang sedang diterapkan padamu. Jika ada efek yang dihapus, <span class=\"highlight\">sembuhkan diri sendiri</span> dan mendapatkan <span class=\"highlight\">bonus kecepatan gerakan</span>. <br><span class=\"diminish\">Tidak dapat digunakan saat terkena efek Stun atau Tidur.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "BuffDuration": {
+    "label": "Durasi Buff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Buff"
+   },
+   "HealOnActivate": {
+    "label": "Besar Penyembuhan",
+    "postvalue": "Besar Penyembuhan"
+   }
+  }
+ },
+ "upgrade_tech_purge": {
+  "name": "Ketahanan Spirit",
+  "desc": "Saat health di bawah <span class=\"highlight\">{s:HealthThreshold}%</span>, dapatkan Pertahanan Spirit tambahan.",
+  "labels": {
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   }
+  }
+ },
+ "upgrade_improved_bullet_armor": {
+  "name": "Ketahanan Peluru",
+  "desc": "Saat health di bawah <span class=\"highlight\">{s:HealthThreshold}%</span>, dapatkan <span class=\"highlight\">Pertahanan Peluru</span> tambahan.",
+  "labels": {
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   }
+  }
+ },
+ "upgrade_metal_skin": {
+  "name": "Kulit Logam",
+  "desc": "Menjadi <span class=\"highlight\">kebal terhadap peluru</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "ActiveMoveSpeedPenalty": {
+    "label": "Penalti Kecepatan Gerak Aktif",
+    "postfix": " m/dtk.",
+    "postvalue": "Penalti Kecepatan Gerak Aktif"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Jarak Dash",
+    "postfix": "%",
+    "postvalue": "Jarak Dash"
+   },
+   "GravityScale": {
+    "label": "Skala Gravitasi",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Skala Gravitasi"
+   }
+  }
+ },
+ "upgrade_healing_booster": {
+  "name": "Booster Penyembuhan",
+  "desc": "Meningkatkan keefektifan <span class=\"highlight\">penyembuhanmu </span>.",
+  "labels": {
+   "HealAmpCastPercent": {
+    "label": "Penyembuhan Diberikan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diberikan"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   }
+  }
+ },
+ "upgrade_chonky": {
+  "name": "Ketahanan",
+  "desc": "Setelah tidak menerima damage selama beberapa waktu, mendapatkan pemulihan health.",
+  "sections": {
+   "upgrade_chonky_desc": "Setelah tidak menerima damage selama beberapa waktu, mendapatkan pemulihan health.",
+   "upgrade_chonky_high_health_passive_desc": "Saat <span class=\"highlight\">health di atas {s:HealthThreshold}%</span>, kamu akan menerima bonus <span class=\"highlight\">Kecepatan Gerakan</span>."
+  },
+  "labels": {
+   "RestoreDelay": {
+    "label": "Memulihkan Penundaan",
+    "prefix": "{s:sign}",
+    "postfix": " dtk.",
+    "postvalue": "Memulihkan Penundaan"
+   },
+   "HealLifePercentOutOfCombat": {
+    "label": "Pemulihan Health Maks.",
+    "prefix": "{s:sign}",
+    "postfix": " %",
+    "postvalue": "Pemulihan Health Maks."
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_damage_recycler": {
+  "name": "Lintah",
+  "desc": "Mengurangi efek <span class=\"highlight\">pengurangan penyembuhan</span> yang diberikan musuh.",
+  "labels": {
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Curi HP Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Curi HP Spirit"
+   },
+   "BulletLifestealPercent": {
+    "label": "Curi HP Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Curi HP Peluru"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_sprint_booster": {
+  "name": "Boots Sprint",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   }
+  }
+ },
+ "upgrade_trophy_collector": {
+  "name": "Kolektor Trofi",
+  "desc": "Setiap kali kamu mendapatkan <span class=\"highlight\">assist atau kill</span>, mendapatkan ekstra <span class=\"highlight\">sprint</span>, <span class=\"highlight\">jangkauan skill</span>, dan <span class=\"highlight\">pengumpulan jiwa pasif</span>. Efek ini diakumulasikan dan terus berlangsung selama death.",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   },
+   "StackingBonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   },
+   "StackingTechRangeMultiplier": {
+    "label": "Jangkauan Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Jangkauan Skill"
+   },
+   "StackingGoldPerMinute": {
+    "label": "Jiwa per Menit",
+    "postvalue": "Jiwa per Menit"
+   },
+   "MaxStacks": {
+    "label": "Akumulasi Maks.",
+    "postvalue": "Akumulasi Maks."
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "Damage Senjata terhadap NPC",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata terhadap NPC"
+   }
+  }
+ },
+ "upgrade_cardio_calibrator": {
+  "name": "Kecepatan Abadi",
+  "desc": "Mengurangi efek penalti <span class=\"highlight\">Kecepatan Gerakan</span> musuh.",
+  "labels": {
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "SlowResistancePercent": {
+    "label": "Pertahanan Perlambatan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Perlambatan"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   }
+  }
+ },
+ "upgrade_superior_stamina": {
+  "name": "Stamina Tingkat Tinggi",
+  "desc": "Memungkinkan penggunaan tambahan <span class=\"highlight\">Lompat di Udara</span> atau <span class=\"highlight\">Dash di Udara</span> sebelum mendarat.",
+  "labels": {
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "Stamina"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Pemulihan Stamina",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pemulihan Stamina"
+   },
+   "AirMoveIncreasePercent": {
+    "label": "Jarak Lompat/Dash di Udara",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Jarak Lompat/Dash di Udara"
+   }
+  }
+ },
+ "upgrade_rapid_rounds": {
+  "name": "Tembakan Beruntun",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   }
+  }
+ },
+ "upgrade_improved_stamina": {
+  "name": "Ekstra Stamina",
+  "labels": {
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "Stamina"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Pemulihan Stamina",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pemulihan Stamina"
+   }
+  }
+ },
+ "upgrade_bullet_armor_reduction_aura": {
+  "name": "Aura Pemburu",
+  "desc": "Mengurangi <span class=\"highlight\">Pertahanan Peluru dan Tingkat Tembakan</span> musuh terdekat. Jika hanya ada satu hero musuh terdekat, <span class=\"highlight\">efek diperbesar dua kali lipat</span>.",
+  "labels": {
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "BulletArmorReduction": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "FireRateSlow": {
+    "label": "Tingkat Tembakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   }
+  }
+ },
+ "upgrade_grit": {
+  "name": "Ulet",
+  "desc": "Mendapatkan <span class=\"highlight\">Pengaman</span> untuk durasi singkat.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "CombatBarrier": {
+    "label": "Pengaman",
+    "postvalue": "Pengaman"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   },
+   "BarrierDuration": {
+    "label": "Durasi Pengaman",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Pengaman"
+   }
+  }
+ },
+ "upgrade_weapon_shielding": {
+  "name": "Perisai Senjata",
+  "desc": "Mendapatkan <span class=\"highlight\">Pengaman</span> saat kamu menerima {g:citadel_inline_attribute:'WeaponDamage'} yang cukup besar dari Hero Musuh dalam waktu yang berdekatan.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "DamageWindow": {
+    "label": "Rentang Waktu",
+    "postfix": " dtk.",
+    "postvalue": "Rentang Waktu"
+   },
+   "DamageThreshold": {
+    "label": "Batas Damage",
+    "postvalue": "Batas Damage"
+   },
+   "CombatBarrier": {
+    "label": "Pengaman",
+    "postvalue": "Pengaman"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   },
+   "BarrierDuration": {
+    "label": "Durasi Pengaman",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Pengaman"
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   }
+  }
+ },
+ "upgrade_spirit_bubble": {
+  "name": "Perisai Spirit",
+  "desc": "Mendapatkan <span class=\"highlight\">Pengaman</span> saat kamu menerima {g:citadel_inline_attribute:'SpiritDamage'} yang cukup besar dari Hero Musuh dalam waktu yang berdekatan.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "DamageWindow": {
+    "label": "Rentang Waktu",
+    "postfix": " dtk.",
+    "postvalue": "Rentang Waktu"
+   },
+   "DamageThreshold": {
+    "label": "Batas Damage",
+    "postvalue": "Batas Damage"
+   },
+   "CombatBarrier": {
+    "label": "Pengaman",
+    "postvalue": "Pengaman"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   },
+   "BarrierDuration": {
+    "label": "Durasi Pengaman",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Pengaman"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   }
+  }
+ },
+ "upgrade_regenerating_bullet_shield": {
+  "name": "Rompi Perang",
+  "desc": "Saat kamu memiliki <span class=\"highlight\">health di atas {s:LifeThreshold}%</span>, mendapatkan <span class=\"highlight\">{g:citadel_inline_attribute:'WeaponDamage'}</span> dan <span class=\"highlight\">{g:citadel_inline_attribute:'BonusFireRate'}</span>.",
+  "labels": {
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   }
+  }
+ },
+ "upgrade_magic_shield": {
+  "name": "Emblem Sihir",
+  "desc": "Saat kamu memiliki <span class=\"highlight\">health di atas {s:LifeThreshold}%</span>, mendapatkan <span class=\"highlight\">{g:citadel_inline_attribute:'Spirit'}</span> dan <span class=\"highlight\">Pengurangan Cooldown</span>.",
+  "labels": {
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "CooldownReduction": {
+    "label": "Pengurangan Cooldown Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pengurangan Cooldown Skill"
+   }
+  }
+ },
+ "upgrade_improved_spirit": {
+  "name": "Spirit Ekstra",
+  "labels": {
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   }
+  }
+ },
+ "upgrade_mystic_regeneration": {
+  "name": "Regenerasi Mistis",
+  "desc": "Memberikan {g:citadel_inline_attribute:'SpiritDamage'} kepada Hero musuh memberimu Bonus {g:citadel_inline_attribute:'Regen'}. Akumulasi diterapkan ketika memberikan damage kepada hero yang berbeda.",
+  "labels": {
+   "Regeneration": {
+    "label": "Pemulihan",
+    "postfix": " HP/dtk.",
+    "postvalue": "Pemulihan"
+   },
+   "RegenerationDuration": {
+    "label": "Durasi Pemulihan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Pemulihan"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_soaring_spirit": {
+  "name": "Peningkatan Spirit",
+  "labels": {
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   }
+  }
+ },
+ "upgrade_tech_overflow": {
+  "name": "Luapan Spiritual",
+  "desc": "Mendapatkan bonus <span class=\"highlight\">Tingkat Tembakan</span>, <span class=\"highlight\">Kekuatan Spirit</span>, dan <span class=\"highlight\">Curi HP Spirit</span> dengan <span class=\"highlight\">mengisi daya</span> saat menembak hero musuh.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Curi HP Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Curi HP Spirit"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "BonusSpirit": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "BonusSpiritLifesteal": {
+    "label": "Curi HP Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Curi HP Spirit"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Durasi Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Durasi Skill"
+   }
+  }
+ },
+ "upgrade_return_fire": {
+  "name": "Tembakan Balasan",
+  "desc": "Secara otomatis <span class=\"highlight\">menembakkan peluru</span> ke arah penyerang yang memberimu damage dengan skill atau senjata mereka.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "BulletDamageReflectedPct": {
+    "label": "Damage Peluru Kembali",
+    "postfix": "%",
+    "postvalue": "Damage Peluru Kembali"
+   },
+   "SpiritDamageReflectedPct": {
+    "label": "Damage Spirit Kembali",
+    "postfix": "%",
+    "postvalue": "Damage Spirit Kembali"
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   }
+  }
+ },
+ "upgrade_tech_range": {
+  "name": "Ekspansi Besar",
+  "desc": "Meningkatkan <span class=\"highlight\">jangkauan</span> dan <span class=\"highlight\">radius efek</span> dari skill dan item.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Jangkauan Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Jangkauan Skill"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   }
+  }
+ },
+ "upgrade_magic_reach": {
+  "name": "Ekspansi Mistis",
+  "desc": "Mengisi skill untuk meningkatkan <span class=\"highlight\">jarak</span> dan <span class=\"highlight\">radius efeknya</span>.",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Jangkauan Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Jangkauan Skill"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_extra_charge": {
+  "name": "Isi Daya Ekstra",
+  "labels": {
+   "BonusAbilityCharges": {
+    "label": "Bonus Isi Daya Skill",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Isi Daya Skill"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Bonus Kekuatan Spirit untuk Skill yang Diisi Daya",
+    "prefix": "+",
+    "postvalue": "Bonus Kekuatan Spirit untuk Skill yang Diisi Daya"
+   }
+  }
+ },
+ "upgrade_health_stealing_magic": {
+  "name": "Curi HP Spirit",
+  "labels": {
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Curi HP Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Curi HP Spirit"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_bullet_resist_shredder": {
+  "name": "Penghancur Pertahanan Peluru",
+  "desc": "Mengurangi <span class=\"highlight\">Pertahanan Peluru</span> musuh saat kamu memberikan {g:citadel_inline_attribute:'SpiritDamage'}.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "BulletArmorReduction": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   }
+  }
+ },
+ "upgrade_mystic_reverb": {
+  "name": "Gema Mistis",
+  "desc": "Mengisi skill dengan <span class=\"highlight\">Curi HP</span> dan menerapkan <span class=\"highlight\">perlambatan</span> pada target yang terkena dan memberikan <span class=\"highlight\">sebagian % damage</span> kepada musuh di sekitar target setelah penundaan singkat.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "TechDamagePercent": {
+    "postvalue": "Damage"
+   },
+   "DelayDuration": {
+    "postvalue": "Durasi Penundaan"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Curi HP Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Curi HP Spirit"
+   },
+   "ImbueAbilityLifesteal": {
+    "label": "Curi HP Terisi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Curi HP Terisi"
+   },
+   "MovementSpeedSlow": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "MaxHealthDamage": {
+    "label": "Bonus Damage Health Saat Ini",
+    "postfix": "%",
+    "postvalue": "Bonus Damage Health Saat Ini"
+   }
+  }
+ },
+ "upgrade_magic_burst": {
+  "name": "Semburan Mistis",
+  "desc": "Mengisi daya {g:citadel_inline_attribute:'BonusSpiritDamage'} seiring waktu yang menyebabkan skill memberikan damage lebih dari <span class=\"highlight\">{s:MinimumDamage}</span> untuk memberikan damage tambahan.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "Damage": {
+    "label": "Bonus Damage",
+    "postvalue": "Bonus Damage"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Waktu Isi Daya",
+    "postfix": " dtk.",
+    "postvalue": "Waktu Isi Daya"
+   }
+  }
+ },
+ "upgrade_magic_shock": {
+  "name": "Penghancur Tank",
+  "desc": "Mengisi daya seiring waktu dengan {g:citadel_inline_attribute:'BonusSpiritDamage'}, menyebabkan skill memberikan damage lebih dari <span class=\"highlight\">{s:MinimumDamage}</span> untuk memberikan damage tambahan. <span class=\"highlight\">Mengabaikan Pertahanan Spirit.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "CurrentHealthDamage": {
+    "label": "Bonus Damage Health Saat Ini",
+    "postfix": "%",
+    "postvalue": "Bonus Damage Health Saat Ini"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Waktu Isi Daya",
+    "postfix": " dtk.",
+    "postvalue": "Waktu Isi Daya"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_magic_vulnerability": {
+  "name": "Kerentanan Mistis",
+  "desc": "Ketika musuh menerima {g:citadel_inline_attribute:'SpiritDamage'}, {g:citadel_inline_attribute:'SpiritResist'} mereka dikurangi.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   }
+  }
+ },
+ "upgrade_healbane": {
+  "name": "Kutukan Penyembuhan",
+  "desc": "{g:citadel_inline_attribute:'SpiritDamage'} darimu mengurangi <span class=\"highlight\">Penyembuhan Diterima</span> musuh. Jika hero musuh mati saat terkena efek ini, kamu akan menerima penyembuhan yang besar.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Penyembuhan Diterima",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diterima"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Penyembuhan Diterima",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diterima"
+   },
+   "HealOnKill": {
+    "label": "Disembuhkan Saat Hero Kill",
+    "postvalue": "Disembuhkan Saat Kill Hero"
+   }
+  }
+ },
+ "upgrade_magic_slow": {
+  "name": "Perlambatan Mistis",
+  "desc": "Ketika target menerima {g:citadel_inline_attribute:'SpiritDamage'}, <span class=\"highlight\">Kecepatan Gerakan</span> mereka dikurangi.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "MovementSpeedSlow": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Jarak Dash",
+    "postfix": "%",
+    "postvalue": "Jarak Dash"
+   },
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_escalating_exposure": {
+  "name": "Peningkatan Eksposur",
+  "desc": "Memberikan {g:citadel_inline_attribute:'SpiritDamage'} menerapkan akumulasi <span class=\"highlight\">Pembesaran Spirit</span> yang meningkatkan {g:citadel_inline_attribute:'SpiritDamage'} terhadap target.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "ProcCooldown": {
+    "label": "Frekuensi Maks. per Target",
+    "postfix": " dtk.",
+    "postvalue": "Frekuensi Maks. per Target"
+   },
+   "MagicIncreasePerStack": {
+    "label": "Pembesaran Spirit per Akumulasi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pembesaran Spirit per Akumulasi"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "MaxStacks": {
+    "label": "Akumulasi Maks.",
+    "postvalue": "Akumulasi Maks."
+   },
+   "TechArmorDamageReduction": {
+    "label": "Pertahanan Spirit di Damage Spirit",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit terhadap Damage Spirit"
+   }
+  }
+ },
+ "upgrade_rapid_recharge": {
+  "name": "Isi Daya Cepat",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Pengisian Lebih Cepat per Isi Daya",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pengisian Lebih Cepat per Isi Daya"
+   },
+   "BonusAbilityCharges": {
+    "label": "Bonus Isi Daya Skill",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Isi Daya Skill"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Pengurangan Cooldown untuk Skill yang Diisi Daya",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Pengurangan Cooldown untuk Skill yang Diisi Daya"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Bonus Kekuatan Spirit untuk Skill yang Diisi Daya",
+    "prefix": "+",
+    "postvalue": "Bonus Kekuatan Spirit untuk Skill yang Diisi Daya"
+   }
+  }
+ },
+ "upgrade_omnicharge_pendant": {
+  "name": "Cincin Pengisi Daya",
+  "desc": "Mengisi skill non-ultimate aktif apa pun dengan <span class=\"highlight\">Pengisian Bonus Skill</span>. Skill yang sudah terisi menerima bonus pengisian.",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "Pengisian Lebih Cepat per Isi Daya",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pengisian Lebih Cepat per Isi Daya"
+   },
+   "BonusAbilityCharges": {
+    "label": "Skill yang Diisi Daya",
+    "prefix": "{s:sign}",
+    "postvalue": "Skill yang Diisi Daya"
+   },
+   "BonusAbilityChargesNonCharge": {
+    "label": "Skill yang Tidak Diisi Daya",
+    "prefix": "{s:sign}",
+    "postvalue": "Skill yang Tidak Diisi Daya"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "Pengurangan Cooldown untuk Skill yang Diisi Daya",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Pengurangan Cooldown untuk Skill yang Diisi Daya"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "Bonus Kekuatan Spirit untuk Skill yang Diisi Daya",
+    "prefix": "+",
+    "postvalue": "Bonus Kekuatan Spirit untuk Skill yang Diisi Daya"
+   }
+  }
+ },
+ "upgrade_magic_tempo": {
+  "name": "Kompresi Cooldown",
+  "desc": "Mengisi skill untuk mengurangi durasi <span class=\"highlight\">Cooldown-nya</span>.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Pengurangan Cooldown Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pengurangan Cooldown Skill"
+   }
+  }
+ },
+ "upgrade_cooldown_reduction": {
+  "name": "Cooldown Super",
+  "desc": "Mengurangi <span class=\"highlight\">Cooldown</span> skill.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Pengurangan Cooldown Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pengurangan Cooldown Skill"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   }
+  }
+ },
+ "upgrade_transcendent_cooldown": {
+  "name": "Cooldown Transenden",
+  "desc": "Mengurangi <span class=\"highlight\">Cooldown</span> skill dan item.",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Pengurangan Cooldown Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pengurangan Cooldown Skill"
+   },
+   "ItemCooldownReduction": {
+    "label": "Pengurangan Cooldown Item",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pengurangan Cooldown Item"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   }
+  }
+ },
+ "upgrade_containment": {
+  "name": "Kutukan Pelambat",
+  "desc": "<span class=\"highlight\">Memperlambat gerakan</span> musuh yang ditarget. Efek lainnya adalah memberikan efek <span class=\"highlight\">Bungkam</span> pada <span class=\"highlight\">item dan skill berbasis gerakan mereka</span>.<br><span class=\"diminish\">Meningkatkan gravitasi target.<br>Tidak memengaruhi penggunaan stamina target.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "SlowPercent": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Jarak Dash",
+    "postfix": "%",
+    "postvalue": "Jarak Dash"
+   },
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   }
+  }
+ },
+ "upgrade_spirit_sap": {
+  "name": "Getah Jiwa",
+  "desc": "Menarget musuh untuk <span class=\"highlight\">mengurangi Pertahanan Spirit</span> dan <span class=\"highlight\">Kekuatan Spirit</span> mereka.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "MagicResistReduction": {
+    "label": "Pertahanan Spirit",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "TechPowerReduction": {
+    "label": "Kekuatan Spirit",
+    "postvalue": "Kekuatan Spirit"
+   }
+  }
+ },
+ "upgrade_focus_lens": {
+  "name": "Lensa Fokus",
+  "desc": "Menarget musuh untuk memberikan efek <span class=\"highlight\">Bungkam</span>. Sebagian dari <span class=\"highlight\">total damage yang diberikan</span> selama efek bungkam berlangsung akan diterima target saat efek bungkam menghilang.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "PercentDamage": {
+    "label": "Damage saat Efek Berakhir",
+    "postfix": "%",
+    "postvalue": "Damage Saat Efek Berakhir"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "MagicResistReduction": {
+    "label": "Pertahanan Spirit",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "TechPowerReduction": {
+    "label": "Kekuatan Spirit",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "ResistReductionDuration": {
+    "label": "Durasi Pengurangan Pertahanan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Pengurangan Pertahanan"
+   }
+  }
+ },
+ "upgrade_withering_whip": {
+  "name": "Tong Berkarat",
+  "desc": "Menarget musuh untuk mengurangi <span class=\"highlight\">Tingkat Tembakan</span> dan <span class=\"highlight\">Pertahanan Peluru</span> mereka.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "FireRateSlow": {
+    "label": "Tingkat Tembakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   },
+   "BulletArmorReduction": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   }
+  }
+ },
+ "upgrade_greater_withering_whip": {
+  "name": "Kutukan Melucuti",
+  "desc": "<span class=\"highlight\">Melucuti</span> musuh yang ditarget dan mengurangi <span class=\"highlight\">Pertahanan Peluru</span> mereka.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BulletArmorReduction": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   }
+  }
+ },
+ "upgrade_rescue_beam": {
+  "name": "Sinar Penyelamat",
+  "desc": "<span class=\"highlight\">Menyembuhkan</span> rekan tim yang ditargetkan dan diri sendiri sebesar persentase <span class=\"highlight\">Health Maks.</span> Sekali saat menyembuhkan, kamu dapat <span class=\"highlight\">menarik</span> target ke arahmu. Dapat digunakan ke diri sendiri.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityChannelTime": {
+    "label": "Durasi Skill",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Skill"
+   },
+   "HealPercentAmount": {
+    "label": "Besar Penyembuhan",
+    "postfix": "%",
+    "postvalue": "Besar Penyembuhan"
+   },
+   "HealInterval": {
+    "label": "Interval Penyembuhan",
+    "postfix": " dtk.",
+    "postvalue": "Interval Penyembuhan"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   },
+   "SelfModifier": {
+    "postfix": "%"
+   },
+   "TechRangeMultiplier": {
+    "label": "Jangkauan Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Jangkauan Skill"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_rupture": {
+  "name": "Penyusutan",
+  "desc": "Menerapkan <span class=\"highlight\">damage seiring waktu</span> ke target, memberikan damage berdasarkan status health mereka saat ini.<br>Damage dari Penyusutan tidak mematikan dan tidak diterapkan pada aktivasi item.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Penyembuhan Diterima",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diterima"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Penyembuhan Diterima",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diterima"
+   },
+   "DotHealthPercent": {
+    "label": "Damage Pendarahan",
+    "postfix": "% DPS",
+    "postvalue": "Damage Pendarahan"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_discord": {
+  "name": "Bencana",
+  "desc": "Menerapkan <span class=\"highlight\">Pertahanan Spirit</span>, <span class=\"highlight\">Pertahanan Debuff</span> dan aura pada target rekan tim yang memberikan <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}damage</span> ke musuh sesuai dengan health maksimum mereka. Debuff yang dimiliki target saat ini dikurangi.<br>Dapat digunakan pada diri sendiri.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "MaxHealthPercentAsDPS": {
+    "label": "Health Maks. per detik",
+    "postfix": "%",
+    "postvalue": "Health Maks. per detik"
+   },
+   "AuraRadius": {
+    "label": "Radius Aura",
+    "postfix": " m",
+    "postvalue": "Radius Aura"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "CombatBarrier": {
+    "label": "Pengaman",
+    "postvalue": "Pengaman"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "StatusResistancePercent": {
+    "label": "Pertahanan Debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Debuff"
+   }
+  }
+ },
+ "upgrade_target_stun": {
+  "name": "Roboh",
+  "desc": "Menerapkan efek <span class=\"highlight\">Stun</span> setelah <span class=\"highlight\">{s:StunDelay} dtk.</span> Durasi stun ditingkatkan terhadap <span class=\"highlight\">target yang berada di udara</span><br><br><span class=\"diminish\">Meningkatkan gravitasi target selama durasi stun.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "StunDelay": {
+    "label": "Penundaan Stun",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Stun"
+   },
+   "StunDuration": {
+    "label": "Durasi Stun",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Stun"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "TechRangeMultiplier": {
+    "label": "Jangkauan Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Jangkauan Skill"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_phantom_strike": {
+  "name": "Serangan Siluman",
+  "desc": "<span class=\"highlight\">Berteleportasi</span> ke musuh yang ditarget dan menarik mereka ke tanah. Memberikan <span class=\"highlight\">damage</span>, pengurangan <span class=\"highlight\">Kecepatan gerakan</span> dan <span class=\"highlight\">Melucuti Senjata</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "SlowPercent": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "SlowDuration": {
+    "label": "Durasi Debuff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Debuff"
+   },
+   "ImpactDamage": {
+    "label": "Damage Benturan",
+    "postvalue": "Damage Benturan"
+   }
+  }
+ },
+ "upgrade_warp_stone": {
+  "name": "Batu Teleportasi",
+  "desc": "<span class=\"highlight\">Berteleportasi</span> ke depan dan mendapatkan <span class=\"highlight\">Pertahanan Peluru</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Jarak Teleportasi",
+    "postfix": " m",
+    "postvalue": "Jarak Teleportasi"
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "CasterBuffDuration": {
+    "label": "Durasi Buff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Buff"
+   }
+  }
+ },
+ "upgrade_aoe_root": {
+  "name": "Jaring Pusaran",
+  "desc": "Melemparkan granat <span class=\"highlight\">vakum</span>, menarik semua musuh ke area kecil dan menerapkan <span class=\"highlight\">Kutukan Pelambat</span>. <span class=\"diminish\"><br><br>Berganti Skill untuk menargetkan unit langsung.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "CaptureRadius": {
+    "label": "Radius Tangkapan",
+    "postfix": " m",
+    "postvalue": "Radius Tangkapan"
+   },
+   "TetherDuration": {
+    "label": "Durasi Tambat",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Tambat"
+   },
+   "TetherRadius": {
+    "postfix": " m"
+   },
+   "SlowPercent": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Jarak Dash",
+    "postfix": "%",
+    "postvalue": "Jarak Dash"
+   },
+   "TechRangeMultiplier": {
+    "label": "Jangkauan Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Jangkauan Skill"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   },
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   }
+  }
+ },
+ "upgrade_ability_refresher": {
+  "name": "Penyegar",
+  "desc": "<span class=\"highlight\">Mereset cooldown</span> semua skill-mu dan <span class=\"highlight\">memulihkan semua daya</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   }
+  }
+ },
+ "upgrade_ability_power_shard": {
+  "name": "Fragmen Gema",
+  "desc": "<span class=\"highlight\">Reset cooldown</span> pada skill non-ultimate yang terisi.<br><br>Cooldown item ini ditingkatkan sabesar <span class=\"highlight\">cooldown skill terisi</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "ImbuedCooldownMultiplier": {
+    "label": "Cooldown Skill Terisi",
+    "postfix": "%",
+    "postvalue": "Cooldown Skill Terisi"
+   }
+  }
+ },
+ "upgrade_tech_damage_pulse": {
+  "name": "Denyut Siksaan",
+  "desc": "Secara berkala memberikan {g:citadel_inline_attribute:'SpiritDamage'} kepada dua musuh terdekat.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "DamagePulseAmount": {
+    "label": "Damage Denyut",
+    "postvalue": "Damage Denyut"
+   },
+   "DamagePulseRadius": {
+    "label": "Radius Denyut",
+    "postfix": " m",
+    "postvalue": "Radius Denyut"
+   },
+   "MeleeResistPercent": {
+    "label": "Pertahanan Jarak Dekat",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Jarak Dekat"
+   }
+  }
+ },
+ "upgrade_cheat_death": {
+  "name": "Menipu Maut",
+  "desc": "Saat kamu menerima damage yang mematikan, kamu akan menjadi <span class=\"highlight\">kebal dari death secara singkat</span> dan <span class=\"highlight\">menghapus semua debuff non-stun</span>.<br><br>Saat kebal dari death, kamu memberikan <span class=\"highlight\">damage yang dikurangi</span>, dan mendapatkan <span class=\"highlight\">penyembuhan yang dikurangi</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "DeathImmunityDuration": {
+    "label": "Durasi Kebal dari Death",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Kebal dari Death"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "DeathImmunityDamageReduction": {
+    "label": "Pengurangan Damage",
+    "postfix": "%",
+    "postvalue": "Pengurangan Damage"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Penyembuhan Diterima",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diterima"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Penyembuhan Diterima",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diterima"
+   }
+  }
+ },
+ "upgrade_cloaking_device_active": {
+  "name": "Tenunan Bayangan",
+  "desc": "Menjadi <span class=\"highlight\">Tersembunyi</span>. Kamu akan terlihat dengan cepat setiap kali menerima damage saat Tersembunyi.",
+  "sections": {
+   "upgrade_cloaking_device_active_desc": "Menjadi <span class=\"highlight\">Tersembunyi</span>. Kamu akan terlihat dengan cepat setiap kali menerima damage saat Tersembunyi.",
+   "upgrade_cloaking_device_active_ambush_desc": "<br>Menyerang atau menggunakan skill akan mengakhiri efek sembunyi dan memulai <span class=\"highlight\">penyergapan</span>, yang memberimu bonus <span class=\"highlight\">Damage Senjata</span> dan <span class=\"highlight\">Kekuatan Spirit</span> untuk sementara."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi Sembunyi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Sembunyi"
+   },
+   "InvisFadeToDuration": {
+    "label": "Waktu Menghilang",
+    "postfix": " dtk.",
+    "postvalue": "Waktu Menghilang"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Kecepatan Sprint Saat Tak Terlihat",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint Saat Tak Terlihat"
+   },
+   "SpottedRadius": {
+    "label": "Radius Bidik",
+    "postfix": " m",
+    "postvalue": "Radius Bidik"
+   },
+   "AmbushDuration": {
+    "label": "Durasi Penyergapan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Penyergapan"
+   },
+   "AmbushBuildUpDuration": {
+    "label": "Waktu Hingga Penyergapan Penuh",
+    "postfix": " dtk.",
+    "postvalue": "Waktu Hingga Penyergapan Penuh"
+   },
+   "AmbushBonusWeaponDamage": {
+    "label": "Damage Senjata Penyergapan",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Damage Senjata Penyergapan"
+   },
+   "AmbushBonusTechPower": {
+    "label": "Kekuatan Spirit Penyergapan",
+    "prefix": "+",
+    "postvalue": "Kekuatan Spirit Penyergapan"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   },
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   }
+  }
+ },
+ "upgrade_rocket_booster": {
+  "name": "Lompatan Anggun",
+  "desc": "<span class=\"highlight\">Meluncurkan diri</span> ke udara dan memberikan <span class=\"highlight\">Pengaman</span> untuk diri sendiri. Saat di udara, kamu dapat menggunakan kemampuan ini lagi untuk mendarat lebih cepat.<br><br><span class=\"diminish\">Tidak dapat digunakan selama {s:InterruptCooldown} dtk. jika diserang oleh hero musuh.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "InterruptCooldown": {
+    "label": "Cooldown Terinterupsi",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown Terinterupsi"
+   },
+   "AirControlPercent": {
+    "label": "Kontrol Udara",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kontrol Udara"
+   },
+   "AirControlPercentBarrier": {
+    "label": "Kontrol Udara",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kontrol Udara"
+   },
+   "SlamDownRadius": {
+    "postfix": " m"
+   },
+   "SlowPercent": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "SlowDuration": {
+    "label": "Durasi Perlambatan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Perlambatan"
+   },
+   "CombatBarrier": {
+    "label": "Pengaman",
+    "postvalue": "Pengaman"
+   },
+   "BarrierDuration": {
+    "label": "Durasi Pengaman",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Pengaman"
+   }
+  }
+ },
+ "upgrade_health_nova": {
+  "name": "Aura Penyembuh",
+  "desc": "<span class=\"highlight\">Menyembuhkan</span> diri sendiri atau rekan tim terdekat.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "TotalHealthRegen": {
+    "label": "Total Pemulihan HP",
+    "postvalue": "Total Pemulihan HP"
+   },
+   "RegenDuration": {
+    "label": "Durasi Pemulihan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Pemulihan"
+   },
+   "AuraRadius": {
+    "label": "Radius Aura",
+    "postfix": " m",
+    "postvalue": "Radius Aura"
+   },
+   "SpiritPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "+",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "TechRangeMultiplier": {
+    "label": "Jangkauan Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Jangkauan Skill"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_restorative_locket": {
+  "name": "Liontin Restoratif",
+  "desc": "Saat musuh menggunakan skill dalam jangkauan {s:Radius} m dari lokasimu, simpan satu <span class=\"highlight\">Akumulasi Restoratif</span>. <br><br>Gunakan semua akumulasi untuk <span class=\"highlight\">menyembuhkan diri sendiri</span> dan mengisi ulang <span class=\"highlight\">hingga {s:MaxStaminaRestore} poin stamina</span> berdasarkan jumlah akumulasi yang didapatkan.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "HealPerStack": {
+    "label": "Penyembuhan per Akumulasi",
+    "postvalue": "Penyembuhan per Akumulasi"
+   },
+   "MaxStacks": {
+    "label": "Akumulasi Maks.",
+    "postvalue": "Akumulasi Maks."
+   },
+   "MinStaminaRestore": {
+    "label": "Pemulihan Stamina Min.",
+    "postvalue": "Pemulihan Stamina Min."
+   },
+   "MaxStaminaRestore": {
+    "label": "Pemulihan Stamina Maks.",
+    "postvalue": "Pemulihan Stamina Maks."
+   }
+  }
+ },
+ "upgrade_health_stimpak": {
+  "name": "Ritual Penyembuhan",
+  "desc": "Memberikan <span class=\"highlight\">Pemulihan</span> dan <span class=\"highlight\">Kecepatan Sprint</span> pada target. Efek hilang jika kamu menerima damage dari pemain atau minion musuh. Dapat digunakan ke diri sendiri.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "TotalHealthRegen": {
+    "label": "Total Pemulihan HP",
+    "postvalue": "Total Pemulihan HP"
+   },
+   "RegenDuration": {
+    "label": "Durasi Pemulihan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Pemulihan"
+   },
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   }
+  }
+ },
+ "upgrade_shrink_ray": {
+  "name": "Sinar Pengecilan",
+  "desc": "Mengurangi <span class=\"highlight\">Ukuran Model</span> dan memberikan <span class=\"highlight\">Kecepatan Gerakan</span> pada target. Memungkinkan <span class=\"highlight\">penggunaan lorong</span> di mode ini. Bisa diterapkan pada diri sendiri.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "ShrinkDuration": {
+    "label": "Durasi Pengecilan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Pengecilan"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Skala Model",
+    "postfix": "%",
+    "postvalue": "Skala Model"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   }
+  }
+ },
+ "upgrade_infuser": {
+  "name": "Infuser",
+  "desc": "Mendapatkan <span class=\"highlight\">Curi HP</span> dan <span class=\"highlight\">Kekuatan Spirit</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BonusSpirit": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "Curi HP Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Curi HP Spirit"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "AbilityLifestealPercentHeroPassive": {
+    "label": "Curi HP Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Curi HP Spirit"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   }
+  }
+ },
+ "upgrade_guardian_ward": {
+  "name": "Pelindung",
+  "desc": "Memberikan <span class=\"highlight\">Pengaman</span> dan <span class=\"highlight\">Kecepatan Gerakan</span> sementara kepada target. <span class=\"diminish\"><br>Dapat diterapkan pada diri sendiri.<br>Cooldown berkurang setengahnya saat dilakukan pada orang lain.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   },
+   "BuffDuration": {
+    "label": "Durasi Buff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Buff"
+   },
+   "GuardianWardCombatBarrier": {
+    "label": "Pengaman",
+    "postvalue": "Pengaman"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "TechRangeMultiplier": {
+    "label": "Jangkauan Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Jangkauan Skill"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_divine_barrier": {
+  "name": "Dinding Agung",
+  "desc": "<span class=\"highlight\">Menghapus semua debuff non-stun</span> dari target dan memberikan <span class=\"highlight\">Pengaman</span> dan <span class=\"highlight\">Kecepatan Gerakan</span>. <span class=\"diminish\"><br>Dapat diterapkan pada diri sendiri. Cooldown berkurang setengahnya saat dilakukan pada orang lain.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   },
+   "BuffDuration": {
+    "label": "Durasi Buff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Buff"
+   },
+   "CombatBarrier": {
+    "label": "Pengaman",
+    "postvalue": "Pengaman"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "TechRangeMultiplier": {
+    "label": "Jangkauan Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Jangkauan Skill"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_thermal_detonator": {
+  "name": "Api Alkimia",
+  "desc": "Melemparkan labu yang meledak saat terkena benturan, menciptakan area yang memberikan {g:citadel_inline_attribute:'SpiritDamage'} yang meningkat <span class=\"highlight\">per detik</span> dan mengurangi <span class=\"highlight\">Pertahanan Peluru</span> musuh. <br><br>{s:NonHeroReductionPercent}% kurang efektif untuk non-hero.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "DPS": {
+    "label": "Damage per Detik",
+    "postvalue": "Damage per Detik"
+   },
+   "DPSMax": {
+    "label": "DPS Maks.",
+    "postvalue": "DPS Maks."
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "BulletArmorReduction": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "SpiritPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "+",
+    "postvalue": "Kekuatan Spirit"
+   }
+  }
+ },
+ "upgrade_blood_tribute": {
+  "name": "Darah Penghormatan",
+  "desc": "Alihkan: Menggunakan Health secara terus menerus untuk meningkatkan {g:citadel_inline_attribute:'FireRate'}, <span class=\"highlight\">Pertahanan Debuff</span> dan <span class=\"highlight\">Kecepatan Gerakan</span>. ",
+  "labels": {
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "HealthDrainedPerSecond": {
+    "label": "Health Terkuras",
+    "postfix": "/dtk.",
+    "postvalue": "Health Terkuras"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "StatusResistancePercent": {
+    "label": "Pertahanan Debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Debuff"
+   },
+   "InnateStatusResistancePercent": {
+    "label": "Pertahanan Debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Debuff"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   }
+  }
+ },
+ "upgrade_fleetfoot_boots": {
+  "name": "Langkah Seribu",
+  "desc": "Menghapus pengurangan <span class=\"highlight\">Kecepatan Gerakan</span> saat menembak.",
+  "sections": {
+   "upgrade_fleetfoot_boots_passive_desc": "Menghapus pengurangan <span class=\"highlight\">Kecepatan Gerakan</span> saat menembak.",
+   "upgrade_fleetfoot_boots_active_desc": "Mendapatkan bonus <span class=\"highlight\">Kecepatan Gerakan</span> dan <span class=\"highlight\">Pertahanan Perlambatan</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "SlideScale": {
+    "label": "Jarak Meluncur",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Jarak Meluncur"
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "SlowResistancePercent": {
+    "label": "Pertahanan Perlambatan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Perlambatan"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   }
+  }
+ },
+ "upgrade_kinetic_sash": {
+  "name": "Dash Kinetik",
+  "desc": "Saat <span class=\"highlight\">Dash Lompat</span> berikutnya akan memberimu <span class=\"highlight\">Tingkat Tembakan</span> serta bonus <span class=\"highlight\">Amunisi</span> sampai isi ulang berikutnya. Berlangsung selama {s:AbilityDuration} dtk.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "BonusClipSize": {
+    "label": "Amunisi Sementara",
+    "prefix": "{s:sign}",
+    "postvalue": "Amunisi Sementara"
+   },
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "Stamina"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Pemulihan Stamina",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pemulihan Stamina"
+   }
+  }
+ },
+ "upgrade_arcane_surge": {
+  "name": "Lonjakan Arkane",
+  "desc": "Setelah melakukan <span class=\"highlight\">Dash-Lompat</span>, <span class=\"highlight\">skill berikutnya yang digunakan</span> dalam {s:ArcaneSurgeWindow} dtk. akan memiliki bonus <span class=\"highlight\">Jangkauan, Durasi,</span> dan <span class=\"highlight\">Kekuatan Spirit</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Waktu Skill",
+    "postfix": " dtk.",
+    "postvalue": "Waktu Skill"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Durasi Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Durasi Skill"
+   },
+   "SpiritPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "+",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "TechRadiusMultiplierBuff": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   },
+   "TechRangeMultiplierBuff": {
+    "label": "Jangkauan Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Jangkauan Skill"
+   },
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "Stamina"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Pemulihan Stamina",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pemulihan Stamina"
+   }
+  }
+ },
+ "upgrade_unstoppable": {
+  "name": "Tak Terhentikan",
+  "desc": "Menekan <span class=\"highlight\">efek status negatif</span> untuk sementara waktu dan menjadi <span class=\"highlight\">kebal</span> terhadap efek <span class=\"highlight\">Stun, Bungkam, Tidur, Lumpuh, dan Pelucutan Senjata</span>. <br>Tidak dapat digunakan saat terkena <span class=\"highlight\">Stun</span> atau <span class=\"highlight\">Tidur</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "StatusResistancePercent": {
+    "label": "Pertahanan Debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Debuff"
+   }
+  }
+ },
+ "upgrade_colossus": {
+  "name": "Colossus",
+  "desc": "<span class=\"highlight\">Ukuran menjadi lebih besar</span>, mendapatkan {g:citadel_inline_attribute:'BulletResist'}, {g:citadel_inline_attribute:'SpiritResist'}, dan {g:citadel_inline_attribute:'MeleeDamage'}. <br><br>Musuh terdekat menerima {g:citadel_inline_attribute:'Slow'} dan <span class=\"highlight\">kecepatan dash</span> yang dikurangi.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "BonusBaseHealth": {
+    "label": "Health Dasar",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Health Dasar"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "BuffBulletResist": {
+    "label": "Pertahanan Peluru",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "BuffTechResist": {
+    "label": "Pertahanan Spirit",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "SlowPercent": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Jarak Dash",
+    "postfix": "%",
+    "postvalue": "Jarak Dash"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "Skala Model",
+    "postfix": "%",
+    "postvalue": "Skala Model"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Damage Jarak Dekat",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Jarak Dekat"
+   }
+  }
+ },
+ "upgrade_cold_front": {
+  "name": "Gelombang Es",
+  "desc": "Melepaskan ledakan es yang meluas yang memberikan {g:citadel_inline_attribute:'SpiritDamage'} dan <span class=\"highlight\">Memperlambat</span> target yang terkena.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "SpreadDuration": {
+    "postfix": " dtk."
+   },
+   "EndRadius": {
+    "label": "Radius Akhir",
+    "postfix": " m",
+    "postvalue": "Radius Akhir"
+   },
+   "MovementSpeedSlow": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   }
+  }
+ },
+ "upgrade_arctic_blast": {
+  "name": "Ledakan Arktika",
+  "desc": "Melepaskan ledakan es dahsyat yang memberikan {g:citadel_inline_attribute:'SpiritDamage'}, <span class=\"highlight\">Membekukan</span>, serta <span class=\"highlight\">Memperlambat</span> target yang terkena.<br><br><span class=\"highlight\">Pemulihan stamina</span>target yang terkena efek perlambatan akan dibekukan.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "SpreadDuration": {
+    "postfix": " dtk."
+   },
+   "EndRadius": {
+    "label": "Radius Akhir",
+    "postfix": " m",
+    "postvalue": "Radius Akhir"
+   },
+   "SlowPercent": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "SlowDuration": {
+    "label": "Durasi Perlambatan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Perlambatan"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "FreezeDuration": {
+    "label": "Durasi Beku",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Beku"
+   }
+  }
+ },
+ "upgrade_self_bubble": {
+  "name": "Pergeseran Fana",
+  "desc": "Langsung memasuki kondisi menghilang dan menjadi Kebal untuk durasi singkat.",
+  "sections": {
+   "upgrade_self_bubble_desc": "Langsung memasuki kondisi menghilang dan menjadi Kebal untuk durasi singkat.",
+   "upgrade_self_bubble_desc2": "Setelah itu, dapatkan berbagai buff sementara:"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "BuffDuration": {
+    "label": "Durasi Buff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Buff"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "BonusSpirit": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "FloatMoveSpeed": {
+    "label": "Kecepatang Melayang",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatang Melayang"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   }
+  }
+ },
+ "upgrade_glitch": {
+  "name": "Relik Terkutuk",
+  "desc": "Mengutuk musuh - <span class=\"highlight\">menginterupsi, Membungkam, Melucuti Senjata</span>, dan <span class=\"highlight\">mencegah penggunaan item</span>. <span class=\"highlight\">Menghapus semua buff non-ultimate</span>.<br><br>Output Damage-mu <span class=\"highlight\">dikurangi selama durasi itu</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "AbilityCastRange": {
+    "label": "Jangkauan Skill",
+    "postfix": " m",
+    "postvalue": "Jangkauan Skill"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Penalti Damage",
+    "postfix": "%",
+    "postvalue": "Penalti Damage"
+   }
+  }
+ },
+ "upgrade_arcane_extension": {
+  "name": "Pemanjang Durasi",
+  "desc": "Mengisi skill untuk meningkatkan <span class=\"highlight\">Durasinya</span>.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Durasi Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Durasi Skill"
+   }
+  }
+ },
+ "upgrade_imbued_duration_extender": {
+  "name": "Durasi Super",
+  "desc": "Meningkatkan <span class=\"highlight\">durasi</span> skill dan item.",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "Durasi Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Durasi Skill"
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   }
+  }
+ },
+ "upgrade_glass_cannon": {
+  "name": "Meriam Kaca",
+  "desc": "Setiap melakukan kill pada hero, akan memberikan akumulasi <span class=\"highlight\">Tingkat Tembakan permanen</span> (maks. hingga {s:MaxStacks} kali). Death akan mengakibatkan hilangnya 1 akumulasi.",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "MaxHealthLossPercent": {
+    "label": "Health Maks.",
+    "postfix": "%",
+    "postvalue": "Health Maks."
+   },
+   "BonusClipPerKill": {
+    "label": "Bonus Amunisi per Kill",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Amunisi per Kill"
+   },
+   "FireRatePerKill": {
+    "label": "Tingkat Tembakan per Kill",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan per Kill"
+   },
+   "MaxStacks": {
+    "label": "Akumulasi Maks.",
+    "postvalue": "Akumulasi Maks."
+   },
+   "SlowPercent": {
+    "label": "Aktivasi Perlambatan Peluru",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Aktivasi Perlambatan Peluru"
+   },
+   "SlowDuration": {
+    "label": "Durasi Perlambatan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Perlambatan"
+   }
+  }
+ },
+ "upgrade_fury_trance": {
+  "name": "Kerasukan Setan",
+  "desc": "Memberikan <span class=\"highlight\">Tingkat Tembakan</span>, <span class=\"highlight\">Pertahanan Spirit</span> dan <span class=\"highlight\">Kecepatan Gerakan</span>, dan menghapus penalti <span class=\"highlight\">Kecepatan Gerakan</span> saat menembak, tapi menerapkan <span class=\"highlight\">Bungkam</span> untukmu dan <span class=\"highlight\">menonaktifkan penggunaan stamina dan pemulihan</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "BulletLifestealPercent": {
+    "label": "Curi HP Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Curi HP Peluru"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   }
+  }
+ },
+ "upgrade_surging_power": {
+  "name": "Ledakan Vampir",
+  "desc": "Memberikan <span class=\"highlight\">Curi HP</span>, <span class=\"highlight\">Tingkat Tembakan</span>, dan <span class=\"highlight\">Amunisi</span>. Amunisi tambahan ini tidak dibatasi oleh ukuran maksimum magasin.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "ActiveBonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "ActiveBonusLifesteal": {
+    "label": "Curi HP Peluru",
+    "postfix": "%",
+    "postvalue": "Curi HP Peluru"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "ActiveReloadPercent": {
+    "label": "Amunisi",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Amunisi"
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "BulletLifestealPercent": {
+    "label": "Curi HP Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Curi HP Peluru"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   }
+  }
+ },
+ "upgrade_boxing_glove": {
+  "name": "Penyerang Nyawa",
+  "desc": "Serangan <span class=\"highlight\">Jarak Dekatmu</span> akan menerapkan <span class=\"highlight\">Perlambatan Gerakan</span> dan <span class=\"highlight\">menyembuhkanmu</span> sebesar persentase dari <span class=\"highlight\">Damage Jarak Dekat</span> yang diberikan dan jumlah tetap penyembuhan. <span class=\"diminish\"><br><br>Penyembuhan ini sebesar {s:NonHeroHealPct}% efektif terhadap non-hero. <br>Cooldown akan menjadi {s:LightMeleeCooldownMult} kali lebih lama untuk hit Jarak Dekat Ringan.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "SlowPercent": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "SlowDuration": {
+    "label": "Durasi Perlambatan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Perlambatan"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Damage Jarak Dekat",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Jarak Dekat"
+   },
+   "LifestealHeal": {
+    "label": "Penyembuhan dari Serangan Jarak Dekat",
+    "postvalue": "Penyembuhan dari Serangan Jarak Dekat"
+   },
+   "LifestealHealPercent": {
+    "label": "Penyembuhan Serangan Jarak Dekat",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Serangan Jarak Dekat"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_acolytes_glove": {
+  "name": "Serangan Spirit",
+  "desc": "Saat melakukan serangan <span class=\"highlight\">Jarak dekat Ringan atau Berat</span> pada hero, akan memberikan {g:citadel_inline_attribute:'SpiritDamage'} ekstra dan mengurangi <span class=\"highlight\">Pertahanan Spirit</span> target.<span class=\"diminish\"><br><<br>Cooldown akan menjadi {s:LightMeleeCooldownMult} kali lebih lama untuk hit Jarak Dekat Ringan.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "SpiritDamage": {
+    "label": "Damage Spirit",
+    "postvalue": "Damage Spirit"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   }
+  }
+ },
+ "upgrade_spirit_snatch": {
+  "name": "Rampas Spirit",
+  "desc": "Saat melakukan serangan <span class=\"highlight\">Jarak dekat Ringan atau Berat</span> pada hero, serangan akan memberikan {g:citadel_inline_attribute:'SpiritDamage'} ekstra, serta mencuri <span class=\"highlight\">Pertahanan Spirit</span> dan <span class=\"highlight\">Kekuatan Spirit</span>.<span class=\"diminish\"><br><<br>Efek dikurangi sebesar {s:LightMeleeReduction}% untuk hit Jarak Dekat Ringan.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "SpiritDamage": {
+    "label": "Damage Spirit",
+    "postvalue": "Damage Spirit"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "TechArmorGain": {
+    "label": "Curi Pertahanan Spirit",
+    "postfix": "%",
+    "postvalue": "Curi Pertahanan Spirit"
+   },
+   "TechPowerReduction": {
+    "label": "Kekuatan Spirit",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "TechPowerGain": {
+    "label": "Curi Kekuatan Spirit",
+    "postvalue": "Curi Kekuatan Spirit"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Damage Jarak Dekat",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Jarak Dekat"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_melee_charge": {
+  "name": "Serangan Jarak Dekat",
+  "desc": "Serangan <span class=\"highlight\">Jarak Dekat Beratmu</span> selanjutnya terhadap musuh <span class=\"highlight\">memberikan damage yang ditingkatkan</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Damage Jarak Dekat",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Jarak Dekat"
+   },
+   "MeleeDistanceScale": {
+    "label": "Jarak Serangan Jarak Dekat Berat",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Jarak Serangan Jarak Dekat Berat"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Bonus Damage Berat",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Bonus Damage Berat"
+   }
+  }
+ },
+ "upgrade_crushing_fists": {
+  "name": "Pukulan Penghancur",
+  "desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span> milikmu akan <span class=\"highlight\">memulihkan amunisi</span> dan menerapkan <span class=\"highlight\">akumulasi debuff pertahanan peluru</span> pada musuh. Serangan jarak dekat berat memberikan akumulasi ganda.<br><br>Jika target mencapai akumulasi maksimum, mereka akan terkena <span class=\"highlight\">stun</span>.",
+  "sections": {
+   "upgrade_melee_charge_desc": "Serangan <span class=\"highlight\">Jarak Dekat Beratmu</span> selanjutnya terhadap musuh <span class=\"highlight\">memberikan damage yang ditingkatkan</span>.",
+   "upgrade_crushing_fists_desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span> milikmu akan <span class=\"highlight\">memulihkan amunisi</span> dan menerapkan <span class=\"highlight\">akumulasi debuff pertahanan peluru</span> pada musuh. Serangan jarak dekat berat memberikan akumulasi ganda.<br><br>Jika target mencapai akumulasi maksimum, mereka akan terkena <span class=\"highlight\">stun</span>."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Damage Jarak Dekat",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Jarak Dekat"
+   },
+   "MeleeDistanceScale": {
+    "label": "Jarak Serangan Jarak Dekat Berat",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Jarak Serangan Jarak Dekat Berat"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "Bonus Damage Berat",
+    "prefix": "+",
+    "postfix": " %",
+    "postvalue": "Bonus Damage Berat"
+   },
+   "MaxStacks": {
+    "label": "Akumulasi Maks.",
+    "postvalue": "Akumulasi Maks."
+   },
+   "DebuffDuration": {
+    "label": "Durasi Debuff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Debuff"
+   },
+   "StunDuration": {
+    "label": "Durasi Stun",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Stun"
+   },
+   "LightMeleeAmmo": {
+    "label": "Amunisi",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Amunisi"
+   },
+   "HeavyMeleeMultiplier": {
+    "label": "Bonus Serangan Jarak Dekat Berat",
+    "postfix": "x",
+    "postvalue": "Bonus Serangan Jarak Dekat Berat"
+   },
+   "BulletResistReduction": {
+    "label": "Pertahanan Peluru",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   }
+  }
+ },
+ "upgrade_diviners_kevlar": {
+  "name": "Peramal Kevlar",
+  "desc": "Saat melakukan <span class=\"highlight\">skill ultimate</span>, akan mendapatkan <span class=\"highlight\">Pengaman</span> dan <span class=\"highlight\">Kekuatan Spirit</span> sementara.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "CombatBarrier": {
+    "label": "Pengaman",
+    "postvalue": "Pengaman"
+   },
+   "BuffDuration": {
+    "label": "Durasi Buff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Buff"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Durasi Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Durasi Skill"
+   },
+   "UltimateCooldownReduction": {
+    "label": "Pengurangan Cooldown Ultimate",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pengurangan Cooldown Ultimate"
+   }
+  }
+ },
+ "upgrade_resonant_healing": {
+  "name": "Pemulihan Bercahaya",
+  "desc": "Saat bertarung, <span class=\"highlight\">Menyembuhkan</span> dan mendapatkan bonus <span class=\"highlight\">Kecepatan Gerakan</span> untuk waktu singkat saat kamu menggunakan skill.",
+  "sections": {
+   "upgrade_mystic_regeneration_desc": "Memberikan {g:citadel_inline_attribute:'SpiritDamage'} kepada Hero musuh memberimu Bonus {g:citadel_inline_attribute:'Regen'}. Akumulasi diterapkan ketika memberikan damage kepada hero yang berbeda.",
+   "upgrade_resonant_healing_desc": "Saat bertarung, <span class=\"highlight\">Menyembuhkan</span> dan mendapatkan bonus <span class=\"highlight\">Kecepatan Gerakan</span> untuk waktu singkat saat kamu menggunakan skill."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "HealingPerCast": {
+    "postvalue": "Penyembuhan saat Menggunakan Skill"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "Regeneration": {
+    "label": "Pemulihan",
+    "postfix": " HP/dtk.",
+    "postvalue": "Pemulihan"
+   },
+   "RegenerationDuration": {
+    "label": "Durasi Pemulihan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Pemulihan"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_boundless_spirit": {
+  "name": "Spirit Tak Terbatas",
+  "labels": {
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   },
+   "TechPowerPercent": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kekuatan Spirit"
+   }
+  }
+ },
+ "upgrade_burst_fire": {
+  "name": "Semburan Tembakan",
+  "desc": "Mendapatkan peningkatan <span class=\"highlight\">Tingkat Tembakan</span> dan <span class=\"highlight\">Kecepatan Gerakan</span> untuk sementara saat salah satu pelurumu mengenai hero.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "ActivatedFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "SlideScale": {
+    "label": "Jarak Meluncur",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Jarak Meluncur"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   }
+  }
+ },
+ "upgrade_endurance": {
+  "name": "Pemulihan Ekstra",
+  "labels": {
+   "BonusHealthRegen": {
+    "label": "Pemulihan Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Health"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   }
+  }
+ },
+ "upgrade_magic_storm": {
+  "name": "Lonjakan Kekuatan",
+  "desc": "Mengisi skill dengan <span class=\"highlight\">Kekuatan Spirit permanen</span>. Saat skill tersebut digunakan, mendapatkan bonus <span class=\"highlight\">Kecepatan Gerakan</span> dan mempertahankan kecepatan penuh saat menyerang.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "ImbuedTechPower": {
+    "label": "Kekuatan Spirit Skill Terisi",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit Skill Terisi"
+   },
+   "FireRateBonus": {
+    "label": "Bonus Tingkat Tembakan",
+    "postfix": "%",
+    "postvalue": "Bonus Tingkat Tembakan"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "Durasi Kecepatan Gerakan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Kecepatan Gerakan"
+   }
+  }
+ },
+ "upgrade_suppressor": {
+  "name": "Penekan",
+  "desc": "Saat memberikan {g:citadel_inline_attribute:'SpiritDamage'} kepada musuh, <span class=\"highlight\">Tingkat Tembakan</span> mereka dikurangi.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "FireRateSlow": {
+    "label": "Tingkat Tembakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   }
+  }
+ },
+ "upgrade_quick_silver": {
+  "name": "Isi Ulang Quicksilver",
+  "desc": "Skill terisimu akan terisi dayanya dari waktu ke waktu dengan {g:citadel_inline_attribute:'BonusSpiritDamage'}, {g:citadel_inline_attribute:'BonusFireRate'}, dan <span class=\"highlight\">isi ulang peluru</span> saat digunakan.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "BuffDuration": {
+    "label": "Durasi Buff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Buff"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "AmmoReloadPercent": {
+    "label": "Isi Ulang Peluru",
+    "postfix": "%",
+    "postvalue": "Isi Ulang Peluru"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Waktu Isi Daya",
+    "postfix": " dtk.",
+    "postvalue": "Waktu Isi Daya"
+   }
+  }
+ },
+ "upgrade_ethereal_bullets": {
+  "name": "Peluru Merkuri",
+  "desc": "Skill terisimu akan terisi dayanya dari waktu ke waktu dengan {g:citadel_inline_attribute:'BonusSpiritDamage'}, {g:citadel_inline_attribute:'BonusFireRate'}, dan <span class=\"highlight\">mengisi ulang peluru</span> saat digunakan. Sampai isi ulang berikutnya, <span class=\"highlight\">pelurumu akan memberikan {g:citadel_inline_attribute:'BonusSpiritDamage'}</span> berdasarkan Kekuatan Spiritmu.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "BuffDuration": {
+    "label": "Durasi Buff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Buff"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "AmmoReloadPercent": {
+    "label": "Isi Ulang Peluru",
+    "postfix": "%",
+    "postvalue": "Isi Ulang Peluru"
+   },
+   "AbilityChargeUpTime": {
+    "label": "Waktu Isi Daya",
+    "postfix": " dtk.",
+    "postvalue": "Waktu Isi Daya"
+   },
+   "BulletsBonusMagicDamage": {
+    "label": "Damage Peluru Dasar",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Damage Peluru Dasar"
+   },
+   "BonusClipSizePercent": {
+    "label": "Amunisi Maks.",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Amunisi Maks."
+   }
+  }
+ },
+ "upgrade_intensifying_clip": {
+  "name": "Magasin Kuat",
+  "desc": "Meningkatkan <span class=\"highlight\">Damage Senjata</span> saat menembakkan senjata secara terus-menerus.",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Amunisi Maks.",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Amunisi Maks."
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "ShootDurationForMax": {
+    "label": "Durasi Damage Maks.",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Damage Maks."
+   },
+   "BaseAttackDamagePercentAtMaxDuration": {
+    "label": "Damage Senjata Maks.",
+    "postfix": "%",
+    "postvalue": "Damage Senjata Maks."
+   }
+  }
+ },
+ "upgrade_reinforcing_casings": {
+  "name": "Peningkatan Ketahanan",
+  "desc": "Memberikan <span class=\"highlight\">Pertahanan Peluru</span> saat pelurumu mengenai hero musuh. <span class=\"highlight\">Setiap tembakan hanya memberikan satu akumulasi.</span>",
+  "labels": {
+   "WeaponPower": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "MaxArmorStacks": {
+    "label": "Pertahanan Peluru Maks.",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru Maks."
+   },
+   "BulletResistPerStack": {
+    "label": "Pertahanan Peluru per Akumulasi",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru per Akumulasi"
+   },
+   "BulletResistDuration": {
+    "label": "Durasi Akumulasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Akumulasi"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BonusClipSizePercent": {
+    "label": "Amunisi Maks.",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Amunisi Maks."
+   }
+  }
+ },
+ "upgrade_blitz_bullets": {
+  "name": "Penyerang Cepat",
+  "labels": {
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   }
+  }
+ },
+ "upgrade_veil_walker": {
+  "name": "Tabir Penjaga",
+  "desc": "Berjalan melewati <span class=\"highlight\">Tabir Kosmik</span> akan memberimu efek <span class=\"highlight\">Sembunyi</span>, <span class=\"highlight\">Penyembuhan</span>, dan peningkatan <span class=\"highlight\">Kecepatan Gerakan</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "InvisFadeToDuration": {
+    "label": "Waktu Menghilang",
+    "postfix": " dtk.",
+    "postvalue": "Waktu Menghilang"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "Kecepatan Sprint Saat Tak Terlihat",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint Saat Tak Terlihat"
+   },
+   "SpottedRadius": {
+    "label": "Radius Bidik",
+    "postfix": " m",
+    "postvalue": "Radius Bidik"
+   },
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "SpiritPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "+",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "InvisDuration": {
+    "label": "Durasi Tak Terlihat",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Tak Terlihat"
+   }
+  }
+ },
+ "upgrade_vex_barrier": {
+  "name": "Perisai Reaktif",
+  "desc": "Mendapatkan <span class=\"highlight\">Pengaman</span> saat terkena efek <span class=\"highlight\">Stun, Rantai, Lumpuh, Tidur, atau Bungkam</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Pengaman",
+    "postvalue": "Pengaman"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   }
+  }
+ },
+ "upgrade_auto_cleanse": {
+  "name": "Tak Tergoyahkan",
+  "desc": "Efek <span class=\"highlight\">Stun, Rantai, Lumpuh, Tidur, Bungkam, atau Takut</span> yang terjadi setelahnya secara otomatis dihapus. Saat ini terjadi, kamu mendapatkan <span class=\"highlight\">pengaman</span> dan semua <span class=\"highlight\">cooldown skill</span> dikurangi sebesar {s:CooldownReductionOnProc}%.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "BulletResist": {
+    "label": "Pertahanan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "CooldownReductionOnProc": {
+    "label": "Pengurangan Cooldown",
+    "prefix": "{s:sign}",
+    "postfix": " dtk.",
+    "postvalue": "Pengurangan Cooldown"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "Pengaman",
+    "postvalue": "Pengaman"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   }
+  }
+ },
+ "upgrade_medic_bullets": {
+  "name": "Tembakan Restoratif",
+  "desc": "Peluru berikutnya akan <span class=\"highlight\">menyembuhkanmu</span> berdasarkan jenis target yang terkena.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "ProcChance": {
+    "label": "Peluang Aktivasi",
+    "postfix": "%",
+    "postvalue": "Peluang Aktivasi"
+   },
+   "HealFromHero": {
+    "label": "Penyembuhan dari Hero",
+    "postvalue": "Penyembuhan dari Hero"
+   },
+   "HealFromNPC": {
+    "label": "Penyembuhan dari NPC/Bola",
+    "postvalue": "Penyembuhan dari NPC/Bola"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   }
+  }
+ },
+ "upgrade_titan_round": {
+  "name": "Magasin Super",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "Amunisi Maks.",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Amunisi Maks."
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   }
+  }
+ },
+ "upgrade_split_shot": {
+  "name": "Tembakan Terpecah",
+  "desc": "Menjadikan senjatamu melakukan <span class=\"highlight\">multitembakan</span>. <br><br>Mengenai lebih dari satu Hero per tembakan akan memberimu <span class=\"highlight\">akumulasi bonus damage senjata</span>.<br><br><span class=\"diminish\">Target hanya dapat dikenai sekali per multitembakan.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "BonusShotsDuration": {
+    "label": "Durasi Buff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Buff"
+   },
+   "BulletSplitShot": {
+    "label": "Multitembakan Senjata",
+    "postvalue": "Multitembakan Senjata"
+   },
+   "WeaponDamageBonusDuration": {
+    "label": "Durasi Akumulasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Akumulasi"
+   },
+   "WeaponDamagePerStack": {
+    "label": "Damage Senjata per Akumulasi",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Damage Senjata per Akumulasi"
+   },
+   "MaxStacks": {
+    "label": "Akumulasi Maks.",
+    "postvalue": "Akumulasi Maks."
+   }
+  }
+ },
+ "upgrade_active_reload": {
+  "name": "Isi Ulang Aktif",
+  "desc": "Saat mengisi ulang, menekan {g:citadel_binding:'Reload'} saat indikator berada di bagian yang disorot akan <span class=\"highlight\">langsung menyelesaikan pengisian ulang</span> dan memberimu <span class=\"highlight\">Tingkat Tembakan</span>, <span class=\"highlight\">Curi HP Peluru</span>, dan <span class=\"highlight\">Kecepatan Gerakan</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "BulletLifestealPercent": {
+    "label": "Curi HP Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Curi HP Peluru"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "BonusClipSizePercent": {
+    "label": "Amunisi Maks.",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Amunisi Maks."
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   }
+  }
+ },
+ "upgrade_magic_carpet": {
+  "name": "Karpet Ajaib",
+  "desc": "Memanggil Karpet Ajaib yang akan <span class=\"highlight\">menerbangkanmu</span>. Saat terbang, kamu kebal dari perlambatan dan melakukan tindakan apa pun akan menghilangkan karpetnya. <span class=\"diminish\"><br>Tidak dapat menggunakan skill saat memanggil karpet.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "SummonDuration": {
+    "label": "Durasi Pemanggilan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Pemanggilan"
+   },
+   "FlyMoveSpeed": {
+    "label": "Bonus Kecepatan Terbang",
+    "prefix": "+",
+    "postfix": " m/dtk.",
+    "postvalue": "Bonus Kecepatan Terbang"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "Durasi Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Durasi Skill"
+   },
+   "AirControlPercent": {
+    "label": "Kontrol Udara",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kontrol Udara"
+   },
+   "GravityScale": {
+    "label": "Skala Gravitasi",
+    "postfix": "%",
+    "postvalue": "Skala Gravitasi"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_spirit_burn": {
+  "name": "Api Spirit",
+  "desc": "Memberikan {g:citadel_inline_attribute:'SpiritDamage'} yang besar kepada musuh selama {s:DamageThresholdDuration} dtk. dan menyebabkan ledakan yang memberikan damage yang membakar musuh yang sama. Saat terbakar, musuh menerima damage seiring waktu dan mendapatkan penyembuhan yang dikurangi.<br><span class=\"diminish\">Cooldown untuk per musuh, jadi setiap target hanya dapat dibakar sekali per cooldown. Memberikan setengah damage untuk target non-hero.</span>",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "Jangkauan Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Jangkauan Skill"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   },
+   "DamageThreshold": {
+    "label": "Batas Damage",
+    "postvalue": "Batas Damage"
+   },
+   "ExplosionDamage": {
+    "label": "Damage Ledakan",
+    "postvalue": "Damage Ledakan"
+   },
+   "ExplosionRadius": {
+    "label": "Radius Tembakan",
+    "postfix": " m",
+    "postvalue": "Radius Tembakan"
+   },
+   "DPS": {
+    "label": "Damage per Detik",
+    "postvalue": "Damage per Detik"
+   },
+   "DebuffDuration": {
+    "label": "Durasi Debuff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Debuff"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Penyembuhan Diterima",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diterima"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Penyembuhan Diterima",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diterima"
+   },
+   "ImmunityDuration": {
+    "label": "Durasi Kebal",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Kebal"
+   }
+  }
+ },
+ "upgrade_ultimate_burst": {
+  "name": "Tembakan Kilat",
+  "desc": "Damage dari skill ultimate milikmu menerapkan {g:citadel_inline_attribute:'Stun'} dan memberikan {g:citadel_inline_attribute:'BonusSpiritDamage'} setelah dijeda sebentar.</span>",
+  "sections": {
+   "upgrade_ultimate_burst_desc": "Damage dari skill ultimate milikmu menerapkan {g:citadel_inline_attribute:'Stun'} dan memberikan {g:citadel_inline_attribute:'BonusSpiritDamage'} setelah dijeda sebentar.</span>",
+   "upgrade_ultimate_burst_hint": "<span class=\"diminish\">Efek ini hanya akan terpicu sekali per target per ultimate.</span>",
+   "upgrade_ultimate_burst_upgrade": "<span class=\"highlight\">Efek Perlambatan Mistis</span>"
+  },
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "SlowPercent": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "StunDuration": {
+    "label": "Durasi Stun",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Stun"
+   },
+   "DelayBeforeStun": {
+    "label": "Penundaan sebelum Efek",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan sebelum Efek"
+   },
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   },
+   "MovementSpeedSlow": {
+    "label": "Kecepatan Gerakan terhadap Damage Spirit",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Kecepatan Gerakan terhadap Damage Spirit"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Jarak Dash",
+    "postfix": "%",
+    "postvalue": "Jarak Dash"
+   }
+  }
+ },
+ "upgrade_absorbing_armor": {
+  "name": "Rantai Penyihir",
+  "desc": "Menerima serangan berat dari {g:citadel_inline_attribute:'SpiritDamage'} musuh akan mengurangi <span class=\"highlight\">cooldown skill acak</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "CooldownReductionPerHit": {
+    "label": "Pengurangan Cooldown per Serangan",
+    "postfix": " dtk.",
+    "postvalue": "Pengurangan Cooldown per Serangan"
+   },
+   "CooldownReduction": {
+    "label": "Pengurangan Cooldown Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pengurangan Cooldown Skill"
+   },
+   "DamageThreshold": {
+    "label": "Batas Damage",
+    "postvalue": "Batas Damage"
+   }
+  }
+ },
+ "upgrade_healbuff": {
+  "name": "Tempo Penyembuhan",
+  "desc": "Memberikan {g:citadel_inline_attribute:'Heal'} untuk diri sendiri atau rekan tim akan memberikan {g:citadel_inline_attribute:'BonusFireRate'} dan {g:citadel_inline_attribute:'BonusMoveSpeed'} pada target.<br><br><span class=\"diminish\"> Tidak diterapkan pada Pemulihan bawaan atau Curi HP Peluru/Spirit pasif.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "BuffDuration": {
+    "label": "Durasi Buff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Buff"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "BonusHealthRegen": {
+    "label": "Pemulihan Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Health"
+   },
+   "HealAmpCastPercent": {
+    "label": "Penyembuhan Diberikan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diberikan"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   }
+  }
+ },
+ "upgrade_aprounds": {
+  "name": "Penembus Armor",
+  "desc": "Pelurumu memiliki kemungkinan tidak dapat dihindari, <span class=\"highlight\">menembus</span> musuh, dan <span class=\"highlight\">mengabaikan Pertahanan Peluru</span>.",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Kecepatan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kecepatan Peluru"
+   },
+   "ProcChance": {
+    "label": "Peluang Aktivasi",
+    "postfix": "%",
+    "postvalue": "Peluang Aktivasi"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   }
+  }
+ },
+ "upgrade_infinite_rounds": {
+  "name": "Amunisi Tanpa Batas",
+  "desc": "Kamu memiliki amunisi <span class=\"highlight\">tanpa batas</span>.",
+  "sections": {
+   "upgrade_aprounds_desc": "Pelurumu memiliki kemungkinan tidak dapat dihindari, <span class=\"highlight\">menembus</span> musuh, dan <span class=\"highlight\">mengabaikan Pertahanan Peluru</span>.",
+   "upgrade_infinite_rounds_desc": "Kamu memiliki amunisi <span class=\"highlight\">tanpa batas</span>."
+  },
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "Kecepatan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kecepatan Peluru"
+   },
+   "ProcChance": {
+    "label": "Peluang Aktivasi",
+    "postfix": "%",
+    "postvalue": "Peluang Aktivasi"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   }
+  }
+ },
+ "upgrade_deflecting_armor": {
+  "name": "Armor Baja",
+  "desc": "Mendapatkan kemungkinan untuk menghindari peluru yang menargetmu, menghindari {g:citadel_inline_attribute:'WeaponDamage'}, atau menghindari semua <span class=\"highlight\">semua efek saat terkena</span> peluru.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "DeflectionPercent": {
+    "label": "Persentase Penghindaran",
+    "postfix": "%",
+    "postvalue": "Persentase Penghindaran"
+   },
+   "BulletProcDeflectionPercent": {
+    "label": "Persentase Penghindaran Saat Terkena",
+    "postfix": "%",
+    "postvalue": "Persentase Penghindaran Saat Terkena"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_spellbreaker": {
+  "name": "Penawar Sihir",
+  "desc": "Serangan {g:citadel_inline_attribute:'SpiritDamage'} tinggi berikutnya yang diterima akan berkurang secara signifikan.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "TechResist": {
+    "label": "Pertahanan Spirit",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Spirit"
+   },
+   "StatusResistancePercent": {
+    "label": "Pertahanan Debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Debuff"
+   },
+   "DamageThreshold": {
+    "label": "Batas Damage",
+    "postvalue": "Batas Damage"
+   },
+   "SpiritDamageReductionProc": {
+    "label": "Pengurangan Damage Spirit",
+    "postfix": "%",
+    "postvalue": "Pengurangan Damage Spirit"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_juggernaut": {
+  "name": "Juggernaut",
+  "desc": "Musuh yang menembakmu mendapatkan penurunan <span class=\"highlight\">Tingkat Tembakan</span>.",
+  "labels": {
+   "MeleeResistPercent": {
+    "label": "Pertahanan Jarak Dekat",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Jarak Dekat"
+   },
+   "SlowResistancePercent": {
+    "label": "Pertahanan Perlambatan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Perlambatan"
+   },
+   "FireRateSlow": {
+    "label": "Tingkat Tembakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "BonusHealthRegen": {
+    "label": "Pemulihan Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Health"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "FireRateSlowDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   }
+  }
+ },
+ "upgrade_enchanted_holsters": {
+  "name": "Pakar Sihir",
+  "desc": "Saat dalam pertarungan, setiap kali kamu menggunakan skill atau item, mendapatkan akumulasi buff yang meningkatkan tingkat tembakan dan kecepatan pengisian ulang amunisi. <br><span class=\"diminish\">Setiap akumulasi me-refresh durasi kecepatan.</span>",
+  "labels": {
+   "CooldownReduction": {
+    "label": "Pengurangan Cooldown Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pengurangan Cooldown Skill"
+   },
+   "BonusFireRate": {
+    "label": "Tingkat Tembakan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan"
+   },
+   "ReloadSpeedMultipler": {
+    "label": "Durasi Isi Ulang",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Durasi Isi Ulang"
+   },
+   "BuffDuration": {
+    "label": "Durasi Buff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Buff"
+   },
+   "MaxStacks": {
+    "label": "Akumulasi Maks.",
+    "postvalue": "Akumulasi Maks."
+   }
+  }
+ },
+ "upgrade_weapon_backstabber": {
+  "name": "Penguntit",
+  "desc": "Memberikan {g:citadel_inline_attribute:'WeaponDamage'} pada jarak dekat akan memberikan efek luka dan memberikanmu {g:citadel_inline_attribute:'BonusMoveSpeed'}. <br><br>Musuh yang menerima efek luka, menerima {g:citadel_inline_attribute:'SpiritDPS'}, {g:citadel_inline_attribute:'BulletResist'} dikurangi, dan ditampilkan <span class=\"highlight\">melalui dinding</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "DPS": {
+    "label": "Damage per Detik",
+    "postvalue": "Damage per Detik"
+   },
+   "ProcRadius": {
+    "label": "Jarak Dekat",
+    "postfix": " m",
+    "postvalue": "Jarak Dekat"
+   },
+   "DebuffRadius": {
+    "label": "Bonus Radius",
+    "postfix": " m",
+    "postvalue": "Bonus Radius"
+   },
+   "BulletResistReduction": {
+    "label": "Pertahanan Peluru",
+    "postfix": "%",
+    "postvalue": "Pertahanan Peluru"
+   },
+   "DebuffDuration": {
+    "label": "Durasi Debuff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Debuff"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "ReduceFootstepSound": {
+    "label": "Jarak Suara Langkah Kaki",
+    "postfix": "%",
+    "postvalue": "Jarak Suara Langkah Kaki"
+   }
+  }
+ },
+ "upgrade_express_shot": {
+  "name": "Tembakan Cepat",
+  "desc": "Seranganmu berikutnya akan menjadi <span class=\"highlight\">serangan ganda</span> berturut-turut dengan <span class=\"highlight\">damage dan kecepatan yang ditingkatkan</span>. Serangan ini menggunakan ekstra amunisi.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "Kecepatan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kecepatan Peluru"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "ProcAmmoConsumed": {
+    "label": "Amunisi Ekstra yang Digunakan",
+    "postvalue": "Amunisi Ekstra yang Digunakan"
+   },
+   "ProcBulletVelocity": {
+    "label": "Kecepatan Peluru",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kecepatan Peluru"
+   },
+   "ProcBaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "ProcBaseAttackDamagePercentAltFire": {
+    "label": "Damage Senjata Tembakan Alternatif",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata Tembakan Alternatif"
+   }
+  }
+ },
+ "upgrade_icarus_wings": {
+  "name": "Sayap Sihir",
+  "desc": "Saat mengudara, kamu memberikan lebih banyak damage dan menerima damage yang dikurangi. Memungkinkan dash dan lompat di udara <span class=\"highlight\">tanpa batas</span>.",
+  "labels": {
+   "AirBonusDamageGiven": {
+    "label": "Damage di Udara",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage di Udara"
+   },
+   "AirBonusDamageTaken": {
+    "label": "Damage di Udara yang Diterima",
+    "postfix": "%",
+    "postvalue": "Damage di Udara yang Diterima"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Pemulihan Stamina",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pemulihan Stamina"
+   },
+   "GravityScale": {
+    "label": "Skala Gravitasi",
+    "postfix": "%",
+    "postvalue": "Skala Gravitasi"
+   },
+   "AirControlPercent": {
+    "label": "Kontrol Udara",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Kontrol Udara"
+   },
+   "AirControlAccelPercent": {
+    "label": "Percepatan di Udara",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Percepatan di Udara"
+   }
+  }
+ },
+ "upgrade_mystical_piano": {
+  "name": "Piano Mistik",
+  "desc": "Setelah penundaan singkat, musuh di area target akan menerima efek stun dan penurunan stamina. Setelah terkena stun, mereka akan linglung untuk sementara waktu.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "AbilityCastDelay": {
+    "label": "Penundaan Penggunaan Skill",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Penggunaan Skill"
+   },
+   "StunDelay": {
+    "label": "Penundaan Stun",
+    "postfix": " dtk.",
+    "postvalue": "Penundaan Stun"
+   },
+   "StunDuration": {
+    "label": "Durasi Stun",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Stun"
+   },
+   "DazeDuration": {
+    "label": "Durasi Linglung",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Linglung"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_nullification_aura": {
+  "name": "Semburan Pamungkas",
+  "desc": "Menghilangkan buff positif dan mencegah penggunaan stamina dan efek penyembuhan pada musuh.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "SpreadDuration": {
+    "postfix": " dtk."
+   },
+   "EndRadius": {
+    "label": "Radius Akhir",
+    "postfix": " m",
+    "postvalue": "Radius Akhir"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "StatusResistancePercent": {
+    "label": "Pertahanan Debuff",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Debuff"
+   }
+  }
+ },
+ "upgrade_celestial_guidance": {
+  "name": "Persetujuan Nirwana",
+  "desc": "Memberikan efek pemurnian yang sangat ampuh yang menyembuhkan semua rekanmu.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "MinHeal": {
+    "label": "Penyembuhan Min.",
+    "postvalue": "Penyembuhan Min."
+   },
+   "HealPercentAmount": {
+    "label": "Besar Penyembuhan",
+    "postfix": "%",
+    "postvalue": "Besar Penyembuhan"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "BuffDuration": {
+    "label": "Durasi Buff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Buff"
+   },
+   "StaminaCooldownReduction": {
+    "label": "Pemulihan Stamina",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pemulihan Stamina"
+   },
+   "BuffMoveSpeedBonus": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   }
+  }
+ },
+ "upgrade_eternal_gift": {
+  "name": "Hadiah Abadi",
+  "desc": "Memberikan buff permanen secara acak dan berkala.",
+  "sections": {
+   "upgrade_eternal_gift_desc": "Memberikan buff permanen secara acak dan berkala.",
+   "upgrade_eternal_gift_respawn_desc": "Mengurangi waktu respawn death selanjutnya."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "RespawnTime": {
+    "label": "Waktu Respawn",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Waktu Respawn"
+   },
+   "BuffFrequency": {
+    "label": "Frekuensi Buff",
+    "postfix": " dtk.",
+    "postvalue": "Frekuensi Buff"
+   }
+  }
+ },
+ "upgrade_patrons_blessing": {
+  "name": "Saluran Mistik",
+  "desc": "Memberikanmu dan rekan aura fokus yang kuat. Memiliki efek yang dikurangi pada rekan.",
+  "sections": {
+   "upgrade_patrons_blessing_desc": "Memberikanmu dan rekan aura fokus yang kuat. Memiliki efek yang dikurangi pada rekan.",
+   "upgrade_patrons_blessing_proc_desc": "Memberikan <span class=\"highlight\">Damage</span> yang signifikan ke Hero musuh dalam {s:DamageThresholdDuration} dtk. akan menyembuhkan diri sendiri dan sekutu terdekat."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "TechRangeMultiplier": {
+    "label": "Jangkauan Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Jangkauan Skill"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   },
+   "CooldownReduction": {
+    "label": "Pengurangan Cooldown Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pengurangan Cooldown Skill"
+   },
+   "AllyPercentage": {
+    "label": "Persentase Rekan",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Persentase Rekan"
+   },
+   "HealAmount": {
+    "label": "Besar Penyembuhan",
+    "postvalue": "Besar Penyembuhan"
+   },
+   "HealRadius": {
+    "label": "Radius Penyembuhan",
+    "postfix": " m",
+    "postvalue": "Radius Penyembuhan"
+   },
+   "DamageThreshold": {
+    "label": "Batas Damage",
+    "postvalue": "Batas Damage"
+   }
+  }
+ },
+ "upgrade_eldritch_shot": {
+  "name": "Tembakan Mengerikan",
+  "desc": "Peluru berikutnya menerapkan debuff kuat yang mengurangi damage, kecepatan penyembuhan, dan kecepatan gerakan musuh. Peluru ini juga memberikan {g:citadel_inline_attribute:'BonusSpiritDamage'} berdasarkan Health target saat ini.<br><br>Peluru lebih besar dan menembus target.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "ProcChance": {
+    "label": "Peluang Aktivasi",
+    "postfix": "%",
+    "postvalue": "Peluang Aktivasi"
+   },
+   "ProcCooldown": {
+    "label": "Frekuensi Maks.",
+    "postfix": " dtk.",
+    "postvalue": "Frekuensi Maks."
+   },
+   "BulletRadius": {
+    "label": "Radius Peluru",
+    "postfix": " m/dtk.",
+    "postvalue": "Radius Peluru"
+   },
+   "DebuffDuration": {
+    "label": "Durasi Debuff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Debuff"
+   },
+   "HealthPctDamage": {
+    "label": "Damage Health Saat Ini",
+    "postfix": "%",
+    "postvalue": "Damage Health Saat Ini"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Penalti Damage",
+    "postfix": "%",
+    "postvalue": "Penalti Damage"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "Penyembuhan Diterima",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diterima"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "Penyembuhan Diterima",
+    "postfix": "%",
+    "postvalue": "Penyembuhan Diterima"
+   },
+   "MovementSpeedSlow": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "GroundDashReductionPercent": {
+    "label": "Jarak Dash",
+    "postfix": "%",
+    "postvalue": "Jarak Dash"
+   }
+  }
+ },
+ "upgrade_cloak_of_opportunity": {
+  "name": "Jubah Peluang",
+  "desc": "Memblokir debuff berikutnya yang akan menerapkan <span class=\"highlight\">penguncian gerakan, Stun, Rantai, Kelumpuhan, Tidur, atau Takut</span> dan menjadi <span class=\"highlight\">Tak Terhentikan</span>. Kemudian, mendapatkan <span class=\"highlight\">Pengaman</span> serta bonus {g:citadel_inline_attribute:'MoveSpeed'}",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "CombatBarrier": {
+    "label": "Pengaman",
+    "postvalue": "Pengaman"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "BuffDuration": {
+    "label": "Durasi Buff",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Buff"
+   },
+   "StatusImmuneDuration": {
+    "label": "Durasi Tak Terhentikan",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Tak Terhentikan"
+   }
+  }
+ },
+ "upgrade_runed_gauntlets": {
+  "name": "Sarung Tangan Ajaib",
+  "desc": "Setiap kali kamu melakukan serangan jarak dekat berat, waktu cooldown saat ini dikurangi.",
+  "sections": {
+   "upgrade_runed_gauntlets_parry_desc": "Menusuk menembus tangkisan.",
+   "upgrade_runed_gauntlets_desc": "Setiap kali kamu melakukan serangan jarak dekat berat, waktu cooldown saat ini dikurangi."
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "MeleeDistanceScale": {
+    "label": "Jarak Serangan Jarak Dekat Berat",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Jarak Serangan Jarak Dekat Berat"
+   },
+   "MeleeResistPercent": {
+    "label": "Pertahanan Jarak Dekat",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pertahanan Jarak Dekat"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "Damage Jarak Dekat",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Jarak Dekat"
+   },
+   "CooldownReductionOnHitMin": {
+    "label": "Pengurangan Min.",
+    "postfix": " dtk.",
+    "postvalue": "Pengurangan Min."
+   },
+   "CooldownReductionOnHitPct": {
+    "label": "Pengurangan Cooldown per Serangan",
+    "postfix": "%",
+    "postvalue": "Pengurangan Cooldown per Serangan"
+   }
+  }
+ },
+ "upgrade_electric_slippers": {
+  "name": "Sandal Setrum",
+  "desc": "Saat meluncur, kamu menghindari peluru, mendapatkan tingkat tembakan, dan memberikan damage ke musuh di sekitarmu. <span class=\"diminish\"><br><br>Cooldown berlaku per target.</span>",
+  "labels": {
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   },
+   "ProcCooldown": {
+    "label": "Frekuensi Maks.",
+    "postfix": " dtk.",
+    "postvalue": "Frekuensi Maks."
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "SlideScale": {
+    "label": "Jarak Meluncur",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "Jarak Meluncur"
+   },
+   "EvasionWhileSliding": {
+    "label": "Penghindaran Saat Meluncur",
+    "postfix": "%",
+    "postvalue": "Penghindaran Saat Meluncur"
+   },
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "Stamina"
+   },
+   "FireRateWhileSliding": {
+    "label": "Tingkat Tembakan Saat Meluncur",
+    "postfix": "%",
+    "postvalue": "Tingkat Tembakan Saat Meluncur"
+   }
+  }
+ },
+ "upgrade_prism_blast": {
+  "name": "Semburan Prisma",
+  "desc": "Kamu memasuki masa menghilang dan menjadi <span class=\"highlight\">tidak dapat ditarget dan tak terkalahkan</span> untuk waktu singkat. Selama waktu ini, laser akan ditembakkan dan berputar di sekitarmu.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "BeamLength": {
+    "label": "Panjang Sinar Laser",
+    "postfix": " m",
+    "postvalue": "Panjang Sinar Laser"
+   },
+   "BeamWidth": {
+    "label": "Lebar Area Laser",
+    "postfix": " m",
+    "postvalue": "Lebar Area Laser"
+   },
+   "DPS": {
+    "label": "Damage per Detik",
+    "postvalue": "Damage per Detik"
+   },
+   "FloatMoveSpeed": {
+    "label": "Kecepatang Melayang",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatang Melayang"
+   }
+  }
+ },
+ "upgrade_unstable_concoction": {
+  "name": "Ramuan Gila",
+  "desc": "Menggunakan ramuan yang memberikanmu efek <span class=\"highlight\">Tak Terhentikan</span> dan <span class=\"highlight\">kecepatan, health, spirit, dan damage senjata</span> yang ditingkatkan. Setelah durasi pendek, <span class=\"highlight\">kamu akan mati dan meledak</span>, memberikan stun kepada musuh di sekitar, dan memberikan damage berdasarkan health maksimum milikmu. Mati dengan cara ini akan mengurangi waktu respawn sebesar <span class=\"highlight\">{s:RespawnTimeMod}%</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "TechPower": {
+    "label": "Kekuatan Spirit",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit"
+   },
+   "BonusMoveSpeed": {
+    "label": "Kecepatan Gerakan",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Gerakan"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "MaxHPDamage": {
+    "label": "Damage Health Maks.",
+    "postfix": "%",
+    "postvalue": "Damage Health Maks."
+   },
+   "StunDuration": {
+    "label": "Durasi Stun",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Stun"
+   },
+   "Radius": {
+    "label": "Radius",
+    "postfix": " m",
+    "postvalue": "Radius"
+   }
+  }
+ },
+ "upgrade_shivas_bracelet": {
+  "name": "Pesona Pembekuan",
+  "desc": "Skill Terisi memiliki <span class=\"highlight\">Cooldown yang dikurangi</span> dan <span class=\"highlight\">Kekuatan Spirit</span> yang ditingkatkan. Saat skill memberikan damage, akan <span class=\"highlight\">membekukan</span> target dan memberikan <span class=\"highlight\">bonus damage</span>. <span class=\"diminish\"><br><br>Cooldown berlaku per target.</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "ImbuedCooldownReduction": {
+    "label": "Pengurangan Cooldown Skill Terisi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Pengurangan Cooldown Skill Terisi"
+   },
+   "ImbuedTechPower": {
+    "label": "Kekuatan Spirit Skill Terisi",
+    "prefix": "{s:sign}",
+    "postvalue": "Kekuatan Spirit Skill Terisi"
+   },
+   "Damage": {
+    "label": "Damage",
+    "postvalue": "Damage"
+   },
+   "FreezeDuration": {
+    "label": "Durasi Beku",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Beku"
+   }
+  }
+ },
+ "upgrade_shadow_strike": {
+  "name": "Serangan Bayangan",
+  "desc": "<span class=\"highlight\">Menggunakan Stamina</span> akan membuatmu <span class=\"highlight\">Tak Terlihat</span> tanpa jangkauan deteksi. Saat tak terlihat, <span class=\"highlight\">serangan jarak dekat</span> akan mencuri <span class=\"highlight\">pertahanan peluru dan pertahanan spirit</span> dari target dan menimbulkan <span class=\"highlight\">damage seiring waktu</span>.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durasi Tak Terlihat",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Tak Terlihat"
+   },
+   "InvisFadeToDuration": {
+    "label": "Waktu Menghilang",
+    "postfix": " dtk.",
+    "postvalue": "Waktu Menghilang"
+   },
+   "ResistStealAmount": {
+    "label": "Pertahanan Dicuri",
+    "postfix": "%",
+    "postvalue": "Pertahanan Dicuri"
+   },
+   "DPS": {
+    "label": "Damage per Detik",
+    "postvalue": "Damage per Detik"
+   },
+   "MaxStacks": {
+    "label": "Akumulasi Maks.",
+    "postvalue": "Akumulasi Maks."
+   },
+   "StealDuration": {
+    "label": "Durasi Mencuri",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Mencuri"
+   },
+   "Stamina": {
+    "label": "Stamina",
+    "prefix": "{s:sign}",
+    "postvalue": "Stamina"
+   },
+   "BonusHealth": {
+    "label": "Bonus Health",
+    "prefix": "{s:sign}",
+    "postvalue": "Bonus Health"
+   }
+  }
+ },
+ "upgrade_bulletshredimbue": {
+  "name": "Tenun Balistik",
+  "desc": "Mengisi skill dengan peningkatan <span class=\"highlight\">jarak</span>. Memberikan damage dengan skill yang memberimu peningkatan <span class=\"highlight\">damage senjata</span> per <span class=\"highlight\">serangan hero unik</span>. Efek berkurang untuk non-hero.",
+  "labels": {
+   "AbilityDuration": {
+    "label": "Durasi",
+    "postfix": " dtk.",
+    "postvalue": "Durasi"
+   },
+   "TechRangeMultiplier": {
+    "label": "Jangkauan Skill",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Jangkauan Skill"
+   },
+   "TechRadiusMultiplier": {
+    "label": "Radius",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Radius"
+   },
+   "WeaponPowerPerStack": {
+    "label": "Damage Senjata per Akumulasi",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata per Akumulasi"
+   },
+   "WeaponPowerPerStackNonHero": {
+    "label": "Damage Senjata Non-Hero",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata Non-Hero"
+   },
+   "NonHeroStackLimit": {
+    "label": "Batas Akumulasi Non-Hero",
+    "postvalue": "Batas Akumulasi Non-Hero"
+   }
+  }
+ },
+ "upgrade_rechargingbullets": {
+  "name": "Pengisian Kilat",
+  "desc": "Memberikan {g:citadel_inline_attribute:'WeaponDamage'} yang signifikan akan memberikan isi ulang untuk <span class=\"highlight\">setiap skill-mu yang diisi daya</span>.",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "Cooldown",
+    "postfix": " dtk.",
+    "postvalue": "Cooldown"
+   },
+   "BonusClipSizePercent": {
+    "label": "Amunisi Maks.",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Amunisi Maks."
+   },
+   "BaseAttackDamagePercent": {
+    "label": "Damage Senjata",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "Damage Senjata"
+   },
+   "DamageThreshold": {
+    "label": "Batas Damage",
+    "postvalue": "Batas Damage"
+   },
+   "DamageWindow": {
+    "label": "Rentang Waktu",
+    "postfix": " dtk.",
+    "postvalue": "Rentang Waktu"
+   }
+  }
+ },
+ "upgrade_goose_egg": {
+  "name": "Telur Angsa Emas",
+  "desc": "Menggunakan telur untuk mendapatkan <span class=\"highlight\">jiwa</span> dan <span class=\"highlight\">buff permanen</span>.<br><br>Semakin lama kamu memegang telur tersebut, semakin berharga nilainya.<br><br><span class=\"diminish\">Dapatkan satu buff permanen untuk setiap {s:BonusBuffsPerGold} Jiwa yang telah kamu kumpulkan saat kamu menggunakannya.",
+  "labels": {
+   "AbilityChannelTime": {
+    "label": "Durasi Skill",
+    "postfix": " dtk.",
+    "postvalue": "Durasi Skill"
+   },
+   "BonusGoldPerMinute": {
+    "postvalue": "Nilai Jiwa per Menit"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "Penalti Damage",
+    "postfix": "%",
+    "postvalue": "Penalti Damage"
+   },
+   "BonusSprintSpeed": {
+    "label": "Kecepatan Sprint",
+    "prefix": "{s:sign}",
+    "postfix": " m/dtk.",
+    "postvalue": "Kecepatan Sprint"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "Pemulihan Saat Tidak Bertarung",
+    "prefix": "{s:sign}",
+    "postvalue": "Pemulihan Saat Tidak Bertarung"
+   }
+  }
+ }
+}

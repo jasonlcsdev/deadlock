@@ -1,0 +1,6330 @@
+{
+ "upgrade_clip_size": {
+  "name": "扩容弹匣",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "最大弹药量",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "最大弹药量"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   }
+  }
+ },
+ "upgrade_non_player_bonus": {
+  "name": "猎怪弹",
+  "labels": {
+   "NonPlayerBonusWeaponPower": {
+    "label": "对非英雄角色的武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "对非英雄角色的武器伤害"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   },
+   "NonPlayerBulletResist": {
+    "label": "对非英雄角色的子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "对非英雄角色的子弹抗性"
+   }
+  }
+ },
+ "upgrade_non_player_bonus_sacrifice": {
+  "name": "特异供奉",
+  "desc": "消除目标敌方非玩家角色，获得<span class=\"highlight\">{s:BonusSoulsPct}%额外魂魄</span>，并赋予强大持久的增益。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "对非英雄角色的武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "对非英雄角色的武器伤害"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   },
+   "NonPlayerBulletResist": {
+    "label": "对非英雄角色的子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "对非英雄角色的子弹抗性"
+   },
+   "BonusSoulsPct": {
+    "label": "额外魂魄",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "额外魂魄"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "BonusAbilityCharges": {
+    "label": "额外技能充能数",
+    "prefix": "{s:sign}",
+    "postvalue": "额外技能充能数"
+   },
+   "TechRangeMultiplier": {
+    "label": "技能距离",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能距离"
+   },
+   "TechRadiusMultiplier": {
+    "label": "半径",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "半径"
+   }
+  }
+ },
+ "upgrade_chain_lightning": {
+  "name": "特斯拉弹",
+  "desc": "子弹有几率会<span class=\"highlight\">电击</span>目标。<span class=\"highlight\">电击</span>会跳到附近的敌人身上。",
+  "labels": {
+   "ProcCooldown": {
+    "label": "最大频率",
+    "postfix": "秒",
+    "postvalue": "最大频率"
+   },
+   "DamagePerChain": {
+    "label": "电击伤害",
+    "postvalue": "电击伤害"
+   },
+   "BonusPerChain": {
+    "label": "跳跃时伤害",
+    "postvalue": "跳跃时伤害"
+   },
+   "ChainRadius": {
+    "label": "跳跃半径",
+    "postfix": "米",
+    "postvalue": "跳跃半径"
+   },
+   "ProcChance": {
+    "label": "触发几率",
+    "postfix": "%",
+    "postvalue": "触发几率"
+   },
+   "ChainCount": {
+    "label": "最大跳跃数",
+    "postvalue": "最大跳跃数"
+   }
+  }
+ },
+ "upgrade_capacitor": {
+  "name": "积雷电容",
+  "desc": "发射一个投射物，造成<span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}伤害</span>，并施加会随时间逐渐失效的强力减速效果，<span class=\"highlight\">阻止耐力的使用</span>并<span class=\"highlight\">沉默</span>他们的<span class=\"highlight\">位移类物品和技能</span>。",
+  "sections": {
+   "upgrade_chain_lightning_desc": "子弹有几率会<span class=\"highlight\">电击</span>目标。<span class=\"highlight\">电击</span>会跳到附近的敌人身上。",
+   "upgrade_capacitor_desc": "发射一个投射物，造成<span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}伤害</span>，并施加会随时间逐渐失效的强力减速效果，<span class=\"highlight\">阻止耐力的使用</span>并<span class=\"highlight\">沉默</span>他们的<span class=\"highlight\">位移类物品和技能</span>。"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "ProcCooldown": {
+    "label": "最大频率",
+    "postfix": "秒",
+    "postvalue": "最大频率"
+   },
+   "DamagePerChain": {
+    "label": "电击伤害",
+    "postvalue": "电击伤害"
+   },
+   "BonusPerChain": {
+    "label": "跳跃时伤害",
+    "postvalue": "跳跃时伤害"
+   },
+   "ChainRadius": {
+    "label": "跳跃半径",
+    "postfix": "米",
+    "postvalue": "跳跃半径"
+   },
+   "ProcChance": {
+    "label": "触发几率",
+    "postfix": "%",
+    "postvalue": "触发几率"
+   },
+   "ChainCount": {
+    "label": "最大跳跃数",
+    "postvalue": "最大跳跃数"
+   },
+   "Damage": {
+    "label": "伤害",
+    "postvalue": "伤害"
+   },
+   "MaxSlowPercent": {
+    "label": "最大移动速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "最大移动速度"
+   },
+   "SlowDuration": {
+    "label": "减速持续时间",
+    "postfix": "秒",
+    "postvalue": "减速持续时间"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   }
+  }
+ },
+ "upgrade_hollow_point_rounds": {
+  "name": "空尖弹",
+  "desc": "当生命值高于<span class=\"highlight\">{s:LifeThreshold}%</span>时，造成额外的<span class=\"highlight\">武器伤害</span>，并且子弹会降低敌人的<span class=\"highlight\">子弹抗性</span>。",
+  "labels": {
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "BulletArmorReduction": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "DebuffDuration": {
+    "label": "减益持续时间",
+    "postfix": "秒",
+    "postvalue": "减益持续时间"
+   }
+  }
+ },
+ "upgrade_pristine_emblem": {
+  "name": "先发强袭",
+  "desc": "攻击会对<span class=\"highlight\">生命值高于{s:EnemyLifeThreshold}%的敌人</span>造成额外的<span class=\"highlight\">武器伤害</span>。",
+  "labels": {
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "EnemyLifeThreshold": {
+    "postfix": "%"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "子弹速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹速度"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "BaseAttackDamagePercentBonus": {
+    "label": "武器伤害",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   }
+  }
+ },
+ "upgrade_high_velocity_mag": {
+  "name": "高速弹",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "子弹速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹速度"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   }
+  }
+ },
+ "upgrade_lifestrike_gauntlets": {
+  "name": "近战疗法",
+  "desc": "下一次<span class=\"highlight\">近战</span>攻击会<span class=\"highlight\">对自身进行治疗</span>。<span class=\"diminish\"><br><br>如果是对非英雄造成伤害，则治疗量为原本的{s:NonHeroHealPct}%。<br>近战轻击命中后的冷却时间为{s:LightMeleeCooldownMult}倍。</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "近战伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近战伤害"
+   },
+   "LifestrikeHeal": {
+    "label": "近战命中时获得的治疗",
+    "postvalue": "近战命中时获得的治疗"
+   }
+  }
+ },
+ "upgrade_melee_rebuttal": {
+  "name": "对等还击",
+  "desc": "成功<span class=\"highlight\">格挡</span>敌方英雄时，以被格挡的伤害量<span class=\"highlight\">治疗</span>自己并将相同伤害量反弹给该英雄，此外暂时提高<span class=\"highlight\">伤害</span>。",
+  "labels": {
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "ParryCooldownReduction": {
+    "label": "格挡冷却",
+    "prefix": "-",
+    "postfix": "秒",
+    "postvalue": "格挡冷却"
+   },
+   "BuffDuration": {
+    "label": "增益持续时间",
+    "postfix": "秒",
+    "postvalue": "增益持续时间"
+   },
+   "BonusDamagePercent": {
+    "label": "额外伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "额外伤害"
+   },
+   "ParrySuccessHealPercentage": {
+    "label": "转化为治疗的格挡伤害量",
+    "postfix": "%",
+    "postvalue": "转化为治疗的格挡伤害量"
+   },
+   "MeleeResistPercent": {
+    "label": "近战抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近战抗性"
+   }
+  }
+ },
+ "upgrade_counterspell": {
+  "name": "法术反制",
+  "desc": "下一次格挡将<span class=\"highlight\">保护自身不受敌方技能和物品带来的伤害和效果</span>。成功进行法术格挡将获得{g:citadel_inline_attribute:'Heal'}、{g:citadel_inline_attribute:'MoveSpeed'}和{g:citadel_inline_attribute:'Spirit'}。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "SpiritPower": {
+    "label": "元灵力量",
+    "prefix": "+",
+    "postvalue": "元灵力量"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "BuffDuration": {
+    "label": "增益持续时间",
+    "postfix": "秒",
+    "postvalue": "增益持续时间"
+   },
+   "SpellParryDuration": {
+    "label": "法术格挡持续时间",
+    "postfix": "秒",
+    "postvalue": "法术格挡持续时间"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "SpiritPowerInnate": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "HealOnSuccess": {
+    "label": "治疗量",
+    "postvalue": "治疗量"
+   }
+  }
+ },
+ "upgrade_weighted_shots": {
+  "name": "重压射击",
+  "desc": "子弹的累积效果会导致敌人<span class=\"highlight\">移动减速</span>。",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "StatusResistancePercent": {
+    "label": "减益抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "减益抗性"
+   },
+   "StaminaCooldownReduction": {
+    "label": "耐力恢复",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "耐力恢复"
+   },
+   "SlowPercent": {
+    "label": "移动速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移动速度"
+   },
+   "GroundDashReductionPercent": {
+    "label": "冲刺距离",
+    "postfix": "%",
+    "postvalue": "冲刺距离"
+   },
+   "SlowDuration": {
+    "label": "减速持续时间",
+    "postfix": "秒",
+    "postvalue": "减速持续时间"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   }
+  }
+ },
+ "upgrade_close_range": {
+  "name": "近身决斗",
+  "desc": "当和目标<span class=\"highlight\">近距离</span>作战时，造成额外的<span class=\"highlight\">武器伤害</span>。",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "近程",
+    "postfix": "米",
+    "postvalue": "近程"
+   },
+   "MeleeResistPercent": {
+    "label": "近战抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近战抗性"
+   }
+  }
+ },
+ "upgrade_long_range": {
+  "name": "远击威力",
+  "desc": "当和目标距离<span class=\"highlight\">大于某最低距离</span>时，造成额外的<span class=\"highlight\">武器伤害</span>。",
+  "labels": {
+   "LongRangeBonusWeaponPower": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "最小距离",
+    "postfix": "米",
+    "postvalue": "最小距离"
+   },
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   },
+   "BonusAttackRangePercent": {
+    "label": "武器衰减距离",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器衰减距离"
+   }
+  }
+ },
+ "upgrade_slowing_bullets": {
+  "name": "减速弹",
+  "desc": "子弹的累积效果会导致敌人<span class=\"highlight\">移动减速</span>。",
+  "labels": {
+   "SlowPercent": {
+    "label": "移动速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移动速度"
+   },
+   "GroundDashReductionPercent": {
+    "label": "冲刺距离",
+    "postfix": "%",
+    "postvalue": "冲刺距离"
+   },
+   "SlowDuration": {
+    "label": "减速持续时间",
+    "postfix": "秒",
+    "postvalue": "减速持续时间"
+   }
+  }
+ },
+ "upgrade_inhibitor": {
+  "name": "抑制术",
+  "desc": "子弹的累积效果可减少目标<span class=\"highlight\">输出的伤害</span>并造成<span class=\"highlight\">治疗减少</span>。",
+  "labels": {
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "DebuffDuration": {
+    "label": "减益持续时间",
+    "postfix": "秒",
+    "postvalue": "减益持续时间"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "伤害损失",
+    "postfix": "%",
+    "postvalue": "伤害损失"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "受疗量",
+    "postfix": "%",
+    "postvalue": "受疗量"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "受疗量",
+    "postfix": "%",
+    "postvalue": "受疗量"
+   }
+  }
+ },
+ "upgrade_tech_defense_shredders": {
+  "name": "碎灵子弹",
+  "desc": "子弹会施加一个减益效果，降低目标的<span class=\"highlight\">元灵抗性</span>，并让自身和友军可以对其进行<span class=\"highlight\">元灵吸取生命</span>。",
+  "labels": {
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "DebuffDuration": {
+    "label": "减益持续时间",
+    "postfix": "秒",
+    "postvalue": "减益持续时间"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "元灵吸取生命",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵吸取生命"
+   }
+  }
+ },
+ "upgrade_dps_aura": {
+  "name": "英雄光环",
+  "desc": "为附近的友方单位提供<span class=\"highlight\">子弹抗性</span>。",
+  "sections": {
+   "upgrade_dps_aura_desc": "为附近的友方单位提供<span class=\"highlight\">子弹抗性</span>。",
+   "upgrade_dps_aura_active_desc": "为自身和附近的友军提供<span class=\"highlight\">{g:citadel_inline_attribute:'MoveSpeed'}</span>和<span class=\"highlight\">{g:citadel_inline_attribute:'FireRate'}</span>。<span class=\"highlight\">小兵</span>获得的值翻倍。"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "Radius": {
+    "label": "半径",
+    "postfix": "米",
+    "postvalue": "半径"
+   },
+   "ActiveRadius": {
+    "label": "激活半径",
+    "postfix": "米",
+    "postvalue": "激活半径"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   }
+  }
+ },
+ "upgrade_targeted_silence": {
+  "name": "沉默之潮",
+  "desc": "发射一波不断扩大的投射物，使敌人<span class=\"highlight\">沉默</span>短暂时间并受到冲击伤害。<br><br><span class=\"diminish\">沉默不会打断正在施法的技能。</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "Damage": {
+    "label": "伤害",
+    "postvalue": "伤害"
+   }
+  }
+ },
+ "upgrade_proc_silence": {
+  "name": "沉默子弹",
+  "desc": "子弹的累积效果会导致目标<span class=\"highlight\">沉默</span>。沉默结束后，目标将在<span class=\"highlight\">{s:ImmunityDuration}秒</span>内对累积效果免疫。",
+  "sections": {
+   "upgrade_proc_silence_debuff_desc": "子弹会减少目标<span class=\"highlight\">输出的元灵伤害</span>。",
+   "upgrade_proc_silence_desc": "子弹的累积效果会导致目标<span class=\"highlight\">沉默</span>。沉默结束后，目标将在<span class=\"highlight\">{s:ImmunityDuration}秒</span>内对累积效果免疫。"
+  },
+  "labels": {
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "TechDamageReduction": {
+    "label": "元灵伤害降低",
+    "postfix": "%",
+    "postvalue": "元灵伤害降低"
+   },
+   "SilenceDuration": {
+    "label": "沉默持续时间",
+    "postfix": "秒",
+    "postvalue": "沉默持续时间"
+   },
+   "DebuffDuration": {
+    "label": "减益持续时间",
+    "postfix": "秒",
+    "postvalue": "减益持续时间"
+   },
+   "ImmunityDuration": {
+    "label": "免疫持续时间",
+    "postfix": "秒",
+    "postvalue": "免疫持续时间"
+   }
+  }
+ },
+ "upgrade_berserker": {
+  "name": "狂战士",
+  "desc": "受到持续伤害时，<span class=\"highlight\">武器伤害</span>会增加。",
+  "labels": {
+   "DamageDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "DamageToStack": {
+    "label": "受到伤害转化成层数",
+    "postvalue": "受到伤害转化成层数"
+   },
+   "WeaponPowerPerStack": {
+    "label": "每层叠加的武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "每层叠加的武器伤害"
+   },
+   "MaxStacks": {
+    "label": "最大叠加层数",
+    "postvalue": "最大叠加层数"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   }
+  }
+ },
+ "upgrade_fervor": {
+  "name": "狂乱",
+  "desc": "当生命值<span class=\"highlight\">低于{s:LowHealthThreshold}%时</span>将在一段时间内获得属性加成，并且身上已有的减益效果将会减弱。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "LowHealthThreshold": {
+    "label": "生命临界值",
+    "postfix": "%",
+    "postvalue": "生命临界值"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "BulletLifestealPercent": {
+    "label": "子弹吸取生命",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹吸取生命"
+   },
+   "FervorMovespeed": {
+    "label": "移动速度",
+    "postfix": "米/秒",
+    "postvalue": "移动速度"
+   },
+   "FervorFireRate": {
+    "label": "射速",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "FervorStatusResistancePercent": {
+    "label": "减益抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "减益抗性"
+   }
+  }
+ },
+ "upgrade_siphon_bullets": {
+  "name": "虹吸弹",
+  "desc": "你的子弹会暂时从敌人身上<span class=\"highlight\">吸取一定量的最高生命值</span>。当减益消失时，敌人会恢复被吸取的生命值。",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "MaxStacks": {
+    "label": "最大叠加层数",
+    "postvalue": "最大叠加层数"
+   },
+   "StealDuration": {
+    "label": "吸取持续时间",
+    "postfix": "秒",
+    "postvalue": "吸取持续时间"
+   },
+   "ProcCooldown": {
+    "label": "最大频率",
+    "postfix": "秒",
+    "postvalue": "最大频率"
+   },
+   "HealthStealPctHero": {
+    "label": "最大生命值吸取",
+    "postfix": "%",
+    "postvalue": "最大生命值吸取"
+   }
+  }
+ },
+ "upgrade_headshot_booster": {
+  "name": "头弹奖励",
+  "desc": "下一次命中敌方英雄<span class=\"highlight\">头部</span>会造成{g:citadel_inline_attribute:'BonusWeaponDamage'}。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "HeadShotBonusDamage": {
+    "label": "头弹额外伤害",
+    "prefix": "{s:sign}",
+    "postvalue": "头弹额外伤害"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "ProcChance": {
+    "label": "触发几率",
+    "postfix": "%",
+    "postvalue": "触发几率"
+   }
+  }
+ },
+ "upgrade_headshot_booster2": {
+  "name": "头弹弱防",
+  "desc": "命中<span class=\"highlight\">头部</span>会降低其<span class=\"highlight\">子弹抗性</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "BulletResistReduction": {
+    "label": "子弹抗性",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "DebuffDuration": {
+    "label": "减益持续时间",
+    "postfix": "秒",
+    "postvalue": "减益持续时间"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_sharpshooter": {
+  "name": "弹无虚发",
+  "desc": "当和目标距离<span class=\"highlight\">大于某最低距离</span>时，造成额外的<span class=\"highlight\">武器伤害</span>。",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "LongRangeBonusWeaponPower": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "LongRangeBonusWeaponPowerMinRange": {
+    "label": "最小距离",
+    "postfix": "米",
+    "postvalue": "最小距离"
+   },
+   "BonusAttackRangePercent": {
+    "label": "武器衰减距离",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器衰减距离"
+   },
+   "BonusZoomPercent": {
+    "label": "武器放大",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器放大"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "子弹速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹速度"
+   }
+  }
+ },
+ "upgrade_headhunter": {
+  "name": "猎头",
+  "desc": "下一次命中敌方英雄<span class=\"highlight\">头部</span>会造成{g:citadel_inline_attribute:'BonusWeaponDamage'}，{g:citadel_inline_attribute:'Heal'}自身，并暂时获得{g:citadel_inline_attribute:'BonusMoveSpeed'}。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "HeadShotBonusDamage": {
+    "label": "头弹额外伤害",
+    "prefix": "{s:sign}",
+    "postvalue": "头弹额外伤害"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "HealPercentPerHeadshot": {
+    "label": "每次头弹治疗量",
+    "postfix": "%",
+    "postvalue": "每次头弹治疗量"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "加速持续时间",
+    "postfix": "秒",
+    "postvalue": "加速持续时间"
+   },
+   "ProcChance": {
+    "label": "触发几率",
+    "postfix": "%",
+    "postvalue": "触发几率"
+   }
+  }
+ },
+ "upgrade_spellslinger_headshots": {
+  "name": "元灵撕裂",
+  "desc": "子弹会施加一个减益效果，降低目标的<span class=\"highlight\">元灵抗性</span>，并让自身和友军可以对其进行<span class=\"highlight\">元灵吸取生命</span>。",
+  "sections": {
+   "upgrade_spellslinger_headshots_part1_desc": "子弹会施加一个减益效果，降低目标的<span class=\"highlight\">元灵抗性</span>，并让自身和友军可以对其进行<span class=\"highlight\">元灵吸取生命</span>。",
+   "upgrade_spellslinger_headshots_part2_desc": "命中目标<span class=\"highlight\">头部</span>会进一步降低其<span class=\"highlight\">元灵抗性</span>"
+  },
+  "labels": {
+   "ProcCooldown": {
+    "label": "最大频率",
+    "postfix": "秒",
+    "postvalue": "最大频率"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "MaxStacks": {
+    "label": "最大叠加层数",
+    "postvalue": "最大叠加层数"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "元灵吸取生命",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵吸取生命"
+   },
+   "MagicResistReduction": {
+    "label": "头弹的元灵抗性",
+    "postfix": "%",
+    "postvalue": "命中头部的元灵抗性"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "DebuffDuration": {
+    "label": "减益持续时间",
+    "postfix": "秒",
+    "postvalue": "减益持续时间"
+   }
+  }
+ },
+ "upgrade_banshee_slugs": {
+  "name": "头弹破防",
+  "desc": "命中<span class=\"highlight\">头部</span>会减少其<span class=\"highlight\">子弹，元灵抗性和受疗量</span>。",
+  "labels": {
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "BulletResistReduction": {
+    "label": "子弹抗性",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "MagicResistReduction": {
+    "label": "元灵抗性",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "受疗量",
+    "postfix": "%",
+    "postvalue": "受疗量"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "受疗量",
+    "postfix": "%",
+    "postvalue": "受疗量"
+   },
+   "DebuffDuration": {
+    "label": "减益持续时间",
+    "postfix": "秒",
+    "postvalue": "减益持续时间"
+   }
+  }
+ },
+ "upgrade_crackshot": {
+  "name": "秘术射击",
+  "desc": "下一颗子弹将造成额外{g:citadel_inline_attribute:'SpiritDamage'}。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "Radius": {
+    "label": "半径",
+    "postfix": "米",
+    "postvalue": "半径"
+   },
+   "ProcChance": {
+    "label": "触发几率",
+    "postfix": "%",
+    "postvalue": "触发几率"
+   },
+   "ProcCooldown": {
+    "label": "最大频率",
+    "postfix": "秒",
+    "postvalue": "最大频率"
+   },
+   "ProcBonusMagicDamage": {
+    "label": "元灵伤害",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵伤害"
+   },
+   "SpiritPower": {
+    "label": "元灵力量",
+    "prefix": "+",
+    "postvalue": "元灵力量"
+   }
+  }
+ },
+ "upgrade_critshot": {
+  "name": "幸运一击",
+  "desc": "子弹有机会被强化，使其在击中目标时造成<span class=\"highlight\">额外武器伤害</span>。<br><span class=\"diminish\">额外伤害无法造成强击。</span>",
+  "labels": {
+   "Radius": {
+    "label": "半径",
+    "postfix": "米",
+    "postvalue": "半径"
+   },
+   "ProcChance": {
+    "label": "触发几率",
+    "postfix": "%",
+    "postvalue": "触发几率"
+   },
+   "CritDamagePercent": {
+    "label": "额外武器伤害",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "额外武器伤害"
+   },
+   "BonusClipSizePercent": {
+    "label": "最大弹药量",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "最大弹药量"
+   }
+  }
+ },
+ "upgrade_close_quarter_combat": {
+  "name": "近身猛击",
+  "desc": "与目标<span class=\"highlight\">近距离</span>交战时，<span class=\"highlight\">武器伤害</span>增加，并且子弹会施加<span class=\"highlight\">移动减速</span>效果。",
+  "labels": {
+   "CloseRangeBonusWeaponPower": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "SlowPercent": {
+    "label": "移动速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移动速度"
+   },
+   "SlowDuration": {
+    "label": "减速持续时间",
+    "postfix": "秒",
+    "postvalue": "减速持续时间"
+   },
+   "CloseRangeBonusDamageRange": {
+    "label": "近程",
+    "postfix": "米",
+    "postvalue": "近程"
+   },
+   "MeleeResistPercent": {
+    "label": "近战抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近战抗性"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_toxic_bullets": {
+  "name": "毒弹",
+  "desc": "子弹的累积效果会导致敌人<span class=\"highlight\">流失生命</span>，令其在一段时间内损失<span class=\"highlight\">最大生命值</span>的一定<span class=\"highlight\">百分比</span>。同时对流失生命的目标施加减少<span class=\"highlight\">受疗量</span>效果。",
+  "labels": {
+   "DotHealthPercent": {
+    "label": "流失生命伤害",
+    "postfix": "%每秒伤害",
+    "postvalue": "流失生命伤害"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "受疗量",
+    "postfix": "%",
+    "postvalue": "受疗量"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "受疗量",
+    "postfix": "%",
+    "postvalue": "受疗量"
+   }
+  }
+ },
+ "upgrade_ricochet": {
+  "name": "跳弹射击",
+  "desc": "子弹会<span class=\"highlight\">反弹</span>到目标附近的敌人身上，<span class=\"highlight\">施加所有子弹特效</span>并<span class=\"highlight\">按原始伤害的一定百分比施加伤害</span>。",
+  "labels": {
+   "RicochetDamagePercent": {
+    "label": "反弹伤害",
+    "postfix": "%",
+    "postvalue": "反弹伤害"
+   },
+   "RicochetRadius": {
+    "label": "反弹范围",
+    "postfix": "米",
+    "postvalue": "反弹范围"
+   },
+   "RicochetTargets": {
+    "label": "反弹目标数",
+    "postvalue": "反弹目标数"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   }
+  }
+ },
+ "upgrade_health": {
+  "name": "额外生命",
+  "labels": {
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_vampire": {
+  "name": "子弹回复",
+  "labels": {
+   "BulletLifestealPercent": {
+    "label": "子弹吸取生命",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹吸取生命"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   }
+  }
+ },
+ "upgrade_debuff_reducer": {
+  "name": "减益缩短",
+  "desc": "减少对自身施加的所有减益效果的<span class=\"highlight\">持续时间</span>。",
+  "labels": {
+   "StatusResistancePercent": {
+    "label": "减益抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "减益抗性"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_reduce_debuff_duration": {
+  "name": "驱散魔法",
+  "desc": "<span class=\"highlight\">清除当前对自身施加的所有非终极技能减益效果</span>。如果有效果被移除，那么<span class=\"highlight\">会得到治疗</span>并获得<span class=\"highlight\">移动速度加成</span>。<br>在<span class=\"diminish\">眩晕或睡眠</span>状态下无法使用。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "BuffDuration": {
+    "label": "增益持续时间",
+    "postfix": "秒",
+    "postvalue": "增益持续时间"
+   },
+   "HealOnActivate": {
+    "label": "治疗量",
+    "postvalue": "治疗量"
+   }
+  }
+ },
+ "upgrade_tech_purge": {
+  "name": "元灵护体",
+  "desc": "生命值低于<span class=\"highlight\">{s:HealthThreshold}%时</span>，获得额外元灵抗性。",
+  "labels": {
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   }
+  }
+ },
+ "upgrade_improved_bullet_armor": {
+  "name": "子弹坚甲",
+  "desc": "生命值低于<span class=\"highlight\">{s:HealthThreshold}%</span>时，获得额外<span class=\"highlight\">子弹抗性</span>。",
+  "labels": {
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   }
+  }
+ },
+ "upgrade_metal_skin": {
+  "name": "铜皮铁骨",
+  "desc": "获得<span class=\"highlight\">对子弹的免疫</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "ActiveMoveSpeedPenalty": {
+    "label": "道具使用移动速度损失",
+    "postfix": "米",
+    "postvalue": "道具使用移动速度损失"
+   },
+   "GroundDashReductionPercent": {
+    "label": "冲刺距离",
+    "postfix": "%",
+    "postvalue": "冲刺距离"
+   },
+   "GravityScale": {
+    "label": "重力比例",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "重力比例"
+   }
+  }
+ },
+ "upgrade_healing_booster": {
+  "name": "治疗强化",
+  "desc": "使你的<span class=\"highlight\">治疗效果</span>提升。",
+  "labels": {
+   "HealAmpCastPercent": {
+    "label": "治疗量",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "治疗量"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   }
+  }
+ },
+ "upgrade_chonky": {
+  "name": "坚毅之心",
+  "desc": "在一段时间内未受到伤害后，获得生命恢复。",
+  "sections": {
+   "upgrade_chonky_desc": "在一段时间内未受到伤害后，获得生命恢复。",
+   "upgrade_chonky_high_health_passive_desc": "生命值高于<span class=\"highlight\">{s:HealthThreshold}%</span>时将获得额外的<span class=\"highlight\">移动速度</span>。"
+  },
+  "labels": {
+   "RestoreDelay": {
+    "label": "恢复延迟",
+    "prefix": "{s:sign}",
+    "postfix": " 秒",
+    "postvalue": "恢复延迟"
+   },
+   "HealLifePercentOutOfCombat": {
+    "label": "最大生命值恢复",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "最大生命值恢复"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_damage_recycler": {
+  "name": "赤蟥",
+  "desc": "降低敌人施加的<span class=\"highlight\">治疗减少</span>效果。",
+  "labels": {
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "元灵吸取生命",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵吸取生命"
+   },
+   "BulletLifestealPercent": {
+    "label": "子弹吸取生命",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹吸取生命"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_sprint_booster": {
+  "name": "疾跑靴",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   }
+  }
+ },
+ "upgrade_trophy_collector": {
+  "name": "寻猎季节",
+  "desc": "<span class=\"highlight\">助攻或击败</span>时获得额外<span class=\"highlight\">疾跑</span>、<span class=\"highlight\">技能有效范围</span>和<span class=\"highlight\">被动魂魄生成</span>。此效果可叠加，被击倒不会导致失效。",
+  "labels": {
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   },
+   "StackingBonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   },
+   "StackingTechRangeMultiplier": {
+    "label": "技能距离",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能距离"
+   },
+   "StackingGoldPerMinute": {
+    "label": "每分钟收集的魂魄",
+    "postvalue": "每分钟收集魂魄"
+   },
+   "MaxStacks": {
+    "label": "最大叠加层数",
+    "postvalue": "最大叠加层数"
+   },
+   "NonPlayerBonusWeaponPower": {
+    "label": "对非英雄角色的武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "对非英雄角色的武器伤害"
+   }
+  }
+ },
+ "upgrade_cardio_calibrator": {
+  "name": "疾速不怠",
+  "desc": "减少敌方<span class=\"highlight\">移动速度</span>损失效果。",
+  "labels": {
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "SlowResistancePercent": {
+    "label": "减速抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "减速抗性"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   }
+  }
+ },
+ "upgrade_superior_stamina": {
+  "name": "跑酷大师",
+  "desc": "在落地前允许额外使用一次<span class=\"highlight\">空中跳跃</span>或<span class=\"highlight\">空中冲刺</span>。",
+  "labels": {
+   "Stamina": {
+    "label": "耐力",
+    "prefix": "{s:sign}",
+    "postvalue": "耐力"
+   },
+   "StaminaCooldownReduction": {
+    "label": "耐力恢复",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "耐力恢复"
+   },
+   "AirMoveIncreasePercent": {
+    "label": "空中跳跃/冲刺距离",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "空中跳跃/冲刺距离"
+   }
+  }
+ },
+ "upgrade_rapid_rounds": {
+  "name": "快手连发",
+  "labels": {
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   }
+  }
+ },
+ "upgrade_improved_stamina": {
+  "name": "耐力补给",
+  "labels": {
+   "Stamina": {
+    "label": "耐力",
+    "prefix": "{s:sign}",
+    "postvalue": "耐力"
+   },
+   "StaminaCooldownReduction": {
+    "label": "耐力恢复",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "耐力恢复"
+   }
+  }
+ },
+ "upgrade_bullet_armor_reduction_aura": {
+  "name": "猎人光环",
+  "desc": "降低附近敌人的<span class=\"highlight\">子弹抗性和射速</span>。若附近只有一名敌方英雄，则此<span class=\"highlight\">效果将为原本的两倍</span>。",
+  "labels": {
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "Radius": {
+    "label": "半径",
+    "postfix": "米",
+    "postvalue": "半径"
+   },
+   "BulletArmorReduction": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "FireRateSlow": {
+    "label": "射速",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   }
+  }
+ },
+ "upgrade_grit": {
+  "name": "刚毅",
+  "desc": "短时间内获得<span class=\"highlight\">屏障</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "CombatBarrier": {
+    "label": "屏障",
+    "postvalue": "屏障"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   },
+   "BarrierDuration": {
+    "label": "屏障持续时间",
+    "postfix": "秒",
+    "postvalue": "屏障持续时间"
+   }
+  }
+ },
+ "upgrade_weapon_shielding": {
+  "name": "武器防护",
+  "desc": "短时间内受到敌方英雄的高额{g:citadel_inline_attribute:'WeaponDamage'}时将获得<span class=\"highlight\">屏障</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "DamageWindow": {
+    "label": "时间范围",
+    "postfix": "秒",
+    "postvalue": "时间范围"
+   },
+   "DamageThreshold": {
+    "label": "伤害临界值",
+    "postvalue": "伤害临界值"
+   },
+   "CombatBarrier": {
+    "label": "屏障",
+    "postvalue": "屏障"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   },
+   "BarrierDuration": {
+    "label": "屏障持续时间",
+    "postfix": "秒",
+    "postvalue": "屏障持续时间"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   }
+  }
+ },
+ "upgrade_spirit_bubble": {
+  "name": "元灵防护",
+  "desc": "短时间内受到敌方英雄的高额{g:citadel_inline_attribute:'SpiritDamage'}时将获得<span class=\"highlight\">屏障</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "DamageWindow": {
+    "label": "时间范围",
+    "postfix": "秒",
+    "postvalue": "时间范围"
+   },
+   "DamageThreshold": {
+    "label": "伤害临界值",
+    "postvalue": "伤害临界值"
+   },
+   "CombatBarrier": {
+    "label": "屏障",
+    "postvalue": "屏障"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   },
+   "BarrierDuration": {
+    "label": "屏障持续时间",
+    "postfix": "秒",
+    "postvalue": "屏障持续时间"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   }
+  }
+ },
+ "upgrade_regenerating_bullet_shield": {
+  "name": "战斗背心",
+  "desc": "生命值<span class=\"highlight\">高于{s:LifeThreshold}%</span>时获得<span class=\"highlight\">{g:citadel_inline_attribute:'WeaponDamage'}</span>和<span class=\"highlight\">{g:citadel_inline_attribute:'BonusFireRate'}</span>。",
+  "labels": {
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   }
+  }
+ },
+ "upgrade_magic_shield": {
+  "name": "附魔师纹章",
+  "desc": "生命值<span class=\"highlight\">高于{s:LifeThreshold}%</span>时获得额外<span class=\"highlight\">{g:citadel_inline_attribute:'Spirit'}</span>和<span class=\"highlight\">冷却时间减少</span>。",
+  "labels": {
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   },
+   "LifeThreshold": {
+    "postfix": "%"
+   },
+   "CooldownReduction": {
+    "label": "技能冷却时间减少",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能冷却时间减少"
+   }
+  }
+ },
+ "upgrade_improved_spirit": {
+  "name": "灵力扩增",
+  "labels": {
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   }
+  }
+ },
+ "upgrade_mystic_regeneration": {
+  "name": "秘术愈疗",
+  "desc": "对敌方英雄造成{g:citadel_inline_attribute:'SpiritDamage'}将使自身获得额外{g:citadel_inline_attribute:'Regen'}。对不同英雄造成伤害时效果可以叠加。",
+  "labels": {
+   "Regeneration": {
+    "label": "恢复",
+    "postfix": "生命/秒",
+    "postvalue": "恢复"
+   },
+   "RegenerationDuration": {
+    "label": "恢复持续时间",
+    "postfix": "秒",
+    "postvalue": "恢复持续时间"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_soaring_spirit": {
+  "name": "灵力高涨",
+  "labels": {
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   }
+  }
+ },
+ "upgrade_tech_overflow": {
+  "name": "元灵漫溢",
+  "desc": "通过向英雄射击<span class=\"highlight\">充能</span>，获得额外的<span class=\"highlight\">射速</span>，<span class=\"highlight\">元灵力量</span>和<span class=\"highlight\">元灵吸取生命</span>。",
+  "labels": {
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "元灵吸取生命",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵吸取生命"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "BonusSpirit": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "BonusSpiritLifesteal": {
+    "label": "元灵吸取生命",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵吸取生命"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "技能持续时间",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能持续时间"
+   }
+  }
+ },
+ "upgrade_return_fire": {
+  "name": "回应射击",
+  "desc": "自动<span class=\"highlight\">射出一发子弹</span>，目标是任何使用技能或武器对你造成伤害的攻击者。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "BulletDamageReflectedPct": {
+    "label": "子弹伤害反弹",
+    "postfix": "%",
+    "postvalue": "子弹伤害反弹"
+   },
+   "SpiritDamageReflectedPct": {
+    "label": "元灵伤害反弹",
+    "postfix": "%",
+    "postvalue": "元灵伤害反弹"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   }
+  }
+ },
+ "upgrade_tech_range": {
+  "name": "强效扩张",
+  "desc": "增加技能和物品的<span class=\"highlight\">施放范围</span>和<span class=\"highlight\">效果半径</span>。",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "技能距离",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能距离"
+   },
+   "TechRadiusMultiplier": {
+    "label": "半径",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "半径"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   }
+  }
+ },
+ "upgrade_magic_reach": {
+  "name": "秘术扩张",
+  "desc": "加强一个技能，扩大其<span class=\"highlight\">范围</span>和<span class=\"highlight\">效果半径</span>。",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "技能距离",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能距离"
+   },
+   "TechRadiusMultiplier": {
+    "label": "半径",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "半径"
+   }
+  }
+ },
+ "upgrade_extra_charge": {
+  "name": "额外充能",
+  "labels": {
+   "BonusAbilityCharges": {
+    "label": "额外技能充能数",
+    "prefix": "{s:sign}",
+    "postvalue": "额外技能充能数"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "充能技能的额外元灵力量",
+    "prefix": "+",
+    "postvalue": "充能技能的额外元灵力量"
+   }
+  }
+ },
+ "upgrade_health_stealing_magic": {
+  "name": "元灵吸收",
+  "labels": {
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "元灵吸取生命",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵吸取生命"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_bullet_resist_shredder": {
+  "name": "粉碎护甲",
+  "desc": "造成{g:citadel_inline_attribute:'SpiritDamage'}时会减少敌人的<span class=\"highlight\">子弹抗性</span>。",
+  "labels": {
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "BulletArmorReduction": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   }
+  }
+ },
+ "upgrade_mystic_reverb": {
+  "name": "秘术余波",
+  "desc": "加强一项技能，使用该技能时具有<span class=\"highlight\">生命吸取</span>效果并对目标施加<span class=\"highlight\">减速</span>效果，同时在短暂延迟后，<span class=\"highlight\">按技能所造成伤害的一定比例</span>对目标周围的敌人造成额外伤害。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "TechDamagePercent": {
+    "postvalue": "伤害"
+   },
+   "DelayDuration": {
+    "postvalue": "延迟持续时间"
+   },
+   "Radius": {
+    "label": "半径",
+    "postfix": "米",
+    "postvalue": "半径"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "元灵吸取生命",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵吸取生命"
+   },
+   "ImbueAbilityLifesteal": {
+    "label": "加强生命吸取",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "加强生命吸取"
+   },
+   "MovementSpeedSlow": {
+    "label": "移动速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移动速度"
+   },
+   "MaxHealthDamage": {
+    "label": "当前生命值额外伤害",
+    "postfix": "%",
+    "postvalue": "当前生命值额外伤害"
+   }
+  }
+ },
+ "upgrade_magic_burst": {
+  "name": "秘术爆发",
+  "desc": "随时间推移逐渐充能，让伤害值超过<span class=\"highlight\">{s:MinimumDamage}</span>的技能造成{g:citadel_inline_attribute:'BonusSpiritDamage'}。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "Damage": {
+    "label": "额外伤害",
+    "postvalue": "额外伤害"
+   },
+   "AbilityChargeUpTime": {
+    "label": "充能时间",
+    "postfix": "秒",
+    "postvalue": "充能时间"
+   }
+  }
+ },
+ "upgrade_magic_shock": {
+  "name": "重装克星",
+  "desc": "随时间推移逐渐充能，让伤害值超过<span class=\"highlight\">{s:MinimumDamage}</span>的技能造成{g:citadel_inline_attribute:'BonusSpiritDamage'}。<span class=\"highlight\">无视元灵抗性。</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "CurrentHealthDamage": {
+    "label": "当前生命值额外伤害",
+    "postfix": "%",
+    "postvalue": "当前生命值额外伤害"
+   },
+   "Damage": {
+    "label": "伤害",
+    "postvalue": "伤害"
+   },
+   "AbilityChargeUpTime": {
+    "label": "充能时间",
+    "postfix": "秒",
+    "postvalue": "充能时间"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_magic_vulnerability": {
+  "name": "秘术脆弱",
+  "desc": "敌人受到{g:citadel_inline_attribute:'SpiritDamage'}时，其{g:citadel_inline_attribute:'SpiritResist'}会被降低。",
+  "labels": {
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   }
+  }
+ },
+ "upgrade_healbane": {
+  "name": "不治魔咒",
+  "desc": "{g:citadel_inline_attribute:'SpiritDamage'}会减少<span class=\"highlight\">受疗量</span>。如果敌方英雄在此效果下被击倒，自身将获得大量治疗。",
+  "labels": {
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "受疗量",
+    "postfix": "%",
+    "postvalue": "受疗量"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "受疗量",
+    "postfix": "%",
+    "postvalue": "受疗量"
+   },
+   "HealOnKill": {
+    "label": "击败英雄时获得治疗",
+    "postvalue": "击败英雄时获得治疗"
+   }
+  }
+ },
+ "upgrade_magic_slow": {
+  "name": "秘术缓速",
+  "desc": "当目标受到{g:citadel_inline_attribute:'SpiritDamage'}时，其<span class=\"highlight\">移动速度</span>会被降低。",
+  "labels": {
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "MovementSpeedSlow": {
+    "label": "移动速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移动速度"
+   },
+   "GroundDashReductionPercent": {
+    "label": "冲刺距离",
+    "postfix": "%",
+    "postvalue": "冲刺距离"
+   },
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_escalating_exposure": {
+  "name": "伤上加伤",
+  "desc": "造成{g:citadel_inline_attribute:'SpiritDamage'}时会施加可叠加的<span class=\"highlight\">元灵增强</span>效果，增加自身对目标的{g:citadel_inline_attribute:'SpiritDamage'}。",
+  "labels": {
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "ProcCooldown": {
+    "label": "每个目标的最高频率",
+    "postfix": "秒",
+    "postvalue": "每个目标的最高频率"
+   },
+   "MagicIncreasePerStack": {
+    "label": "每层元灵提升",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "每层元灵提升"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "MaxStacks": {
+    "label": "最大叠加层数",
+    "postvalue": "最大叠加层数"
+   },
+   "TechArmorDamageReduction": {
+    "label": "受到元灵伤害时元灵抗性减少",
+    "postfix": "%",
+    "postvalue": "受到元灵伤害时元灵抗性减少"
+   }
+  }
+ },
+ "upgrade_rapid_recharge": {
+  "name": "火速充能",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "充能间隔缩短",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "充能间隔缩短"
+   },
+   "BonusAbilityCharges": {
+    "label": "额外技能充能数",
+    "prefix": "{s:sign}",
+    "postvalue": "额外技能充能数"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "充能技能的冷却时间减少",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "充能技能的冷却时间减少"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "充能技能的额外元灵力量",
+    "prefix": "+",
+    "postvalue": "充能技能的额外元灵力量"
+   }
+  }
+ },
+ "upgrade_omnicharge_pendant": {
+  "name": "跃升之印",
+  "desc": "加强任意主动非终极技能，使其获得<span class=\"highlight\">额外技能充能点数</span>。充能的技能会获得更多额外充能点数。",
+  "labels": {
+   "CooldownBetweenChargeReduction": {
+    "label": "充能间隔缩短",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "充能间隔缩短"
+   },
+   "BonusAbilityCharges": {
+    "label": "充能的技能",
+    "prefix": "{s:sign}",
+    "postvalue": "充能的技能"
+   },
+   "BonusAbilityChargesNonCharge": {
+    "label": "非充能的技能",
+    "prefix": "{s:sign}",
+    "postvalue": "非充能的技能"
+   },
+   "CooldownReductionOnChargedAbilities": {
+    "label": "充能技能的冷却时间减少",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "充能技能的冷却时间减少"
+   },
+   "BonusSpiritForChargedAbilities": {
+    "label": "充能技能的额外元灵力量",
+    "prefix": "+",
+    "postvalue": "充能技能的额外元灵力量"
+   }
+  }
+ },
+ "upgrade_magic_tempo": {
+  "name": "冷却压缩",
+  "desc": "加强一个技能，减少其<span class=\"highlight\">冷却时间</span>。",
+  "labels": {
+   "CooldownReduction": {
+    "label": "技能冷却时间减少",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能冷却时间减少"
+   }
+  }
+ },
+ "upgrade_cooldown_reduction": {
+  "name": "超速冷却",
+  "desc": "减少技能的<span class=\"highlight\">冷却时间</span>。",
+  "labels": {
+   "CooldownReduction": {
+    "label": "技能冷却时间减少",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能冷却时间减少"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   }
+  }
+ },
+ "upgrade_transcendent_cooldown": {
+  "name": "超凡冷却",
+  "desc": "减少技能和物品的<span class=\"highlight\">冷却时间</span>。",
+  "labels": {
+   "CooldownReduction": {
+    "label": "技能冷却时间减少",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能冷却时间减少"
+   },
+   "ItemCooldownReduction": {
+    "label": "物品冷却时间减少",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "物品冷却时间减少"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   }
+  }
+ },
+ "upgrade_containment": {
+  "name": "减速魔咒",
+  "desc": "<span class=\"highlight\">降低敌方目标的移动速度</span>。同时<span class=\"highlight\">沉默</span>其<span class=\"highlight\">基于移动的物品和技能</span>。<br><span class=\"diminish\">提升目标的重力。<br>不会影响目标的耐力使用。</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "SlowPercent": {
+    "label": "移动速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移动速度"
+   },
+   "GroundDashReductionPercent": {
+    "label": "冲刺距离",
+    "postfix": "%",
+    "postvalue": "冲刺距离"
+   },
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   }
+  }
+ },
+ "upgrade_spirit_sap": {
+  "name": "元灵衰竭",
+  "desc": "减少目标敌人<span class=\"highlight\">元灵抗性</span>和<span class=\"highlight\">元灵力量</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "MagicResistReduction": {
+    "label": "元灵抗性",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "TechPowerReduction": {
+    "label": "元灵力量",
+    "postvalue": "元灵力量"
+   }
+  }
+ },
+ "upgrade_focus_lens": {
+  "name": "聚焦透镜",
+  "desc": "使目标敌人<span class=\"highlight\">沉默</span>。沉默期间<span class=\"highlight\">对其造成的所有伤害</span>的一部分在沉默结束后会施加给目标。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "PercentDamage": {
+    "label": "结束后伤害",
+    "postfix": "%",
+    "postvalue": "结束后伤害"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "MagicResistReduction": {
+    "label": "元灵抗性",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "TechPowerReduction": {
+    "label": "元灵力量",
+    "postvalue": "元灵力量"
+   },
+   "ResistReductionDuration": {
+    "label": "抗性降低持续时间",
+    "postfix": "秒",
+    "postvalue": "抗性降低持续时间"
+   }
+  }
+ },
+ "upgrade_withering_whip": {
+  "name": "锈蚀枪管",
+  "desc": "降低敌方目标的<span class=\"highlight\">射速</span>和<span class=\"highlight\">子弹抗性</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "Damage": {
+    "label": "伤害",
+    "postvalue": "伤害"
+   },
+   "FireRateSlow": {
+    "label": "射速",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   },
+   "BulletArmorReduction": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   }
+  }
+ },
+ "upgrade_greater_withering_whip": {
+  "name": "缴械魔咒",
+  "desc": "使敌方目标<span class=\"highlight\">缴械</span>并减少其<span class=\"highlight\">子弹抗性</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "BulletArmorReduction": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   }
+  }
+ },
+ "upgrade_rescue_beam": {
+  "name": "营救光束",
+  "desc": "<span class=\"highlight\">治疗</span>一个目标友方英雄和自身，治疗量为<span class=\"highlight\">最大生命值</span>的一定百分比。在治疗过程中，可以将目标<span class=\"highlight\">拉向</span>自己。可以对自身施放。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityChannelTime": {
+    "label": "施法持续时间",
+    "postfix": "秒",
+    "postvalue": "施法持续时间"
+   },
+   "HealPercentAmount": {
+    "label": "治疗量",
+    "postfix": "%",
+    "postvalue": "治疗量"
+   },
+   "HealInterval": {
+    "label": "治疗间隔",
+    "postfix": "秒",
+    "postvalue": "治疗间隔"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   },
+   "SelfModifier": {
+    "postfix": "%"
+   },
+   "TechRangeMultiplier": {
+    "label": "技能距离",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能距离"
+   },
+   "TechRadiusMultiplier": {
+    "label": "半径",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "半径"
+   }
+  }
+ },
+ "upgrade_rupture": {
+  "name": "衰变",
+  "desc": "对目标造成<span class=\"highlight\">持续伤害</span>，根据其生命值造成伤害。<br>衰变的伤害不会致命，也不会施加物品触发效果。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "受疗量",
+    "postfix": "%",
+    "postvalue": "受疗量"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "受疗量",
+    "postfix": "%",
+    "postvalue": "受疗量"
+   },
+   "DotHealthPercent": {
+    "label": "流失生命伤害",
+    "postfix": "%每秒伤害",
+    "postvalue": "流失生命伤害"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_discord": {
+  "name": "敌之灾患",
+  "desc": "给予一个友方目标<span class=\"highlight\">元灵抗性</span>，<span class=\"highlight\">减益抗性</span>和一个光环，光环会按敌人最大生命值的一定比例对其造成<span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}伤害</span>。目标身上的现有减益效果也会减少。<br>可以对自身施放。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "MaxHealthPercentAsDPS": {
+    "label": "每秒最大生命值",
+    "postfix": "%",
+    "postvalue": "每秒最大生命值"
+   },
+   "AuraRadius": {
+    "label": "灵氲半径",
+    "postfix": "米",
+    "postvalue": "灵氲半径"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "CombatBarrier": {
+    "label": "屏障",
+    "postvalue": "屏障"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "StatusResistancePercent": {
+    "label": "减益抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "减益抗性"
+   }
+  }
+ },
+ "upgrade_target_stun": {
+  "name": "天锤压顶",
+  "desc": "<span class=\"highlight\">{s:StunDelay}秒</span>后施加<span class=\"highlight\">眩晕</span>效果。对<span class=\"highlight\">空中</span>目标的眩晕时间会增加。<br><br><span class=\"diminish\">在眩晕期间目标的重力会提升。</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "StunDelay": {
+    "label": "眩晕延迟",
+    "postfix": "秒",
+    "postvalue": "眩晕延迟"
+   },
+   "StunDuration": {
+    "label": "眩晕时间",
+    "postfix": "秒",
+    "postvalue": "眩晕时间"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "TechRangeMultiplier": {
+    "label": "技能距离",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能距离"
+   },
+   "TechRadiusMultiplier": {
+    "label": "半径",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "半径"
+   }
+  }
+ },
+ "upgrade_phantom_strike": {
+  "name": "幻影突袭",
+  "desc": "<span class=\"highlight\">传送</span>至一个敌方目标前，并将其拉向地面。造成<span class=\"highlight\">伤害</span>，使其<span class=\"highlight\">移动速度</span>减缓并<span class=\"highlight\">缴械</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "SlowPercent": {
+    "label": "移动速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移动速度"
+   },
+   "SlowDuration": {
+    "label": "减益持续时间",
+    "postfix": "秒",
+    "postvalue": "减益持续时间"
+   },
+   "ImpactDamage": {
+    "label": "撞击伤害",
+    "postvalue": "撞击伤害"
+   }
+  }
+ },
+ "upgrade_warp_stone": {
+  "name": "传送石",
+  "desc": "向前进行<span class=\"highlight\">直接传送</span>，获得<span class=\"highlight\">子弹抗性</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityCastRange": {
+    "label": "传送范围",
+    "postfix": "米",
+    "postvalue": "传送范围"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "CasterBuffDuration": {
+    "label": "加成持续时间",
+    "postfix": "秒",
+    "postvalue": "增益持续时间"
+   }
+  }
+ },
+ "upgrade_aoe_root": {
+  "name": "雷织漩涡",
+  "desc": "投掷一枚<span class=\"highlight\">真空</span>手雷，将所有敌人拉入一小片区域并施加<span class=\"highlight\">减速魔咒</span>。<span class=\"diminish\"><br><br>副施放可以直接以单位为目标。</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "CaptureRadius": {
+    "label": "捕获半径",
+    "postfix": "米",
+    "postvalue": "捕获半径"
+   },
+   "TetherDuration": {
+    "label": "束缚持续时间",
+    "postfix": "秒",
+    "postvalue": "束缚持续时间"
+   },
+   "TetherRadius": {
+    "postfix": "米"
+   },
+   "SlowPercent": {
+    "label": "移动速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移动速度"
+   },
+   "GroundDashReductionPercent": {
+    "label": "冲刺距离",
+    "postfix": "%",
+    "postvalue": "冲刺距离"
+   },
+   "TechRangeMultiplier": {
+    "label": "技能距离",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能距离"
+   },
+   "TechRadiusMultiplier": {
+    "label": "半径",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "半径"
+   },
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   }
+  }
+ },
+ "upgrade_ability_refresher": {
+  "name": "刷新环",
+  "desc": "<span class=\"highlight\">重置所有技能的冷却时间</span>并<span class=\"highlight\">恢复所有充能</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   }
+  }
+ },
+ "upgrade_ability_power_shard": {
+  "name": "回音碎片",
+  "desc": "<span class=\"highlight\">重置</span>已加强的非终极技能的冷却时间。<br><br><span class=\"highlight\">已加强技能的冷却时间</span>会使这件物品的冷却时间增加。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "ImbuedCooldownMultiplier": {
+    "label": "已加强技能冷却时间",
+    "postfix": "%",
+    "postvalue": "已加强技能冷却时间"
+   }
+  }
+ },
+ "upgrade_tech_damage_pulse": {
+  "name": "痛苦脉冲",
+  "desc": "周期性地对周围最近的两个敌人造成{g:citadel_inline_attribute:'SpiritDamage'}。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "DamagePulseAmount": {
+    "label": "脉冲伤害",
+    "postvalue": "脉冲伤害"
+   },
+   "DamagePulseRadius": {
+    "label": "脉冲半径",
+    "postfix": "米",
+    "postvalue": "脉冲半径"
+   },
+   "MeleeResistPercent": {
+    "label": "近战抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近战抗性"
+   }
+  }
+ },
+ "upgrade_cheat_death": {
+  "name": "幸免于难",
+  "desc": "遭受致命伤害时，会变得<span class=\"highlight\">暂时对击败免疫</span>，并<span class=\"highlight\">移除所有非眩晕的减益效果</span>。<br><br>在对击败免疫期间，造成的<span class=\"highlight\">伤害会减少</span>，获得的<span class=\"highlight\">治疗量会减少</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "DeathImmunityDuration": {
+    "label": "击败免疫持续时间",
+    "postfix": "秒",
+    "postvalue": "击败免疫持续时间"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "DeathImmunityDamageReduction": {
+    "label": "伤害降幅",
+    "postfix": "%",
+    "postvalue": "伤害降低"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "受疗量",
+    "postfix": "%",
+    "postvalue": "受疗量"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "受疗量",
+    "postfix": "%",
+    "postvalue": "受疗量"
+   }
+  }
+ },
+ "upgrade_cloaking_device_active": {
+  "name": "来去无踪",
+  "desc": "进入<span class=\"highlight\">隐身</span>状态。在隐身状态下受到伤害时会短暂现形。",
+  "sections": {
+   "upgrade_cloaking_device_active_desc": "进入<span class=\"highlight\">隐身</span>状态。在隐身状态下受到伤害时会短暂现形。",
+   "upgrade_cloaking_device_active_ambush_desc": "<br>攻击或使用技能将结束隐身状态，并开始<span class=\"highlight\">伏击</span>，暂时为你提供额外的<span class=\"highlight\">武器伤害</span>和<span class=\"highlight\">元灵力量</span>。"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "潜行持续时间",
+    "postfix": "秒",
+    "postvalue": "潜行持续时间"
+   },
+   "InvisFadeToDuration": {
+    "label": "淡出时间",
+    "postfix": "秒",
+    "postvalue": "淡出时间"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "隐身疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "隐身疾跑速度"
+   },
+   "SpottedRadius": {
+    "label": "有效半径",
+    "postfix": "米",
+    "postvalue": "有效半径"
+   },
+   "AmbushDuration": {
+    "label": "伏击持续时间",
+    "postfix": "秒",
+    "postvalue": "伏击持续时间"
+   },
+   "AmbushBuildUpDuration": {
+    "label": "全额伏击所需时间",
+    "postfix": "秒",
+    "postvalue": "全额伏击所需时间"
+   },
+   "AmbushBonusWeaponDamage": {
+    "label": "伏击武器伤害",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "伏击武器伤害"
+   },
+   "AmbushBonusTechPower": {
+    "label": "伏击元灵力量",
+    "prefix": "+",
+    "postvalue": "伏击元灵力量"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   },
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   }
+  }
+ },
+ "upgrade_rocket_booster": {
+  "name": "升空飞跃",
+  "desc": "<span class=\"highlight\">将自己发射</span>到高空中，使自己获得<span class=\"highlight\">屏障</span>。在空中时，可以再次使用该主动技能以更快下降。<br><br><span class=\"diminish\">若受到敌方英雄攻击，则在{s:InterruptCooldown}秒内无法使用。</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "InterruptCooldown": {
+    "label": "打断冷却",
+    "postfix": "秒",
+    "postvalue": "打断冷却"
+   },
+   "AirControlPercent": {
+    "label": "空中控制",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "空中控制"
+   },
+   "AirControlPercentBarrier": {
+    "label": "空中控制",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "空中控制"
+   },
+   "SlamDownRadius": {
+    "postfix": "米"
+   },
+   "SlowPercent": {
+    "label": "移动速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移动速度"
+   },
+   "SlowDuration": {
+    "label": "减速持续时间",
+    "postfix": "秒",
+    "postvalue": "减速持续时间"
+   },
+   "CombatBarrier": {
+    "label": "屏障",
+    "postvalue": "屏障"
+   },
+   "BarrierDuration": {
+    "label": "屏障持续时间",
+    "postfix": "秒",
+    "postvalue": "屏障持续时间"
+   }
+  }
+ },
+ "upgrade_health_nova": {
+  "name": "治疗之环",
+  "desc": "对自己和附近友军进行<span class=\"highlight\">治疗</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "TotalHealthRegen": {
+    "label": "总生命值恢复",
+    "postvalue": "总生命值恢复"
+   },
+   "RegenDuration": {
+    "label": "恢复持续时间",
+    "postfix": "秒",
+    "postvalue": "恢复持续时间"
+   },
+   "AuraRadius": {
+    "label": "灵氲半径",
+    "postfix": "米",
+    "postvalue": "灵氲半径"
+   },
+   "SpiritPower": {
+    "label": "元灵力量",
+    "prefix": "+",
+    "postvalue": "元灵力量"
+   },
+   "TechRangeMultiplier": {
+    "label": "技能距离",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能距离"
+   },
+   "TechRadiusMultiplier": {
+    "label": "半径",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "半径"
+   }
+  }
+ },
+ "upgrade_restorative_locket": {
+  "name": "疗愈护符",
+  "desc": "敌人在距你{s:Radius}米范围内使用技能时，添加一层<span class=\"highlight\">恢复叠加</span>。<br><br>消耗所有叠加可以<span class=\"highlight\">治疗自身</span>并恢复最多<span class=\"highlight\">{s:MaxStaminaRestore}个耐力值点数</span>，取决于拥有的叠加层数。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "Radius": {
+    "label": "半径",
+    "postfix": "米",
+    "postvalue": "半径"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "HealPerStack": {
+    "label": "每层叠加治疗量",
+    "postvalue": "每层叠加治疗量"
+   },
+   "MaxStacks": {
+    "label": "最大叠加层数",
+    "postvalue": "最大叠加层数"
+   },
+   "MinStaminaRestore": {
+    "label": "最低耐力恢复",
+    "postvalue": "最低耐力恢复"
+   },
+   "MaxStaminaRestore": {
+    "label": "最高耐力恢复",
+    "postvalue": "最高耐力恢复"
+   }
+  }
+ },
+ "upgrade_health_stimpak": {
+  "name": "治疗仪式",
+  "desc": "赋予目标<span class=\"highlight\">生命值恢复</span>和<span class=\"highlight\">冲刺速度</span>。如果受到敌方玩家或目标物的伤害，效果会被解除。可以对自身施放。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "TotalHealthRegen": {
+    "label": "总生命值恢复",
+    "postvalue": "总生命值恢复"
+   },
+   "RegenDuration": {
+    "label": "恢复持续时间",
+    "postfix": "秒",
+    "postvalue": "恢复持续时间"
+   },
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   }
+  }
+ },
+ "upgrade_shrink_ray": {
+  "name": "缩小射线",
+  "desc": "减少目标的<span class=\"highlight\">模型大小</span>并提供<span class=\"highlight\">移动速度</span>。在这个模式下允许<span class=\"highlight\">使用隧道</span>。可以对自身施放。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "ShrinkDuration": {
+    "label": "缩小持续时间",
+    "postfix": "秒",
+    "postvalue": "缩小持续时间"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "模型比例",
+    "postfix": "%",
+    "postvalue": "模型比例"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   }
+  }
+ },
+ "upgrade_infuser": {
+  "name": "灵力灌注",
+  "desc": "获得<span class=\"highlight\">元灵吸取生命</span>和<span class=\"highlight\">元灵力量</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "BonusSpirit": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "AbilityLifestealPercentHero": {
+    "label": "元灵吸取生命",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵吸取生命"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "AbilityLifestealPercentHeroPassive": {
+    "label": "元灵吸取生命",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵吸取生命"
+   },
+   "NonHeroAbilityLifestealTooltipOnly": {
+    "postfix": "%"
+   }
+  }
+ },
+ "upgrade_guardian_ward": {
+  "name": "护卫结界",
+  "desc": "为目标提供<span class=\"highlight\">屏障</span>和短暂的<span class=\"highlight\">移动速度</span>。<span class=\"diminish\"><br>可以对自身施放。<br>对他人施放时冷却时间减半。</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   },
+   "BuffDuration": {
+    "label": "增益持续时间",
+    "postfix": "秒",
+    "postvalue": "增益持续时间"
+   },
+   "GuardianWardCombatBarrier": {
+    "label": "屏障",
+    "postvalue": "屏障"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "TechRangeMultiplier": {
+    "label": "技能距离",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能距离"
+   },
+   "TechRadiusMultiplier": {
+    "label": "半径",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "半径"
+   }
+  }
+ },
+ "upgrade_divine_barrier": {
+  "name": "神圣屏障",
+  "desc": "<span class=\"highlight\">移除目标身上的所有非眩晕减益</span>并为其提供<span class=\"highlight\">屏障</span>和<span class=\"highlight\">移动速度</span>。<span class=\"diminish\"><br>可以对自身施放。对他人施放时冷却时间减半。</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   },
+   "BuffDuration": {
+    "label": "增益持续时间",
+    "postfix": "秒",
+    "postvalue": "增益持续时间"
+   },
+   "CombatBarrier": {
+    "label": "屏障",
+    "postvalue": "屏障"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "TechRangeMultiplier": {
+    "label": "技能距离",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能距离"
+   },
+   "TechRadiusMultiplier": {
+    "label": "半径",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "半径"
+   }
+  }
+ },
+ "upgrade_thermal_detonator": {
+  "name": "炼金之火",
+  "desc": "投掷一个瓶子，触碰后爆炸并形成一个区域，该区域会造成逐渐增加的<span class=\"highlight\">每秒{g:citadel_inline_attribute:'SpiritDamage'}</span>，并减少敌人的<span class=\"highlight\">子弹抗性</span>。<br><br>对非英雄目标造成的效果降低 {s:NonHeroReductionPercent}%。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "DPS": {
+    "label": "每秒伤害",
+    "postvalue": "每秒伤害"
+   },
+   "DPSMax": {
+    "label": "最高每秒伤害",
+    "postvalue": "最高每秒伤害"
+   },
+   "Radius": {
+    "label": "半径",
+    "postfix": "米",
+    "postvalue": "半径"
+   },
+   "BulletArmorReduction": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "SpiritPower": {
+    "label": "元灵力量",
+    "prefix": "+",
+    "postvalue": "元灵力量"
+   }
+  }
+ },
+ "upgrade_blood_tribute": {
+  "name": "殷红贡礼",
+  "desc": "切换：持续消耗生命值来提升{g:citadel_inline_attribute:'FireRate'}、<span class=\"highlight\">减益抗性</span>和<span class=\"highlight\">移动速度</span>。",
+  "labels": {
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "HealthDrainedPerSecond": {
+    "label": "生命流失",
+    "postfix": "/秒",
+    "postvalue": "生命流失"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "StatusResistancePercent": {
+    "label": "减益抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "减益抗性"
+   },
+   "InnateStatusResistancePercent": {
+    "label": "减益抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "减益抗性"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   }
+  }
+ },
+ "upgrade_fleetfoot_boots": {
+  "name": "轻盈飞步",
+  "desc": "射击时会消除<span class=\"highlight\">移动速度</span>损失。",
+  "sections": {
+   "upgrade_fleetfoot_boots_passive_desc": "射击时会消除<span class=\"highlight\">移动速度</span>损失。",
+   "upgrade_fleetfoot_boots_active_desc": "获得额外<span class=\"highlight\">移动速度</span>和<span class=\"highlight\">减速抗性</span>。"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "SlideScale": {
+    "label": "滑行距离",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "滑行距离"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "SlowResistancePercent": {
+    "label": "减速抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "减速抗性"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   }
+  }
+ },
+ "upgrade_kinetic_sash": {
+  "name": "动能冲刺",
+  "desc": "<span class=\"highlight\">冲刺跳跃</span>后会获得<span class=\"highlight\">射速</span>和额外的<span class=\"highlight\">弹药</span>，直到下次重新装填。效果最多持续{s:AbilityDuration}秒。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "BonusClipSize": {
+    "label": "临时弹药",
+    "prefix": "{s:sign}",
+    "postvalue": "临时弹药"
+   },
+   "Stamina": {
+    "label": "耐力",
+    "prefix": "{s:sign}",
+    "postvalue": "耐力"
+   },
+   "StaminaCooldownReduction": {
+    "label": "耐力恢复",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "耐力恢复"
+   }
+  }
+ },
+ "upgrade_arcane_surge": {
+  "name": "秘法涌动",
+  "desc": "<span class=\"highlight\">冲刺跳跃</span>后{s:ArcaneSurgeWindow}秒内使用的<span class=\"highlight\">下一个技能</span>将获得额外的<span class=\"highlight\">范围、持续时间</span>和<span class=\"highlight\">元灵力量</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "施放窗口",
+    "postfix": "秒",
+    "postvalue": "施放窗口"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "技能持续时间",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能持续时间"
+   },
+   "SpiritPower": {
+    "label": "元灵力量",
+    "prefix": "+",
+    "postvalue": "元灵力量"
+   },
+   "TechRadiusMultiplierBuff": {
+    "label": "半径",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "半径"
+   },
+   "TechRangeMultiplierBuff": {
+    "label": "技能距离",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能距离"
+   },
+   "Stamina": {
+    "label": "耐力",
+    "prefix": "{s:sign}",
+    "postvalue": "耐力"
+   },
+   "StaminaCooldownReduction": {
+    "label": "耐力恢复",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "耐力恢复"
+   }
+  }
+ },
+ "upgrade_unstoppable": {
+  "name": "势不可挡",
+  "desc": "暂时抑制<span class=\"highlight\">负面状态效果</span>，并对<span class=\"highlight\">眩晕、沉默、睡眠、缠绕和缴械</span>效果<span class=\"highlight\">免疫</span>。<br>处于<span class=\"highlight\">眩晕</span>或<span class=\"highlight\">睡眠</span>效果之下时无法使用。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "StatusResistancePercent": {
+    "label": "减益抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "减益抗性"
+   }
+  }
+ },
+ "upgrade_colossus": {
+  "name": "巨人",
+  "desc": "增加<span class=\"highlight\">模型大小</span>，获得{g:citadel_inline_attribute:'BulletResist'}，{g:citadel_inline_attribute:'SpiritResist'}和{g:citadel_inline_attribute:'MeleeDamage'}。<br><br>附近敌人被{g:citadel_inline_attribute:'Slow'}，并且<span class=\"highlight\">冲刺速度</span>减少。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "BonusBaseHealth": {
+    "label": "基础生命值",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "基础生命值"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "BuffBulletResist": {
+    "label": "子弹抗性",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "BuffTechResist": {
+    "label": "元灵抗性",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "SlowPercent": {
+    "label": "移动速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移动速度"
+   },
+   "GroundDashReductionPercent": {
+    "label": "冲刺距离",
+    "postfix": "%",
+    "postvalue": "冲刺距离"
+   },
+   "Radius": {
+    "label": "半径",
+    "postfix": "米",
+    "postvalue": "半径"
+   },
+   "ModelScaleGrowthTooltip": {
+    "label": "模型比例",
+    "postfix": "%",
+    "postvalue": "模型比例"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "近战伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近战伤害"
+   }
+  }
+ },
+ "upgrade_cold_front": {
+  "name": "冰天雪地",
+  "desc": "释放一个不断扩大的冰暴，对击中的目标造成{g:citadel_inline_attribute:'SpiritDamage'}并使其<span class=\"highlight\">减速</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "SpreadDuration": {
+    "postfix": "秒"
+   },
+   "EndRadius": {
+    "label": "终端半径",
+    "postfix": "米",
+    "postvalue": "终端半径"
+   },
+   "MovementSpeedSlow": {
+    "label": "移动速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移动速度"
+   },
+   "Damage": {
+    "label": "伤害",
+    "postvalue": "伤害"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   }
+  }
+ },
+ "upgrade_arctic_blast": {
+  "name": "极地冰暴",
+  "desc": "释放一个不断扩大的冰暴，对其击中的目标造成{g:citadel_inline_attribute:'SpiritDamage'}，使其<span class=\"highlight\">冻结</span>，随后<span class=\"highlight\">减速</span>。减速的目标<span class=\"highlight\">会冻结耐力恢复</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "SpreadDuration": {
+    "postfix": "秒"
+   },
+   "EndRadius": {
+    "label": "终端半径",
+    "postfix": "米",
+    "postvalue": "终端半径"
+   },
+   "SlowPercent": {
+    "label": "移动速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移动速度"
+   },
+   "SlowDuration": {
+    "label": "减速持续时间",
+    "postfix": "秒",
+    "postvalue": "减速持续时间"
+   },
+   "Damage": {
+    "label": "伤害",
+    "postvalue": "伤害"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "FreezeDuration": {
+    "label": "冻结持续时间",
+    "postfix": "秒",
+    "postvalue": "冻结持续时间"
+   }
+  }
+ },
+ "upgrade_self_bubble": {
+  "name": "身躯虚化",
+  "desc": "进入虚空状态，在短时间内变得无敌。",
+  "sections": {
+   "upgrade_self_bubble_desc": "进入虚空状态，在短时间内变得无敌。",
+   "upgrade_self_bubble_desc2": "之后会获得若干临时增益："
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "BuffDuration": {
+    "label": "增益持续时间",
+    "postfix": "秒",
+    "postvalue": "增益持续时间"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "BonusSpirit": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "FloatMoveSpeed": {
+    "label": "漂浮速度",
+    "postfix": "米",
+    "postvalue": "漂浮速度"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   }
+  }
+ },
+ "upgrade_glitch": {
+  "name": "天谴圣物",
+  "desc": "干扰一个敌人——<span class=\"highlight\">打断、沉默、缴械</span>，并<span class=\"highlight\">阻止其使用物品</span>。<span class=\"highlight\">移除所有非大招的增益效果</span>。<br><br>你的<span class=\"highlight\">伤害输出</span>在持续时间内会减少。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "AbilityCastRange": {
+    "label": "施法距离",
+    "postfix": "米",
+    "postvalue": "施法距离"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "伤害损失",
+    "postfix": "%",
+    "postvalue": "伤害损失"
+   }
+  }
+ },
+ "upgrade_arcane_extension": {
+  "name": "余威回荡",
+  "desc": "加强一个技能，提高其<span class=\"highlight\">持续时间</span>。",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "技能持续时间",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能持续时间"
+   }
+  }
+ },
+ "upgrade_imbued_duration_extender": {
+  "name": "余威久久",
+  "desc": "增加技能和物品的<span class=\"highlight\">持续时间</span> 。",
+  "labels": {
+   "BonusAbilityDurationPercent": {
+    "label": "技能持续时间",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能持续时间"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   }
+  }
+ },
+ "upgrade_glass_cannon": {
+  "name": "玻璃大炮",
+  "desc": "每次击败英雄都会获得<span class=\"highlight\">永久射速</span>（最多可叠加{s:MaxStacks}层）。如果被击倒，则会失去1层叠加。",
+  "labels": {
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "MaxHealthLossPercent": {
+    "label": "最大生命值",
+    "postfix": "%",
+    "postvalue": "最大生命值"
+   },
+   "BonusClipPerKill": {
+    "label": "每次击败额外弹药",
+    "prefix": "{s:sign}",
+    "postvalue": "每次击败额外弹药"
+   },
+   "FireRatePerKill": {
+    "label": "每次击败获得射速",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "每次击败获得射速"
+   },
+   "MaxStacks": {
+    "label": "最大叠加层数",
+    "postvalue": "最大叠加层数"
+   },
+   "SlowPercent": {
+    "label": "子弹减速特效",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "子弹减速特效"
+   },
+   "SlowDuration": {
+    "label": "减速持续时间",
+    "postfix": "秒",
+    "postvalue": "减速持续时间"
+   }
+  }
+ },
+ "upgrade_fury_trance": {
+  "name": "怒意之潮",
+  "desc": "获得<span class=\"highlight\">射速</span>，<span class=\"highlight\">元灵抗性</span>和<span class=\"highlight\">移动速度</span>，并且射击时移除<span class=\"highlight\">移动速度</span>惩罚，但会使自身<span class=\"highlight\">沉默</span>，并且<span class=\"highlight\">无法使用和恢复耐力</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "BulletLifestealPercent": {
+    "label": "子弹吸取生命",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹吸取生命"
+   },
+   "ActiveBonusFireRate": {
+    "label": "射速",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "ActiveBonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   }
+  }
+ },
+ "upgrade_surging_power": {
+  "name": "疗愈爆发",
+  "desc": "提供<span class=\"highlight\">生命吸取</span>、<span class=\"highlight\">射速</span>和<span class=\"highlight\">弹药</span>。此额外弹药不受最大弹匣容量限制。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "ActiveBonusFireRate": {
+    "label": "射速",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "ActiveBonusLifesteal": {
+    "label": "子弹吸取生命",
+    "postfix": "%",
+    "postvalue": "子弹吸取生命"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "ActiveReloadPercent": {
+    "label": "弹药",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "弹药"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "BulletLifestealPercent": {
+    "label": "子弹吸取生命",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹吸取生命"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   }
+  }
+ },
+ "upgrade_boxing_glove": {
+  "name": "生命打击",
+  "desc": "<span class=\"highlight\">近战攻击</span>会施加<span class=\"highlight\">移动减速</span>效果并<span class=\"highlight\">对自身进行治疗</span>，治疗量为所造成的<span class=\"highlight\">近战伤害</span>的一定百分比加上固定数值。<span class=\"diminish\"><br><br>如果是对非英雄造成伤害，则治疗量为原本的{s:NonHeroHealPct}%。<br>近战轻击命中后的冷却时间为{s:LightMeleeCooldownMult}倍。</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "SlowPercent": {
+    "label": "移动速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移动速度"
+   },
+   "SlowDuration": {
+    "label": "减速持续时间",
+    "postfix": "秒",
+    "postvalue": "减速持续时间"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "近战伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近战伤害"
+   },
+   "LifestealHeal": {
+    "label": "近战命中时获得的治疗",
+    "postvalue": "近战命中时获得的治疗"
+   },
+   "LifestealHealPercent": {
+    "label": "近战击中治疗",
+    "postfix": "%",
+    "postvalue": "近战击中治疗"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_acolytes_glove": {
+  "name": "大伤元气",
+  "desc": "对英雄进行<span class=\"highlight\">近战轻/重</span>攻击时，攻击会对其造成额外{g:citadel_inline_attribute:'SpiritDamage'}并降低目标的<span class=\"highlight\">元灵抗性</span>。<span class=\"diminish\"><br><br>近战轻击命中后的冷却时间为{s:LightMeleeCooldownMult}倍。</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "SpiritDamage": {
+    "label": "元灵伤害",
+    "postvalue": "元灵伤害"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   }
+  }
+ },
+ "upgrade_spirit_snatch": {
+  "name": "元灵收割",
+  "desc": "对英雄进行<span class=\"highlight\">近战轻/重</span>攻击时，攻击会对其造成额外{g:citadel_inline_attribute:'SpiritDamage'}并吸取其的<span class=\"highlight\">元灵抗性</span>和<span class=\"highlight\">元灵力量</span>。<span class=\"diminish\"><br><br>近战轻击命中的效果减少{s:LightMeleeReduction}%。</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "SpiritDamage": {
+    "label": "元灵伤害",
+    "postvalue": "元灵伤害"
+   },
+   "TechArmorDamageReduction": {
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "TechArmorGain": {
+    "label": "元灵抗性吸取",
+    "postfix": "%",
+    "postvalue": "元灵抗性吸取"
+   },
+   "TechPowerReduction": {
+    "label": "元灵力量",
+    "postvalue": "元灵力量"
+   },
+   "TechPowerGain": {
+    "label": "元灵力量吸取",
+    "postvalue": "元灵力量吸取"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "近战伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近战伤害"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_melee_charge": {
+  "name": "近战蓄力",
+  "desc": "下一次对敌人的<span class=\"highlight\">近战重击</span>将<span class=\"highlight\">造成额外伤害</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "近战伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近战伤害"
+   },
+   "MeleeDistanceScale": {
+    "label": "近战重击距离",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "近战重击距离"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "额外重击伤害",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "额外重击伤害"
+   }
+  }
+ },
+ "upgrade_crushing_fists": {
+  "name": "粉碎重拳",
+  "desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span>会<span class=\"highlight\">恢复弹药</span>并对敌人施加<span class=\"highlight\">可叠加的子弹抗性减益</span>。近战重击会叠加2层。<br><br>目标达到最大叠加层数后会被<span class=\"highlight\">眩晕</span>。",
+  "sections": {
+   "upgrade_melee_charge_desc": "下一次对敌人的<span class=\"highlight\">近战重击</span>将<span class=\"highlight\">造成额外伤害</span>。",
+   "upgrade_crushing_fists_desc": "<span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span>会<span class=\"highlight\">恢复弹药</span>并对敌人施加<span class=\"highlight\">可叠加的子弹抗性减益</span>。近战重击会叠加2层。<br><br>目标达到最大叠加层数后会被<span class=\"highlight\">眩晕</span>。"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "近战伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近战伤害"
+   },
+   "MeleeDistanceScale": {
+    "label": "近战重击距离",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "近战重击距离"
+   },
+   "BonusHeavyMeleeDamage": {
+    "label": "额外重击伤害",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "额外重击伤害"
+   },
+   "MaxStacks": {
+    "label": "最大叠加层数",
+    "postvalue": "最大叠加层数"
+   },
+   "DebuffDuration": {
+    "label": "减益持续时间",
+    "postfix": "秒",
+    "postvalue": "减益持续时间"
+   },
+   "StunDuration": {
+    "label": "眩晕时间",
+    "postfix": "秒",
+    "postvalue": "眩晕时间"
+   },
+   "LightMeleeAmmo": {
+    "label": "弹药",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "弹药"
+   },
+   "HeavyMeleeMultiplier": {
+    "label": "近战重击加成",
+    "postfix": "倍",
+    "postvalue": "近战重击加成"
+   },
+   "BulletResistReduction": {
+    "label": "子弹抗性",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   }
+  }
+ },
+ "upgrade_diviners_kevlar": {
+  "name": "金刚宝衫",
+  "desc": "施放<span class=\"highlight\">终极技能</span>后，获得<span class=\"highlight\">屏障</span>和临时的<span class=\"highlight\">元灵力量</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "CombatBarrier": {
+    "label": "屏障",
+    "postvalue": "屏障"
+   },
+   "BuffDuration": {
+    "label": "增益持续时间",
+    "postfix": "秒",
+    "postvalue": "增益持续时间"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "技能持续时间",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能持续时间"
+   },
+   "UltimateCooldownReduction": {
+    "label": "终极技能冷却时间减少",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "终极技能冷却时间减少"
+   }
+  }
+ },
+ "upgrade_resonant_healing": {
+  "name": "容光焕发",
+  "desc": "在战斗中，施放技能时会在一小段时间内获得<span class=\"highlight\">治疗</span>和额外<span class=\"highlight\">移动速度</span>。",
+  "sections": {
+   "upgrade_mystic_regeneration_desc": "对敌方英雄造成{g:citadel_inline_attribute:'SpiritDamage'}将使自身获得额外{g:citadel_inline_attribute:'Regen'}。对不同英雄造成伤害时效果可以叠加。",
+   "upgrade_resonant_healing_desc": "在战斗中，施放技能时会在一小段时间内获得<span class=\"highlight\">治疗</span>和额外<span class=\"highlight\">移动速度</span>。"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "HealingPerCast": {
+    "postvalue": "技能施放时治疗"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "Regeneration": {
+    "label": "恢复",
+    "postfix": "生命/秒",
+    "postvalue": "恢复"
+   },
+   "RegenerationDuration": {
+    "label": "恢复持续时间",
+    "postfix": "秒",
+    "postvalue": "恢复持续时间"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_boundless_spirit": {
+  "name": "灵力无边",
+  "labels": {
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   },
+   "TechPowerPercent": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵力量"
+   }
+  }
+ },
+ "upgrade_burst_fire": {
+  "name": "健步疾射",
+  "desc": "子弹击中英雄时，短暂地获得<span class=\"highlight\">射速</span>和<span class=\"highlight\">移动速度</span>的提升。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "ActivatedFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "SlideScale": {
+    "label": "滑行距离",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "滑行距离"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   }
+  }
+ },
+ "upgrade_endurance": {
+  "name": "加速回复",
+  "labels": {
+   "BonusHealthRegen": {
+    "label": "生命恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "生命恢复"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   }
+  }
+ },
+ "upgrade_magic_storm": {
+  "name": "灵能涌动",
+  "desc": "加强一个技能，使其获得<span class=\"highlight\">永久元灵力量</span>。当该技能被使用时，获得额外的<span class=\"highlight\">移动速度</span>并在攻击时维持全速。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "ImbuedTechPower": {
+    "label": "已加强技能元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "已加强技能元灵力量"
+   },
+   "FireRateBonus": {
+    "label": "射速加成",
+    "postfix": "%",
+    "postvalue": "射速加成"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "MovementSpeedBonusDuration": {
+    "label": "加速持续时间",
+    "postfix": "秒",
+    "postvalue": "加速持续时间"
+   }
+  }
+ },
+ "upgrade_suppressor": {
+  "name": "元灵压制",
+  "desc": "对敌人造成{g:citadel_inline_attribute:'SpiritDamage'}时还会降低其<span class=\"highlight\">射速</span>。",
+  "labels": {
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "FireRateSlow": {
+    "label": "射速",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   }
+  }
+ },
+ "upgrade_quick_silver": {
+  "name": "魔力装填",
+  "desc": "得到加强的技能会逐渐充能，在使用时会拥有{g:citadel_inline_attribute:'BonusSpiritDamage'}、{g:citadel_inline_attribute:'BonusFireRate'}并<span class=\"highlight\">装填子弹</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "BuffDuration": {
+    "label": "增益持续时间",
+    "postfix": "秒",
+    "postvalue": "增益持续时间"
+   },
+   "Damage": {
+    "label": "伤害",
+    "postvalue": "伤害"
+   },
+   "AmmoReloadPercent": {
+    "label": "装填的子弹数",
+    "postfix": "%",
+    "postvalue": "装填的子弹数"
+   },
+   "AbilityChargeUpTime": {
+    "label": "充能时间",
+    "postfix": "秒",
+    "postvalue": "充能时间"
+   }
+  }
+ },
+ "upgrade_ethereal_bullets": {
+  "name": "水银重弹",
+  "desc": "得到加强的技能会逐渐充能，在使用时会获得{g:citadel_inline_attribute:'BonusSpiritDamage'}和{g:citadel_inline_attribute:'BonusFireRate'}，并会<span class=\"highlight\">装填子弹</span>。在下次装填弹药前，<span class=\"highlight\">子弹会根据元灵力量造成{g:citadel_inline_attribute:'BonusSpiritDamage'}</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "BuffDuration": {
+    "label": "增益持续时间",
+    "postfix": "秒",
+    "postvalue": "增益持续时间"
+   },
+   "Damage": {
+    "label": "伤害",
+    "postvalue": "伤害"
+   },
+   "AmmoReloadPercent": {
+    "label": "装填的子弹数",
+    "postfix": "%",
+    "postvalue": "装填的子弹数"
+   },
+   "AbilityChargeUpTime": {
+    "label": "充能时间",
+    "postfix": "秒",
+    "postvalue": "充能时间"
+   },
+   "BulletsBonusMagicDamage": {
+    "label": "基础子弹伤害",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "基础子弹伤害"
+   },
+   "BonusClipSizePercent": {
+    "label": "最大弹药量",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "最大弹药量"
+   }
+  }
+ },
+ "upgrade_intensifying_clip": {
+  "name": "火力渐升",
+  "desc": "持续射击时增加<span class=\"highlight\">武器伤害</span>。",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "最大弹药量",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "最大弹药量"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "ShootDurationForMax": {
+    "label": "最高伤害所需时间",
+    "postfix": "秒",
+    "postvalue": "最高伤害所需时间"
+   },
+   "BaseAttackDamagePercentAtMaxDuration": {
+    "label": "最高武器伤害",
+    "postfix": "%",
+    "postvalue": "最高武器伤害"
+   }
+  }
+ },
+ "upgrade_reinforcing_casings": {
+  "name": "层层防御",
+  "desc": "当子弹击中英雄时，赋予<span class=\"highlight\">子弹抗性</span>。<span class=\"highlight\">每次射击只能赋予一次抗性叠加。</span>",
+  "labels": {
+   "WeaponPower": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "MaxArmorStacks": {
+    "label": "最大子弹抗性",
+    "postfix": "%",
+    "postvalue": "最大子弹抗性"
+   },
+   "BulletResistPerStack": {
+    "label": "每层叠加的子弹抗性",
+    "postfix": "%",
+    "postvalue": "每层叠加的子弹抗性"
+   },
+   "BulletResistDuration": {
+    "label": "叠加持续时间",
+    "postfix": "秒",
+    "postvalue": "叠加持续时间"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "BonusClipSizePercent": {
+    "label": "最大弹药量",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "最大弹药量"
+   }
+  }
+ },
+ "upgrade_blitz_bullets": {
+  "name": "迅捷突击",
+  "labels": {
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   }
+  }
+ },
+ "upgrade_veil_walker": {
+  "name": "穿幕行者",
+  "desc": "穿越<span class=\"highlight\">宇宙玄幕</span>会使自身获得<span class=\"highlight\">隐身</span>状态和<span class=\"highlight\">治疗</span>，并提升<span class=\"highlight\">移动速度</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "InvisFadeToDuration": {
+    "label": "淡出时间",
+    "postfix": "秒",
+    "postvalue": "淡出时间"
+   },
+   "InvisMoveSpeedMod": {
+    "label": "隐身疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "隐身疾跑速度"
+   },
+   "SpottedRadius": {
+    "label": "有效半径",
+    "postfix": "米",
+    "postvalue": "有效半径"
+   },
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "SpiritPower": {
+    "label": "元灵力量",
+    "prefix": "+",
+    "postvalue": "元灵力量"
+   },
+   "InvisDuration": {
+    "label": "隐身持续时间",
+    "postfix": "秒",
+    "postvalue": "隐身持续时间"
+   }
+  }
+ },
+ "upgrade_vex_barrier": {
+  "name": "应急屏障",
+  "desc": "在<span class=\"highlight\">晕眩、禁锢、定身、睡眠或沉默</span>时获得<span class=\"highlight\">屏障</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "屏障",
+    "postvalue": "屏障"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   }
+  }
+ },
+ "upgrade_auto_cleanse": {
+  "name": "不屈之志",
+  "desc": "下一个<span class=\"highlight\">眩晕、禁锢、定身、睡眠、沉默或恐惧</span>效果会被自动净化。净化时获得<span class=\"highlight\">屏障</span>并且所有的<span class=\"highlight\">技能冷却时间</span>减少{s:CooldownReductionOnProc}%。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "BulletResist": {
+    "label": "子弹抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "CooldownReductionOnProc": {
+    "label": "冷却时间减少",
+    "prefix": "{s:sign}",
+    "postfix": "秒",
+    "postvalue": "冷却时间减少"
+   },
+   "VexBarrierCombatBarrier": {
+    "label": "屏障",
+    "postvalue": "屏障"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   }
+  }
+ },
+ "upgrade_medic_bullets": {
+  "name": "疗愈子弹",
+  "desc": "下一颗子弹将根据击中的目标<span class=\"highlight\">治疗</span>自身。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "Radius": {
+    "label": "半径",
+    "postfix": "米",
+    "postvalue": "半径"
+   },
+   "ProcChance": {
+    "label": "触发几率",
+    "postfix": "%",
+    "postvalue": "触发几率"
+   },
+   "HealFromHero": {
+    "label": "来自英雄的治疗",
+    "postvalue": "来自英雄的治疗"
+   },
+   "HealFromNPC": {
+    "label": "来自非英雄角色/光球的治疗",
+    "postvalue": "来自非英雄角色/光球的治疗"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   }
+  }
+ },
+ "upgrade_titan_round": {
+  "name": "巨型弹匣",
+  "labels": {
+   "BonusClipSizePercent": {
+    "label": "最大弹药量",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "最大弹药量"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   }
+  }
+ },
+ "upgrade_split_shot": {
+  "name": "裂光射击",
+  "desc": "使射击变为<span class=\"highlight\">多重射击</span>。<br><br>每次攻击命中多个英雄将获得<span class=\"highlight\">可叠加的武器伤害加成</span>。<br><br><span class=\"diminish\">每个目标在一次多重射击中只能被命中一次。</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "BonusShotsDuration": {
+    "label": "增益持续时间",
+    "postfix": "秒",
+    "postvalue": "增益持续时间"
+   },
+   "BulletSplitShot": {
+    "label": "武器多重射击",
+    "postvalue": "武器多重射击"
+   },
+   "WeaponDamageBonusDuration": {
+    "label": "叠加持续时间",
+    "postfix": "秒",
+    "postvalue": "叠加持续时间"
+   },
+   "WeaponDamagePerStack": {
+    "label": "每叠加一层的武器伤害",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "每层叠加的武器伤害"
+   },
+   "MaxStacks": {
+    "label": "最大叠加层数",
+    "postvalue": "最大叠加层数"
+   }
+  }
+ },
+ "upgrade_active_reload": {
+  "name": "高速装填",
+  "desc": "装填弹药时，在高亮的时间段内按下{g:citadel_binding:'Reload'}会<span class=\"highlight\">瞬间完成装填</span>并获得<span class=\"highlight\">射速</span>、<span class=\"highlight\">子弹吸取生命</span>和<span class=\"highlight\">移动速度</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "BulletLifestealPercent": {
+    "label": "子弹吸取生命",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹吸取生命"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "BonusClipSizePercent": {
+    "label": "最大弹药量",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "最大弹药量"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   }
+  }
+ },
+ "upgrade_magic_carpet": {
+  "name": "魔毯",
+  "desc": "召唤魔毯，带你<span class=\"highlight\">飞走</span>。在飞行过程中对减速免疫，但采取任何操作都会让魔毯消失。<span class=\"diminish\"><br>在召唤魔毯期间无法使用技能。</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "SummonDuration": {
+    "label": "召唤持续时间",
+    "postfix": "秒",
+    "postvalue": "召唤持续时间"
+   },
+   "FlyMoveSpeed": {
+    "label": "飞行速度加成",
+    "prefix": "+",
+    "postfix": "米",
+    "postvalue": "飞行速度加成"
+   },
+   "BonusAbilityDurationPercent": {
+    "label": "技能持续时间",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能持续时间"
+   },
+   "AirControlPercent": {
+    "label": "空中控制",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "空中控制"
+   },
+   "GravityScale": {
+    "label": "重力比例",
+    "postfix": "%",
+    "postvalue": "重力比例"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_spirit_burn": {
+  "name": "元灵燃烧",
+  "desc": "在 {s:DamageThresholdDuration}秒内对敌人造成严重{g:citadel_inline_attribute:'SpiritDamage'}会引发爆炸，令该敌人受到伤害并燃烧。燃烧期间，敌人会持续受到伤害，且治疗量减少。<br><span class=\"diminish\">冷却时间是根据敌人而定，每个目标在每次冷却时只能燃烧一次。对非英雄目标使用时，造成半额伤害。</span>",
+  "labels": {
+   "TechRangeMultiplier": {
+    "label": "技能距离",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能距离"
+   },
+   "TechRadiusMultiplier": {
+    "label": "半径",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "半径"
+   },
+   "DamageThreshold": {
+    "label": "伤害临界值",
+    "postvalue": "伤害临界值"
+   },
+   "ExplosionDamage": {
+    "label": "爆炸伤害",
+    "postvalue": "爆炸伤害"
+   },
+   "ExplosionRadius": {
+    "label": "爆炸半径",
+    "postfix": "米",
+    "postvalue": "爆炸半径"
+   },
+   "DPS": {
+    "label": "每秒伤害",
+    "postvalue": "每秒伤害"
+   },
+   "DebuffDuration": {
+    "label": "减益持续时间",
+    "postfix": "秒",
+    "postvalue": "减益持续时间"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "受疗量",
+    "postfix": "%",
+    "postvalue": "受疗量"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "受疗量",
+    "postfix": "%",
+    "postvalue": "受疗量"
+   },
+   "ImmunityDuration": {
+    "label": "免疫持续时间",
+    "postfix": "秒",
+    "postvalue": "免疫持续时间"
+   }
+  }
+ },
+ "upgrade_ultimate_burst": {
+  "name": "雷鸣卷轴",
+  "desc": "终极技能造成的伤害会在短暂延迟后施加{g:citadel_inline_attribute:'Stun'}并造成{g:citadel_inline_attribute:'BonusSpiritDamage'}。</span>",
+  "sections": {
+   "upgrade_ultimate_burst_desc": "终极技能造成的伤害会在短暂延迟后施加{g:citadel_inline_attribute:'Stun'}并造成{g:citadel_inline_attribute:'BonusSpiritDamage'}。</span>",
+   "upgrade_ultimate_burst_hint": "<span class=\"diminish\">每个终极技能对每个目标只会触发一次本效果。</span>",
+   "upgrade_ultimate_burst_upgrade": "<span class=\"highlight\">秘术缓速效果</span>"
+  },
+  "labels": {
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "Damage": {
+    "label": "伤害",
+    "postvalue": "伤害"
+   },
+   "SlowPercent": {
+    "label": "移动速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移动速度"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "StunDuration": {
+    "label": "眩晕时间",
+    "postfix": "秒",
+    "postvalue": "眩晕时间"
+   },
+   "DelayBeforeStun": {
+    "label": "造成效果前延迟",
+    "postfix": "秒",
+    "postvalue": "造成效果前延迟"
+   },
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   },
+   "MovementSpeedSlow": {
+    "label": "造成元灵伤害时的移动速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "造成元灵伤害时的移动速度"
+   },
+   "GroundDashReductionPercent": {
+    "label": "冲刺距离",
+    "postfix": "%",
+    "postvalue": "冲刺距离"
+   }
+  }
+ },
+ "upgrade_absorbing_armor": {
+  "name": "巫师护甲",
+  "desc": "遭到敌人的严重{g:citadel_inline_attribute:'SpiritDamage'}时会降低<span class=\"highlight\">一项随机技能的冷却时间</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "CooldownReductionPerHit": {
+    "label": "每次击中时的冷却时间减少",
+    "postfix": "秒",
+    "postvalue": "每次击中减少冷却"
+   },
+   "CooldownReduction": {
+    "label": "技能冷却时间减少",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能冷却时间减少"
+   },
+   "DamageThreshold": {
+    "label": "伤害临界值",
+    "postvalue": "伤害临界值"
+   }
+  }
+ },
+ "upgrade_healbuff": {
+  "name": "治疗律动",
+  "desc": "对自己或友军施加{g:citadel_inline_attribute:'Heal'}会使自己或友军获得{g:citadel_inline_attribute:'BonusFireRate'}和{g:citadel_inline_attribute:'BonusMoveSpeed'}。<br><br><span class=\"diminish\">不适用于自发的恢复或被动的子弹/元灵吸取生命。</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "BuffDuration": {
+    "label": "增益持续时间",
+    "postfix": "秒",
+    "postvalue": "增益持续时间"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "BonusHealthRegen": {
+    "label": "生命恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "生命恢复"
+   },
+   "HealAmpCastPercent": {
+    "label": "治疗量",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "治疗量"
+   },
+   "HealAmpRegenPercent": {
+    "prefix": "{s:sign}",
+    "postfix": "%"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   }
+  }
+ },
+ "upgrade_aprounds": {
+  "name": "穿甲弹",
+  "desc": "子弹有几率变得无法躲避，可以<span class=\"highlight\">穿透</span>敌人<span class=\"highlight\">并忽视其子弹抗性</span>。",
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "子弹速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹速度"
+   },
+   "ProcChance": {
+    "label": "触发几率",
+    "postfix": "%",
+    "postvalue": "触发几率"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   }
+  }
+ },
+ "upgrade_infinite_rounds": {
+  "name": "无限弹匣",
+  "desc": "拥有<span class=\"highlight\">不限量</span>弹药。",
+  "sections": {
+   "upgrade_aprounds_desc": "子弹有几率变得无法躲避，可以<span class=\"highlight\">穿透</span>敌人<span class=\"highlight\">并忽视其子弹抗性</span>。",
+   "upgrade_infinite_rounds_desc": "拥有<span class=\"highlight\">不限量</span>弹药。"
+  },
+  "labels": {
+   "BonusBulletSpeedPercent": {
+    "label": "子弹速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹速度"
+   },
+   "ProcChance": {
+    "label": "触发几率",
+    "postfix": "%",
+    "postvalue": "触发几率"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   }
+  }
+ },
+ "upgrade_deflecting_armor": {
+  "name": "铁板重甲",
+  "desc": "有概率使射来的子弹转向，阻止所有{g:citadel_inline_attribute:'WeaponDamage'}，或者阻止子弹所有的<span class=\"highlight\">命中效果</span>。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "DeflectionPercent": {
+    "label": "转向几率",
+    "postfix": "%",
+    "postvalue": "转向几率"
+   },
+   "BulletProcDeflectionPercent": {
+    "label": "命中效果阻止几率",
+    "postfix": "%",
+    "postvalue": "命中效果阻止几率"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_spellbreaker": {
+  "name": "破咒护符",
+  "desc": "下一次受到高额的{g:citadel_inline_attribute:'SpiritDamage'}会显著降低。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "TechResist": {
+    "label": "元灵抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "元灵抗性"
+   },
+   "StatusResistancePercent": {
+    "label": "减益抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "减益抗性"
+   },
+   "DamageThreshold": {
+    "label": "伤害临界值",
+    "postvalue": "伤害临界值"
+   },
+   "SpiritDamageReductionProc": {
+    "label": "元灵伤害降低",
+    "postfix": "%",
+    "postvalue": "元灵伤害降低"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_juggernaut": {
+  "name": "破阵之势",
+  "desc": "向你射击的敌人的<span class=\"highlight\">射速</span>会减缓。",
+  "labels": {
+   "MeleeResistPercent": {
+    "label": "近战抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近战抗性"
+   },
+   "SlowResistancePercent": {
+    "label": "减速抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "减速抗性"
+   },
+   "FireRateSlow": {
+    "label": "射速",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "BonusHealthRegen": {
+    "label": "生命恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "生命恢复"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "FireRateSlowDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   }
+  }
+ },
+ "upgrade_enchanted_holsters": {
+  "name": "施术之手",
+  "desc": "每次在战斗中施放技能或物品时，都会获得提高射速和装填速度的可叠加增益。<br><span class=\"diminish\">每层叠加都会刷新持续时间。</span>",
+  "labels": {
+   "CooldownReduction": {
+    "label": "技能冷却时间减少",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能冷却时间减少"
+   },
+   "BonusFireRate": {
+    "label": "射速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "射速"
+   },
+   "ReloadSpeedMultipler": {
+    "label": "装填时间",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "装填时间"
+   },
+   "BuffDuration": {
+    "label": "增益持续时间",
+    "postfix": "秒",
+    "postvalue": "增益持续时间"
+   },
+   "MaxStacks": {
+    "label": "最大叠加层数",
+    "postvalue": "最大叠加层数"
+   }
+  }
+ },
+ "upgrade_weapon_backstabber": {
+  "name": "追猎",
+  "desc": "近距离造成{g:citadel_inline_attribute:'WeaponDamage'}会制造创伤，自身获得{g:citadel_inline_attribute:'BonusMoveSpeed'}。<br><br>受伤的敌人受到{g:citadel_inline_attribute:'SpiritDPS'}，{g:citadel_inline_attribute:'BulletResist'}降低，并且可以<span class=\"highlight\">透过墙壁</span>看到他们。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "DPS": {
+    "label": "每秒伤害",
+    "postvalue": "每秒伤害"
+   },
+   "ProcRadius": {
+    "label": "近距离",
+    "postfix": "米",
+    "postvalue": "近距离"
+   },
+   "DebuffRadius": {
+    "label": "加成半径",
+    "postfix": "米",
+    "postvalue": "加成半径"
+   },
+   "BulletResistReduction": {
+    "label": "子弹抗性",
+    "postfix": "%",
+    "postvalue": "子弹抗性"
+   },
+   "DebuffDuration": {
+    "label": "减益持续时间",
+    "postfix": "秒",
+    "postvalue": "减益持续时间"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "ReduceFootstepSound": {
+    "label": "脚步声距离",
+    "postfix": "%",
+    "postvalue": "脚步声距离"
+   }
+  }
+ },
+ "upgrade_express_shot": {
+  "name": "疾速射击",
+  "desc": "下一次攻击会以更高的子弹速度快速连续<span class=\"highlight\">发射两次</span>，造成<span class=\"highlight\">更多伤害</span>。此攻击会消耗额外的弹药。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "BonusBulletSpeedPercent": {
+    "label": "子弹速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹速度"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "ProcAmmoConsumed": {
+    "label": "消耗的额外弹药",
+    "postvalue": "消耗的额外弹药"
+   },
+   "ProcBulletVelocity": {
+    "label": "子弹速度",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "子弹速度"
+   },
+   "ProcBaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "ProcBaseAttackDamagePercentAltFire": {
+    "label": "次要发射武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "次要发射武器伤害"
+   }
+  }
+ },
+ "upgrade_icarus_wings": {
+  "name": "炽天使之翼",
+  "desc": "在空中时，造成的伤害提升，受到的伤害减少。在落地前允许<span class=\"highlight\">无限次</span>使用空中跳跃或空中冲刺。",
+  "labels": {
+   "AirBonusDamageGiven": {
+    "label": "空中时伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "空中时伤害"
+   },
+   "AirBonusDamageTaken": {
+    "label": "空中时受到伤害",
+    "postfix": "%",
+    "postvalue": "空中时受到伤害"
+   },
+   "StaminaCooldownReduction": {
+    "label": "耐力恢复",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "耐力恢复"
+   },
+   "GravityScale": {
+    "label": "重力比例",
+    "postfix": "%",
+    "postvalue": "重力比例"
+   },
+   "AirControlPercent": {
+    "label": "空中控制",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "空中控制"
+   },
+   "AirControlAccelPercent": {
+    "label": "空中加速",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "空中加速"
+   }
+  }
+ },
+ "upgrade_mystical_piano": {
+  "name": "神秘钢琴",
+  "desc": "短暂延迟后，目标区域内的敌人将被眩晕并耗尽耐力。眩晕后他们会暂时发呆。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "AbilityCastDelay": {
+    "label": "施法延迟",
+    "postfix": "秒",
+    "postvalue": "施法延迟"
+   },
+   "StunDelay": {
+    "label": "眩晕延迟",
+    "postfix": "秒",
+    "postvalue": "眩晕延迟"
+   },
+   "StunDuration": {
+    "label": "眩晕时间",
+    "postfix": "秒",
+    "postvalue": "眩晕时间"
+   },
+   "DazeDuration": {
+    "label": "发呆持续时间",
+    "postfix": "秒",
+    "postvalue": "发呆持续时间"
+   },
+   "Radius": {
+    "label": "半径",
+    "postfix": "米",
+    "postvalue": "半径"
+   }
+  }
+ },
+ "upgrade_nullification_aura": {
+  "name": "否决爆发",
+  "desc": "移除所有增益效果，并阻止敌人使用耐力和获得治疗效果。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "SpreadDuration": {
+    "postfix": "秒"
+   },
+   "EndRadius": {
+    "label": "终端半径",
+    "postfix": "米",
+    "postvalue": "终端半径"
+   },
+   "Damage": {
+    "label": "伤害",
+    "postvalue": "伤害"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "StatusResistancePercent": {
+    "label": "减益抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "减益抗性"
+   }
+  }
+ },
+ "upgrade_celestial_guidance": {
+  "name": "上界福佑",
+  "desc": "施加极其强力的净化效果，为全城的友军提供补给。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "MinHeal": {
+    "label": "最低治疗",
+    "postvalue": "最低治疗"
+   },
+   "HealPercentAmount": {
+    "label": "治疗量",
+    "postfix": "%",
+    "postvalue": "治疗量"
+   },
+   "Radius": {
+    "label": "半径",
+    "postfix": "米",
+    "postvalue": "半径"
+   },
+   "BuffDuration": {
+    "label": "增益持续时间",
+    "postfix": "秒",
+    "postvalue": "增益持续时间"
+   },
+   "StaminaCooldownReduction": {
+    "label": "耐力恢复",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "耐力恢复"
+   },
+   "BuffMoveSpeedBonus": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   }
+  }
+ },
+ "upgrade_eternal_gift": {
+  "name": "天赐之礼",
+  "desc": "周期性地获得一项随机的永久属性增益。",
+  "sections": {
+   "upgrade_eternal_gift_desc": "周期性地获得一项随机的永久属性增益。",
+   "upgrade_eternal_gift_respawn_desc": "减少下次被击倒后的复活时间。"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "RespawnTime": {
+    "label": "重生时间",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "重生时间"
+   },
+   "BuffFrequency": {
+    "label": "增益频率",
+    "postfix": "秒",
+    "postvalue": "增益频率"
+   }
+  }
+ },
+ "upgrade_patrons_blessing": {
+  "name": "秘术管道",
+  "desc": "为自身和友军提供强大的精神集中光环。对友军的数值有所降低。",
+  "sections": {
+   "upgrade_patrons_blessing_desc": "为自身和友军提供强大的精神集中光环。对友军的数值有所降低。",
+   "upgrade_patrons_blessing_proc_desc": "在 {s:DamageThresholdDuration}秒内对敌方英雄造成高额<span class=\"highlight\">伤害</span>会使你治疗自己和附近的友军。"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "Radius": {
+    "label": "半径",
+    "postfix": "米",
+    "postvalue": "半径"
+   },
+   "TechRangeMultiplier": {
+    "label": "技能距离",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能距离"
+   },
+   "TechRadiusMultiplier": {
+    "label": "半径",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "半径"
+   },
+   "CooldownReduction": {
+    "label": "技能冷却时间减少",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能冷却时间减少"
+   },
+   "AllyPercentage": {
+    "label": "友军百分比",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "友军百分比"
+   },
+   "HealAmount": {
+    "label": "治疗量",
+    "postvalue": "治疗量"
+   },
+   "HealRadius": {
+    "label": "治疗半径",
+    "postfix": "米",
+    "postvalue": "治疗半径"
+   },
+   "DamageThreshold": {
+    "label": "伤害临界值",
+    "postvalue": "伤害临界值"
+   }
+  }
+ },
+ "upgrade_eldritch_shot": {
+  "name": "灵异子弹",
+  "desc": "你的下一颗子弹会施加一个强力的减益效果，降低敌人的伤害输出、治疗和移动速度。还会根据目标的当前生命值造成{g:citadel_inline_attribute:'BonusSpiritDamage'}伤害。<br><br>子弹体积更大，可以穿透目标。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "Radius": {
+    "label": "半径",
+    "postfix": "米",
+    "postvalue": "半径"
+   },
+   "ProcChance": {
+    "label": "触发几率",
+    "postfix": "%",
+    "postvalue": "触发几率"
+   },
+   "ProcCooldown": {
+    "label": "最大频率",
+    "postfix": "秒",
+    "postvalue": "最大频率"
+   },
+   "BulletRadius": {
+    "label": "子弹半径",
+    "postfix": "米",
+    "postvalue": "子弹半径"
+   },
+   "DebuffDuration": {
+    "label": "减益持续时间",
+    "postfix": "秒",
+    "postvalue": "减益持续时间"
+   },
+   "HealthPctDamage": {
+    "label": "当前生命值伤害",
+    "postfix": "%",
+    "postvalue": "当前生命值伤害"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "伤害损失",
+    "postfix": "%",
+    "postvalue": "伤害损失"
+   },
+   "HealAmpReceivePenaltyPercent": {
+    "label": "受疗量",
+    "postfix": "%",
+    "postvalue": "受疗量"
+   },
+   "HealAmpRegenPenaltyPercent": {
+    "label": "受疗量",
+    "postfix": "%",
+    "postvalue": "受疗量"
+   },
+   "MovementSpeedSlow": {
+    "label": "移动速度",
+    "prefix": "-",
+    "postfix": "%",
+    "postvalue": "移动速度"
+   },
+   "GroundDashReductionPercent": {
+    "label": "冲刺距离",
+    "postfix": "%",
+    "postvalue": "冲刺距离"
+   }
+  }
+ },
+ "upgrade_cloak_of_opportunity": {
+  "name": "机遇斗篷",
+  "desc": "下一个施加<span class=\"highlight\">移动锁定、眩晕、连锁、定身、睡眠或恐惧</span>的减益效果会被抵挡，并变为<span class=\"highlight\">势不可挡</span>。还会获得<span class=\"highlight\">屏障</span>和额外{g:citadel_inline_attribute:'MoveSpeed'}",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "CombatBarrier": {
+    "label": "屏障",
+    "postvalue": "屏障"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "BuffDuration": {
+    "label": "增益持续时间",
+    "postfix": "秒",
+    "postvalue": "增益持续时间"
+   },
+   "StatusImmuneDuration": {
+    "label": "势不可挡持续时间",
+    "postfix": "秒",
+    "postvalue": "势不可挡持续时间"
+   }
+  }
+ },
+ "upgrade_runed_gauntlets": {
+  "name": "符文手套",
+  "desc": "每次你成功使出近战重击，现有技能的冷却时间都会减少。",
+  "sections": {
+   "upgrade_runed_gauntlets_parry_desc": "会穿透格挡。",
+   "upgrade_runed_gauntlets_desc": "每次你成功使出近战重击，现有技能的冷却时间都会减少。"
+  },
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "MeleeDistanceScale": {
+    "label": "近战重击距离",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "近战重击距离"
+   },
+   "MeleeResistPercent": {
+    "label": "近战抗性",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近战抗性"
+   },
+   "BonusMeleeDamagePercent": {
+    "label": "近战伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "近战伤害"
+   },
+   "CooldownReductionOnHitMin": {
+    "label": "最低减少",
+    "postfix": "秒",
+    "postvalue": "最低减少"
+   },
+   "CooldownReductionOnHitPct": {
+    "label": "击中时减少冷却时间",
+    "postfix": "%",
+    "postvalue": "击中时减少冷却时间"
+   }
+  }
+ },
+ "upgrade_electric_slippers": {
+  "name": "霹雳便鞋",
+  "desc": "滑行时，可以躲避子弹，提升射速并对周围敌人造成伤害。<span class=\"diminish\"><br><br>对每个目标的冷却时间相互独立。</span>",
+  "labels": {
+   "Radius": {
+    "label": "半径",
+    "postfix": "米",
+    "postvalue": "半径"
+   },
+   "ProcCooldown": {
+    "label": "最大频率",
+    "postfix": "秒",
+    "postvalue": "最大频率"
+   },
+   "Damage": {
+    "label": "伤害",
+    "postvalue": "伤害"
+   },
+   "SlideScale": {
+    "label": "滑行距离",
+    "prefix": "+",
+    "postfix": "%",
+    "postvalue": "滑行距离"
+   },
+   "EvasionWhileSliding": {
+    "label": "滑行时闪避",
+    "postfix": "%",
+    "postvalue": "滑行时闪避"
+   },
+   "Stamina": {
+    "label": "耐力",
+    "prefix": "{s:sign}",
+    "postvalue": "耐力"
+   },
+   "FireRateWhileSliding": {
+    "label": "滑行时射速",
+    "postfix": "%",
+    "postvalue": "滑行时射速"
+   }
+  }
+ },
+ "upgrade_prism_blast": {
+  "name": "棱镜冲击",
+  "desc": "进入虚空状态，在短时间内变为<span class=\"highlight\">无法选中且无敌</span> ，在此期间，激光会不断释放并围绕你旋转。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "BeamLength": {
+    "label": "光束长度",
+    "postfix": "米",
+    "postvalue": "光束长度"
+   },
+   "BeamWidth": {
+    "label": "光束宽度",
+    "postfix": "米",
+    "postvalue": "光束宽度"
+   },
+   "DPS": {
+    "label": "每秒伤害",
+    "postvalue": "每秒伤害"
+   },
+   "FloatMoveSpeed": {
+    "label": "漂浮速度",
+    "postfix": "米",
+    "postvalue": "漂浮速度"
+   }
+  }
+ },
+ "upgrade_unstable_concoction": {
+  "name": "不稳定化合物",
+  "desc": "服下一种药剂，获得<span class=\"highlight\">势不可挡</span>，并且<span class=\"highlight\">速度、生命值、元灵和武器伤害</span>提高。短暂持续时间后<span class=\"highlight\">会倒下并爆炸</span>，使附近的敌人眩晕，并根据自身的最大生命值造成伤害。这种情况下倒下会减少<span class=\"highlight\">{s:RespawnTimeMod}%</span>复活时间。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "TechPower": {
+    "label": "元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "元灵力量"
+   },
+   "BonusMoveSpeed": {
+    "label": "移动速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "移动速度"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "MaxHPDamage": {
+    "label": "最大生命值伤害",
+    "postfix": "%",
+    "postvalue": "最大生命值伤害"
+   },
+   "StunDuration": {
+    "label": "眩晕时间",
+    "postfix": "秒",
+    "postvalue": "眩晕时间"
+   },
+   "Radius": {
+    "label": "半径",
+    "postfix": "米",
+    "postvalue": "半径"
+   }
+  }
+ },
+ "upgrade_shivas_bracelet": {
+  "name": "寒霜护符",
+  "desc": "加强的技能拥有<span class=\"highlight\">冷却时间减少</span>并获得<span class=\"highlight\">元灵力量</span>。技能造成伤害时，<span class=\"highlight\">冻结</span>目标并施加<span class=\"highlight\">额外伤害</span>。<span class=\"diminish\"><br><br>对每个目标的冷却时间相互独立。</span>",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "ImbuedCooldownReduction": {
+    "label": "已加强技能冷却时间减少",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "已加强技能冷却时间减少"
+   },
+   "ImbuedTechPower": {
+    "label": "已加强技能元灵力量",
+    "prefix": "{s:sign}",
+    "postvalue": "已加强技能元灵力量"
+   },
+   "Damage": {
+    "label": "伤害",
+    "postvalue": "伤害"
+   },
+   "FreezeDuration": {
+    "label": "冻结持续时间",
+    "postfix": "秒",
+    "postvalue": "冻结持续时间"
+   }
+  }
+ },
+ "upgrade_shadow_strike": {
+  "name": "暗影突袭",
+  "desc": "<span class=\"highlight\">使用耐力</span>时会变为<span class=\"highlight\">隐身</span>，没有显隐距离。隐身时发动<span class=\"highlight\">近战攻击</span>可以<span class=\"highlight\">吸取子弹和元灵抗性</span>，并造成<span class=\"highlight\">持续伤害</span>。",
+  "labels": {
+   "AbilityDuration": {
+    "label": "隐身持续时间",
+    "postfix": "秒",
+    "postvalue": "隐身持续时间"
+   },
+   "InvisFadeToDuration": {
+    "label": "淡出时间",
+    "postfix": "秒",
+    "postvalue": "淡出时间"
+   },
+   "ResistStealAmount": {
+    "label": "抗性吸取",
+    "postfix": "%",
+    "postvalue": "抗性吸取"
+   },
+   "DPS": {
+    "label": "每秒伤害",
+    "postvalue": "每秒伤害"
+   },
+   "MaxStacks": {
+    "label": "最大叠加层数",
+    "postvalue": "最大叠加层数"
+   },
+   "StealDuration": {
+    "label": "吸取持续时间",
+    "postfix": "秒",
+    "postvalue": "吸取持续时间"
+   },
+   "Stamina": {
+    "label": "耐力",
+    "prefix": "{s:sign}",
+    "postvalue": "耐力"
+   },
+   "BonusHealth": {
+    "label": "额外生命值",
+    "prefix": "{s:sign}",
+    "postvalue": "额外生命值"
+   }
+  }
+ },
+ "upgrade_bulletshredimbue": {
+  "name": "弹道附魔",
+  "desc": "增强一个技能，使其<span class=\"highlight\">距离</span>提升。使用该技能每次<span class=\"highlight\">击中不同英雄</span>后造成伤害都会提升<span class=\"highlight\">武器伤害</span>。对非英雄的效果会减少。",
+  "labels": {
+   "AbilityDuration": {
+    "label": "持续时间",
+    "postfix": "秒",
+    "postvalue": "持续时间"
+   },
+   "TechRangeMultiplier": {
+    "label": "技能距离",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "技能距离"
+   },
+   "TechRadiusMultiplier": {
+    "label": "半径",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "半径"
+   },
+   "WeaponPowerPerStack": {
+    "label": "每层叠加的武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "每层叠加的武器伤害"
+   },
+   "WeaponPowerPerStackNonHero": {
+    "label": "非英雄武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "非英雄武器伤害"
+   },
+   "NonHeroStackLimit": {
+    "label": "非英雄叠加次数上限",
+    "postvalue": "非英雄叠加次数上限"
+   }
+  }
+ },
+ "upgrade_rechargingbullets": {
+  "name": "能量迸发",
+  "desc": "造成高额的{g:citadel_inline_attribute:'WeaponDamage'}会使<span class=\"highlight\">每个充能技能</span>均回复一点能量。",
+  "labels": {
+   "AbilityCooldown": {
+    "label": "冷却",
+    "postfix": "秒",
+    "postvalue": "冷却时间"
+   },
+   "BonusClipSizePercent": {
+    "label": "最大弹药量",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "最大弹药量"
+   },
+   "BaseAttackDamagePercent": {
+    "label": "武器伤害",
+    "prefix": "{s:sign}",
+    "postfix": "%",
+    "postvalue": "武器伤害"
+   },
+   "DamageThreshold": {
+    "label": "伤害临界值",
+    "postvalue": "伤害临界值"
+   },
+   "DamageWindow": {
+    "label": "时间范围",
+    "postfix": "秒",
+    "postvalue": "时间范围"
+   }
+  }
+ },
+ "upgrade_goose_egg": {
+  "name": "金鹅蛋",
+  "desc": "孵化鹅蛋，获得<span class=\"highlight\">魂魄</span>和<span class=\"highlight\">永久增益</span>。<br><br>持有的时间越长，鹅蛋的价值越高。<br><br><span class=\"diminish\">孵化时每积累{s:BonusBuffsPerGold}个魂魄都会获得一个永久增益。",
+  "labels": {
+   "AbilityChannelTime": {
+    "label": "施法持续时间",
+    "postfix": "秒",
+    "postvalue": "施法持续时间"
+   },
+   "BonusGoldPerMinute": {
+    "postvalue": "每分钟魂魄价值"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "label": "伤害损失",
+    "postfix": "%",
+    "postvalue": "伤害损失"
+   },
+   "BonusSprintSpeed": {
+    "label": "疾跑速度",
+    "prefix": "{s:sign}",
+    "postfix": "米",
+    "postvalue": "疾跑速度"
+   },
+   "OutOfCombatHealthRegen": {
+    "label": "脱离战斗后恢复",
+    "prefix": "{s:sign}",
+    "postvalue": "脱离战斗后恢复"
+   }
+  }
+ }
+}

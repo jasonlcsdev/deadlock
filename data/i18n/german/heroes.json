@@ -1,0 +1,1051 @@
+{
+ "hero_base": {
+  "weaponName": "Der Brandstifter"
+ },
+ "hero_inferno": {
+  "name": "Infernus",
+  "nameGender": "m",
+  "searchName": "Infernus",
+  "sortName": "Infernus",
+  "role": "Steckt seine Gegner skrupellos in Brand",
+  "playstyle": "Infernus hat viele Möglichkeiten, seine Gegner in Brand zu stecken und ihnen kontinuierlich Schaden zuzufügen, bevor er ihnen mit einer letzten Attacke den Garaus macht. Dank seines Höllentempos können Gegner seinen tödlichen Flammen nicht entkommen.",
+  "lore": "Wie die meisten Teenager war Infernus wild, rebellisch und impulsiv. Anders als die meisten Teenager stammte Infernus aus einer anderen Dimension und besaß die übernatürliche Fähigkeit, Feuer zu beherrschen. Es versteht sich von selbst, dass seine Jugend von Brandstiftung, Mord und der Beseitigung von Beweisen geprägt war. Aber das gehört alles der Vergangenheit an. Inzwischen ist Infernus erwachsen geworden und läuft in dieser Hinsicht auf Sparflamme. Er arbeitet mit Freude in einer Bar mit guter Live-Musik und unterhält sich mit interessanten Menschen. Wenn jedoch jemand in der Bar Streit sucht oder handgreiflich wird, scheut er sich nicht, von seinen ausgefeilten Fähigkeiten Gebrauch zu machen.",
+  "tags": [
+   "Brandstifter",
+   "Explosiv",
+   "Kurzstreckenläufer"
+  ],
+  "gunTag": "Schnellfeuer",
+  "heroType": "Mystiker",
+  "weaponName": "Der Brandstifter",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_gigawatt": {
+  "name": "Seven",
+  "nameGender": "m",
+  "searchName": "Seven",
+  "role": "Elektrisiert mehrere Gegner gleichzeitig",
+  "playstyle": "Seven zeigt sein ganzes Können in Scharmützeln und wartet auf den richtigen Moment, um zuzuschlagen. Dann stürzt er sich wie ein aufziehendes Gewitter ins Kampfgeschehen und übertrumpft seine Gegner mit einem Blitzhagel.",
+  "lore": "Als die mystische Energie auf der Erde erwachte, veränderte sich die Welt … alles war nun möglich. Aber nur weil alles möglich war, hieß das nicht, dass alles möglich sein SOLLTE. Und so erließ die Regierung Vorschriften und Gesetze. Auf diese Weise konnten US-Bürger die Vorteile der übernatürlichen Welt in Sicherheit ausschöpfen. Allerdings sind Vorschriften und Gesetze etwas für schwache Menschen. Menschen mit eingeschränktem Horizont. Menschen, die nicht wie Seven waren.<br><br>Es kursieren viele Gerüchte darüber, welche schrecklichen Vergehen Seven einen Aufenthalt in Lost Whisper, dem Gefängnis für die gefährlichsten Okkultisten, einbrachte. An den Geschehnissen in der Nacht seiner Hinrichtung bestehen jedoch keine Zweifel.<br><br>Die mächtigsten Ritualisten aus sieben verschiedenen Nationen errichteten mächtige Siegel, die nicht nur eine mystische Intervention bei der Hinrichtung verhindern, sondern auch Sevens Seele vollständig auslöschen sollten. Niemals wieder sollte er kontaktiert, wiederbelebt oder anderweitig von jemandem missbraucht werden können, der in seine Fußstapfen treten wollte … Doch die Siegel konnten ihn nicht binden.<br><br>Die Anwesenden mussten voller Entsetzen mit ansehen, wie der Kopf des stärksten Mentalisten der US-Armee wie eine Traube zerplatzte. Sie schrien, als Scotland Yards führender Okkultismus-Ermittler, der angeblich Seven gefangen genommen hatte, zu Asche zerfiel. Sevens Körper krümmte und stemmte sich gegen seine Fesseln, seine Haut brannte von den Stromstößen … und doch starb er nicht. Er lachte.<br><br>Er lachte, als er seine Fesseln abstreifte.<br><br>Er lachte, als seine Häscher vor Angst Reißaus nahmen.<br><br>Er lachte, als er seine Peiniger massakrierte.<br><br>Er lachte, als er zum ersten Mal seit Jahren wieder frische Luft schnupperte.<br><br>Und er lachte, als er darüber nachdachte, was er tun würde, sobald er New York City erreicht hatte.",
+  "tags": [
+   "Unter Strom",
+   "Gnadenlos",
+   "Gebietsverweigerung"
+  ],
+  "gunTag": "Feuerstoß",
+  "heroType": "Mystiker",
+  "weaponName": "Das Kalte Kalkül",
+  "weaponAttributes": [
+   "Feuerstoß",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_hornet": {
+  "name": "Vindicta",
+  "nameGender": "f",
+  "searchName": "Vindicta",
+  "sortName": "Vindicta",
+  "role": "Schießt ahnungslose Gegner aus der Ferne ab",
+  "playstyle": "Vindicta verfügt über die nötige Wendigkeit, um ihre Opfer in aller Ruhe anzugreifen und diese langsam ausbluten zu lassen. Verletzte Gegner sollten unabhängig von der Entfernung vor ihr auf der Hut sein, wenn sie in Erscheinung tritt.",
+  "lore": "Vindicta, ein Opfer von John Hathorne während der Hexenprozesse von Salem, erhielt ein zweites Leben, als ihr Geist während des ersten Mahlstroms (dem Ereignis, durch das die Öffentlichkeit erstmals mit dem Übernatürlichen in Berührung kam) auf die sterbliche Ebene zurückgeschickt wurde.<br><br>Vindicta führt als Ein-Geist-Armee einen Krieg gegen „Die Freunde der Menschheit“, eine Neo-Inquisition, die von Hathornes Nachfahren gegründet wurde. Sie möchte das Übernatürliche vor Hathornes Leuten schützen und schreckt auch nicht davor zurück, einen blutigen Weg einzuschlagen.",
+  "tags": [
+   "Scharfschützin",
+   "Hochfliegend",
+   "Tödlich mit einem Treffer"
+  ],
+  "gunTag": "Große Reichweite",
+  "heroType": "Scharfschütze",
+  "weaponName": "Die Rache des Mauerblümchens",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Große Reichweite"
+  ]
+ },
+ "hero_ghost": {
+  "name": "Lady Geist",
+  "nameGender": "f",
+  "searchName": "Lady Geist",
+  "role": "Opfert Lebenspunkte und entzieht sie Gegnern wieder",
+  "playstyle": "Die Stärke von Lady Geist besteht darin, ihre eigenen Lebenspunkte zu opfern, um verheerenden Schaden anzurichten. Wenn ihre Lebenskraft zur Neige geht, entzieht sie einfach die ihrer Gegner.",
+  "lore": "Einst war Lady Jeanne Geist in der Stadt der Mittelpunkt der gehobenen Gesellschaft. Aber als mit der Zeit ihre Schönheit verblasste, rückten ihre glorreichen Tage in der High Society in weite Ferne, bis sie schließlich als gebrechliche Frau in einem Pflegeheim landete, wo sie Geschichten aus ihrer glamourösen Vergangenheit erzählte. Dann offenbarte sich ihr eines Tages der Eidwächter. Er war ein mächtiger Geist aus einer anderen Dimension, der ihr einen Weg anbot, ihre vergangene Herrlichkeit zurückzugewinnen – der Eidwächter würde ihr ihre Jugend zurückgeben, sie müsse nur den Lebenden die Essenz entziehen, um sich selbst zu erhalten.<br><br>Lady Geist war hin- und hergerissen. Natürlich war Mord eine grausame Angelegenheit, und zweifellos war der Eidwächter kein Wesen, dem man trauen konnte … Aber die Chance, ihre Jugend noch einmal zu erleben, war zu verführerisch, um sie sich entgehen zu lassen. Und so schmiedete sie einen Plan: Nachdem sie den Pakt mit dem Eidwächter geschlossen hatte, würde sie ihn versiegeln und über ihn wachen, um seine Macht und seinen Einfluss einzuschränken. Der Eidwächter würde sich noch immer an den Essenzen der Lebenden laben, jedoch zu ihren Bedingungen.<br><br>Mittlerweile sind aus Jahren Jahrzehnte geworden. Die Stärke des magischen Siegels hat nachgelassen und der Eidwächter ist hungriger als je zuvor …",
+  "tags": [
+   "Lebensräuberin",
+   "Selbstschaden",
+   "Femme fatale"
+  ],
+  "gunTag": "Pistole",
+  "heroType": "Mystiker",
+  "weaponName": "Johanns Geschenk",
+  "weaponAttributes": [
+   "Mittlere Reichweite",
+   "Hoher Schaden"
+  ]
+ },
+ "hero_atlas": {
+  "name": "Abrams",
+  "nameGender": "m",
+  "searchName": "Abrams",
+  "role": "Stürzt sich in den Nahkampf",
+  "playstyle": "Abrams verfügt über die nötige Masse und Ausdauer, um an vorderster Front zu kämpfen, wobei er oft in die Mitte seiner Gegner stürmt und diese in die Flucht schlägt. Wenn seine Gegner ihre Munition an ihn verschwenden, können seine Teamkollegen im Hintergrund ungehindert Schaden anrichten.",
+  "lore": "Schlagkräftig, starrköpfig und trinkfest: Detektiv Abrams ist seit Jahren in der New Yorker Ermittlungsszene etabliert. Von gestohlenen Kunstwerken über vermisste Personen bis hin zu Ritualmorden – Abrams nahm nicht nur jeden Fall an, der auf seinem Schreibtisch landete, sondern löste sie auch.<br><br>Aber die Tage, in denen er Ehebetrug aufdeckte, gingen zu Ende, als er seine Bürotür öffnete und einen Folianten auf seinem Schreibtisch vorfand.<br><br>Bis auf die kurze, in Onyxblut gekritzelte Notiz „Lass nicht zu, dass sie ihn bekommen“, gab es keinen Anhaltspunkt. Abrams hat bisher nicht herausgefunden, woher der Wälzer stammt. Aber da in sein Haus eingebrochen, sein Büro dreimal in ein Schlachtfeld verwandelt und sein Auto mit einer Bombe in Brand gesteckt wurde, hat er großes Interesse daran, herauszufinden, was zur Hölle los ist.",
+  "tags": [
+   "Tank",
+   "Raufbold",
+   "Sturkopf"
+  ],
+  "gunTag": "Schrotflinte",
+  "heroType": "Raufbold",
+  "weaponName": "Der Abgeschlossene Fall",
+  "weaponAttributes": [
+   "Streuschuss",
+   "Nahbereich"
+  ]
+ },
+ "hero_wraith": {
+  "name": "Wraith",
+  "nameGender": "f",
+  "searchName": "Wraith",
+  "role": "Lässt einzelnen Zielen keine Chance",
+  "playstyle": "Wraith ist eine hervorragende Einzelkämpferin, die ihre Ziele isoliert und sie mit rücksichtsloser Effizienz ausschaltet. Dann teleportiert sie sich weg, bevor jemand Vergeltung üben kann.",
+  "lore": "Als Eckpfeiler der New Yorker Glücksspielszene ist die Existenz von Wraiths Organisation mehr als nur ein offenes Geheimnis. Doch dank einer nicht unerheblichen Menge an Bestechungsgeldern, Erpressungen und Angeboten, die man nicht ablehnen kann, weiß Wraith, dass sie über dem Gesetz steht.",
+  "tags": [
+   "Duellantin",
+   "Isoliert Ziele",
+   "Telekinetikerin"
+  ],
+  "gunTag": "Schnellfeuer",
+  "heroType": "Scharfschütze",
+  "weaponName": "Die Provision",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_forge": {
+  "name": "McGinnis",
+  "nameGender": "f",
+  "searchName": "McGinnis",
+  "role": "Kontrolliert den Kampf mit Geschützen",
+  "playstyle": "Für McGinnis ist eine präzise Positionierung von entscheidender Bedeutung, wenn sie Gegner mit einem Raketenhagel überzieht oder diese mit ihrer Mauer strategisch voneinander trennt. Sie hält ihr Team am Leben und hilft beim Verschanzen, was eine Belagerung für die Angreifer zu einem äußerst mühsamen Unterfangen macht.",
+  "lore": "Maggie McGinnis hatte schon immer ein Händchen fürs Tüfteln. Mit vier Jahren baute sie architektonische Wunderwerke der Welt mit Bauklötzen nach. Mit zehn Jahren bastelte und verkabelte sie eine eigens entworfene Beleuchtungsanlage zum Hochzeitstag ihrer Eltern. Und mit fünfzehn erfand sie eine Maschine, die die Seelen der Verstorbenen nutzbar machte … Jenes Projekt fand selbstredend etwas mehr Beachtung als ihre Anfänge mit den Bauklötzen.<br><br>Als Leiterin der militärischen Forschungs- und Entwicklungsabteilung von Fairfax Industries verbringt McGinnis ihre Zeit immer noch am liebsten in der Maschinenwerkstatt. Für sie ist Wissenschaft nichts anderes als Magie zum Anfassen.",
+  "tags": [
+   "Erfinderin",
+   "Unterstützung",
+   "Unterbrechung"
+  ],
+  "gunTag": "Schwere Artillerie",
+  "heroType": "Mystiker",
+  "weaponName": "Die Dienstleistung",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_chrono": {
+  "name": "Paradox",
+  "nameGender": "f",
+  "searchName": "Paradox",
+  "role": "Manipuliert Raum und Zeit",
+  "playstyle": "Durch die Manipulation der Zeit kann Paradox einen Gegner im direkten Kampf überlisten. Ihre Stärke liegt darin, ihre Gegner zum richtigen Zeitpunkt in eine wartende Impulsgranate, durch ihr Zeitfeld oder inmitten ihrer Teamkameraden zu befördern.",
+  "lore": "Paradox. Ein Artefakt der Zeit und zugleich der Name einer berüchtigten Diebesgilde – einer Diebesgilde, die stolz darauf ist, ausgeklügelte Raubüberfälle auf die unantastbarsten Personen und Institutionen zu verüben. Was machen die Diebe mit den unzähligen Artefakten, Staatsgeheimnissen und Vaterschaftsnachweisen von Prominenten, die sie gestohlen haben? Sie stellen sie in plötzlich auftauchenden Museen aus, damit sie der Welt zeigen können, dass niemand vor Paradox sicher ist.<br><br>Jedes Mitglied von Paradox ist von Geheimnissen umwoben, trägt eine Maske und den Namen der Organisation. Sie sind überall. Sie sind nirgendwo. Und wenn sie etwas haben wollen, sind sie unvermeidbar.",
+  "tags": [
+   "Berechnend",
+   "Störenfried",
+   "Taktikerin"
+  ],
+  "gunTag": "Feuerstoß",
+  "heroType": "Scharfschütze",
+  "weaponName": "Das Berufsgeheimnis",
+  "weaponAttributes": [
+   "Feuerstoß",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_dynamo": {
+  "name": "Dynamo",
+  "nameGender": "m",
+  "searchName": "Dynamo",
+  "role": "Setzt das gegnerische Team fest",
+  "playstyle": "Dynamo hält sich und seine Verbündeten am Leben, während er auf den richtigen Moment wartet. Nur wenige Dinge können einen Teamkampf mehr beeinflussen als ein gut koordinierter Einsatz von Singularität.",
+  "lore": "Wie es sich für einen Wissenschaftler gehört, war Professor Dynamo schon immer sehr wissbegierig. Als sich eines Tages im Central Park ein Riss in der Raumzeit öffnete, war er als Erster vor Ort, um ihn zu untersuchen. Dass ein solch majestätischer Anblick sein Leben verändern würde, hatte er zwar erwartet, allerdings mehr im übertragenen Sinne – ein atomisierter, zu einem winzigen, sterbenden Stern reduzierter Körper lag jenseits seiner Vorstellungskraft.<br><br>Doch obwohl sein Körper nicht mehr ist, leben sein Geist und seine Wissbegierde weiter. Als ordentlicher Professor an der Columbia University versucht Dynamo, mehr über seinen Zustand in Erfahrung zu bringen und weiterhin seiner Lehrtätigkeit nachzukommen. Schließlich möchten zukünftige Wissenschaftler inspiriert werden.",
+  "tags": [
+   "Teamplayer",
+   "Initiator",
+   "Gamechanger"
+  ],
+  "gunTag": "Pistole",
+  "weaponName": "Die Vonne-Kanone",
+  "weaponAttributes": [
+   "Mittlere Reichweite",
+   "Hoher Schaden",
+   "Projektil"
+  ]
+ },
+ "hero_kelvin": {
+  "name": "Kelvin",
+  "nameGender": "m",
+  "searchName": "Kelvin",
+  "role": "Friert attackierende Gegner auf der Stelle ein",
+  "playstyle": "Heilungen zum richtigen Zeitpunkt und eine effektive Aufteilung eines Teamkampfes machen den Unterschied zwischen einem mühelosen Sieg und einer vernichtenden Niederlage aus. Indem Kelvin um seine Gegner herumgleitet und sie verlangsamt, verschafft er seinem Team den entscheidenden Manövriervorteil, um erfolgreich zu sein.",
+  "lore": "Kelvin ist ein berühmter, abenteuerlustiger Wissenschaftler, der es sich zur Lebensaufgabe gemacht hat, das Unbekannte zu erforschen und zu verstehen. Als eines Tages Gerüchte über das achte Astraltor in der Arktis die Runde machten, konnte es Kelvin kaum erwarten, ein Expeditionsteam zusammenzustellen. Zusammen mit den klügsten Köpfen seiner Generation machten sich Kelvin und sein Team mit großem Tamtam auf den Weg.<br><br>Sie kehrten nie zurück.<br><br>Anderthalb Jahre später wurde Kelvins gefrorener Körper von einem Fischkutter geborgen; sein Leichnam umklammerte einen mit glühenden Runen versehenen Stein. Die Mannschaft hackte das Eis ab, um einen genaueren Blick auf den Toten werfen zu können, und war schockiert, als Kelvin plötzlich die Augen öffnete. Sie überprüften seine Vitalfunktionen … und fanden keinen Puls. Dann versuchten sie, seine offenen Wunden zu verbinden … aber kein Blut war zu sehen. Und doch war Kelvin auf unerklärliche Weise „lebendig“.<br><br>Da Kelvin keine Erinnerung an die Geschehnisse der Expedition hat, sucht er nun nach Antworten.",
+  "tags": [
+   "Beschützer",
+   "Entdecker",
+   "Eiskalt"
+  ],
+  "gunTag": "Hoher Schaden",
+  "weaponName": "Das Ende der Expedition",
+  "weaponAttributes": [
+   "Mittlere Reichweite",
+   "Hoher Schaden",
+   "Projektil"
+  ]
+ },
+ "hero_haze": {
+  "name": "Haze",
+  "nameGender": "f",
+  "searchName": "Haze",
+  "sortName": "Haze",
+  "role": "Schleicht sich an und entfesselt einen Kugelhagel",
+  "playstyle": "Wenn sich Haze erst einmal auf ein Ziel fixiert hat, ist dessen Schicksal quasi besiegelt. Sie zieht einseitige Kämpfe vor, in denen sie eigenen Schaden geschickt vermeidet und ihre ahnungslosen Ziele aus der Nähe in einem Wimpernschlag ausschaltet.",
+  "lore": "Die Kommission für Okkulte Angelegenheiten und Sicherheitsfragen (KOAS) ist eine Schattenorganisation der Regierung, die die CIA im Vergleich transparent erscheinen lässt. Die Aufgabe der Männer, Frauen und Wesen der KOAS besteht darin, das Land vor finsteren Kräften zu schützen, die die Fähigkeiten der örtlichen Strafverfolgungsbehörden überschreiten.<br><br>Als Mitglied der berüchtigten Einheit „Sandmann“ wird Haze regelmäßig damit beauftragt, die Träume von Zielpersonen zu infiltrieren, ihren Bedrohungsgrad einzuschätzen … und sie im Bedarfsfall einzuschläfern.",
+  "tags": [
+   "Assassine",
+   "Schattenhaft",
+   "Tödlich"
+  ],
+  "gunTag": "Schnellfeuer",
+  "heroType": "Assassin",
+  "weaponName": "Zensur und Buße",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Nahbereich"
+  ]
+ },
+ "hero_astro": {
+  "name": "Holliday",
+  "nameGender": "f",
+  "searchName": "Holliday",
+  "role": "Springt durch die Luft und verteilt Trickschüsse",
+  "playstyle": "Holliday verlässt sich auf ihre Fähigkeiten als Meisterschützin und schießt auf Dinge, die sie in die Luft geschleudert hat. Wenn sie ihr Ziel präzise trifft, richtet sie großen Schaden an. Durch ihre Beweglichkeit kann sie ihre Gegner isolieren oder einen schnellen Rückzug antreten.",
+  "lore": "Es gibt Menschen, die ihr ganzes Leben lang davon träumen, nach New York zu ziehen. Holliday gehörte nie dazu. Zufrieden mit ihrer Arbeit als Sheriff in einer Kleinstadt, blickte Holliday auf eine Laufbahn zurück, in der ihre Waffe nur an Schießständen auf dem Jahrmarkt zum Einsatz kam … bis eines Tages die Morde begannen.<br><br>Die Leichen waren auf grausame und monströse Weise entstellt: Sie wurden mit aufgerissenen Brustkörben aufgefunden, ihre Eingeweide wie von Vögeln zerpickt. Holliday konnte den Mörder aufspüren, einen reisenden Folk-Musiker, den die Zeitungen nur den „Troubadour“ nannten. Doch als sie ihn zur Rede stellen wollte, verwandelte er sich in einen Schwarm von Krähen und flog davon.<br><br>Seitdem sind sechs Monate vergangen, und obwohl die Morde im mittleren Illinois aufgehört haben, hat Holliday ihre Ermittlungen nicht eingestellt. Sie ist sich sicher, dass der Troubadour auf dem Weg nach New York ist, und sobald sie ihn dort ausfindig gemacht hat, bringt sie diesen Mistkerl ein für alle Mal zur Strecke.",
+  "tags": [
+   "Trickschützin",
+   "Explosiv",
+   "Kopfgeldjägerin"
+  ],
+  "gunTag": "Pistole",
+  "heroType": "Scharfschütze",
+  "weaponName": "Die Ärztliche Anordnung",
+  "weaponAttributes": [
+   "Mittlere Reichweite",
+   "Hoher Schaden"
+  ]
+ },
+ "hero_bebop": {
+  "name": "Bebop",
+  "nameGender": "m",
+  "searchName": "Bebop",
+  "sortName": "Bebop",
+  "role": "Greift sich seine Gegner für eine Knockout-Kombo",
+  "playstyle": "Bebop kann seine Fähigkeiten auf viele verschiedene Arten einsetzen. Er kann die gegnerische Verteidigung aufbrechen, einen Verbündeten retten oder massiven Schaden anrichten. Wenn die Situation kein Fingerspitzengefühl erfordert, löst sein riesiger Laser zahlreiche Probleme.",
+  "lore": "Geschmiedet von den Händen einer verwitweten Schrottplatzwächterin, war Bebop mehr als nur ein Schrottgolem, der seinen Dienst als Hilfsarbeiter verrichtete … er war der Sohn, den sie nie hatte. Tagsüber arbeiteten sie gemeinsam auf dem Schrottplatz und abends hörten sie Jazz. Diese eintönige, aber behagliche Routine fand ein Ende, als Bebops Schöpferin erkrankte. Seine neuen nächtlichen Aktivitäten dienen der Beschaffung von Miss Shellys Medizin, was sie niemals gutheißen würde. Doch was sie nicht weiß, macht sie nicht heiß.",
+  "tags": [
+   "Greifhaken",
+   "Bombe",
+   "Kinnhaken"
+  ],
+  "gunTag": "Strahlenwaffe",
+  "heroType": "Raufbold",
+  "weaponName": "Die Abbitte",
+  "weaponAttributes": [
+   "Strahlenwaffe",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_nano": {
+  "name": "Calico",
+  "nameGender": "f",
+  "searchName": "Calico",
+  "role": "Sorgt für Chaos aus der Ferne",
+  "playstyle": "Calico nutzt die Schatten, um dem Kampfgeschehen vorübergehend zu entfliehen und ihre Gegner einen nach dem anderen zur Strecke zu bringen.",
+  "lore": "Calico war einst ein hochdekoriertes Mitglied der Baxter-Gesellschaft, verließ den ehrwürdigen Orden jedoch, als sie erkannte, dass das unentgeltliche Erlegen von Monstern weniger profitabel war als das Töten von Menschen gegen Bezahlung.<br><br>Als gefragte Auftragskillerin führt Calico ein schönes Leben, indem sie das anderer beendet.",
+  "tags": [
+   "Listenreich",
+   "Schlüpfrig",
+   "Explosionsschaden"
+  ],
+  "gunTag": "Streuschuss",
+  "heroType": "Assassin",
+  "weaponName": "Die Süße Lüge",
+  "weaponAttributes": [
+   "Streuschuss",
+   "Nahbereich"
+  ]
+ },
+ "hero_orion": {
+  "name": "Grey Talon",
+  "nameGender": "m",
+  "searchName": "Grey Talon",
+  "role": "Feuert tödliche Pfeile aus der Distanz ab",
+  "playstyle": "Als gerissener Jäger nutzt Grey Talon eine Kombination aus tödlicher Präzision, Fallen und geschickter Positionierung, um selbst die zähesten Gegner zur Strecke zu bringen.",
+  "lore": "Als Gründungsmitglied der „Baxter-Gesellschaft“ verbrachte Wesley Grey Talon fast 40 Jahre damit, Monster zu jagen, die es auf Menschen abgesehen hatten. Doch all die Jahre haben ihre Spuren hinterlassen, und so entschloss sich Grey Talon, einen Nachfolger zu suchen und seinen Bogen an den Nagel zu hängen. Aufgrund seiner Tätigkeit hatte er nie sonderlich viel Zeit mit seiner Familie verbracht; inzwischen hatte sein Sohn eine eigene Familie gegründet, und ihm wurde klar, dass dies seine letzte Chance sein könnte, wieder mit seinen geliebten Menschen vereint zu sein.<br><br>Für Wesley war der Ruhestand genau das Richtige: Er holte die verlorene Zeit mit seiner Frau nach, er kümmerte sich um seine Enkelkinder und kochte jeden Mittwoch das Abendessen für die ganze Familie. Er war glücklich.<br><br>Dann veränderte ein Anruf sein Leben.<br><br>Die Ermittlungsbehörden behaupteten, dass es sich um einen tragischen Unfall handelte … dass das Haus seines Sohnes in Flammen aufging, bevor jemand die Chance hatte zu entkommen. Doch Wesley wusste es besser. Die Frau seines Sohnes war eine Ixianerin, die Feuer mit einem bloßen Gedanken ersticken konnte. Ihre verbrannten sterblichen Überreste sollten ihm Beweis genug sein, dass sie bereits lange vor dem Ausbruch des Feuers tot waren.<br><br>Und so ergriff Grey Talon abermals seinen Bogen. Sobald er den Schuldigen findet, gibt es blutige Rache.",
+  "tags": [
+   "Präzise",
+   "Jäger",
+   "Gebietsverweigerung"
+  ],
+  "gunTag": "Bogen",
+  "heroType": "Mystiker",
+  "weaponName": "Die Trauerzeit",
+  "weaponAttributes": [
+   "Mittlere Reichweite",
+   "Hoher Schaden",
+   "Projektil"
+  ]
+ },
+ "hero_krill": {
+  "name": "Mo & Krill",
+  "nameGender": "m",
+  "searchName": "Mo & Krill",
+  "role": "Graben sich unter ihre Gegner",
+  "playstyle": "Indem sie sich durch den Boden wühlen, können Mo und Krill fast jeden überwältigen. Und wenn sie erst einmal in der Nähe eines Gegners sind, sind die Folgen meist verheerend.",
+  "lore": "Mo und Krill sind Mitglieder der „Tunnelratten“, einer Gruppe, die mithilfe eines unterirdischen Tunnelsystems den illegalen Handel zwischen den Stadtbezirken organisiert. Während die meisten Bewohner der New Yorker Unterwelt die Arbeit der Ratten respektieren, versuchen unverbesserliche Banden gelegentlich, das Tunnelnetz für persönliche Rachefeldzüge zu missbrauchen. Dann schreiten Mo und Krill ein und erinnern die Unterwelt daran, was mit denen passiert, die ihre Hilfsbereitschaft nicht zu schätzen wissen.",
+  "tags": [
+   "Zweierteam",
+   "Initiatoren",
+   "Tunnelbauer"
+  ],
+  "gunTag": "Streuschuss",
+  "heroType": "Raufbold",
+  "weaponName": "Der Kanarienvogel",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Streuschuss"
+  ]
+ },
+ "hero_shiv": {
+  "name": "Shiv",
+  "nameGender": "m",
+  "searchName": "Shiv",
+  "sortName": "Shiv",
+  "role": "Lässt Gegner ausbluten, um ihnen dann den Todesstoß zu versetzen",
+  "playstyle": "Shiv hat keinerlei Interesse daran, fair zu kämpfen. Deshalb setzt er auf überfallartige Taktiken, um seine Gegner zu schwächen, bevor er zum Todesstoß ansetzt.",
+  "lore": "Als loyales Mitglied der „Baxter-Gesellschaft“, einem internationalen Orden von Monsterjägern, reist Shiv durch Nordamerika, um Kreaturen zur Strecke zu bringen, die sich an den Lebenden vergreifen.<br><br>Auch wenn seine weniger geschliffene Art und seine kriminelle Vergangenheit einige der traditionelleren Mitglieder der Gesellschaft misstrauisch machen, kann niemand seine Effektivität leugnen.",
+  "tags": [
+   "Wut",
+   "Blut",
+   "Todesmut"
+  ],
+  "gunTag": "Streuschuss",
+  "heroType": "Raufbold",
+  "weaponName": "Der Rohrkrepierer",
+  "weaponAttributes": [
+   "Streuschuss",
+   "Nahbereich"
+  ]
+ },
+ "hero_tengu": {
+  "name": "Ivy",
+  "nameGender": "f",
+  "searchName": "Ivy",
+  "role": "Bildet ein tödliches Duo mit einem glücklichen Verbündeten",
+  "playstyle": "Ivy verfügt über zerstörerische Kampftricks, die Gegner verlangsamen und betäuben. Sie ist am effektivsten, wenn sie sich mit einem Verbündeten zusammenschließt, wodurch ihre und die Waffen ihres Verbündeten gestärkt und Heilungen geteilt werden.",
+  "lore": "Der Wasserspeier wusste nicht, was geschah, als er plötzlich zum Leben erwachte – er bemerkte nur, dass ein großer und ein kleiner Mensch in Gefahr waren. Und so griff der Wasserspeier entschlossen ein und schlug die Angreifer entsetzt in die Flucht. Der kleine Mensch bedankte sich und fragte den Wasserspeier nach seinem Namen. Er erwiderte, er besitze keinen. Daraufhin antwortete der kleine Mensch: „Dann werde ich dich einfach Ivy nennen.“ Der Wasserspeier, der damals von Efeu umwachsen war, hielt diesen Namen für etwas einfallslos, beschloss aber, sich dem kleinen Menschen zuliebe darauf einzulassen.<br><br>Der große und der kleine Mensch fragten Ivy, ob sie nicht mit ihnen nach Hause kommen wolle, damit sie sich für ihre Hilfe erkenntlich zeigen könnten. Als Ivy sie dorthin begleitete, ahnte sie nicht, von welchen Neuheiten sie in dieser Nacht erfahren würde. Die Familie hieß Arroyo und die Kleine Sophia. Als Mofongo bezeichneten sie einen Teller voller Köstlichkeiten. Das Wichtigste jedoch war: Sie erfuhr, dass sich die Angreifer das „Mendoza-Syndikat“ nannten und Menschen verletzten … nette Menschen wie die Arroyos.<br><br>Seit jenem Tag, an dem die Arroyos Ivy mit nach Hause brachten, sind achtzehn Jahre vergangen. In dieser Zeit hat es sich Ivy zur Aufgabe gemacht, das Mendoza-Syndikat zu zerschlagen und Spanish Harlem aus dessen Klauen zu befreien. Aber wenn man sein Leben fast zwei Jahrzehnte lang einer einzigen Aufgabe widmet, weiß man nicht so recht, was man mit sich anfangen soll, wenn man sein Ziel erreicht hat. Zum ersten Mal in ihrem Leben ist Ivy entschlossen, die Welt außerhalb von Spanish Harlem zu erkunden und zu entdecken, was diese jenseits der Selbstjustiz zu bieten hat.",
+  "tags": [
+   "Gute Partnerin",
+   "Störenfried",
+   "Fels in der Brandung"
+  ],
+  "gunTag": "Schnellfeuer",
+  "weaponName": "Die Hand der Wächterin",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_kali": {
+  "name": "Kali",
+  "nameGender": "m",
+  "searchName": "Kali"
+ },
+ "hero_warden": {
+  "name": "Warden",
+  "nameGender": "m",
+  "searchName": "Warden",
+  "role": "Schwächt seine Gegner und bringt sie zur Strecke",
+  "playstyle": "Warden kämpft an vorderster Front, stürzt sich ins Getümmel und hindert seine Gegner daran, effektive Treffer zu landen. Was Warden jedoch für mutig hält, halten andere für leichtsinnig, und wenn er nicht aufpasst, findet er sich leicht in einer misslichen Lage wieder.",
+  "lore": "Die meisten Menschen glauben, das Übernatürliche sei vor 50 Jahren erstmals in Erscheinung getreten. Das ist falsch. Seine Präsenz hat die Folklore über Generationen hinweg geprägt. Und seit es Menschen gibt, die sich vor den Schatten fürchten, gibt es auch jene, die ihr Leben dem Kampf im Schatten verschrieben haben.<br><br>Wardens Vorfahren waren militante Alchemisten und seine Familie bereitete sich stets auf den Tag vor, an dem sie eine mystische Apokalypse abwehren müsste. Doch mit der Zeit schien diese Vorbereitung immer unwichtiger. Was einst als ernstgemeinte Warnung gesehen wurde, wurde langsam zu einer amüsanten Anekdote, wie sie abergläubische Großeltern erzählten.<br><br>Als sich das Astraltor im Central Park öffnete, erkannten Wardens Eltern nicht nur, dass alles, was man ihnen erzählt hatte, wahr war, sondern auch, dass sie unvorbereitet waren. Um zu verhindern, dass die nächste Generation der Aufgabe nicht gewachsen war, wurde Warden seit seiner Geburt zu einer übernatürlichen Tötungsmaschine mit einem einzigen Ziel ausgebildet: sicherzustellen, dass die Patrone niemals unsere Welt betreten würden.",
+  "tags": [
+   "Initiator",
+   "Furchtlos",
+   "Ein-Mann-Armee"
+  ],
+  "gunTag": "Hoher Schaden",
+  "heroType": "Raufbold",
+  "weaponName": "Der Preis der Freiheit",
+  "weaponAttributes": [
+   "Mittlere Reichweite",
+   "Projektil"
+  ]
+ },
+ "hero_yamato": {
+  "name": "Yamato",
+  "nameGender": "f",
+  "searchName": "Yamato",
+  "role": "Führt fokussierte Angriffe mit Finesse aus",
+  "playstyle": "Yamato führt präzise Hiebe aus, um ihre Gegner zu vernichten. Allerdings ist sie bei diesen verheerenden Angriffen oft ungeschützt, weshalb jeder Hieb sitzen muss.",
+  "lore": "犯罪組織のボスの家に生まれた花桜梨とその兄の大和にとって、<br>父の死後に「セブンスムーン」の跡目を継ぐのは自明のことでもあった。<br>そして何年もの間、かれらは対等の立場で組織を率いて利益と成功を<br>もたらし、やがてはアメリカへの進出をも目論むようになった。<br><br>思い描いていた計画は単純で、 大和がアメリカに渡って花桜梨の<br>国際的な存在感を高め、その間花桜梨は日本に残って国内を統制する、<br>といったものだった。 兄妹にとって不運だったのは、花桜梨が日本で<br>指揮をとるという計画を快く思わない部下たちがいたことだった。<br><br>そして迅速かつ暴力的な形で、反乱は発生した。大和は花桜梨を<br>守るために命を落とし、花桜梨と数人の忠実な部下たちは、<br>その大和の犠牲のおかげもあって、日本からアメリカへと<br>逃げ延びることに成功した。<br><br>アメリカに着いた花桜梨たちを出迎えたのは、本来であれば大和が<br>会う予定となっていた男であった。彼は日本人の名前になじみが<br>なかったため性別の区別がついておらず、花桜梨のことを<br>「ヤマト」と呼んだ。花桜梨は男の間違いを正そうと思ったが、<br>結局そのままにした。兄の記憶を残し続けるためにも、その名を名乗り、<br>その夢を受け継ぐことが最善の道であろうと考えたからだ。",
+  "tags": [
+   "Unnachgiebig",
+   "Akrobatisch",
+   "Nachstellend"
+  ],
+  "gunTag": "Streuschuss",
+  "heroType": "Assassin",
+  "weaponName": "Die Klage einer Schwester",
+  "weaponAttributes": [
+   "Streuschuss",
+   "Nahbereich"
+  ]
+ },
+ "hero_lash": {
+  "name": "Lash",
+  "nameGender": "m",
+  "searchName": "Lash",
+  "role": "Stürzt sich von oben auf seine Gegner, um sie zu zerschmettern",
+  "playstyle": "Lash gönnt seinen Gegnern keine Verschnaufpause. Entweder zieht er sich aus großer Entfernung heran, um einen Kampf mit ahnungslosen Gegnern aufzunehmen, oder er nimmt die Verfolgung auf, wenn diese zu fliehen versuchen.",
+  "lore": "Jacob Lash ist ein Arschloch.",
+  "tags": [
+   "Initiator",
+   "Hochfliegend",
+   "Arrogant"
+  ],
+  "gunTag": "Feuerstoß",
+  "heroType": "Assassin",
+  "weaponName": "Das Kräftemessen",
+  "weaponAttributes": [
+   "Feuerstoß",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_viscous": {
+  "name": "Viscous",
+  "nameGender": "m",
+  "searchName": "Viscous",
+  "role": "Rollt herum und lenkt Kugeln ab",
+  "playstyle": "Viscous ärgert seine Gegner durch geschicktes Ausweichen und den strategischen Einsatz von Heilung, sodass er auch den brutalsten Angriffen seiner Gegner standhalten kann.",
+  "lore": "Das Bermudadreieck ist keine Legende, sondern ein Schattenriss tief unter dem Atlantischen Ozean. Die meisten Wesen, die durch dieses astrale Tor kamen, waren harmlos (wie Nessie). Doch jetzt wird das Meer von einem dunklen und räuberischen Monster heimgesucht, das nur als „der Widersacher“ bekannt ist, und die Meeresbewohner in Angst und Schrecken versetzt.<br><br>Einer dieser Bewohner, eine Seeanemone mit übernatürlichen Kräften, ist fest entschlossen, etwas gegen das Ungetüm zu unternehmen. Mithilfe eines ektoplasmischen Glibberkörpers ist Viscous an die Oberfläche gelangt, um seine Mission zu erfüllen: den Patron zu beschwören und die Tiefe vor dem Grauen zu bewahren.",
+  "tags": [
+   "Schwer zu fassen",
+   "Störenfried",
+   "Schleimig"
+  ],
+  "gunTag": "Projektil",
+  "heroType": "Raufbold",
+  "weaponName": "Der Tiefseedolmetscher",
+  "weaponAttributes": [
+   "Mittlere Reichweite",
+   "Projektil"
+  ]
+ },
+ "hero_gunslinger": {
+  "name": "Gunslinger",
+  "nameGender": "m",
+  "searchName": "Gunslinger"
+ },
+ "hero_yakuza": {
+  "name": "The Boss",
+  "nameGender": "m",
+  "searchName": "The Boss"
+ },
+ "hero_genericperson": {
+  "name": "Generic Person",
+  "nameGender": "f"
+ },
+ "hero_wrecker": {
+  "name": "Wrecker",
+  "nameGender": "m",
+  "searchName": "Wrecker",
+  "role": "Sammelt Schrott, um Waffen herzustellen",
+  "playstyle": "Wrecker sammelt und verwertet Schrott von zerlegten Infanteristen, um Gegner mit seiner Schrottkugel zu zerquetschen oder diese in seiner Stasefalle zu fangen.",
+  "lore": "Als der Mahlstrom New York erreichte, läutete er nicht nur ein neues Zeitalter des Mystizismus auf der Welt ein, sondern veränderte auch die Geopolitik. Von Hellsehern der CIA, die Kriminelle Jahrzehnte vor ihrem Aufstieg zur Macht identifizierten, bis zu okkulten Pakten, die in verrauchten Hinterzimmern geschlossen wurden – er verhinderte zahllose Kriege und Gräueltaten, die sonst die Geschichte geprägt hätten. Natürlich gibt es nach wie vor Kriege, doch werden diese in einer anderen Form geführt.<br><br>Paranormale Militärunternehmen haben an Bedeutung gewonnen. Diese Gruppen greifen dabei auf Wesen aus anderen Dimensionen und verschiedene Künste der Blutmagie zurück, um die von den nationalen Sicherheitsorakeln errichteten Barrieren zu umgehen und als Stellvertreter für kriegsliebende Nationen zu fungieren.<br><br>Wrecker ist einer dieser Soldaten.<br><br>Als Elitesoldat von Eldritch Tactical Solutions (einer Tochtergesellschaft von Fairfax Industries) hat Wrecker den Ruf, Drecksarbeit zu erledigen, die sich andere seines Schlags nicht zutrauen.",
+  "weaponName": "Die Hand des Metzgers",
+  "weaponAttributes": [
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_rutger": {
+  "name": "Rutger",
+  "nameGender": "m",
+  "searchName": "Rutger"
+ },
+ "hero_synth": {
+  "name": "Pocket",
+  "nameGender": "m",
+  "searchName": "Pocket",
+  "role": "Infiltriert die gegnerischen Linien und stiftet Chaos",
+  "playstyle": "Mit seiner wuchtigen Schrotflinte und schlanken Statur verlässt sich Pocket auf seine Fähigkeit, für kurze Zeit in seinen mystischen Koffer zu flüchten und sich mit seinem Fliegenden Mantel zu teleportieren, um brenzlige Begegnungen zu überleben.",
+  "lore": "Arin Fairfax, der älteste Erbe von Fairfax Industries, lebt seit fünf Jahren im Verborgenen, nachdem er an seinem 18. Geburtstag niedergeschossen und zum Sterben zurückgelassen wurde. Arin weiß nicht, wer ihn davon abzuhalten versucht, die Kontrolle über das Unternehmen seiner Eltern zu übernehmen – in dem von Habgier getriebenen Schlangennest von Fairfax Industries käme jeder infrage.<br><br>Arin hat den Namen „Pocket“ angenommen und möchte seine wahre Identität unbedingt geheim halten – nicht nur zu seinem eigenen Schutz, sondern auch, weil er sich eine eigene Identität unabhängig von seinen Eltern schaffen möchte.",
+  "tags": [
+   "Listenreich",
+   "Explosionsschaden",
+   "Froschfreund"
+  ],
+  "gunTag": "Streuschuss",
+  "heroType": "Assassin",
+  "weaponName": "Das Schwarze Schaf",
+  "weaponAttributes": [
+   "Streuschuss",
+   "Nahbereich"
+  ]
+ },
+ "hero_thumper": {
+  "name": "Thumper",
+  "nameGender": "m",
+  "searchName": "Thumper"
+ },
+ "hero_mirage": {
+  "name": "Mirage",
+  "nameGender": "m",
+  "searchName": "Mirage",
+  "sortName": "Mirage",
+  "role": "Stimmt seine Schüsse präzise ab und fängt flüchtende Gegner ein",
+  "playstyle": "Mirage kann sich mit einem gewaltigen Tornado umhüllen, um seine Gegner einzuholen und diese in die Luft zu schleudern. Mit seinen Skarabäen kann er sich gegen mehrere Gegner behaupten. Er ist immer und überall bereit, einem Verbündeten zu helfen oder einen Gegner abzustrafen.",
+  "lore": "Die Dschinn sind eines der eigentümlichsten Völker der modernen Welt. Da sie nur in begrenztem Maße über große Macht verfügen, können sie ihre körperliche Form nicht länger als 48 Minuten aufrechterhalten, ohne sich in einem Gefäß ausruhen zu müssen. Deshalb vertrauen die meisten Dschinns auf einen menschlichen Leibwächter, der sie umherträgt, beschützt und ihnen Gesellschaft leistet.<br><br>Mirage ist einer dieser Leibwächter, der sich im Auftrag der Dschinn-Botschafterin Nashala Dion auf diplomatischer Mission in New York befindet. Die Dschinns erhoffen sich, mit der US-amerikanischen Regierung über den Kauf eines Teilgebiets von Wyoming verhandeln zu können, um dort eine unabhängige Nation für ihr Volk gründen zu können.",
+  "tags": [
+   "Leibwächter",
+   "Reisender",
+   "Fokussiert"
+  ],
+  "gunTag": "Pistole",
+  "heroType": "Assassin",
+  "weaponName": "Das Gehaltene Versprechen",
+  "weaponAttributes": [
+   "Mittlere Reichweite",
+   "Hoher Schaden"
+  ]
+ },
+ "hero_slork": {
+  "name": "Fathom",
+  "nameGender": "m",
+  "searchName": "Fathom",
+  "role": "Stürzt sich in den Kampf und versteckt sich dann, um sich zu erholen",
+  "playstyle": "Fathom ist ein Attentäter, der die Nähe zu seinem Ziel sucht. Er schlägt zu und zieht sich genauso schnell wieder zurück. Mit seinen erbarmungslosen Nadelstichen entscheidet er auch schwierigere Gefechte für sich.",
+  "lore": "Als berüchtigtes Monster der Tiefe genoss Fathom es, sich einen geheimnisvollen und Furcht einflößenden Ruf zuzulegen. Er war zufrieden damit, sich an verirrten Seeleuten zu laben und von Selkies Schutzgeld zu erpressen, doch dann tauchte der Widersacher auf und machte alles zunichte. Wie könnte er es mit einer alles und jeden vernichtenden Naturgewalt aufnehmen, wenn er lediglich Angst und Schrecken verbreiten wollte? Das war einfach nicht gerecht. Fathom musste etwas unternehmen, um nicht in Vergessenheit zu geraten … und so beabsichtigt er nun, einen Patron zu beschwören, um seine Stellung als oberstes Raubtier der Tiefe zu verteidigen.",
+  "weaponName": "Die Springflut",
+  "weaponAttributes": [
+   "Streuschuss",
+   "Nahbereich"
+  ]
+ },
+ "hero_cadence": {
+  "name": "Cadence",
+  "nameGender": "f",
+  "searchName": "Cadence"
+ },
+ "hero_targetdummy": {
+  "name": "Ziel-Dummy",
+  "nameGender": "m",
+  "weaponName": "Die Dummy-Waffe"
+ },
+ "hero_bomber": {
+  "name": "Bomber",
+  "nameGender": "m",
+  "searchName": "Bomber"
+ },
+ "hero_shieldguy": {
+  "name": "Shield Guy",
+  "nameGender": "m",
+  "searchName": "Shield Guy"
+ },
+ "hero_viper": {
+  "name": "Vyper",
+  "nameGender": "f",
+  "searchName": "Vyper",
+  "role": "Schlängelt sich in den Kampf und tötet ihre Gegner",
+  "playstyle": "Mit ihren mächtigen Waffen (inklusive einer tödlichen Dosis Gift) schlängelt sich Vyper hinter die feindlichen Linien und schaltet mit einem tödlichen Kugelhagel hochrangige Ziele aus.",
+  "lore": "Wenn man gegen das Gesetz verstößt, besteht ein wesentlicher Teil eines jeden Unterfangens darin, sich nicht erwischen zu lassen. Vyper hat dieses Memo nie bekommen. Aber wenn es eine Sache gibt, die sie besser kann, als verhaftet zu werden, dann ist es, aus dem Gefängnis auszubrechen.<br><br>Da Vyper bereits in jedem größeren Gefängnis rund um New York City gesessen hat, verfügt sie über ein beeindruckendes Netzwerk von zwielichtigen Gestalten, die ihr einen Gefallen schulden. Gleichzeitig hat sie ein ebenso beeindruckendes Netzwerk von zwielichtigen Gestalten um sich versammelt, die sie am liebsten tot sehen würden. Aber Vyper versucht, stets das Positive zu sehen.",
+  "tags": [
+   "Waffennärrin",
+   "Schlüpfrig",
+   "Waffe macht BRRR"
+  ],
+  "gunTag": "Schnellfeuer",
+  "heroType": "Assassin",
+  "weaponName": "Die Klapperschlange",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Nahbereich"
+  ]
+ },
+ "hero_vandal": {
+  "name": "Vandal",
+  "nameGender": "m",
+  "searchName": "Vandal",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_magician": {
+  "name": "Sinclair",
+  "nameGender": "m",
+  "searchName": "Sinclair",
+  "sortName": "Sinclair",
+  "role": "Leitet Gegner in die Irre und verhext sie",
+  "playstyle": "Mithilfe seiner unwilligen Assistentin, Verhexungen und flink fliegenden Blitzen kann <i>Der Großartige Sinclair</i> seine Gegner verwirren.",
+  "lore": "Henrys Eltern sagten ihm, er sei zu jung und impulsiv, um sich mit echter Magie zu befassen, und gaben ihm ein Kartendeck zum Spielen. Doch Taschenspielertricks waren ein Kinderspiel für Henry und schon bald beeindruckte er seine Klassenkameraden mit fantastischen Illusionen, die er ohne mystische Artefakte oder Beschwörungen vollbrachte.<br><br>Auf der weiterführenden Schule lernte er Savannah kennen, die seine Liebe der Bühnenmagie teilte. Schon bald entfachte zwischen ihnen eine stürmische Romanze und sie schufen eine gemeinsame Zaubershow. Sie waren füreinander bestimmt. Beim Abschlussball machte Henry Savannah einen Heiratsantrag, und ihre Hochzeit fand kurz nach dem Schulabschluss statt.<br><br>Ihre Eltern waren davon nicht begeistert, aber Henry und Savannah wussten, dass sie Seelenverwandte waren. Und so bekräftigten sie ihre Liebe füreinander, indem sie ihre Seelen für alle Ewigkeit von einem Blutmystiker verbinden ließen.<br><br>Als beide bei einem Bühnenunfall ums Leben kamen, wusste niemand genau, wer dafür verantwortlich war. Henry behauptet, Savannah sei nicht in der richtigen Position gewesen. Savannah sagt, Henry habe nicht auf ihr Kommando gewartet. Aber eines ist sicher: Da ihre Seelen verbunden waren, konnte keiner von ihnen ins Jenseits gelangen. Henry und Savannah sind jetzt ein streitsüchtiges Geisterpaar und müssen zusammenarbeiten, wenn sie ihre ewige Verbindung auflösen wollen.",
+  "tags": [
+   "Listenreich",
+   "Imitator",
+   "Multitalent"
+  ],
+  "gunTag": "Feuerstoß",
+  "heroType": "Mystiker",
+  "weaponName": "Der Ruhm",
+  "weaponAttributes": [
+   "Feuerstoß",
+   "Große Reichweite",
+   "Projektil"
+  ]
+ },
+ "hero_trapper": {
+  "name": "Trapper",
+  "nameGender": "m",
+  "searchName": "Trapper",
+  "role": "Fängt Gegner ein und kontrolliert ganze Areale",
+  "playstyle": "Trapper kann seine Geisterspinnen auf dem Schlachtfeld loslassen und die Schlüsselbereiche mit verborgenen Flüchen belegen. Lässt man Trapper freie Hand, kann man sich nicht mehr sicher über die Karte bewegen, ohne eine seiner Fallen auszulösen.",
+  "lore": "Als Angestellter des New Yorker Stadtzirkels verbringt Trapper seine Tage damit, Seelenurnen zu kreieren, Riesenratten anzulocken und verschiedene invasive Arten aus den Äußeren Ebenen einzufangen. Es ist kein besonders glamouröser Job und er hasst es wirklich, mit Spinnen zu arbeiten, aber die Saisonkarte für die Knickerbockers bezahlt sich nicht von selbst.",
+  "weaponName": "Der Beamte",
+  "weaponAttributes": [
+   "Mittlere Reichweite",
+   "Projektil"
+  ]
+ },
+ "hero_operative": {
+  "name": "Raven",
+  "nameGender": "m",
+  "searchName": "Raven",
+  "role": "Setzt seine Gerissenheit ein, um maximalen Schaden zu verursachen",
+  "playstyle": "Indem er die Bewegung seiner Gegner einschränkt und jene bestraft, die in seine Richtung blicken, schafft Raven Gelegenheiten, seinen Gegnern in den Rücken zu fallen.",
+  "lore": "Unter der Führung des Geistes von Katharina der Großen blühte das russische Reich in einer schönen neuen Welt des Mystizismus auf. Doch auch wenn ihre wahren Motive der Weltöffentlichkeit oftmals verborgen bleiben, eines ist sicher: Sie hasst es, ein Geist zu sein. Aus diesem Grund hat sie den obersten Spion des Reiches mit einem Ziel beauftragt, einen Weg zu finden, ihr wieder eine körperliche Gestalt zu verleihen.<br><br>Unermüdlich führt der Spion, der nur als „der Rabe“ bekannt ist, seinen Auftrag aus und durchkämmt die Erde auf der Suche nach seltsamen Artefakten, apokryphen Schriften und Weisheiten über das Leben im Jenseits. In New York angekommen, sucht Raven nun nach einer Möglichkeit, Katharinas Geist an eine sterbliche Hülle zu binden.",
+  "weaponName": "Die Regenschirmpistole",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_vampirebat": {
+  "name": "Mina",
+  "nameGender": "f",
+  "searchName": "Mina",
+  "sortName": "Mina",
+  "lore": "Mina Ha hatte alles … Reiche Eltern, Studium an einer Eliteuniversität und eine arrangierte Ehe, durch die sie von der gewöhnlichen Oberschicht zum amerikanischen Adel aufsteigen würde. Sie war glücklich.<br><br>Doch dann wurde ihr Verlobter Opfer eines Attentats.<br><br>Mina weinte; nicht um das Leben ihres Verlobten, sondern um die glorreiche Zukunft, die ihr genommen worden war. Warum hatte der Attentäter nicht einfach nach der Hochzeit zugeschlagen? Dann hätte sie den angesehenen Namen getragen, von dem sie immer geträumt hatte. Und obendrein wäre ihr erspart geblieben, ihrem Ehemann wahre Liebe vorzutäuschen. Aber das Leben war nicht fair.<br><br>Außer sich vor Wut, forderte Mina ihre Eltern auf, ihre ruinierte Zukunft zu retten. Herr und Frau Ha konnten unmöglich auf die Schnelle einen besseren Heiratskandidaten auftreiben, um ihre anspruchsvolle Tochter zu besänftigen, weshalb ihre Wahl auf Unsterblichkeit fiel. Mit den entsprechenden finanziellen Mitteln fand sich ein Vampir, der Minas Verwandlung zustimmte. Die Aussicht auf ewige Jugend und einen wohl ausgestatteten Treuhandfonds war ein akzeptabler Plan B.<br><br>Jedoch fand Mina schnell heraus, dass sie als junge Vampirin in der Vampirnation weit weniger Einfluss hatte als in ihrem privilegierten Menschenleben. Aber wenn es eine Sache gibt, für die Mina ein Händchen hat, dann ist es, die Regeln zu lernen, um sie zu brechen. Sie würde zur Viscountess von New York aufsteigen, die anderen Vampire wissen nur noch nichts von ihrem Glück.",
+  "tags": [
+   "Nervtötend",
+   "Flink",
+   "Ärgernis"
+  ],
+  "gunTag": "Pistole",
+  "heroType": "Mystiker",
+  "weaponName": "Die Neureiche",
+  "weaponAttributes": [
+   "Feuerstoß",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_drifter": {
+  "name": "Drifter",
+  "nameGender": "m",
+  "searchName": "Drifter",
+  "sortName": "Drifter",
+  "lore": "Drifter ist ein uralter Vampir, der seit Generationen als namenloses Monster durch Nordamerika streift und Jagd auf die Lebenden macht.\n\nIm Gegensatz zu den meisten Vampiren legt Drifter keinen Wert auf Prunk und Titel, sondern verachtet die Gesetze und Traditionen seiner Artgenossen zutiefst. Seine Weigerung, sich anzupassen, macht ihn für den herrschenden Vampiradel zum Geächteten. Doch während die Viscounts und Ältesten seine Hinrichtung fordern, macht Drifter unbekümmert weiter, was er will …",
+  "tags": [
+   "Stalker",
+   "Blutrünstig",
+   "Grausam"
+  ],
+  "gunTag": "Streuschuss",
+  "heroType": "Assassin",
+  "weaponName": "Die Blutroten Krallen",
+  "weaponAttributes": [
+   "Streuschuss",
+   "Nahbereich"
+  ]
+ },
+ "hero_priest": {
+  "name": "Venator",
+  "nameGender": "m",
+  "searchName": "Venator",
+  "sortName": "Venator",
+  "lore": "Die Venatoren des Heiligen Benedikt sind ein vom Vatikan anerkannter Orden, dessen Mitglieder in Regionen mit einer hohen Dichte übernatürlicher Bedrohungen beordert werden. Da es nur wenige von ihnen gibt, besteht die Vorgehensweise der Venatoren darin, zu beobachten, zu identifizieren und zu vernichten. Sie gehen äußerst methodisch, präzise und unerbittlich vor, sobald sie eine Gefahr für die ansässige Gemeinde ausgemacht haben.<br><br>Doch selbst unter denen, die unter dem Namen Schwert des Heiligen Benedikt ihren Dienst leisten, ragt einer heraus. Ein Mann, dessen abgestumpftes Herz ihn im Namen des Gemeinwohls schreckliche Opfer bringen ließ … und genau dieser Mann wurde abermals nach New York entsandt.",
+  "tags": [
+   "Fromm",
+   "Waffenexperte",
+   "Taktisch"
+  ],
+  "gunTag": "Armbrust",
+  "heroType": "Scharfschütze",
+  "weaponName": "Jeremia 51,20",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_frank": {
+  "name": "Victor",
+  "nameGender": "m",
+  "searchName": "Victor",
+  "sortName": "Victor",
+  "lore": "Viele Menschen sind ihr ganzes Leben auf der Suche nach ihrem wahren Ich. Für Victor ist diese existenzielle Frage jedoch noch viel komplizierter, da er eines Tages in einer Leichenhalle aufwachte und nicht wusste, wer ihn erschaffen hatte, warum er erschaffen wurde und, geschweige denn, aus wessen Leichenteilen.\n\nVictor sucht nun in New York City nach Antworten und hofft, jemanden zu finden, der zumindest einen seiner Körperteile identifizieren kann.",
+  "tags": [
+   "Ich",
+   "bin",
+   "unsterblich"
+  ],
+  "gunTag": "Pistole",
+  "heroType": "Raufbold",
+  "weaponName": "Memento Mori",
+  "weaponAttributes": [
+   "Mittlere Reichweite",
+   "Projektil"
+  ]
+ },
+ "hero_bookworm": {
+  "name": "Paige",
+  "nameGender": "f",
+  "searchName": "Paige",
+  "lore": "Als Tochter eines Antiquars wuchs Paige in einem liebevollen Zuhause auf, in dem Freundlichkeit, Magie und Geschichtenerzählen großgeschrieben wurden. Doch während Paige die Werte ihrer Eltern ganz selbstverständlich verinnerlichte, war dies bei ihrem kleinen Bruder Bryce nicht der Fall.\n\nAls rebellischer Teenager ärgerte er sich nicht nur über die friedvolle Haltung seiner Familie, sondern auch über das Verbot von magischen Experimenten. Paige tat alles in ihrer Macht, um ihn von Gefahren fernzuhalten, doch wie die meisten Teenager sah Bryce nicht das Risiko, sondern nur die Verheißungen der Magie. Je mehr ihm seine große Schwester ins Gewissen redete, desto mehr entfernte er sich von der Familie.\n\nPaige erfuhr nie, warum Bryce schließlich vom Vater aus dem Haus gejagt wurde. Eines Tages kam sie aus der Bibliothek nach Hause, fand ihre weinenden Eltern, nicht aber ihren Bruder.\n\nTage wurden zu Wochen, Wochen zu Monaten und Monate zu Jahren. Paige entwickelte sich zu einer Meisterin der Bibliomantie und verdiente ihren Lebensunterhalt als Geschichtenerzählerin, deren guter Ruf weit über ihren eigenen Bezirk hinausreichte. Während ihre Eltern ihr Schweigen über Bryces Schicksal nie brachen, wuchs Paiges Besessenheit, ihren Bruder ausfindig zu machen. Sie wird dieses Geheimnis lüften und kein Mensch oder Gott wird sich ihr in den Weg stellen können.",
+  "tags": [
+   "Gute Seele",
+   "Beschützerin",
+   "Bücherwurm"
+  ],
+  "gunTag": "Projektil",
+  "weaponName": "Das Ende des Kapitels",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Große Reichweite"
+  ]
+ },
+ "hero_boho": {
+  "name": "Boho",
+  "nameGender": "f",
+  "searchName": "Boho",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Große Reichweite"
+  ]
+ },
+ "hero_doorman": {
+  "name": "Doorman",
+  "nameGender": "m",
+  "searchName": "Doorman",
+  "sortName": "Doorman",
+  "lore": "Er ist adrett. Er ist höflich. Und auch wenn der Doorman nicht so aussieht, ist dieser bescheidene Portier des Hotels Baroness nicht von dieser Welt.<br><br>Eigentlich plante er nur einen kurzen Besuch, doch der Doorman genoss seine Zeit in der New Yorker Dienstleistungsbranche so sehr, dass er blieb. Er findet besonderen Gefallen daran, die seltsamen Wünsche der Menschen zu erfüllen, um ihnen ein Lächeln aufs Gesicht zu zaubern.",
+  "tags": [
+   "Verwirrend",
+   "Kartenkontrolle",
+   "Psychoterror"
+  ],
+  "gunTag": "Pistole",
+  "heroType": "Mystiker",
+  "weaponName": "Der Freundliche Service",
+  "weaponAttributes": [
+   "Hoher Schaden",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_skyrunner": {
+  "name": "Skyrunner",
+  "nameGender": "m",
+  "searchName": "Skyrunner",
+  "weaponAttributes": [
+   "Feuerstoß",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_swan": {
+  "name": "Swan",
+  "nameGender": "f",
+  "searchName": "Swan",
+  "weaponAttributes": [
+   "Feuerstoß",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_punkgoat": {
+  "name": "Billy",
+  "nameGender": "m",
+  "searchName": "Billy",
+  "sortName": "Billy",
+  "lore": "In Billys gehörntem Schädel strudelt ein reißender Strom voll aufgestauter Wut … Ohne dass er die geringste Ahnung hat, worauf er eigentlich wütend ist. Vielleicht auf die Bullen? Oder auf magische Verbotsvorschriften? Vielleicht liegt es auch einfach an dem Service in dem einen Dönerladen in der Innenstadt. Es gibt zwei, aber Du weißt schon, welchen ich meine.<br><br>Und frag Billy bloß nicht nach seinen Hörnern!",
+  "tags": [
+   "Punk",
+   "Chaotisch",
+   "G.O.A.T."
+  ],
+  "gunTag": "Nahbereich",
+  "heroType": "Raufbold",
+  "weaponName": "Das Zicklein",
+  "weaponAttributes": [
+   "Nahbereich"
+  ]
+ },
+ "hero_druid": {
+  "name": "Druid",
+  "nameGender": "m",
+  "searchName": "Druid"
+ },
+ "hero_graf": {
+  "name": "Graf",
+  "nameGender": "m",
+  "searchName": "Graf",
+  "tags": [
+   "Nervtötend",
+   "Flink",
+   "Ärgernis"
+  ],
+  "gunTag": "Pistole",
+  "weaponAttributes": [
+   "Feuerstoß",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_fortuna": {
+  "name": "Fortuna",
+  "nameGender": "f",
+  "searchName": "Fortuna",
+  "tags": [
+   "Duellantin",
+   "Isoliert Ziele",
+   "Telekinetikerin"
+  ],
+  "gunTag": "Pistole",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_necro": {
+  "name": "Graves",
+  "nameGender": "f",
+  "searchName": "Graves",
+  "sortName": "Graves",
+  "lore": "Als Tochter einflussreicher Strafverteidiger wuchs Darcy Graves in einem Elternhaus auf, in dem jede Debatte einer Beweisführung oder Verhandlung glich. Es war ermüdend. Da ihre Eltern stets mit der Arbeit an ihren Fällen beschäftigt waren, statt mit ihrer Tochter Zeit zu verbringen, suchte sich Graves eine andere Beschäftigung: Sie sprach mit den Toten, die ihr immer Gehör schenkten.<br><br>Graves genoss ihre Zeit auf dem Friedhof. Es war ein ruhiger Ort, um ihre Gedanken zu ordnen und über ihre Probleme zu sprechen … doch eines Tages führte sie plötzlich keine Selbstgespräche mehr.<br><br>Es begann mit einem leisen Flüstern. Eine Frauenstimme, die auf Graves’ Klagen zu antworten schien. Neugierig lauschte die Teenagerin … und folgte den Anweisungen der Stimme, bis diese sie zu einem mit Blei ausgekleideten Sarg führte, der im Van Cortlandt Park vergraben war. Die meisten Highschool-Schüler würden sicherlich ausflippen, wenn sie die abgetrennte Hand einer Untoten ausgraben müssten, aber Graves war nicht wie die meisten Teenager. Nachdem sie die Hand aus ihrem Gefängnis befreit hatte, wurde die Stimme der Lich lauter. Endlich war eine neugierige Schülerin gefunden, an die die Untote ihr Wissen weitergeben konnte.<br><br>Als angehende Nekromantin muss Darcy seit jener schicksalhaften Nacht nicht nur ihre Hausaufgaben an der Blackmore Academy bewältigen, sondern auch den Bedürfnissen der Friedhofsbewohner nachkommen. Viele hatten unerledigte Angelegenheiten mit ins Grab genommen, bei deren Lösung sie jetzt nur zu gerne Graves’ Hilfe in Anspruch nehmen.",
+  "tags": [
+   "Morbide",
+   "Gebietsverweigerung",
+   "Nekromantin"
+  ],
+  "gunTag": "Pistole",
+  "heroType": "Mystiker",
+  "weaponName": "Die Mentorin",
+  "weaponAttributes": [
+   "Strahlenwaffe",
+   "Nahbereich"
+  ]
+ },
+ "hero_fencer": {
+  "name": "Apollo",
+  "nameGender": "m",
+  "searchName": "Apollo",
+  "lore": "Nord-Ixia, ein Land voller Schönheit, Tradition und Konflikte, ist mit brutaler politischer Gewalt bestens vertraut. Als Apollo erfuhr, dass er zu seinem eigenen Schutz zum Studium nach New York geschickt werden sollte, wusste er, dass die Lage ernst war.<br><br>Die Eingewöhnung an der Blackmore Academy fiel Apollo nicht leicht. Seine Oberschule sollte eigentlich die talentiertesten und klügsten Köpfe des Cursed Apple beherbergen, doch bis auf wenige Ausnahmen sah er nur ein Meer von gehässiger Mittelmäßigkeit. Anstatt seine Zeit mit Belanglosigkeiten wie Partys und Tanzveranstaltungen zu verschwenden, konzentrierte er sich stattdessen auf die Fechtkunst, die er als Kapitän des Blackmore-Fechtteams fleißig trainierte.<br><br>Im Grunde stört sich Apollo jedoch nicht allzu sehr an der Langeweile seines Lebens in New York. Er wusste, dass der Tag kommen würde, an dem sein Vater ihn zurückrufen würde und er ihm beweisen konnte, dass er würdig war, den Familiendegen zu führen.",
+  "tags": [
+   "Raffiniert",
+   "Agil",
+   "Unerreicht"
+  ],
+  "gunTag": "Streuschuss",
+  "heroType": "Assassin",
+  "weaponName": "Der Stolz von Ixia",
+  "weaponAttributes": [
+   "Mittlere Reichweite",
+   "Projektil"
+  ]
+ },
+ "hero_deadpack": {
+  "name": "Deadman Danny",
+  "nameGender": "m",
+  "searchName": "Deadman Danny",
+  "lore": "„Meine Damen und Herren, ich werde Ihnen ein schockierendes Geheimnis verraten: Bei Fairfax Industries haben wir keine Ahnung von Sicherheit. Jetzt lassen Sie mich Ihnen etwas noch SCHOCKIERENDERES verraten … das ist gut so! Während meiner Zeit hier wurde ich erschossen, erstochen, aufgespießt, aus dem Fenster geworfen, in die Luft gesprengt, atomisiert und enthauptet. Und das nicht einmal, nicht zweimal, nicht dreimal, sondern quiermal. Genau richtig, mein Kopf wurde schon so oft abgetrennt, dass ich ein erfundenes Wort brauchte, um es zu beschreiben.<br><br>Aber ich setze mich bildlich und manchmal auch buchstäblich der Hölle aus, denn es reicht nicht, DARÜBER NACHZUDENKEN, wie Dinge schiefgehen können – das WISSEN, wie Dinge schiefgehen, ist der springende Punkt.<br><br>Die Vorführung, die Sie gleich erleben werden, ist äußerst gefährlich. Also lehnen Sie sich zurück. Setzen Sie Ihre Schutzbrille auf und werden Sie mit freundlicher Unterstützung von Fairfax Industries und der Chimäre MK1 Zeuge des Wunders des Fliegens.“<br><br><span class=\"italics\">– Abschrift von Dannys Eröffnungsrede der Military Technology Expo, bereitgestellt von Fairfax Industries</span>",
+  "tags": [
+   "Rücksichtslos",
+   "Hochfliegend",
+   "Explosiv"
+  ],
+  "heroType": "Scharfschütze",
+  "weaponName": "Der Chimären-Friedensbringer",
+  "weaponAttributes": [
+   "Feuerstoß",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_familiar": {
+  "name": "Rem",
+  "nameGender": "m",
+  "searchName": "Rem",
+  "lore": "Als unfreiwilliger blinder Passagier aus der Welt der Träume ist Rem in der Stadt gestrandet, die niemals schläft. Angetrieben von seiner Neugier wurden Rem und seine kleinen Helfer dabei beobachtet, wie sie auf der Suche nach einem Weg nach Hause durch die fünf Bezirke wandelten.<br><br>Wenn Du also mal eindösen solltest, während Du mit der blauen U-Bahnlinie von der Arbeit nach Hause fährst, hattest Du womöglich gerade eine Begegnung mit dem neuesten (und seltsamsten) Bewohner des Cursed Apple.",
+  "tags": [
+   "Gute Seele",
+   "Winzig",
+   "ZzZzZ"
+  ],
+  "weaponName": "Waffenschaden",
+  "weaponAttributes": [
+   "Feuerstoß",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_werewolf": {
+  "name": "Silver",
+  "nameGender": "f",
+  "searchName": "Silver",
+  "sortName": "Silver",
+  "lore": "Das Leben von Lilah Silver ist ein einziges Chaos. Sie trinkt zu viel, sie raucht zu viel, und je weniger über ihr Privatleben an die Öffentlichkeit gelangt, desto besser. Dennoch hat sie es geschafft, sich als erfolgreiche Kopfgeldjägerin einen Namen zu machen. Lilah selbst erklärt ihren Erfolg mit einer unglaublichen Intuition für Gesetzesbrecher. Dass sie eine Werwölfin ist, hilft jedoch sicherlich auch.",
+  "tags": [
+   "Ungezähmt",
+   "Zügellos",
+   "Gestaltwandlerin"
+  ],
+  "gunTag": "Große Reichweite",
+  "heroType": "Raufbold",
+  "weaponName": "Der Wolfsbiss",
+  "weaponAttributes": [
+   "Streuschuss",
+   "Mittlere Reichweite"
+  ]
+ },
+ "hero_unicorn": {
+  "name": "Celeste",
+  "nameGender": "f",
+  "searchName": "Celeste",
+  "lore": "Selbst in einer Welt voller Magie erscheinen manche Dinge seltsam oder ungewöhnlich. Wie passt da etwa ein Einhorn ins Bild? Sollte es seine Existenz der Welt preisgeben und womöglich Wilderer anlocken, die es auf sein Horn abgesehen haben? Oder sollte es sich lieber vor aller Augen als Jahrmarktsattraktion auf Coney Island verstecken, wo die meisten Leute den Auftritt für eine Show halten würden?<br><br>Im Laufe der Jahre hat sich „Die Schillernde Celeste“ zu einer der beliebtesten Attraktionen auf Coney Island entwickelt, und obwohl sie den Applaus des jubelnden Publikums zu schätzen weiß, ist es ihre dort gefundene Familie, die sie jeden Tag aufs Neue durchhalten lässt.<br><br>Keruba, die Meerjungfrau.<br><br>Lenny, der Knallkopf.<br><br>Flügelchen.<br><br>Ted.<br><br>So heißen die Mitglieder ihrer Wahlfamilie. Doch als Celeste herausfand, dass einer von ihnen einen Teil seiner Seele verkauft hatte, um Spielschulden zu begleichen, wusste sie, dass nun die Zeit gekommen war; sie würde aus dem Schatten treten und nichts unversucht lassen, um sie zurückzubekommen. Ist es riskant, dem Publikum ihre wahre Macht zu offenbaren? Gewiss, aber das Problem kann warten … ihre Familie braucht jetzt ihre Hilfe.",
+  "tags": [
+   "Zirkusreif",
+   "Unruheherd",
+   "Umwerfend"
+  ],
+  "gunTag": "Feuerstoß",
+  "heroType": "Mystiker",
+  "weaponName": "Das Schaustellerleben",
+  "weaponAttributes": [
+   "Mittlere Reichweite",
+   "Projektil",
+   "Projektil springt über"
+  ]
+ },
+ "hero_opera": {
+  "name": "Opera",
+  "nameGender": "f",
+  "searchName": "Opera",
+  "weaponName": "Die Primadonna"
+ },
+ "hero_testhero": {
+  "searchName": "Calico",
+  "tags": [
+   "Listenreich",
+   "Schlüpfrig",
+   "Explosionsschaden"
+  ],
+  "gunTag": "Streuschuss",
+  "heroType": "Assassin",
+  "weaponAttributes": [
+   "Streuschuss",
+   "Nahbereich"
+  ]
+ },
+ "hero_ratking": {
+  "name": "Rat King",
+  "nameGender": "m",
+  "searchName": "Rat King",
+  "lore": "Der Kryptid und Herrscher der New Yorker Rattenbauten, Rat King, überragt seine Untertanen in Größe, Stärke und Ehrgeiz. Nicht länger zufrieden damit, durch unterirdische Verstecke zu huschen, ist der König aller Ratten nun bereit, seinen Plan umzusetzen, der da lautet: die Straßen von New York zu übernehmen und diese von den Schädlingsbekämpfungstruppen (oder wie sie seine Untertanen nennen: menschliche Todesschwadronen) zu befreien.<br><br>Schritt 1: Die Kontrolle über Long Island übernehmen.<br>Schritt 2: Long Island zum neuen souveränen Staat Ratannia erklären.<br>Schritt 3: Jeden Menschen exekutieren, der sich weigert, das neue Ratten-Utopia freiwillig zu verlassen.<br><br>Doch so wasserdicht dieser Plan auch erscheinen mag, überlässt Rat King nichts dem Zufall und hat sich dazu entschlossen, die Patrone heraufzubeschwören, um das Glück auf seiner Seite zu haben.",
+  "tags": [
+   "Rauflustig",
+   "Königlich",
+   "Hartnäckig"
+  ],
+  "gunTag": "Streuschuss",
+  "heroType": "Raufbold",
+  "weaponName": "Der Erlass des Souveräns",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Streuschuss"
+  ]
+ },
+ "hero_chessmaster": {
+  "name": "Solomon",
+  "nameGender": "m",
+  "searchName": "Solomon",
+  "lore": "In einer sich viel zu schnell drehenden Welt, nimmt sich Solomon die Zeit, innezuhalten und zuzuhören. Bei einer Partie Schach leiht er ein offenes Ohr und gibt seinen Gegnern (Touristen, Kriminellen, Wirtschaftsmagnaten) stets gute Ratschläge. Egal, wer ihm gegenübersitzt, Solomon bleibt stets gefasst, denn für ihn ist Schach weit mehr als nur ein Spiel. Es ist ein Instrument, das Gleichheit schafft und ihm die Möglichkeit bietet, Menschen aus allen Lebensbereichen auf Augenhöhe zu begegnen.",
+  "tags": [
+   "Stratege",
+   "Konzentriert",
+   "Schachmatt"
+  ],
+  "gunTag": "Projektil",
+  "heroType": "Mystiker",
+  "weaponName": "Aljechins Kanone",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Große Reichweite"
+  ]
+ },
+ "hero_artist": {
+  "name": "Violet",
+  "nameGender": "f",
+  "searchName": "Violet",
+  "lore": "Violet war gerade einmal zwölf Jahre alt, als sie als Einwanderin den Cursed Apple erreichte. Nachdem sie den ersten Kulturschock überwunden hatte, verliebte sie sich schnell in die Lebendigkeit von New York. Von der Stadt inspiriert, widmete Violet sich der Kunst, und mit Talent und Leidenschaft überflügelte sie schnell ihre Altersgenossen.<br><br>Die Belohnung war ein volles Stipendium für die Kunsthochschule.<br><br>Im dritten Studienjahr erfreute sich erstmals die breite Öffentlichkeit in einer prestigeträchtigen Ausstellung des MOMA für Nachwuchskünstler an ihrer Kunst.<br><br>Nach allen Maßstäben ist Violet für ihr Alter phänomenal erfolgreich, jedoch kann sie nie ganz ihre existenzielle Angst abschütteln, als verarmte gescheiterte Künstlerin zu sterben. Sie weiß, dass der kommerzielle Erfolg als Künstlerin nicht nur davon abhängt, gut genug zu sein. Es geht nicht einmal darum, großartig zu sein. Es geht darum, von der richtigen Person zur richtigen Zeit gesehen zu werden. Und so hat sie ihr Augenmerk auf das Ritual gerichtet  … Nicht um ihr eigenes Talent aufzuwerten, sondern für die Chance, der Welt zu zeigen, was in ihr steckt.",
+  "tags": [
+   "Ambitioniert",
+   "Flink",
+   "Kreativ"
+  ],
+  "gunTag": "Projektil",
+  "heroType": "Mystiker",
+  "weaponName": "Die Kreative Lösung",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Große Reichweite"
+  ]
+ },
+ "hero_nurse": {
+  "name": "Nurse Harrow",
+  "nameGender": "f",
+  "searchName": "Nurse Harrow",
+  "lore": "Als angesehene Kraft auf der Besessenenanstalt von Marble Hill hat Nurse Harrow ihr Leben dem Kampf gegen die Schrecken übernatürlicher Besessenheit gewidmet. Mit ihrer Mischung aus Fürsorge, Strenge und distanziertem Pragmatismus, wird Nurse Harrow von manchen ihrer Patienten als Heilige erachtet und von anderen als grausame Gouvernante. Wahrscheinlich trifft beides zu.<br><br>Doch während jeder vernünftige Mensch hinterfragen würde, wie und warum Nurse Harrow die Schmerzen ihrer Patienten sammelt und in ihrer Arzttasche aufbewahrt, kann niemand wirklich den Erfolg ihrer Behandlungen infrage stellen … so grausam diese auch sein mögen.",
+  "tags": [
+   "Strikt",
+   "Furchterregend",
+   "Lebensretterin"
+  ],
+  "gunTag": "Projektil",
+  "weaponName": "Der Alarmruf",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Große Reichweite"
+  ]
+ },
+ "hero_baba": {
+  "name": "Baba",
+  "nameGender": "f",
+  "searchName": "Baba",
+  "lore": "Es gibt ein paar Dinge, die die meisten Bewohner des Cursed Apple irgendwann in ihrem Leben erleben möchten.<br><br>Eine Broadway-Show sehen.<br>Im Winter am Rockefeller Center Schlittschuh laufen.<br>Von der Taubenfrau aus dem Central Park angeschrien werden.<br><br>Denn Baba ist mehr als nur eine alte Frau, die Geistertauben im Park füttert … sie ist eine Institution. Eine Naturgewalt, tief verwoben mit den Legenden von New York City. Stimmt es, dass sie seit 50 Jahren jeden Tag auf derselben Bank sitzt, bei Regen oder Sonnenschein? Vielleicht. Ist sie WIRKLICH die Anführerin des SoHo-Hexenzirkels? Wer weiß das schon. Eins ist jedoch sicher: Sie ist eine waschechte New Yorkerin. Und sie wird nicht tatenlos zusehen, wie eine Horde Touristen Manhattan im Streben nach Macht verwüstet.",
+  "tags": [
+   "Kichernd",
+   "Scharfäugig",
+   "Hexenhaft"
+  ],
+  "gunTag": "Schwere Artillerie",
+  "heroType": "Mystiker",
+  "weaponName": "Das Bunko-Abend-Spezial",
+  "weaponAttributes": [
+   "Schnellfeuer",
+   "Große Reichweite"
+  ]
+ }
+}
