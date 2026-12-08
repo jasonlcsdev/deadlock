@@ -27,6 +27,8 @@ if (!process.argv.includes('--no-extract')) {
 run('JSON brut', process.execPath, ['scripts/dump-raw.mjs']);
 run('Heros', process.execPath, ['scripts/build-heroes.mjs']);
 run('Objets et capacites', process.execPath, ['scripts/build-abilities.mjs']);
+run('Libelles interface', process.execPath, ['scripts/build-ui.mjs']);
+run('Version des donnees', process.execPath, ['scripts/build-meta.mjs']);
 if (process.argv.includes('--models')) {
   run('Modeles 3D', process.execPath, ['scripts/build-models.mjs']);
   run('Materiaux des modeles', process.execPath, ['scripts/fix-glb.mjs']);

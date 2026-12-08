@@ -64,3 +64,18 @@ tools/vrf/Source2Viewer-CLI.exe -i <jeu>/game/citadel/pak01_dir.vpk -f panorama/
 
 `test3d/` : page de contrôle qui charge un `.glb` avec three.js 0.186 (le chargeur du wiki D&D) et en fait une capture
 (`node test3d/capture.mjs <chemin de chrome.exe>`).
+
+## Site
+
+Application React + Vite dans `app/` (fiche et liste des héros pour l'instant). Les données (`data/`) et les médias
+(`media/`) ne sont pas copiés dans le site construit : le serveur de développement les sert depuis la racine du dépôt,
+et en production le serveur web doit servir `/data/` et `/media/` à côté de `dist/`.
+
+```
+npm run dev        # http://localhost:5188/
+npm run typecheck
+npm run build      # dist/
+```
+
+Libellés : ceux du jeu viennent de `data/i18n/<langue>/ui.json` (`scripts/build-ui.mjs`, appelé par build-all) ;
+ceux écrits pour le site sont dans `app/src/i18n/site.ts`, pour les 17 langues. Système visuel : `DESIGN.md`.

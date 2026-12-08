@@ -11,3 +11,5 @@ node_modules/
 test3d/three/
 test3d/*.glb
 test3d/*.png
+dist/
+.impeccable/review/

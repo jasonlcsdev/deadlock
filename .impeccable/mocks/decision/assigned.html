@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Infernus · Les Arcanes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Inline+Display:wght@700;800&family=Big+Shoulders+Display:wght@700;800&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ul:#1f3f8f;--ve:#c8361f;--oc:#e2b33a;--ink:#141210;--gr:#eef0f1;--mute:#5d5a54;--line:#141210}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1440px;height:900px;overflow:hidden}
+body{background:var(--gr);color:var(--ink);font:14px/1.35 Archivo,sans-serif;font-variant-numeric:tabular-nums}
+.disp{font-family:"Big Shoulders Display",sans-serif;font-weight:800;letter-spacing:.02em;text-transform:uppercase}
+.inl{font-family:"Big Shoulders Inline Display",sans-serif;font-weight:800}
+a{color:var(--ve);text-decoration:none}
+/* shell */
+.bar{height:56px;background:var(--ul);border-bottom:3px solid var(--ink);display:flex;align-items:center;gap:28px;padding:0 40px;color:var(--gr)}
+.logo{display:flex;align-items:center;gap:10px;font-size:24px}
+.logo i{width:22px;height:30px;border:2px solid var(--gr);background:var(--oc);display:grid;place-items:center;font:800 14px "Big Shoulders Display";color:var(--ink);font-style:normal}
+.logo small{font:500 11px Archivo;opacity:.75;text-transform:none;letter-spacing:0}
+.nav{display:flex;gap:4px}
+.nav a{color:var(--gr);font-weight:600;padding:8px 14px;border:2px solid transparent}
+.nav a.on{background:var(--gr);color:var(--ul);border-color:var(--ink)}
+.search{margin-left:auto;width:380px;height:36px;background:var(--gr);border:2px solid var(--ink);display:flex;align-items:center;gap:8px;padding:0 12px;color:var(--mute)}
+.search b{width:12px;height:12px;border:2px solid var(--ink);border-radius:50%}
+.lang{height:36px;border:2px solid var(--gr);padding:0 12px;display:flex;align-items:center;gap:8px;font-weight:700}
+.lang:after{content:"";border:5px solid transparent;border-top-color:var(--gr);margin-top:5px}
+.crumb{height:40px;padding:0 40px 4px;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);border-bottom:1px solid #c9c6be}
+.crumb b{color:var(--ink)}
+/* layout */
+.main{display:grid;grid-template-columns:360px 1fr;gap:40px;padding:14px 40px 0}
+/* arcanum card */
+.card{height:780px;border:3px solid var(--ink);background:var(--gr);padding:10px;display:flex;flex-direction:column;position:relative}
+.card .num{height:64px;border:2px solid var(--ink);display:grid;place-items:center;font-size:52px;background:var(--gr)}
+.art{flex:1;margin:8px 0;border:2px solid var(--ink);background:var(--ul);position:relative;overflow:hidden}
+.sun{position:absolute;left:50%;top:120px;width:220px;height:220px;margin-left:-110px;border-radius:50%;background:var(--oc);border:3px solid var(--ink)}
+.rays{position:absolute;left:50%;top:230px;width:0;height:0}
+.rays i{position:absolute;width:3px;height:170px;background:var(--ink);left:-1px;top:-170px;transform-origin:50% 170px}
+.head{position:absolute;left:50%;top:170px;width:96px;height:112px;margin-left:-48px;background:var(--ink);border-radius:48px 48px 40px 40px}
+.horn{position:absolute;top:150px;width:22px;height:60px;background:var(--ink);border-radius:50% 50% 0 0}
+.body{position:absolute;left:50%;bottom:-20px;width:290px;height:330px;margin-left:-145px;background:var(--ink);border-radius:140px 140px 0 0}
+.flame{position:absolute;left:50%;bottom:110px;width:46px;height:70px;margin-left:-23px;background:var(--oc);border:3px solid var(--ink);border-radius:50% 50% 50% 50%/60% 60% 40% 40%}
+.tag3d{position:absolute;left:12px;top:12px;background:var(--gr);border:2px solid var(--ink);padding:3px 8px;font-size:12px;font-weight:700}
+.flip{position:absolute;right:12px;top:12px;background:var(--ve);color:var(--gr);border:2px solid var(--ink);padding:5px 10px;font-size:12px;font-weight:700}
+.banner{height:72px;border:2px solid var(--ink);background:var(--oc);display:grid;place-items:center;font-size:44px}
+/* right */
+.top{display:flex;align-items:flex-end;justify-content:space-between;height:112px}
+h1{font-size:84px;line-height:.85}
+.role{font-size:17px;margin-top:8px}
+.badges{display:flex;gap:8px;margin-bottom:6px}
+.bdg{border:2px solid var(--ink);padding:5px 12px;font-weight:600;font-size:13px;display:flex;gap:8px;align-items:center}
+.bdg.m{background:var(--ul);color:var(--gr)}
+.pips i{display:inline-block;width:10px;height:10px;border:2px solid var(--ink);margin-left:2px}
+.pips i.f{background:var(--ink)}
+.tabs{display:flex;border-bottom:3px solid var(--ink);margin:12px 0 14px}
+.tabs a{padding:8px 18px;font-weight:600;color:var(--ink);border:2px solid transparent;border-bottom:0}
+.tabs a.on{background:var(--ve);color:var(--gr);border-color:var(--ink)}
+.tabs .act{margin-left:auto;align-self:center;display:flex;gap:8px}
+.btn{border:2px solid var(--ink);padding:5px 12px;font-weight:600;font-size:13px;color:var(--ve);background:var(--gr)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px;height:268px}
+.pane{border:2px solid var(--ink);background:#f4f3ef}
+.pane h2{background:var(--ink);color:var(--gr);font-size:18px;padding:5px 12px;display:flex;justify-content:space-between;align-items:baseline}
+.pane h2 span{font:500 12px Archivo;text-transform:none;letter-spacing:0;opacity:.8}
+table{width:100%;border-collapse:collapse}
+td{padding:5px 12px;border-bottom:1px solid #cfccc4;height:31px}
+tr:last-child td{border:0}
+td.v{text-align:right;font-weight:700;white-space:nowrap;width:110px}
+td.r{width:132px;padding-left:0}
+.ramp{position:relative;height:10px;border:1.5px solid var(--ink);background:linear-gradient(90deg,transparent 49.5%,var(--ink) 49.5% 50.5%,transparent 50.5%)}
+.ramp b{position:absolute;top:-4px;width:4px;height:15px;background:var(--ul);outline:1.5px solid var(--ink)}
+.ramp+small{display:block;font-size:10px;color:var(--mute);margin-top:1px}
+/* abilities */
+.abl{margin-top:16px}
+.row4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ab{border:2px solid var(--ink);display:grid;grid-template-columns:44px 1fr;height:66px;background:#f4f3ef}
+.ab .n{border-right:2px solid var(--ink);display:grid;place-items:center;font-size:26px;background:var(--oc)}
+.ab div{padding:7px 10px}
+.ab b{display:block;font-size:15px}
+.ab small{color:var(--mute);font-size:12px}
+.ab.on{outline:3px solid var(--ve);outline-offset:-1px}
+.tiers{margin-top:10px;border:2px solid var(--ink);display:grid;grid-template-columns:150px repeat(3,1fr);height:120px}
+.tiers > div{padding:10px 12px;border-left:2px solid var(--ink)}
+.tiers > div:first-child{border:0;background:var(--ul);color:var(--gr)}
+.tiers .t{font-size:30px;line-height:1;display:block}
+.tiers .c{font-size:11px;color:var(--mute);display:block;margin:2px 0 8px}
+.tiers p{font-size:16px;font-weight:600}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="logo disp"><i>D</i>Deadlock Wiki <small>site de fans non officiel</small></div>
+  <nav class="nav"><a class="on" href="#">Héros</a><a href="#">Objets</a><a href="#">Capacités</a><a href="#">Patchs</a></nav>
+  <div class="search"><b></b>Rechercher un héros, un objet…</div>
+  <div class="lang">FR</div>
+</header>
+<div class="crumb"><a href="#">Héros</a> / <b>Infernus</b></div>
+<main class="main">
+  <section class="card">
+    <div class="num inl">I</div>
+    <div class="art">
+      <div class="rays"><i style="transform:rotate(-70deg)"></i><i style="transform:rotate(-45deg)"></i><i style="transform:rotate(-20deg)"></i><i style="transform:rotate(20deg)"></i><i style="transform:rotate(45deg)"></i><i style="transform:rotate(70deg)"></i></div>
+      <div class="sun"></div>
+      <div class="horn" style="left:122px;transform:rotate(-18deg)"></div><div class="horn" style="right:122px;transform:rotate(18deg)"></div>
+      <div class="head"></div>
+      <div class="body"></div>
+      <div class="flame"></div>
+      <span class="tag3d">Modèle 3D</span>
+      <a class="flip" href="#">↻ Retourner · 3D</a>
+    </div>
+    <div class="banner disp">Infernus</div>
+  </section>
+  <section>
+    <div class="top">
+      <div><h1 class="disp">Infernus</h1><p class="role">Enflamme ses adversaires et les réduit en cendres</p></div>
+      <div class="badges"><span class="bdg m">Type : mystique</span><span class="bdg">Complexité <span class="pips"><i class="f"></i><i></i><i></i></span> 1/3</span></div>
+    </div>
+    <nav class="tabs"><a class="on" href="#">Aperçu</a><a href="#">Capacités</a><a href="#">Histoire</a><a href="#">Historique des patchs</a><span class="act"><a class="btn" href="#">Comparer</a><a class="btn" href="#">Copier les valeurs</a></span></nav>
+    <div class="grid2">
+      <div class="pane"><h2 class="disp">Statistiques <span>niveau 1 · rang parmi 44 héros</span></h2>
+        <table>
+          <tr><td>Points de vie</td><td class="v">785&nbsp;PV</td><td class="r"><div class="ramp"><b style="left:40%"></b></div><small>40e centile</small></td></tr>
+          <tr><td>Régénération</td><td class="v">2&nbsp;PV/s</td><td class="r"></td></tr>
+          <tr><td>Vitesse</td><td class="v">6,7&nbsp;m/s</td><td class="r"></td></tr>
+          <tr><td>Sprint</td><td class="v">+1,6&nbsp;m/s</td><td class="r"></td></tr>
+          <tr><td>Mêlée légère</td><td class="v">50</td><td class="r"></td></tr>
+          <tr><td>Mêlée lourde</td><td class="v">116</td><td class="r"></td></tr>
+          <tr><td>Endurance</td><td class="v">3</td><td class="r"></td></tr>
+        </table></div>
+      <div class="pane"><h2 class="disp">Remarques incendiaires <span>arme</span></h2>
+        <table>
+          <tr><td>Dégâts par balle</td><td class="v">5,72</td><td class="r"></td></tr>
+          <tr><td>DPS</td><td class="v">54,5</td><td class="r"><div class="ramp"><b style="left:60%"></b></div><small>60e centile</small></td></tr>
+          <tr><td>Cadence</td><td class="v">9,5&nbsp;tirs/s</td><td class="r"></td></tr>
+          <tr><td>Chargeur</td><td class="v">27</td><td class="r"></td></tr>
+          <tr><td>Rechargement</td><td class="v">2,25&nbsp;s</td><td class="r"></td></tr>
+          <tr><td>Chute des dégâts</td><td class="v">18–55&nbsp;m</td><td class="r"></td></tr>
+        </table></div>
+    </div>
+    <div class="abl">
+      <div class="row4">
+        <div class="ab on"><span class="n inl">I</span><div><b>Napalm</b><small>Récupération 25&nbsp;s</small></div></div>
+        <div class="ab"><span class="n inl">II</span><div><b>Élanflammé</b><small>Récupération 38&nbsp;s</small></div></div>
+        <div class="ab"><span class="n inl">III</span><div><b>Ignition persistante</b><small>Passive</small></div></div>
+        <div class="ab"><span class="n inl">IV</span><div><b>Combustion explosive</b><small>Récupération 190&nbsp;s</small></div></div>
+      </div>
+      <div class="tiers">
+        <div><b class="disp" style="font-size:22px">Napalm</b><br><small>Améliorations</small></div>
+        <div><span class="t inl">T1</span><p>+1 charge</p></div>
+        <div><span class="t inl">T2</span><p>+20&nbsp;% de vol de vie</p></div>
+        <div><span class="t inl">T3</span><p>+17&nbsp;% de dégâts subis et −33&nbsp;% de soin</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

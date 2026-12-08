@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T13:57:23.237Z",
+  "title": "Design System: Wiki Deadlock",
+  "extensions": {
+    "colorMeta": {
+      "vermilion": {
+        "role": "primary",
+        "displayName": "Vermillon d'action",
+        "canonical": "#c8361f",
+        "tonalRamp": [
+          "#391813",
+          "#68271c",
+          "#9b3221",
+          "#d23a22",
+          "#dd6350",
+          "#e09185",
+          "#e9c0b9",
+          "#f8eeed"
+        ]
+      },
+      "vermilion-deep": {
+        "role": "primary",
+        "displayName": "Vermillon profond",
+        "canonical": "#a52a17",
+        "tonalRamp": [
+          "#3a1812",
+          "#6a261b",
+          "#9d301f",
+          "#d53820",
+          "#df614e",
+          "#e29083",
+          "#eabfb8",
+          "#f8eeed"
+        ]
+      },
+      "ultramarine": {
+        "role": "secondary",
+        "displayName": "Outremer de pochoir",
+        "canonical": "#1f3f8f",
+        "tonalRamp": [
+          "#151f37",
+          "#213464",
+          "#294794",
+          "#2d59c8",
+          "#597cd4",
+          "#8aa1db",
+          "#bcc8e6",
+          "#edf0f7"
+        ]
+      },
+      "ochre": {
+        "role": "tertiary",
+        "displayName": "Ocre de rang",
+        "canonical": "#e2b33a",
+        "tonalRamp": [
+          "#3a2f13",
+          "#69531c",
+          "#9c7a20",
+          "#d4a221",
+          "#deb64f",
+          "#e1c784",
+          "#e9dcb9",
+          "#f8f5ed"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Encre de gravure",
+        "canonical": "#141210",
+        "tonalRamp": [
+          "#292623",
+          "#48423d",
+          "#685e55",
+          "#887a6d",
+          "#a1968c",
+          "#b9b3ac",
+          "#d5d1cd",
+          "#f3f2f1"
+        ]
+      },
+      "cold-white": {
+        "role": "neutral",
+        "displayName": "Blanc froid",
+        "canonical": "#eef0f1",
+        "tonalRamp": [
+          "#242729",
+          "#3d4447",
+          "#566166",
+          "#6f7e86",
+          "#8d9aa0",
+          "#acb5b9",
+          "#ced2d4",
+          "#f2f2f3"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Papier",
+        "canonical": "#f6f7f8",
+        "tonalRamp": [
+          "#23262a",
+          "#3c4249",
+          "#545e69",
+          "#6b7a89",
+          "#8a96a2",
+          "#abb3ba",
+          "#cdd1d5",
+          "#f1f2f3"
+        ]
+      },
+      "paper-lit": {
+        "role": "neutral",
+        "displayName": "Papier éclairé",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#5e5e5e",
+          "#7a7a7a",
+          "#969696",
+          "#b3b3b3",
+          "#d1d1d1",
+          "#f2f2f2"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Filet",
+        "canonical": "#cfccc4",
+        "tonalRamp": [
+          "#292724",
+          "#48453d",
+          "#676256",
+          "#87806e",
+          "#a09b8d",
+          "#b9b5ac",
+          "#d4d3ce",
+          "#f3f3f1"
+        ]
+      },
+      "mute": {
+        "role": "neutral",
+        "displayName": "Gris d'unité",
+        "canonical": "#5d5a54",
+        "tonalRamp": [
+          "#282725",
+          "#454340",
+          "#63605a",
+          "#817c74",
+          "#9b9892",
+          "#b6b4af",
+          "#d3d2cf",
+          "#f3f2f2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Nom du héros et titre de la liste, capitales condensées. Russe et ukrainien : Oswald 700."
+      },
+      "arcanum-number": {
+        "displayName": "Numéro d'arcane",
+        "purpose": "Numéros romains en Big Shoulders Inline : carte, capacités I à IV, paliers T1 à T3."
+      },
+      "banner": {
+        "displayName": "Bandeau",
+        "purpose": "Nom dans le bandeau ocre de la carte-arcane."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Nom de la capacité ouverte."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "En-têtes d'encre des tableaux et des paliers."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Rôle du héros sous le nom."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Interface et lignes de tableau, chiffres tabulaires."
+      },
+      "prose": {
+        "displayName": "Prose",
+        "purpose": "Descriptions de capacité, 75ch au plus."
+      },
+      "value": {
+        "displayName": "Value",
+        "purpose": "Valeur alignée à droite, unité collée en 500 gris."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Badges, boutons, étiquettes."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Légende « rang r sur n · k ex æquo »."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Courbe unique de toutes les transitions (--ease)."
+      },
+      {
+        "name": "flip",
+        "value": "transform .7s var(--ease)",
+        "purpose": "Retournement de la carte-arcane du portrait au modèle 3D."
+      },
+      {
+        "name": "state",
+        "value": ".15s var(--ease)",
+        "purpose": "Changements de fond, de couleur et de soulignement au survol."
+      },
+      {
+        "name": "lift",
+        "value": "transform .25s var(--ease)",
+        "purpose": "Carte de la liste soulevée de 3 px au survol. Coupé par prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "900px"
+      }
+    ],
+    "fonts": {
+      "selfHosted": [
+        "@fontsource/big-shoulders-display (700, 800)",
+        "@fontsource/big-shoulders-inline-display (800)",
+        "@fontsource-variable/archivo",
+        "@fontsource/oswald (cyrillic-700)"
+      ],
+      "system": [
+        "ja",
+        "ko",
+        "zh",
+        "th : polices du système déclarées par :lang()"
+      ]
+    },
+    "provenance": [
+      {
+        "asset": "Portraits des héros, icônes de capacité",
+        "source": "Images du jeu (media/images/panorama/...), converties en WebP par scripts/optimize-media.mjs"
+      },
+      {
+        "asset": "Modèles 3D",
+        "source": "Fichiers du jeu, construits par scripts/build-models.mjs (media/models/<héros>.glb)"
+      },
+      {
+        "asset": "Favicon",
+        "source": "SVG dessiné pour le site (app/public/favicon.svg)"
+      }
+    ],
+    "openItems": [
+      "Planches de portrait gravées à la place des portraits peints du jeu (THESIS : « portrait gravé ») : non décidé.",
+      "Nom du site : le logo affiche « Deadlock » + « wiki de fans non officiel » ; nom définitif non décidé.",
+      "Polices d'affichage CJK auto-hébergées : non décidé (polices du système aujourd'hui)."
+    ]
+  },
+  "components": [
+    {
+      "name": "Bouton d'action",
+      "kind": "button",
+      "refersTo": "button-action",
+      "description": "Action secondaire encadrée (Copier les valeurs) : texte vermillon, aplat vermillon au survol.",
+      "html": "<button class=\"ds-btn\">Copier les valeurs</button>",
+      "css": ".ds-btn{font:600 13px/1.4 var(--f-ui,\"Archivo Variable\",sans-serif);border:2px solid var(--ink,#141210);border-radius:0;padding:5px 12px;color:var(--ve,#c8361f);background:var(--gr,#eef0f1);cursor:pointer;transition:background-color .15s cubic-bezier(.16,1,.3,1),color .15s cubic-bezier(.16,1,.3,1)}.ds-btn:hover{background:var(--ve,#c8361f);color:var(--gr,#eef0f1)}.ds-btn:focus-visible{outline:3px solid var(--ve,#c8361f);outline-offset:2px}"
+    },
+    {
+      "name": "Retourner · 3D",
+      "kind": "button",
+      "refersTo": "button-flip",
+      "description": "Retourne la carte-arcane sur le modèle 3D.",
+      "html": "<button class=\"ds-flip\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 14 14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M2 6.5a5 5 0 0 1 9-2.5M12 7.5a5 5 0 0 1-9 2.5\"/><path d=\"M11.5 1v3.2H8.3M2.5 13V9.8h3.2\" stroke-linecap=\"square\"/></svg>Retourner · 3D</button>",
+      "css": ".ds-flip{display:inline-flex;align-items:center;gap:6px;font:700 12px/1.4 var(--f-ui,\"Archivo Variable\",sans-serif);background:var(--ve,#c8361f);color:var(--gr,#eef0f1);border:2px solid var(--ink,#141210);border-radius:0;padding:6px 11px;cursor:pointer;transition:background-color .15s cubic-bezier(.16,1,.3,1)}.ds-flip:hover{background:var(--ve-deep,#a52a17)}.ds-flip:focus-visible{outline:3px solid var(--ve,#c8361f);outline-offset:2px}"
+    },
+    {
+      "name": "Onglets",
+      "kind": "nav",
+      "refersTo": "tab-active",
+      "description": "Onglets vermillon ; l'onglet courant en aplat d'encre sur le filet de 3 px.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\">Aperçu</button><button role=\"tab\" aria-selected=\"false\">Biographie</button></div>",
+      "css": ".ds-tabs{display:flex;align-items:flex-end;gap:2px;border-bottom:3px solid var(--ink,#141210);font:600 14px/1.4 var(--f-ui,\"Archivo Variable\",sans-serif)}.ds-tabs [role=tab]{padding:8px 18px;color:var(--ve,#c8361f);background:none;border:2px solid transparent;border-bottom:0;font:inherit;cursor:pointer;text-decoration:underline transparent 2px;text-underline-offset:4px;transition:text-decoration-color .15s}.ds-tabs [role=tab]:hover{text-decoration-color:var(--ve,#c8361f)}.ds-tabs [role=tab][aria-selected=true]{background:var(--ink,#141210);color:var(--gr,#eef0f1);border-color:var(--ink,#141210);text-decoration:none;cursor:default}.ds-tabs [role=tab]:focus-visible{outline:3px solid var(--ve,#c8361f);outline-offset:2px}"
+    },
+    {
+      "name": "Recherche",
+      "kind": "input",
+      "refersTo": "input-search",
+      "description": "Champ de recherche du bandeau, angles droits, loupe SVG.",
+      "html": "<input class=\"ds-search\" type=\"search\" placeholder=\"Rechercher…\">",
+      "css": ".ds-search{width:320px;height:36px;padding:0 12px 0 34px;font:14px var(--f-ui,\"Archivo Variable\",sans-serif);color:var(--ink,#141210);border:2px solid var(--ink,#141210);border-radius:0;background:var(--gr,#eef0f1) url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23141210' stroke-width='2.2'%3E%3Ccircle cx='6.5' cy='6.5' r='5'/%3E%3Cpath d='M10.3 10.3 15 15' stroke-linecap='square'/%3E%3C/svg%3E\") no-repeat 11px 50%}.ds-search::placeholder{color:var(--mute,#5d5a54)}.ds-search:focus-visible{outline:3px solid var(--ve,#c8361f);outline-offset:0}"
+    },
+    {
+      "name": "Segments de type",
+      "kind": "chip",
+      "refersTo": "segment-active",
+      "description": "Filtre de la liste : cases jointes vermillon, segment pressé à l'encre.",
+      "html": "<div class=\"ds-seg\"><button aria-pressed=\"true\">Tous</button><button aria-pressed=\"false\">Mystic</button><button aria-pressed=\"false\">Brawler</button></div>",
+      "css": ".ds-seg{display:flex}.ds-seg button{padding:6px 14px;border:2px solid var(--ink,#141210);margin-left:-2px;font:600 14px var(--f-ui,\"Archivo Variable\",sans-serif);color:var(--ve,#c8361f);background:var(--gr,#eef0f1);cursor:pointer}.ds-seg button:first-child{margin-left:0}.ds-seg button:hover{background:#fff}.ds-seg button[aria-pressed=true]{background:var(--ink,#141210);color:var(--gr,#eef0f1);cursor:default}.ds-seg button:focus-visible{outline:3px solid var(--ve,#c8361f);outline-offset:2px;position:relative}"
+    },
+    {
+      "name": "Badges",
+      "kind": "chip",
+      "refersTo": "badge",
+      "description": "Type (outremer), complexité en pastilles, statut expérimental (encre).",
+      "html": "<ul class=\"ds-badges\"><li class=\"ds-bdg ds-bdg-type\">Mystic</li><li class=\"ds-bdg\">Complexité <span class=\"ds-pips\"><i class=\"f\"></i><i></i><i></i></span></li><li class=\"ds-bdg ds-bdg-exp\">Expérimental</li></ul>",
+      "css": ".ds-badges{display:flex;gap:8px;list-style:none;margin:0;padding:0}.ds-bdg{border:2px solid var(--ink,#141210);padding:5px 12px;font:600 13px var(--f-ui,\"Archivo Variable\",sans-serif);display:flex;gap:8px;align-items:center;background:var(--paper,#f6f7f8);color:var(--ink,#141210)}.ds-bdg-type{background:var(--ul,#1f3f8f);color:var(--gr,#eef0f1)}.ds-bdg-exp{background:var(--ink,#141210);color:var(--gr,#eef0f1)}.ds-pips{display:inline-flex;gap:3px}.ds-pips i{width:10px;height:10px;border:2px solid var(--ink,#141210)}.ds-pips i.f{background:var(--ink,#141210)}"
+    },
+    {
+      "name": "Tableau avec rampe de rang",
+      "kind": "card",
+      "refersTo": "pane-header",
+      "description": "Tableau de valeurs : en-tête d'encre, valeur tabulaire à droite, rampe à échelle fixe min..max, trait médian, marqueur ocre.",
+      "html": "<section class=\"ds-pane\"><h2><span>Statistiques de base</span><small>niveau 1, sans objets</small></h2><table><tr><th>PV max.</th><td class=\"v\">785</td><td class=\"r\"><div class=\"ds-ramp\"><b style=\"left:62%\"></b></div><small>rang 6 sur 44 · 3 ex æquo</small></td></tr><tr><th>Vit. de déplacement</th><td class=\"v\">6,7<span class=\"u\"> m/s</span></td><td class=\"r\"><div class=\"ds-ramp\"><b style=\"left:24%\"></b></div><small>rang 24 sur 44</small></td></tr></table></section>",
+      "css": ".ds-pane{border:2px solid var(--ink,#141210);background:var(--paper,#f6f7f8);width:460px;font:14px/1.4 var(--f-ui,\"Archivo Variable\",sans-serif);font-variant-numeric:tabular-nums;color:var(--ink,#141210)}.ds-pane h2{margin:0;background:var(--ink,#141210);color:var(--gr,#eef0f1);padding:6px 12px;display:flex;justify-content:space-between;align-items:baseline}.ds-pane h2 span{font:800 18px/1.1 var(--f-disp,\"Big Shoulders Display\",sans-serif);letter-spacing:.02em;text-transform:uppercase}.ds-pane h2 small{font-size:12px;font-weight:500;color:#d9d6cf}.ds-pane table{width:100%;border-collapse:collapse}.ds-pane th,.ds-pane td{padding:5px 12px;border-bottom:1px solid var(--rule,#cfccc4);text-align:left;font-weight:500}.ds-pane td.v{text-align:right;font-weight:700;white-space:nowrap}.ds-pane .u{font-weight:500;color:var(--mute,#5d5a54)}.ds-pane td.r{width:140px;padding-left:0}.ds-pane td.r small{display:block;font-size:11px;line-height:1.25;color:var(--mute,#5d5a54);margin-top:3px}.ds-ramp{position:relative;height:10px;border:1.5px solid var(--ink,#141210);background:linear-gradient(90deg,transparent calc(50% - .75px),var(--ink,#141210) 0 calc(50% + .75px),transparent 0),var(--gr,#eef0f1)}.ds-ramp b{position:absolute;top:-4px;width:7px;height:15px;margin-left:-3.5px;background:var(--oc,#e2b33a);outline:1.5px solid var(--ink,#141210)}"
+    },
+    {
+      "name": "Cases de capacité",
+      "kind": "custom",
+      "refersTo": "ability-slot",
+      "description": "Numéro Inline sur ocre ; la capacité choisie passe à l'encre.",
+      "html": "<div class=\"ds-abs\"><button class=\"ds-ab\" aria-selected=\"true\"><span class=\"n\">I</span><span class=\"b\"><b>Napalm</b><small>Temps de récupération 25 s</small></span></button><button class=\"ds-ab\" aria-selected=\"false\"><span class=\"n\">II</span><span class=\"b\"><b>Élanflammé</b><small>Temps de récupération 38 s</small></span></button></div>",
+      "css": ".ds-abs{display:grid;grid-template-columns:repeat(2,230px);gap:12px}.ds-ab{display:grid;grid-template-columns:44px 1fr;min-height:66px;text-align:left;padding:0;border:2px solid var(--ink,#141210);background:var(--paper,#f6f7f8);color:var(--ink,#141210);cursor:pointer;font:14px var(--f-ui,\"Archivo Variable\",sans-serif);transition:background-color .15s cubic-bezier(.16,1,.3,1)}.ds-ab .n{border-right:2px solid var(--ink,#141210);display:grid;place-items:center;font:800 26px var(--f-inl,\"Big Shoulders Inline Display\",\"Big Shoulders Display\",sans-serif);background:var(--oc,#e2b33a)}.ds-ab .b{padding:7px 10px}.ds-ab b{display:block;font-size:15px;line-height:1.2}.ds-ab small{display:block;color:var(--mute,#5d5a54);font-size:12px;margin-top:2px}.ds-ab:hover{background:#fff}.ds-ab:hover b{color:var(--ve,#c8361f)}.ds-ab[aria-selected=true]{background:#fff;cursor:default}.ds-ab[aria-selected=true] .n{background:var(--ink,#141210);color:var(--oc,#e2b33a)}.ds-ab[aria-selected=true] b{color:var(--ink,#141210)}.ds-ab:focus-visible{outline:3px solid var(--ve,#c8361f);outline-offset:2px}"
+    },
+    {
+      "name": "Carte-arcane (liste)",
+      "kind": "card",
+      "refersTo": "arcanum-card-mini",
+      "description": "Carte du jeu étalé : numéro romain, image sur outremer, bandeau ocre ; filet vermillon et soulèvement au survol.",
+      "html": "<a class=\"ds-mini\" href=\"#\"><span class=\"num\">I</span><span class=\"art\"></span><span class=\"ban\">Infernus</span></a>",
+      "css": ".ds-mini{display:flex;flex-direction:column;width:156px;border:3px solid var(--ink,#141210);background:var(--gr,#eef0f1);padding:6px;text-decoration:none;color:var(--ink,#141210);transition:transform .25s cubic-bezier(.16,1,.3,1),border-color .15s cubic-bezier(.16,1,.3,1)}.ds-mini:hover{border-color:var(--ve,#c8361f);transform:translateY(-3px)}.ds-mini:focus-visible{outline:3px solid var(--ve,#c8361f);outline-offset:2px}.ds-mini .num{border:2px solid var(--ink,#141210);text-align:center;font:800 24px/30px var(--f-inl,\"Big Shoulders Inline Display\",\"Big Shoulders Display\",sans-serif);letter-spacing:.04em}.ds-mini .art{margin:5px 0;border:2px solid var(--ink,#141210);background:var(--ul,#1f3f8f);aspect-ratio:280/380}.ds-mini .ban{border:2px solid var(--ink,#141210);background:var(--oc,#e2b33a);min-height:36px;display:grid;place-items:center;font:800 19px/.95 var(--f-disp,\"Big Shoulders Display\",sans-serif);letter-spacing:.02em;text-transform:uppercase}"
+    },
+    {
+      "name": "Texte manquant",
+      "kind": "custom",
+      "refersTo": "missing",
+      "description": "Marque d'un texte absent des fichiers du jeu.",
+      "html": "<p class=\"ds-role\"><span class=\"ds-missing\">Texte absent du jeu</span></p>",
+      "css": ".ds-role{font:17px/1.4 var(--f-ui,\"Archivo Variable\",sans-serif);color:var(--ink,#141210)}.ds-missing{color:var(--mute,#5d5a54);font-style:italic;text-decoration:underline dashed 1px;text-underline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Les Arcanes",
+    "overview": "Chaque héros est un arcane numéroté du tarot de Marseille transposé dans le New York occulte de Deadlock. La carte (numéro romain, image, bandeau du nom) est l'objet signature : grande et collante à gauche de la fiche, réduite en jeu de cartes étalé sur la liste. Tout le reste est un tableau d'imprimeur : trait noir de gravure plein, aplats au pochoir outremer et ocre, angles droits, chiffres tabulaires alignés à droite.\n\nLa densité est celle d'un outil de consultation : le visiteur vient entre deux parties lire une valeur exacte. Le premier écran montre à la fois la carte, le nom et les tableaux de statistiques. La couleur porte une fonction, jamais de la décoration : le vermillon dit « ceci se clique », l'ocre dit « rang et numérotation », l'encre marque l'état courant. Aucune ombre, aucun arrondi, aucun dégradé : la profondeur vient des filets et des aplats.\n\nLe système refuse la fiche de wiki sombre à onglets et grille de portraits, le néon sur noir, et toute imitation de l'interface officielle de Deadlock.",
+    "keyCharacteristics": [
+      "Carte-arcane : cadre d'encre 3 px, numéro romain en Big Shoulders Inline, image sur fond outremer, bandeau du nom ocre.",
+      "Filets d'encre pleins (3 px pour les cadres majeurs, 2 px pour les éléments, 1 px couleur filet pour les lignes de tableau), angles droits partout.",
+      "Vermillon réservé au cliquable ; l'élément courant (onglet, segment, capacité) passe à l'encre.",
+      "Ocre pour le rang et la numérotation : rampe de rang, numéros de capacité I à IV, bandeaux de nom, emplacements de valeur.",
+      "Chiffres tabulaires Archivo, alignés à droite, unité collée en gris.",
+      "17 langues de premier rang, y compris cyrillique, thaï, chinois, japonais, coréen."
+    ],
+    "rules": [
+      {
+        "name": "The Vermilion Clicks Rule",
+        "body": "Le vermillon n'apparaît que sur ce qui se clique. Rien d'autre (titre, rang, alerte, décor) ne le porte.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink Marks Now Rule",
+        "body": "L'élément courant n'est jamais vermillon : onglet actif, segment pressé et capacité choisie passent en aplat d'encre (texte blanc froid, ou numéro ocre sur encre pour la capacité) et perdent le curseur de clic.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ochre Counts Rule",
+        "body": "L'ocre est réservé au rang et à la numérotation : marqueur de rampe, numéros d'arcane et de capacité, bandeaux de nom, emplacements de valeur.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Value Rule",
+        "body": "Tout chiffre est tabulaire (activé sur le corps), aligné à droite, en 700, avec son unité collée en 500 gris d'unité ; jamais arrondi au-delà de trois décimales.",
+        "section": "typography"
+      },
+      {
+        "name": "The Cyrillic Weight Rule",
+        "body": "En russe et en ukrainien, le display passe à Oswald 700, interlettrage 0,01em : Big Shoulders n'a pas de cyrillique.",
+        "section": "typography"
+      },
+      {
+        "name": "The Missing Is Shown Rule",
+        "body": "Un texte absent des fichiers du jeu s'affiche avec la marque « manquant » : italique gris d'unité, soulignement tireté 1 px, libellé « Texte absent du jeu » dans la langue. Jamais comblé par l'anglais ni par un texte inventé.",
+        "section": "typography"
+      },
+      {
+        "name": "The Engraved Depth Rule",
+        "body": "Un plan se distingue par son filet et son aplat, jamais par une ombre.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** réserver le vermillon (vermilion) aux liens, onglets, segments, boutons et au focus ; marquer l'élément courant en aplat d'encre.",
+      "**Do** utiliser l'ocre (ochre) pour le rang et la numérotation seulement.",
+      "**Do** afficher toute valeur en chiffres tabulaires alignés à droite, unité collée en gris d'unité, et la situer avec la rampe de rang à échelle fixe min..max et sa légende « rang r sur n · k ex æquo ».",
+      "**Do** prendre les libellés du jeu dans `data/i18n/<langue>/ui.json` et n'écrire dans `app/src/i18n/site.ts` que les libellés propres au site, pour les 17 langues.",
+      "**Do** montrer un texte absent du jeu avec la marque `.missing`, sans repli sur l'anglais.",
+      "**Do** tenir les angles droits et les filets d'encre pleins (3 / 2 / 1,5 / 1 px) sur tout nouvel élément.",
+      "**Do** auto-héberger les polices latines et cyrilliques via fontsource ; déclarer les polices du système pour le CJK et le thaï par `:lang()`.",
+      "**Do** garder pour les images publiées leur provenance : portraits et icônes de capacité tirés du jeu (`media/images/panorama/...`, convertis en WebP par `scripts/optimize-media.mjs`), modèles 3D tirés des fichiers du jeu par `scripts/build-models.mjs`, favicon dessinée (`app/public/favicon.svg`)."
+    ],
+    "donts": [
+      "**Don't** colorer en vermillon un élément non cliquable, ni l'élément courant.",
+      "**Don't** remplir la rampe de rang comme une jauge ni changer son échelle d'un héros à l'autre.",
+      "**Don't** ajouter d'ombre, d'arrondi ni de dégradé décoratif.",
+      "**Don't** reprendre l'interface officielle de Deadlock, le néon sur noir, ni la fiche de wiki sombre à onglets.",
+      "**Don't** afficher un chiffre absent des fichiers du jeu (coûts en points des améliorations, builds, taux de victoire)."
+    ]
+  }
+}

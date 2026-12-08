@@ -4,13 +4,31 @@
   "description": "Extraction des données de Deadlock (Valve, Source 2) vers du JSON, base d'un futur wiki.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite --config app/vite.config.ts",
+    "build": "vite build --config app/vite.config.ts",
+    "typecheck": "tsc -p app/tsconfig.json"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "@gltf-transform/cli": "^4.5.1"
+    "@gltf-transform/cli": "^4.5.1",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource/big-shoulders-display": "^5.3.1",
+    "@fontsource/big-shoulders-inline-display": "^5.3.1",
+    "@fontsource/oswald": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "three": "^0.187.0"
   }
 }

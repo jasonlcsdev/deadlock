@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Infernus — Deadlock Wiki (catalogue de convention)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#e4e1d8;--ink:#151515;--red:#b3301c;--soft:rgba(21,21,21,.72);--hair:rgba(21,21,21,.28)}
+html,body{width:1440px;height:900px;overflow:hidden}
+body{background:var(--paper);color:var(--ink);font:14px/1.3 "Archivo Narrow",sans-serif;font-variant-numeric:tabular-nums}
+.mono{font-family:"IBM Plex Mono",monospace}
+a{color:inherit;text-decoration:none}
+/* shell */
+nav{height:56px;display:flex;align-items:center;gap:32px;padding:0 32px;border-bottom:2px solid var(--ink)}
+.brand{font-weight:700;font-size:19px;letter-spacing:.01em}
+.brand small{display:block;font:500 10px/1 "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-top:3px}
+.links{display:flex;gap:22px;font-weight:500;font-size:15px}
+.links a{padding:4px 0;border-bottom:2px solid transparent}
+.links a.on{color:var(--red);border-color:var(--red)}
+.links a:hover{color:var(--red)}
+.search{margin-left:auto;width:380px;height:34px;border:1.5px solid var(--ink);background:transparent;display:flex;align-items:center;padding:0 10px;gap:8px;font-size:14px;color:var(--soft)}
+.search kbd{margin-left:auto;font:500 11px "IBM Plex Mono",monospace;border:1px solid var(--hair);padding:1px 5px;color:var(--ink)}
+.lang{height:34px;border:1.5px solid var(--ink);padding:0 10px;display:flex;align-items:center;gap:6px;font:600 12px "IBM Plex Mono",monospace}
+.crumb{padding:10px 32px 0;font:500 11px "IBM Plex Mono",monospace;color:var(--soft);letter-spacing:.04em}
+.crumb b{color:var(--ink);font-weight:600}
+/* hero strip */
+.hero{display:grid;grid-template-columns:220px 1fr 420px;gap:28px;padding:12px 32px 18px;border-bottom:1px solid var(--ink)}
+.model{height:236px;border:1.5px solid var(--ink);background:repeating-linear-gradient(135deg,transparent 0 6px,rgba(21,21,21,.09) 6px 7px);position:relative;display:flex;align-items:flex-end;padding:8px}
+.model span{font:600 11px "IBM Plex Mono",monospace;background:var(--paper);padding:2px 6px;border:1px solid var(--ink)}
+.model i{position:absolute;top:8px;right:8px;font:500 10px "IBM Plex Mono",monospace;font-style:normal;color:var(--soft)}
+.id .no{font:600 12px "IBM Plex Mono",monospace;color:var(--soft);letter-spacing:.06em}
+.id h1{font-weight:700;font-size:76px;line-height:.92;letter-spacing:-.02em;margin:6px 0 10px}
+.id p{font-size:19px;max-width:440px}
+.tags{display:flex;gap:6px;margin-top:16px}
+.tags span{font:500 11px "IBM Plex Mono",monospace;border:1px solid var(--ink);padding:3px 7px}
+.tags span.on{background:var(--red);border-color:var(--red);color:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+caption{text-align:left;font:600 11px "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;padding-bottom:4px;border-bottom:2px solid var(--ink)}
+td{padding:4px 0;border-bottom:1px solid var(--hair)}
+td:last-child{text-align:right;font:500 14px "IBM Plex Mono",monospace}
+tr.sub td:first-child{padding-left:12px;color:var(--soft)}
+/* lower */
+.lower{display:grid;grid-template-columns:332px 1fr;gap:28px;padding:14px 32px 0}
+h2{display:flex;align-items:baseline;gap:10px;font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--ink);padding-bottom:4px;margin-bottom:8px}
+h2 small{font:500 11px "IBM Plex Mono",monospace;text-transform:none;letter-spacing:0;color:var(--soft)}
+h2 .ctl{margin-left:auto;display:flex;gap:0;font:500 11px "IBM Plex Mono",monospace;text-transform:none;letter-spacing:0}
+.ctl a{border:1px solid var(--ink);margin-left:-1px;padding:3px 9px}
+.ctl a.on{background:var(--red);border-color:var(--red);color:var(--paper)}
+.abil{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ink);border-left:1px solid var(--ink)}
+.ab{height:118px;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:8px;display:flex;flex-direction:column;position:relative}
+.ab .k{font:600 11px "IBM Plex Mono",monospace}
+.ab .sq{width:40px;height:40px;background:var(--ink);margin:8px 0 6px;display:grid;place-items:center;color:var(--paper);font:600 13px "IBM Plex Mono",monospace}
+.ab b{font-size:15px;line-height:1.1}
+.ab .cd{position:absolute;top:8px;right:8px;font:500 12px "IBM Plex Mono",monospace}
+.ab.ult{background:rgba(21,21,21,.06)}
+.legend{margin-top:10px;font:500 11px "IBM Plex Mono",monospace;color:var(--soft);line-height:1.6}
+.legend em{font-style:normal;color:var(--red)}
+.rows{display:grid;grid-template-columns:28px 1fr;row-gap:0}
+.lab{writing-mode:vertical-rl;transform:rotate(180deg);font:600 11px "IBM Plex Mono",monospace;letter-spacing:.08em;display:flex;align-items:center;justify-content:center;border:1px solid var(--ink);border-right:0;margin-top:-1px}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);border-top:1px solid var(--ink);border-left:1px solid var(--ink);margin-top:-1px}
+.c{height:104px;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:5px 5px 4px;display:flex;flex-direction:column;position:relative}
+.c .k{font:600 11px "IBM Plex Mono",monospace}
+.c .st{flex:1;margin:4px 6px;border:1px dashed var(--hair);background:radial-gradient(var(--hair) 1px,transparent 1.2px) 0 0/5px 5px}
+.c .n{font-size:11px;line-height:1.05;height:23px;overflow:hidden}
+.c .p{font:500 10.5px "IBM Plex Mono",monospace;color:var(--soft)}
+.c.e .n{color:var(--soft)}
+.c.o::after{content:"";position:absolute;inset:-7px -5px -6px -8px;border:2.5px solid var(--red);border-radius:58% 42% 55% 45% / 46% 60% 40% 54%;transform:rotate(-4deg);pointer-events:none;z-index:2}
+.c.o:nth-child(odd)::after{border-radius:44% 56% 48% 52% / 58% 42% 58% 42%;transform:rotate(5deg)}
+.c.o .k{color:var(--red)}
+.c:hover{background:rgba(214,64,43,.08)}
+</style>
+</head>
+<body>
+<nav>
+  <a class="brand" href="#">Deadlock Wiki<small>Site de fans non officiel</small></a>
+  <div class="links"><a class="on" href="#">Héros</a><a href="#">Objets</a><a href="#">Capacités</a><a href="#">Patchs</a></div>
+  <label class="search">⌕ Rechercher un héros, un objet…<kbd>/</kbd></label>
+  <button class="lang" type="button">FR ▾</button>
+</nav>
+<div class="crumb">Héros / <b>Infernus</b> · fiche H-07 · données du patch en cours</div>
+<section class="hero">
+  <div class="model"><i>glisser pour pivoter</i><span>Modèle 3D</span></div>
+  <div class="id">
+    <div class="no">H-07 · HÉROS</div>
+    <h1>Infernus</h1>
+    <p>Enflamme ses adversaires et les réduit en cendres.</p>
+    <div class="tags"><span class="on">Vue d’ensemble</span><span>Capacités</span><span>Objets</span><span>Historique</span></div>
+  </div>
+  <table>
+    <caption>Caractéristiques de base</caption>
+    <tr><td>Points de vie</td><td>785</td></tr>
+    <tr><td>Régénération</td><td>2 PV/s</td></tr>
+    <tr><td>Vitesse de déplacement</td><td>6,7 m/s</td></tr>
+    <tr><td>Mêlée lourde</td><td>116</td></tr>
+    <tr><td>Arme · Remarques incendiaires</td><td>54,5 DPS</td></tr>
+    <tr class="sub"><td>Chargeur</td><td>27</td></tr>
+    <tr class="sub"><td>Rechargement</td><td>2,25 s</td></tr>
+  </table>
+</section>
+<section class="lower">
+  <div>
+    <h2>Capacités <small>4 cases</small></h2>
+    <div class="abil">
+      <div class="ab"><span class="k">A1</span><span class="cd">25 s</span><span class="sq">1</span><b>Napalm</b></div>
+      <div class="ab"><span class="k">A2</span><span class="cd">38 s</span><span class="sq">2</span><b>Élanflammé</b></div>
+      <div class="ab"><span class="k">A3</span><span class="cd">passif</span><span class="sq">3</span><b>Ignition persistante</b></div>
+      <div class="ab ult"><span class="k">A4 · ULT.</span><span class="cd">190 s</span><span class="sq">4</span><b>Combustion explosive</b></div>
+    </div>
+    <p class="legend">Code d’objet : catégorie + palier – n°<br>W Arme · V Vitalité · E Esprit<br><em>◯ cerclé</em> = objet associé à Infernus (5)</p>
+  </div>
+  <div>
+    <h2>Catalogue des objets <small>36 sur 120 · coût en âmes</small>
+      <span class="ctl"><a class="on" href="#">Tous</a><a href="#">Arme</a><a href="#">Vitalité</a><a href="#">Esprit</a><a href="#">Associés</a></span></h2>
+    <div class="rows">
+      <div class="lab">ARME</div>
+      <div class="grid">
+        <a class="c" href="#"><span class="k">W1-01</span><span class="st"></span><span class="n">Chargeur XL</span><span class="p">800</span></a>
+        <a class="c" href="#"><span class="k">W1-02</span><span class="st"></span><span class="n">Balles antimonstres</span><span class="p">800</span></a>
+        <a class="c o" href="#"><span class="k">W1-03</span><span class="st"></span><span class="n">Balles véloces</span><span class="p">800</span></a>
+        <a class="c" href="#"><span class="k">W1-04</span><span class="st"></span><span class="n">Tir rapproché</span><span class="p">800</span></a>
+        <a class="c e" href="#"><span class="k">W1-05</span><span class="st"></span><span class="n">—</span><span class="p">800</span></a>
+        <a class="c o" href="#"><span class="k">W2-01</span><span class="st"></span><span class="n">Balles ouvrantes</span><span class="p">1600</span></a>
+        <a class="c" href="#"><span class="k">W2-02</span><span class="st"></span><span class="n">Longue portée</span><span class="p">1600</span></a>
+        <a class="c e" href="#"><span class="k">W2-03</span><span class="st"></span><span class="n">—</span><span class="p">1600</span></a>
+        <a class="c e" href="#"><span class="k">W2-04</span><span class="st"></span><span class="n">—</span><span class="p">1600</span></a>
+        <a class="c e" href="#"><span class="k">W3-01</span><span class="st"></span><span class="n">—</span><span class="p">3200</span></a>
+        <a class="c e" href="#"><span class="k">W3-02</span><span class="st"></span><span class="n">—</span><span class="p">3200</span></a>
+        <a class="c e" href="#"><span class="k">W4-01</span><span class="st"></span><span class="n">—</span><span class="p">6400</span></a>
+      </div>
+      <div class="lab">VITALITÉ</div>
+      <div class="grid">
+        <a class="c" href="#"><span class="k">V1-01</span><span class="st"></span><span class="n">Gantelets vampiriques</span><span class="p">800</span></a>
+        <a class="c o" href="#"><span class="k">V1-02</span><span class="st"></span><span class="n">Réfutation</span><span class="p">800</span></a>
+        <a class="c e" href="#"><span class="k">V1-03</span><span class="st"></span><span class="n">—</span><span class="p">800</span></a>
+        <a class="c e" href="#"><span class="k">V1-04</span><span class="st"></span><span class="n">—</span><span class="p">800</span></a>
+        <a class="c e" href="#"><span class="k">V2-08</span><span class="st"></span><span class="n">—</span><span class="p">1600</span></a>
+        <a class="c e" href="#"><span class="k">V2-09</span><span class="st"></span><span class="n">—</span><span class="p">1600</span></a>
+        <a class="c e" href="#"><span class="k">V2-10</span><span class="st"></span><span class="n">—</span><span class="p">1600</span></a>
+        <a class="c e" href="#"><span class="k">V2-11</span><span class="st"></span><span class="n">—</span><span class="p">1600</span></a>
+        <a class="c e" href="#"><span class="k">V3-01</span><span class="st"></span><span class="n">—</span><span class="p">3200</span></a>
+        <a class="c e" href="#"><span class="k">V3-02</span><span class="st"></span><span class="n">—</span><span class="p">3200</span></a>
+        <a class="c e" href="#"><span class="k">V3-03</span><span class="st"></span><span class="n">—</span><span class="p">3200</span></a>
+        <a class="c e" href="#"><span class="k">V4-01</span><span class="st"></span><span class="n">—</span><span class="p">6400</span></a>
+      </div>
+      <div class="lab">ESPRIT</div>
+      <div class="grid">
+        <a class="c e" href="#"><span class="k">E1-01</span><span class="st"></span><span class="n">—</span><span class="p">800</span></a>
+        <a class="c e" href="#"><span class="k">E1-02</span><span class="st"></span><span class="n">—</span><span class="p">800</span></a>
+        <a class="c e" href="#"><span class="k">E1-03</span><span class="st"></span><span class="n">—</span><span class="p">800</span></a>
+        <a class="c e" href="#"><span class="k">E2-04</span><span class="st"></span><span class="n">—</span><span class="p">1600</span></a>
+        <a class="c e" href="#"><span class="k">E2-05</span><span class="st"></span><span class="n">—</span><span class="p">1600</span></a>
+        <a class="c e" href="#"><span class="k">E2-06</span><span class="st"></span><span class="n">—</span><span class="p">1600</span></a>
+        <a class="c e" href="#"><span class="k">E3-05</span><span class="st"></span><span class="n">—</span><span class="p">3200</span></a>
+        <a class="c e" href="#"><span class="k">E3-06</span><span class="st"></span><span class="n">—</span><span class="p">3200</span></a>
+        <a class="c e o" href="#"><span class="k">E3-07</span><span class="st"></span><span class="n">—</span><span class="p">3200</span></a>
+        <a class="c e" href="#"><span class="k">E3-08</span><span class="st"></span><span class="n">—</span><span class="p">3200</span></a>
+        <a class="c e" href="#"><span class="k">E4-01</span><span class="st"></span><span class="n">—</span><span class="p">6400</span></a>
+        <a class="c e" href="#"><span class="k">E4-02</span><span class="st"></span><span class="n">—</span><span class="p">6400</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>

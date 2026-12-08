@@ -1,0 +1,49 @@
+/* Accueil : meme monde que les fiches (cartes-arcanes, aplats au pochoir, filets noirs). */
+.home { max-width: 1520px; margin: 0 auto; padding: 32px 40px 72px; }
+
+.home-head {
+  display: grid; grid-template-columns: minmax(0, 1fr) 480px; gap: 48px; align-items: center;
+  padding-bottom: 40px; border-bottom: 3px solid var(--ink);
+}
+.home-copy h1.disp { font-size: clamp(64px, 9vw, 96px); line-height: .82; }
+.home-sub { font-weight: 600; font-size: 15px; margin-top: 10px; color: var(--mute); }
+.home-lead { font-size: 22px; line-height: 1.4; max-width: 34ch; margin-top: 28px; text-wrap: pretty; }
+.home-facts { font-size: 15px; line-height: 1.5; max-width: 60ch; margin-top: 16px; }
+.home-src { color: var(--mute); }
+.home-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.home-links a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 8px 18px;
+  border: 2px solid var(--ink); background: var(--ve); color: var(--gr); font-weight: 700; text-decoration: none;
+  transition: background-color .15s var(--ease);
+}
+.home-links a + a { background: var(--gr); color: var(--ve); }
+.home-links a:hover { background: var(--ve-deep); color: var(--gr); }
+
+/* eventail de trois arcanes */
+.home-fan { position: relative; height: 380px; }
+.home-fan-card { position: absolute; top: 20px; width: 200px; transform-origin: 50% 110%; }
+.home-fan-card:nth-child(1) { left: 20px; transform: rotate(-9deg); }
+.home-fan-card:nth-child(2) { left: 140px; top: 0; z-index: 1; }
+.home-fan-card:nth-child(3) { left: 260px; transform: rotate(9deg); }
+.home-fan-card .mini { background: var(--gr); }
+
+.home-spread { margin-top: 36px; }
+.home-spread h2.disp { font-size: 40px; margin-bottom: 18px; }
+.home-spread h2 a { color: var(--ink); text-decoration: underline transparent 3px; text-underline-offset: 6px; }
+.home-spread h2 a:hover { color: var(--ve); text-decoration-color: var(--ve); }
+.spread-tight { grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 12px; }
+.spread-tight .mini-banner .disp { font-size: 16px; }
+.spread-tight .mini-num { font-size: 20px; line-height: 26px; }
+
+@media (max-width: 900px) {
+  .home { padding: 20px 16px 48px; }
+  .home-head { grid-template-columns: 1fr; gap: 8px; padding-bottom: 28px; }
+  .home-lead { font-size: 18px; margin-top: 18px; }
+  .home-fan { order: -1; height: 262px; margin: 0 auto 8px; width: 300px; }
+  .home-fan-card { width: 124px; }
+  .home-fan-card:nth-child(1) { left: 8px; }
+  .home-fan-card:nth-child(2) { left: 88px; }
+  .home-fan-card:nth-child(3) { left: 168px; }
+  .home-spread h2.disp { font-size: 30px; }
+  .spread-tight { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
+}
