@@ -13,11 +13,11 @@
 .home-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .home-links a {
   display: inline-flex; align-items: center; min-height: 44px; padding: 8px 18px;
-  border: 2px solid var(--ink); background: var(--ve); color: var(--gr); font-weight: 700; text-decoration: none;
+  border: 2px solid var(--ink); background: var(--ve-fill); color: var(--on); font-weight: 700; text-decoration: none;
   transition: background-color .15s var(--ease);
 }
 .home-links a + a { background: var(--gr); color: var(--ve); }
-.home-links a:hover { background: var(--ve-deep); color: var(--gr); }
+.home-links a:hover { background: var(--ve-fill-deep); color: var(--on); }
 
 /* eventail de trois arcanes */
 .home-fan { position: relative; height: 380px; }
