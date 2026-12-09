@@ -37,6 +37,7 @@ export default function Shell({ children }: { children: ReactNode }) {
             <NavLink to={`${base}/heroes`}>{g('citadel_voicelines_heroes')}</NavLink>
             <NavLink to={`${base}/compare`}>{(MORE[lang.game] ?? MORE.english).compare}</NavLink>
             <NavLink to={`${base}/items`}>{g('Citadel_Scoreboard_Items')}</NavLink>
+            <NavLink to={`${base}/news`}>{g('menu_announcements')}</NavLink>
           </nav>
           <form className="search" role="search" onSubmit={onSearch}>
             <input

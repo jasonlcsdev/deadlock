@@ -5,13 +5,14 @@ import { renderDescription } from '../../../scripts/render-desc.mjs';
 import { LANGS, langFromUrl, type Lang } from './lang';
 import {
   URLS, heroSlug, itemIdFromSlug, mediaUrl, playableHeroes,
-  type Hero, type HeroText, type ImageRef, type PropLabel, type Ui,
+  type Hero, type HeroText, type ImageRef, type NewsFile, type PropLabel, type Ui,
 } from './data';
 import { num, plain } from './format';
 import { SITE, fill } from '../i18n/site';
 import { HOME } from '../i18n/home';
 import { SHOP } from '../i18n/shop';
 import { MORE } from '../i18n/more';
+import { bbcodeExcerpt } from './bbcode';
 
 export const SITE_NAME = 'Deadlock Companion';
 
@@ -19,6 +20,8 @@ export type Route =
   | { kind: 'home'; lang: Lang }
   | { kind: 'heroes'; lang: Lang }
   | { kind: 'compare'; lang: Lang }
+  | { kind: 'news'; lang: Lang }
+  | { kind: 'newsItem'; lang: Lang; slug: string }
   | { kind: 'hero'; lang: Lang; slug: string }
   | { kind: 'items'; lang: Lang }
   | { kind: 'item'; lang: Lang; slug: string };
@@ -32,6 +35,7 @@ export function parseRoute(pathname: string): Route | null {
   if (extra !== undefined) return null;
   if (!section) return { kind: 'home', lang };
   if (section === 'compare') return slug ? null : { kind: 'compare', lang };
+  if (section === 'news') return slug ? { kind: 'newsItem', lang, slug } : { kind: 'news', lang };
   if (section === 'heroes') return slug ? { kind: 'hero', lang, slug } : { kind: 'heroes', lang };
   if (section === 'items') return slug ? { kind: 'item', lang, slug } : { kind: 'items', lang };
   return null;
@@ -44,6 +48,8 @@ export function routePath(r: Route, lang: Lang = r.lang): string {
     case 'home': return base;
     case 'heroes': return `${base}/heroes`;
     case 'compare': return `${base}/compare`;
+    case 'news': return `${base}/news`;
+    case 'newsItem': return `${base}/news/${r.slug}`;
     case 'hero': return `${base}/heroes/${r.slug}`;
     case 'items': return `${base}/items`;
     case 'item': return `${base}/items/${r.slug}`;
@@ -59,6 +65,8 @@ export function routeData(r: Route): string[] {
     case 'heroes':
     case 'compare': return [ui, URLS.heroes, URLS.heroText(g)];
     case 'hero': return [ui, URLS.heroes, URLS.abilities, URLS.models, URLS.heroText(g), URLS.abilityText(g)];
+    case 'news':
+    case 'newsItem': return [ui, URLS.news];
     case 'items':
     case 'item': return [ui, URLS.items, URLS.itemText(g)];
   }
@@ -205,6 +213,41 @@ export function headFor(r: Route, get: Get, siteUrl: string): Head | null {
       description: clip(lead ? `${name(hero)}${cl}${lead}` : `${name(hero)}${cl}${stats}.`),
       image: mediaUrl(hero.images.card) ?? null,
       jsonLd: [crumbs([home, { name: heroesWord, path: listPath }, { name: name(hero), path: base.path }])],
+    };
+  }
+
+  if (r.kind === 'news' || r.kind === 'newsItem') {
+    const news = get<NewsFile>(URLS.news);
+    if (!news) return null;
+    const m = MORE[lang.game] ?? MORE.english;
+    const label = g('menu_announcements') || m.allNews;
+    const listPath = routePath({ kind: 'news', lang });
+    if (r.kind === 'news') {
+      return {
+        ...base,
+        title: `${label} · ${SITE_NAME}`,
+        description: clip(`${m.newsLead} ${news.items.slice(0, 3).map((x) => x.title).join(' · ')}`),
+        jsonLd: [crumbs([home, { name: label, path: listPath }])],
+      };
+    }
+    const it = news.items.find((x) => x.gid === r.slug);
+    if (!it) return null;
+    return {
+      ...base,
+      title: `${it.title} · ${label} · ${SITE_NAME}`,
+      description: clip(`${it.title}${cl}${bbcodeExcerpt(it.body, 240).replace(/^- /, '')}`),
+      jsonLd: [
+        crumbs([home, { name: label, path: listPath }, { name: it.title, path: base.path }]),
+        {
+          '@context': 'https://schema.org',
+          '@type': 'NewsArticle',
+          headline: it.title,
+          datePublished: it.date,
+          inLanguage: 'en',
+          publisher: { '@type': 'Organization', name: 'Valve' },
+          mainEntityOfPage: siteUrl + base.path,
+        },
+      ],
     };
   }
 

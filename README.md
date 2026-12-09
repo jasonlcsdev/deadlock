@@ -67,7 +67,7 @@ tools/vrf/Source2Viewer-CLI.exe -i <jeu>/game/citadel/pak01_dir.vpk -f panorama/
 
 ## Site
 
-Application React + Vite dans `app/` : accueil, liste et fiche des héros (stats, progression par niveau, capacités), comparatif des héros, boutique (une adresse par objet, variantes Améliorée et Corrompue). Les
+Application React + Vite dans `app/` : accueil, liste et fiche des héros (stats, progression par niveau, capacités), comparatif des héros, annonces officielles de Valve (`/news`, notes de patch tirées de Steam), boutique (une adresse par objet, variantes Améliorée et Corrompue). Les
 données (`data/`) et les médias (`media/`) ne sont pas copiés dans le site construit : le serveur de développement les
 sert depuis la racine du dépôt, et en production le serveur web doit servir `/data/` et `/media/` à côté de `dist/`.
 
@@ -111,6 +111,9 @@ y renvoie `deadlock.jlcs.dev`.
   `build-all.mjs --models` (données, images, modèles, `media/`), garde-fou `deploy/gate.mjs` (rien de perdu par
   rapport au site en ligne, un modèle et toutes les images pour chaque héros), `npm run build` ;
 - **nouveau commit sur `origin/main`** : même chaîne sans Steam (`build-all.mjs --no-extract`) ;
+- **nouvelle annonce Steam** : l'identifiant de la dernière annonce officielle (fil `ISteamNews`, sans compte) est comparé ;
+  s'il est nouveau, `scripts/build-news.mjs` met à jour `data/news.json` (fusion avec l'historique déjà gardé), le site
+  est reconstruit et publié, et `data/news.json` est poussée sur `main` ;
 - **publication** : `site/dist`, `site/data` (sans `raw/`) et `site/media` sont préparés à côté puis échangés par
   renommage ; les données de chaque build sont archivées dans `deadlock-archive/<build>.tar.gz` ; après un nouveau build,
   `data/` est commitée et poussée sur `main` (« data: patch du jeu, build … ») : faire `git pull` avant de travailler ;

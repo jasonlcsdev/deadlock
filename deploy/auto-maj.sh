@@ -103,21 +103,34 @@ main() {
     publish_work || { echo "$CURRENT" > "$STATE_DIR/failed-build"; fail "build $CURRENT : publication en echec"; }
     rm -f "$STATE_DIR/failed-build"
     local pushed=""
-    push_data "$CURRENT" && pushed=" Data pushed to GitHub ($(git -C "$WORK_DIR" rev-parse --short HEAD))."
+    push_data "patch du jeu, build $CURRENT ($(gate_summary))" && pushed=" Data pushed to GitHub ($(git -C "$WORK_DIR" rev-parse --short HEAD))."
     notify "Deadlock update live" "Build $CURRENT is live on https://${SITE_HOST:-deadlock.jlcs.dev} ($(gate_summary)).$pushed"
     exit 0
   fi
 
-  # --- automatique : du nouveau code ? --------------------------------------------------------------------------------
-  local HEAD
+  # --- automatique : du nouveau code, ou une nouvelle annonce Steam ? -------------------------------------------------------
+  local HEAD NEWS reason=""
   HEAD="$(git ls-remote "$REPO" refs/heads/main 2> /dev/null | cut -c1-40)"
-  if [ -n "$HEAD" ] && [ "$HEAD" != "$PUBLISHED_COMMIT" ] && [ -n "$PUBLISHED_BUILD" ]; then
-    log "nouveau code $HEAD"
+  NEWS="$(news_gid)"
+  [ -n "$HEAD" ] && [ "$HEAD" != "$PUBLISHED_COMMIT" ] && reason="code ${HEAD:0:7}"
+  [ -n "$NEWS" ] && [ "$NEWS" != "$(cat "$STATE_DIR/news-gid" 2> /dev/null)" ] && reason="${reason:+$reason + }annonce $NEWS"
+  if [ -n "$reason" ] && [ -n "$PUBLISHED_BUILD" ]; then
+    log "reconstruction : $reason"
     prepare_work || exit 1
-    pipeline data || fail "code ${HEAD:0:7} : reconstruction en echec (voir $STATE_DIR/pipeline.log)"
-    publish_work || fail "code ${HEAD:0:7} : publication en echec"
-    log "code ${HEAD:0:7} publie"
+    pipeline data || fail "$reason : reconstruction en echec (voir $STATE_DIR/pipeline.log)"
+    publish_work || fail "$reason : publication en echec"
+    log "$reason publie"
+    if [ -n "$NEWS" ] && [ "$NEWS" != "$(cat "$STATE_DIR/news-gid" 2> /dev/null)" ]; then
+      echo "$NEWS" > "$STATE_DIR/news-gid"
+      push_data "annonces Steam" data/news.json
+      notify "Deadlock announcement live" "$(grep -m1 '"title"' "$WORK_DIR/data/news.json" | cut -d'"' -f4) : https://${SITE_HOST:-deadlock.jlcs.dev}/en/news/$NEWS"
+    fi
   fi
+}
+
+news_gid() { # identifiant de la derniere annonce officielle (sans compte) ; vide si le fil est injoignable
+  curl -fsS -m 20 "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=1422450&count=1&maxlength=1&feeds=steam_community_announcements" 2> /dev/null \
+    | grep -oE '"gid": *"[0-9]+"' | head -1 | grep -oE '[0-9]+'
 }
 
 log() { printf '[auto-maj %s] %s\n' "$(date '+%F %T')" "$*" | tee -a "$STATE_DIR/auto-maj.log"; }
@@ -197,7 +210,7 @@ pipeline() { # extract | data
   [ -f "$GAME_DIR/game/citadel/pak01_dir.vpk" ] || { log "jeu absent de $GAME_DIR"; return 1; }
   [ "$1" = extract ] || [ -d "$WORK_DIR/extract/scripts" ] || { log "rien d'extrait encore : lancer --init"; return 1; }
   log "chaine ($1)"
-  in_updater "npm ci --no-audit --no-fund --loglevel=error && $chain && node deploy/gate.mjs /live/data && npm run build" \
+  in_updater "npm ci --no-audit --no-fund --loglevel=error && $chain && node scripts/build-news.mjs && node deploy/gate.mjs /live/data && npm run build" \
     > "$STATE_DIR/pipeline.log" 2>&1 || { tail -20 "$STATE_DIR/pipeline.log"; return 1; }
 }
 
@@ -209,22 +222,23 @@ gate_summary() { # « 44 heroes, 173 items »
 # --- donnees du patch dans git -------------------------------------------------------------------------------------------
 # Apres publication d'un nouveau build : commit de data/ sur main (historique des patchs dans git). Si main a bouge entre
 # temps, le commit est rejoue dessus ; en cas de conflit, rien n'est pousse et une notification le dit (le site, lui, est a jour).
-push_data() { # <build>
-  local w="$WORK_DIR"
-  [ -n "$(git -C "$w" status --porcelain -- data)" ] || { log "donnees inchangees : rien a pousser"; return 1; }
+push_data() { # <message> [chemins, par defaut data]
+  local w="$WORK_DIR" msg="$1"; shift
+  local paths=("$@"); [ ${#paths[@]} -gt 0 ] || paths=(data)
+  [ -n "$(git -C "$w" status --porcelain -- "${paths[@]}")" ] || { log "donnees inchangees : rien a pousser"; return 1; }
   git -C "$w" config user.name "${GIT_NAME:-Jason Lcs}" && git -C "$w" config user.email "${GIT_EMAIL:-jasonlcsdev@pm.me}"
-  git -C "$w" add -A -- data && git -C "$w" commit -q -m "data: patch du jeu, build $1 ($(gate_summary))" || { log "commit des donnees impossible"; return 1; }
+  git -C "$w" add -A -- "${paths[@]}" && git -C "$w" commit -q -m "data: $msg" || { log "commit des donnees impossible"; return 1; }
   local try
   for try in 1 2 3; do
     if git -C "$w" push -q origin HEAD:main 2>> "$STATE_DIR/auto-maj.log"; then
       git -C "$w" rev-parse HEAD > "$STATE_DIR/published-commit" # pas de reconstruction pour ce commit-la
-      log "donnees du build $1 poussees ($(git -C "$w" rev-parse --short HEAD))"
+      log "donnees poussees : $msg ($(git -C "$w" rev-parse --short HEAD))"
       return 0
     fi
     git -C "$w" pull -q --rebase origin main 2>> "$STATE_DIR/auto-maj.log" || { git -C "$w" rebase --abort 2> /dev/null; break; }
   done
-  log "envoi des donnees du build $1 impossible"
-  notify "Deadlock data not pushed" "Build $1 is live, but pushing data/ to GitHub failed (see $STATE_DIR/auto-maj.log). It is retried at the next run; the site keeps the server data either way (it is rebuilt from the server's extraction)."
+  log "envoi des donnees impossible : $msg"
+  notify "Deadlock data not pushed" "Live, but pushing data/ to GitHub failed (see $STATE_DIR/auto-maj.log). It is retried at the next run; the site keeps the server data either way (it is rebuilt from the server's extraction)."
   return 1
 }
 

@@ -29,7 +29,7 @@ const KEYS = [
   'WeaponRange_label', 'StatDesc_TechPower', 'StatDesc_MeleeDamage', 'StatDesc_WeaponPower',
   'Citadel_ShopStats_Boons', 'Citadel_HUD_LevelUpAbilityPointAnnouncement', 'Citadel_HUD_LevelUpAbilityUnlocksAnnouncement',
   'Citadel_ItemDraft_Enhanced', 'Citadel_Item_Corrupted',
-  'CitadelHeroDetails_Stats',
+  'CitadelHeroDetails_Stats', 'menu_announcements',
 ];
 
 const SUFFIXES = ['', '_postfix', '_prefix'];

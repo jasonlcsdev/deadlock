@@ -139,7 +139,11 @@ export const URLS = {
   items: '/data/items.json',
   itemText: (game: string) => `/data/i18n/${game}/items.json`,
   meta: '/data/meta.json',
+  news: '/data/news.json',
 };
+
+export interface NewsItem { gid: string; date: string; title: string; body: string }
+export interface NewsFile { items: NewsItem[] }
 
 export const playableHeroes = (all: Hero[]) => all.filter((h) => h.playable);
 

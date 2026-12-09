@@ -7,6 +7,7 @@ import Shell from './components/Shell';
 import HeroesPage from './pages/HeroesPage';
 import HeroPage from './pages/HeroPage';
 import ComparePage from './pages/ComparePage';
+import NewsPage from './pages/NewsPage';
 import HomePage from './pages/HomePage';
 import ShopPage from './pages/ShopPage';
 
@@ -41,6 +42,8 @@ export default function App() {
         <Route path="heroes" element={<HeroesPage />} />
         <Route path="heroes/:slug" element={<HeroPage />} />
         <Route path="compare" element={<ComparePage />} />
+        <Route path="news" element={<NewsPage />} />
+        <Route path="news/:id" element={<NewsPage />} />
         <Route path="items" element={<ShopPage />} />
         <Route path="items/:id" element={<ShopPage />} />
         <Route path="*" element={<Navigate to="." replace />} />

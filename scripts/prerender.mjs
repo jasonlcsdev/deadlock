@@ -31,6 +31,7 @@ if (!template.includes('<div id="root"></div>') || !/<title>.*<\/title>/.test(te
 }
 
 const heroes = playableHeroes(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/heroes.json'), 'utf8')));
+const news = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/news.json'), 'utf8')).items.map((n) => n.gid);
 const items = Object.keys(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/items.json'), 'utf8')).items);
 const meta = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/meta.json'), 'utf8'));
 const lastmod = (meta.extracted ?? new Date().toISOString()).slice(0, 10);
@@ -41,6 +42,8 @@ for (const l of LANGS) {
   paths.push(b, `${b}/heroes`, `${b}/compare`, `${b}/items`);
   for (const h of heroes) paths.push(`${b}/heroes/${heroSlug(h)}`);
   for (const id of items) paths.push(`${b}/items/${itemSlug(id)}`);
+  paths.push(`${b}/news`);
+  for (const gid of news) paths.push(`${b}/news/${gid}`);
 }
 
 const byLang = new Map(LANGS.map((l) => [l.url, []]));
