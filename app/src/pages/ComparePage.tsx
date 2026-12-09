@@ -22,6 +22,7 @@ export default function ComparePage() {
   const [params, setParams] = useSearchParams();
   const sortId = params.get('sort') ?? 'name';
   const asc = params.get('dir') === 'asc';
+  const grpId = (['base', 'weapon', 'boon'] as const).find((x) => x === params.get('g')) ?? 'base';
   const res = useJsonAll<Data>([URLS.heroes, URLS.heroText(lang.game)]);
 
   const rows = useMemo(() => {
@@ -71,24 +72,80 @@ export default function ComparePage() {
     { id: 'boon', label: m.perBoon, span: PER_BOON.length },
   ];
 
+  const setGroup = (id: string) => {
+    const p = new URLSearchParams(params);
+    if (id === 'base') p.delete('g'); else p.set('g', id);
+    setParams(p, { replace: true });
+  };
+  const cols = COLS.filter((c) => c.group === grpId);
+  const colLabel = (c: (typeof COLS)[number]) => `${g(c.label)}${c.group === 'boon' && boon ? ` / ${boon}` : ''}${c.unit ? ` (${c.unit})` : ''}`;
+  const fmt = (c: (typeof COLS)[number], v: number | undefined) =>
+    v == null ? '–' : `${c.times ? '×' : c.group === 'boon' || (c.sign && v > 0) ? '+' : ''}${n(v)}`;
+  const curDir = params.get('dir') ?? (sortId === 'name' ? 'asc' : 'desc');
+  const onSelect = (id: string) => {
+    const p = new URLSearchParams(params);
+    p.set('sort', id);
+    p.set('dir', id === 'name' ? 'asc' : 'desc');
+    setParams(p, { replace: true });
+  };
+  const flip = () => {
+    const p = new URLSearchParams(params);
+    p.set('sort', sortId);
+    p.set('dir', curDir === 'asc' ? 'desc' : 'asc');
+    setParams(p, { replace: true });
+  };
+
   return (
     <main className="compare">
       <header className="cmp-head">
         <h1 className="disp">{m.compareTitle}</h1>
         <p>{m.compareLead}</p>
       </header>
+      <div className="cmp-tabs" role="group" aria-label={m.compareTitle}>
+        {groups.map((gr) => (
+          <button type="button" key={gr.id} aria-pressed={gr.id === grpId} onClick={() => setGroup(gr.id)}>{gr.label}</button>
+        ))}
+      </div>
+      <div className="cmp-sort">
+        <select value={sortId} aria-label={m.compareTitle} onChange={(e) => onSelect(e.target.value)}>
+          <option value="name">{m.hero}</option>
+          {groups.map((gr) => (
+            <optgroup label={gr.label} key={gr.id}>
+              {COLS.filter((c) => c.group === gr.id).map((c) => <option value={c.id} key={c.id}>{colLabel(c)}</option>)}
+            </optgroup>
+          ))}
+        </select>
+        <button type="button" onClick={flip} aria-label={m.compareTitle} title={curDir === 'asc' ? '↑' : '↓'}>{curDir === 'asc' ? '↑' : '↓'}</button>
+      </div>
+      <ol className="cmp-cards">
+        {rows.list.map(({ h, name }) => (
+          <li key={h.id}>
+            <Link to={`/${lang.url}/heroes/${heroSlug(h)}`} className="cmp-card-hd">
+              <img src={mediaUrl(h.images.small ?? h.images.card)} alt="" width={40} height={40} loading="lazy" decoding="async" />
+              <span>{name}</span>
+            </Link>
+            <dl>
+              {cols.map((c) => {
+                const v = c.get(h);
+                return (
+                  <div key={c.id} className={v != null && v === rows.best[c.id] ? 'best' : undefined}>
+                    <dt>{g(c.label)}{c.unit && <small> {c.unit}</small>}</dt>
+                    <dd>{fmt(c, v)}</dd>
+                  </div>
+                );
+              })}
+            </dl>
+          </li>
+        ))}
+      </ol>
       <div className="cmp-scroll" tabIndex={0} role="region" aria-label={m.compareTitle}>
         <table className="cmp">
           <thead>
-            <tr className="cmp-groups">
-              <td className="cmp-sticky" />
-              {groups.map((gr) => <th scope="colgroup" colSpan={gr.span} key={gr.id} className={`grp-${gr.id}`}>{gr.label}</th>)}
-            </tr>
             <tr>
               <th scope="col" className="cmp-sticky" aria-sort={ariaSort('name')}>
                 <button type="button" onClick={() => sortBy('name')}>{m.hero}</button>
               </th>
-              {COLS.map((c) => (
+              {cols.map((c) => (
                 <th scope="col" key={c.id} aria-sort={ariaSort(c.id)} className={`num grp-${c.group}`}>
                   <button type="button" onClick={() => sortBy(c.id)}>
                     {g(c.label)}{c.group === 'boon' && boon ? <small> / {boon}</small> : null}
@@ -107,11 +164,11 @@ export default function ComparePage() {
                     <span>{name}</span>
                   </Link>
                 </th>
-                {COLS.map((c) => {
+                {cols.map((c) => {
                   const v = c.get(h);
                   return (
                     <td key={c.id} className={`num${v != null && v === rows.best[c.id] ? ' best' : ''}`}>
-                      {v == null ? '–' : `${c.times ? '×' : c.group === 'boon' || (c.sign && v > 0) ? '+' : ''}${n(v)}`}
+                      {fmt(c, v)}
                     </td>
                   );
                 })}
