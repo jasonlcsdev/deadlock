@@ -331,7 +331,10 @@ table.stats { width: 100%; border-collapse: collapse; }
 /* ---------- telephone ---------- */
 @media (max-width: 900px) {
   .bar-in { flex-wrap: wrap; gap: 8px 16px; padding: 8px 16px; }
-  .nav { display: none; }
+  /* menu sous le logo : une ligne, defilante si la langue donne des libelles longs */
+  .nav { order: 2; flex: 1 1 100%; gap: 2px; margin: 0 -6px; overflow-x: auto; scrollbar-width: none; }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav a { padding: 6px 10px; white-space: nowrap; }
   .lang { margin-left: auto; }
   .search { order: 3; flex: 1 1 100%; margin: 0; }
   .crumb { padding: 0 16px; }
