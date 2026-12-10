@@ -6194,7 +6194,7 @@
  },
  "drifter_shadow_mark": {
   "name": "Мітка переслідувача",
-  "desc": "Випускає мітку, яка спричиняє кровотечу в першої зачепленої цілі, завдаючи {g:citadel_inline_attribute:'SpiritDPS'}.<br><br>Під час кровотечі ворога можна повторно активувати мітку переслідувача, щоби миттєво <span class=\"highlight\">з’явитися за спиною жертви</span>.",
+  "desc": "Випускає мітку, яка спричиняє кровотечу в першої зачепленої цілі, завдаючи {g:citadel_inline_attribute:'SpiritDPS'} залежно від її <span class=\"highlight\">поточного здоровʼя</span>.<br><br>Під час кровотечі ворога можна повторно активувати Мітку переслідувача, щоби миттєво <span class=\"highlight\">зʼявитися за спиною жертви</span>.",
   "headers": {
    "ability_drifter_stalkers_mark_after_blink_desc": "Після засідки:"
   },
@@ -6224,9 +6224,9 @@
     "postvalue": "затримці заряду"
    },
    "DotHealthPercent": {
-    "label": "Шкода від кровотечі",
-    "postfix": "% ШЗС",
-    "postvalue": "шкоді від кровотечі"
+    "label": "Поточне здоровʼя за секунду",
+    "postfix": "%",
+    "postvalue": "поточному здоровʼю за секунду"
    },
    "BonusFireRate": {
     "label": "Швидкострільність",
@@ -6254,7 +6254,7 @@
   "upgrades": [
    "<span class=\"highlight\">{s:BulletResistReduction}%</span> опору кулям.",
    "<span class=\"highlight\">{s:AbilityCooldown} с</span> зарядці та <span class=\"highlight\">+{s:AbilityDuration} с</span> часу дії.",
-   "<span class=\"highlight\">+{s:DotHealthPercent}% кровотечі</span> та <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% вхідному лікуванню</span>."
+   "<span class=\"highlight\">+{s:DrifterShadowMark_CurrentHealthBleed}% кровотечі</span> та <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% вхідному лікуванню</span>."
   ]
  },
  "ability_drifter_hunger": {

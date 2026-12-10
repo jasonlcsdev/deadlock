@@ -6151,7 +6151,7 @@
  },
  "drifter_shadow_mark": {
   "name": "Znamię Prześladowcy",
-  "desc": "Poślij znak, który nakłada krwawienie na pierwszy cel, jaki trafi, zadając {g:citadel_inline_attribute:'SpiritDPS'}. <br><br>Gdy wróg krwawi, możesz ponownie użyć zdolności, by natychmiast <span class=\"highlight\">pojawić się za nim</span>.",
+  "desc": "Poślij znak, który nakłada krwawienie na pierwszy cel, jaki trafi, zadając {g:citadel_inline_attribute:'SpiritDPS'}. Obrażenia są zależne od <span class=\"highlight\">obecnego zdrowia</span> celu.<br><br>Gdy wróg krwawi, możesz ponownie użyć zdolności, by natychmiast <span class=\"highlight\">pojawić się za nim</span>.",
   "headers": {
    "ability_drifter_stalkers_mark_after_blink_desc": "Po zasadzce:"
   },
@@ -6181,9 +6181,9 @@
     "postvalue": "opóźnienia ładunku"
    },
    "DotHealthPercent": {
-    "label": "Obrażenia od krwawienia",
-    "postfix": "% obr./s",
-    "postvalue": "obrażeń od krwawienia"
+    "label": "Obecne zdrowie na sekundę",
+    "postfix": "%",
+    "postvalue": "obecnego zdrowia na sekundę"
    },
    "BonusFireRate": {
     "label": "Szybkostrzelność",
@@ -6210,7 +6210,7 @@
   "upgrades": [
    "<span class=\"highlight\">{s:BulletResistReduction}%</span> odporności na naboje.",
    "<span class=\"highlight\">{s:AbilityCooldown} s</span> do czasu odnowienia oraz <span class=\"highlight\">+{s:AbilityDuration} s</span> do czasu trwania.",
-   "<span class=\"highlight\">+{s:DotHealthPercent}% krwawienia</span> i <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% otrzymywanego leczenia</span>."
+   "<span class=\"highlight\">+{s:DrifterShadowMark_CurrentHealthBleed}% krwawienia</span> i <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% otrzymywanego leczenia</span>."
   ]
  },
  "ability_drifter_hunger": {

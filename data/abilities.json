@@ -17091,7 +17091,8 @@
       "fn": "scale_function_tech_damage",
       "factor": 0.015
      },
-     "displayType": "EHealthRegen"
+     "displayType": "EHealthRegen",
+     "locToken": "DrifterShadowMark_CurrentHealthBleed"
     },
     "BonusFireRate": {
      "value": 0,

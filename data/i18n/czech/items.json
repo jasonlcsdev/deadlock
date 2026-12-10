@@ -2608,9 +2608,9 @@
     "postvalue": "Dosah schopnosti"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "HealPercentAmount": {
     "label": "Hodnota léčení",
@@ -6302,9 +6302,9 @@
   "desc": "Vlastník nechá vylíhnout vejce, čímž získá jeho <span class=\"highlight\">duše</span> a <span class=\"highlight\">permanentní buffy</span>.<br><br>Hodnota vejce roste s tím, jak dlouho ho vlastník nese.<br><br><span class=\"diminish\">Permanentní buff se ve vejci objeví vždy po nastřádání {s:BonusBuffsPerGold} duší.</span>",
   "labels": {
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "BonusGoldPerMinute": {
     "postvalue": "Hodnota v duších za minutu"

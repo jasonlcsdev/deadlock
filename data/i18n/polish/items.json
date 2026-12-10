@@ -5672,7 +5672,7 @@
   }
  },
  "upgrade_mystical_piano": {
-  "name": "Mistyczne Pianino",
+  "name": "Mistyczny Fortepian",
   "desc": "Po krótkim opóźnieniu przeciwnicy na wskazanym obszarze zostają ogłuszeni i tracą wytrzymałość. Po ogłuszeniu będą tymczasowo oszołomieni.",
   "labels": {
    "AbilityCooldown": {
@@ -5810,7 +5810,7 @@
     "label": "Czas odrodzenia",
     "prefix": "{s:sign}",
     "postfix": "%",
-    "postvalue": "czssu odrodzenia"
+    "postvalue": "czasu odrodzenia"
    },
    "BuffFrequency": {
     "label": "Częstotliwość premii",
@@ -5975,7 +5975,7 @@
    "StatusImmuneDuration": {
     "label": "Czas trwania bycia nie do powstrzymania",
     "postfix": " s",
-    "postvalue": "czasu trwania bycia nie do powstrzymania"
+    "postvalue": "bycia nie do powstrzymania"
    }
   }
  },

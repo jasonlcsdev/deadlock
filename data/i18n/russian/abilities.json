@@ -6151,7 +6151,7 @@
  },
  "drifter_shadow_mark": {
   "name": "Метка преследователя",
-  "desc": "{s:hero_name} ставит метку, которая вызывает кровотечение у первой поражённой цели, нанося {g:citadel_inline_attribute:'SpiritDPS'}.<br><br>Пока у жертвы течёт кровь, вы можете активировать умение повторно, чтобы мгновенно <span class=\"highlight\">появиться у неё за спиной</span>.",
+  "desc": "{s:hero_name} ставит метку, которая вызывает кровотечение у первой поражённой цели, нанося {g:citadel_inline_attribute:'SpiritDPS'} в зависимости от её <span class=\"highlight\">текущего здоровья</span>.<br><br>Пока у жертвы течёт кровь, вы можете активировать умение повторно, чтобы мгновенно <span class=\"highlight\">появиться у неё за спиной</span>.",
   "headers": {
    "ability_drifter_stalkers_mark_after_blink_desc": "После засады:"
   },
@@ -6181,9 +6181,9 @@
     "postvalue": "Интервал зарядов"
    },
    "DotHealthPercent": {
-    "label": "Урон от кровотечения",
-    "postfix": "% урона в секунду",
-    "postvalue": "Урон от кровотечения"
+    "label": "Урон в сек. от текущего здоровья",
+    "postfix": "%",
+    "postvalue": "от текущего здоровья в сек."
    },
    "BonusFireRate": {
     "label": "Скорострельность",
@@ -6210,7 +6210,7 @@
   "upgrades": [
    "<span class=\"highlight\">{s:BulletResistReduction}%</span> от сопротивляемости пулям",
    "<span class=\"highlight\">{s:AbilityCooldown} сек. от перезарядки и +{s:AbilityDuration} сек.</span> к длительности",
-   "<span class=\"highlight\">+{s:DotHealthPercent}% к кровотечению</span> и <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% к получаемому лечению.</span>"
+   "<span class=\"highlight\">+{s:DrifterShadowMark_CurrentHealthBleed}% к кровотечению</span> и <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% от получаемого лечения</span>"
   ]
  },
  "ability_drifter_hunger": {

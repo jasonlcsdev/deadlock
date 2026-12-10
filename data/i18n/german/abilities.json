@@ -6194,7 +6194,7 @@
  },
  "drifter_shadow_mark": {
   "name": "Mal des Stalkers",
-  "desc": "{s:hero_name} wirkt ein Mal, das das erste getroffene Ziel ausbluten lässt und {g:citadel_inline_attribute:'SpiritDPS'} zufügt.<br><br>Während der Gegner ausblutet, kann {s:hero_name} die Fähigkeit erneut einsetzen, um sich sofort <span class=\"highlight\">hinter das Ziel zu teleportieren</span>.",
+  "desc": "{s:hero_name} wirkt ein Mal, welches das erste getroffene Ziel ausbluten lässt und basierend auf dessen <span class=\"highlight\">aktuellen Lebenspunkten</span> {g:citadel_inline_attribute:'SpiritDPS'} zufügt.<br><br>Während der Gegner ausblutet, kann {s:hero_name} die Fähigkeit erneut einsetzen, um sich sofort <span class=\"highlight\">hinter das Ziel zu teleportieren</span>.",
   "headers": {
    "ability_drifter_stalkers_mark_after_blink_desc": "Nach dem Überfall:"
   },
@@ -6224,9 +6224,9 @@
     "postvalue": "Verzögerung zw. Aufladungen"
    },
    "DotHealthPercent": {
-    "label": "Ausblutungsschaden",
-    "postfix": " % Schaden pro Sek.",
-    "postvalue": "Ausblutungsschaden"
+    "label": "Akt. LP als Schaden pro Sek.",
+    "postfix": " %",
+    "postvalue": "akt. LP als Schaden pro Sek."
    },
    "BonusFireRate": {
     "label": "Feuerrate",
@@ -6254,7 +6254,7 @@
   "upgrades": [
    "<span class=\"highlight\">{s:BulletResistReduction} %</span> Kugelresistenz",
    "<span class=\"highlight\">{s:AbilityCooldown} s</span> Abklingzeit und <span class=\"highlight\">+{s:AbilityDuration} s</span> Dauer",
-   "<span class=\"highlight\">+{s:DotHealthPercent} % Ausblutungsschaden</span> und <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent} % eingehende Heilung</span>"
+   "<span class=\"highlight\">+{s:DrifterShadowMark_CurrentHealthBleed} % Ausblutungsschaden</span> und <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent} % eingehende Heilung</span>"
   ]
  },
  "ability_drifter_hunger": {

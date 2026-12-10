@@ -6151,7 +6151,7 @@
  },
  "drifter_shadow_mark": {
   "name": "สตอล์กเกอร์มาร์ก",
-  "desc": "ปล่อยเครื่องหมายที่ทำให้เป้าหมายแรกที่โดนโจมตีเลือดไหล สร้าง {g:citadel_inline_attribute:'SpiritDPS'}<br><br>ขณะที่ศัตรูติดสถานะเลือดไหล คุณสามารถใช้ \"สตอล์กเกอร์มาร์ก\" ซ้ำอีกครั้งเพื่อ<span class=\"highlight\">เคลื่อนย้ายไปด้านหลังของศัตรู</span>ได้ในทันที",
+  "desc": "ปล่อยเครื่องหมายที่ทำให้เป้าหมายแรกที่โดนโจมตีเลือดไหล สร้าง {g:citadel_inline_attribute:'SpiritDPS'} ตาม<span class=\"highlight\">พลังชีวิตที่เหลืออยู่</span>ของเป้าหมาย<br><br>ขณะที่ศัตรูติดสถานะเลือดไหล คุณสามารถใช้ \"สตอล์กเกอร์มาร์ก\" ซ้ำอีกครั้งเพื่อ<span class=\"highlight\">เคลื่อนย้ายไปด้านหลังของศัตรู</span>ได้ในทันที",
   "headers": {
    "ability_drifter_stalkers_mark_after_blink_desc": "หลังจากที่ลอบโจมตี:"
   },
@@ -6181,9 +6181,9 @@
     "postvalue": "ดีเลย์ชาร์จ"
    },
    "DotHealthPercent": {
-    "label": "ความ​เสียหายเลือดไหล",
-    "postfix": "% DPS",
-    "postvalue": "ความ​เสียหายเลือดไหล"
+    "label": "พลังชีวิตที่เหลืออยู่ต่อวินาที",
+    "postfix": "%",
+    "postvalue": "พลังชีวิตที่เหลืออยู่ต่อวินาที"
    },
    "BonusFireRate": {
     "label": "อัตรายิง",
@@ -6210,7 +6210,7 @@
   "upgrades": [
    "<span class=\"highlight\">{s:BulletResistReduction}%</span> ต้านทานกระสุน",
    "<span class=\"highlight\">{s:AbilityCooldown}วิ คูลดาวน์ และ +{s:AbilityDuration}วิ</span> ระยะเวลา",
-   "<span class=\"highlight\">+{s:DotHealthPercent}% เลือดไหล</span> และ <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% การรักษาที่ได้รับ</span>"
+   "<span class=\"highlight\">+{s:DrifterShadowMark_CurrentHealthBleed}% เลือดไหล</span> และ <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% การรักษาที่ได้รับ</span>"
   ]
  },
  "ability_drifter_hunger": {

@@ -420,9 +420,9 @@
     "postvalue": "Doba obnovení"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "Radius": {
     "label": "Rozsah",
@@ -529,9 +529,9 @@
     "postvalue": "Trvání"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "FlyingItemCastRange": {
     "label": "Dosahy předmětů",
@@ -1167,9 +1167,9 @@
     "postvalue": "Rychlost pohybu"
    },
    "DiamondResistShred": {
-    "label": "Redukce balistické a spirituální odolnosti",
+    "label": "Balistická a spirituální odolnost",
     "postfix": " %",
-    "postvalue": "Redukce balistické a spirituální odolnosti"
+    "postvalue": "Balistická a spirituální odolnost"
    },
    "HeartHeal": {
     "label": "Léčení",
@@ -1297,9 +1297,9 @@
     "postvalue": "Prodleva seslání"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "Damage": {
     "label": "Poškození",
@@ -1939,9 +1939,9 @@
     "postvalue": "Doba obnovení"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "HealingPerSecond": {
     "label": "Obnovené zdraví",
@@ -1985,9 +1985,9 @@
     "postvalue": "Prodleva seslání"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "VacuumRadius": {
     "label": "Rozsah singularity",
@@ -2910,9 +2910,9 @@
     "postvalue": "Prodleva seslání"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "DPS": {
     "label": "Poškození/s",
@@ -3174,9 +3174,9 @@
     "postvalue": "Prodleva seslání"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "AbilityCharges": {
     "label": "Nabití",
@@ -3354,9 +3354,9 @@
     "postvalue": "Prodleva seslání"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "ExplosionRadius": {
     "label": "Rozsah výbuchu",
@@ -3448,9 +3448,9 @@
     "postvalue": "Prodleva seslání"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "DPS": {
     "label": "Poškození/s",
@@ -3556,9 +3556,9 @@
     "postvalue": "Dosah schopnosti"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "DPS": {
     "label": "Poškození/s",
@@ -3594,9 +3594,9 @@
     "postvalue": "Doba obnovení"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "AbilityCharges": {
     "label": "Nabití",
@@ -4013,9 +4013,9 @@
     "postvalue": "Bariéra"
    },
    "BulletArmorReduction": {
-    "label": "Redukce balistické odolnosti nepřátel",
+    "label": "Balistická odolnost nepřátel",
     "postfix": " %",
-    "postvalue": "Redukce balistické odolnosti nepřátel"
+    "postvalue": "Balistická odolnost nepřátel"
    },
    "BulletArmorReductionDuration": {
     "label": "Trvání bonusu k balistické odolnosti",
@@ -4705,9 +4705,9 @@
     "postvalue": "Prodleva zaměření"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "AbilityCooldownBetweenCharge": {
     "label": "Prodleva mezi nabitími",
@@ -4988,9 +4988,9 @@
     "postvalue": "Prodleva seslání"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "DamagePerProjectile": {
     "label": "Poškození za projektil",
@@ -6151,7 +6151,7 @@
  },
  "drifter_shadow_mark": {
   "name": "Stopařův cejch",
-  "desc": "Drifter vyšle cejch, který prvnímu zasaženému nepříteli způsobí krvácení a začne mu udílet {g:citadel_inline_attribute:'SpiritDPS'}.<br><br>Zatímco nepřítel krvácí, Drifter může schopnost seslat znovu a okamžitě <span class=\"highlight\">mu vpadnout do zad</span>.",
+  "desc": "Drifter vyšle cejch, který prvnímu zasaženému nepříteli způsobí krvácení a začne mu udílet {g:citadel_inline_attribute:'SpiritDPS'} založené na jeho <span class=\"highlight\">momentálním zdraví</span>.<br><br>Zatímco nepřítel krvácí, Drifter může schopnost seslat znovu a okamžitě <span class=\"highlight\">mu vpadnout do zad</span>.",
   "headers": {
    "ability_drifter_stalkers_mark_after_blink_desc": "Po vpádu do zad:"
   },
@@ -6181,9 +6181,9 @@
     "postvalue": "Prodleva mezi nabitími"
    },
    "DotHealthPercent": {
-    "label": "Poškození krvácením",
-    "postfix": "% poškození/s",
-    "postvalue": "Poškození krvácením"
+    "label": "Poškození dle moment. zdraví/s",
+    "postfix": " %",
+    "postvalue": "Poškození dle moment. zdraví/s"
    },
    "BonusFireRate": {
     "label": "Rychlost střelby",
@@ -6210,7 +6210,7 @@
   "upgrades": [
    "Cejch snižuje balistickou odolnost o <span class=\"highlight\">{s:BulletResistReduction} %</span>",
    "<span class=\"highlight\">{s:AbilityCooldown} s</span> z doby obnovení a <span class=\"highlight\">+{s:AbilityDuration} s</span> k trvání",
-   "<span class=\"highlight\">+{s:DotHealthPercent} %</span> k poškození krvácením/s a redukce příchozího léčení ve výši <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent} %</span>"
+   "<span class=\"highlight\">+{s:DrifterShadowMark_CurrentHealthBleed} %</span> k poškození dle moment. zdraví/s a redukce příchozího léčení ve výši <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent} %</span>"
   ]
  },
  "ability_drifter_hunger": {
@@ -6700,9 +6700,9 @@
     "postvalue": "Trvání"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "AbilityCharges": {
     "label": "Nabití",
@@ -6825,9 +6825,9 @@
     "postvalue": "Doba obnovení"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "Damage": {
     "label": "Poškození",
@@ -7101,9 +7101,9 @@
     "postvalue": "Dosah schopnosti"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "Damage": {
     "label": "Poškození",
@@ -7332,9 +7332,9 @@
     "postvalue": "Dosah schopnosti"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "Damage": {
     "label": "Poškození",
@@ -7377,9 +7377,9 @@
     "postvalue": "Dosah schopnosti"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "AbilityCharges": {
     "label": "Nabití",
@@ -7887,9 +7887,9 @@
     "postvalue": "Dosah schopnosti"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "GravestoneHealth": {
     "label": "Zdraví náhrobku",
@@ -8282,9 +8282,9 @@
     "postvalue": "Prodleva seslání"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "DashSpeed": {
     "label": "Rychlost běhu",
@@ -8426,9 +8426,9 @@
     "postvalue": "Prodleva seslání"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "HeatGainAirDash": {
     "label": "Zahřátí za vzdušný výpad",
@@ -8837,9 +8837,9 @@
     "postvalue": "Prodleva seslání"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "SleepDuration": {
     "label": "Max. trvání spánku",
@@ -9010,9 +9010,9 @@
     "postvalue": "Prodleva seslání"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "Damage": {
     "label": "Poškození",
@@ -9390,9 +9390,9 @@
     "postvalue": "Prodleva seslání"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "Damage": {
     "label": "Poškození",
@@ -10253,9 +10253,9 @@
     "postvalue": "Dosah schopnosti"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "Damage": {
     "label": "Poškození",
@@ -10360,9 +10360,9 @@
     "postvalue": "Trvání"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "TechPower": {
     "label": "Spirituální síla",
@@ -10625,9 +10625,9 @@
     "postvalue": "Prodleva seslání"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "ConeAngle": {
     "label": "Úhel kuželu",
@@ -10889,9 +10889,9 @@
     "postvalue": "Dosah schopnosti"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "Radius": {
     "label": "Rozsah",
@@ -10959,9 +10959,9 @@
     "postvalue": "Prodleva seslání"
    },
    "AbilityChannelTime": {
-    "label": "Max. doba vyvolávání",
+    "label": "Doba vyvolávání",
     "postfix": " s",
-    "postvalue": "Max. doba vyvolávání"
+    "postvalue": "Doba vyvolávání"
    },
    "AbilityCooldownBetweenCharge": {
     "label": "Prodleva mezi nabitími",

@@ -6151,7 +6151,7 @@
  },
  "drifter_shadow_mark": {
   "name": "İz Sürücü İşareti",
-  "desc": "İlk vurduğu hedefe kanama uygulayan bir işaret göndererek {g:citadel_inline_attribute:'SpiritDPS'} verin.<br><br>Düşman kanarken, anında <span class=\"highlight\">arkasında belirmek</span> için İz Sürücü İşareti'ni yeniden etkinleştirebilirsiniz.",
+  "desc": "İsabet ettiği ilk hedefe Kanama uygulayan bir işaret göndererek hedefin <span class=\"highlight\">mevcut sağlığına</span> bağlı olarak {g:citadel_inline_attribute:'SpiritDPS'} verir.<br><br>Düşman kan kaybederken İz Sürücü İşareti'ni yeniden etkinleştirerek anında <span class=\"highlight\">arkasında belirebilirsiniz</span>.",
   "headers": {
    "ability_drifter_stalkers_mark_after_blink_desc": "Baskından sonra:"
   },
@@ -6181,9 +6181,9 @@
     "postvalue": "Şarj Gecikmesi"
    },
    "DotHealthPercent": {
-    "label": "Kanama Hasarı",
-    "postfix": "SBH %",
-    "postvalue": "Kanama Hasarı"
+    "label": "Saniye Başına Mevcut Sağlık",
+    "postfix": "%",
+    "postvalue": "Saniye Başına Mevcut Sağlık"
    },
    "BonusFireRate": {
     "label": "Atış Hızı",
@@ -6210,7 +6210,7 @@
   "upgrades": [
    "<span class=\"highlight\">%{s:BulletResistReduction}</span> Mermi Direnci",
    "<span class=\"highlight\">{s:AbilityCooldown} sn. Dolum Süresi ve +{s:AbilityDuration} sn.</span> Süre",
-   "<span class=\"highlight\">+%{s:DotHealthPercent} Kanama</span> ve <span class=\"highlight\">%{s:HealAmpReceivePenaltyPercent} Alınan İyileştirme</span>"
+   "<span class=\"highlight\">+%{s:DrifterShadowMark_CurrentHealthBleed} Kanama</span> ve <span class=\"highlight\">%{s:HealAmpReceivePenaltyPercent} Alınan İyileştirme</span>"
   ]
  },
  "ability_drifter_hunger": {

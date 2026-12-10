@@ -6194,7 +6194,7 @@
  },
  "drifter_shadow_mark": {
   "name": "Stalker's Mark",
-  "desc": "Send out a mark that bleeds the first target it hits, dealing {g:citadel_inline_attribute:'SpiritDPS'}.<br><br>While the enemy is bleeding you can re-activate Stalker's Mark to instantly <span class=\"highlight\">appear behind their back.</span>",
+  "desc": "Send out a mark that bleeds the first target it hits, dealing {g:citadel_inline_attribute:'SpiritDPS'} based on their <span class=\"highlight\">current health</span>.<br><br>While the enemy is bleeding you can re-activate Stalker's Mark to instantly <span class=\"highlight\">appear behind their back.</span>",
   "headers": {
    "ability_drifter_stalkers_mark_after_blink_desc": "After ambushing:"
   },
@@ -6224,9 +6224,9 @@
     "postvalue": "Charge Delay"
    },
    "DotHealthPercent": {
-    "label": "Bleed Damage",
-    "postfix": "% DPS",
-    "postvalue": "Bleed Damage"
+    "label": "Current Health per second",
+    "postfix": "%",
+    "postvalue": "Current Health per second"
    },
    "BonusFireRate": {
     "label": "Fire Rate",
@@ -6254,7 +6254,7 @@
   "upgrades": [
    "<span class=\"highlight\">{s:BulletResistReduction}%</span> Bullet Resist",
    "<span class=\"highlight\">{s:AbilityCooldown}s Cooldown and +{s:AbilityDuration}s</span> Duration",
-   "<span class=\"highlight\">+{s:DotHealthPercent}% Bleed</span> and <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% Incoming Healing</span>"
+   "<span class=\"highlight\">+{s:DrifterShadowMark_CurrentHealthBleed}% Bleed</span> and <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% Incoming Healing</span>"
   ]
  },
  "ability_drifter_hunger": {

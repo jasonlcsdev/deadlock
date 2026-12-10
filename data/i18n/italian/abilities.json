@@ -6151,7 +6151,7 @@
  },
  "drifter_shadow_mark": {
   "name": "Marchio dello stalker",
-  "desc": "Lanci una maledizione che fa sanguinare il primo bersaglio che colpisce, infliggendo {g:citadel_inline_attribute:'SpiritDPS'}.<br><br>Mentre il nemico sanguina, puoi riattivare il Marchio dello stalker per <span class=\"highlight\">comparire istantaneamente alle sue spalle.</span>",
+  "desc": "Lanci un marchio che fa sanguinare il primo bersaglio che colpisce, infliggendo {g:citadel_inline_attribute:'SpiritDPS'} in base alla sua <span class=\"highlight\">salute attuale</span>.<br><br>Mentre il nemico sanguina, puoi riattivare Marchio dello stalker per <span class=\"highlight\">comparire istantaneamente alle sue spalle.</span>",
   "headers": {
    "ability_drifter_stalkers_mark_after_blink_desc": "Dopo l'imboscata:"
   },
@@ -6181,9 +6181,9 @@
     "postvalue": "di ritardo tra cariche"
    },
    "DotHealthPercent": {
-    "label": "Danni da sanguinamento",
-    "postfix": "% danni al secondo",
-    "postvalue": "di danni da sanguinamento"
+    "label": "Salute attuale al secondo",
+    "postfix": "%",
+    "postvalue": "di salute attuale al secondo"
    },
    "BonusFireRate": {
     "label": "Cadenza di fuoco",
@@ -6210,7 +6210,7 @@
   "upgrades": [
    "<span class=\"highlight\">{s:BulletResistReduction}%</span> di resistenza balistica",
    "<span class=\"highlight\">{s:AbilityCooldown} s di tempo di ricarica e +{s:AbilityDuration} s</span> di durata",
-   "<span class=\"highlight\">+{s:DotHealthPercent}% di sanguinamento</span> e <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% di guarigione ricevuta</span>"
+   "<span class=\"highlight\">+{s:DrifterShadowMark_CurrentHealthBleed}% di sanguinamento</span> e <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% di guarigione ricevuta</span>"
   ]
  },
  "ability_drifter_hunger": {

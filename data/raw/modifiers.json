@@ -600,6 +600,17 @@
   "m_bIsHidden": true,
   "m_eDebuffType": "MODIFIER_DEBUFF_NO"
  },
+ "modifier_citadel_viewing_fireplace": {
+  "_class": "modifier_citadel_hideout_viewing",
+  "m_bIsHidden": true,
+  "m_eDebuffType": "MODIFIER_DEBUFF_NO",
+  "m_camera": {
+   "m_sCameraEntityName": "hideout_camera_fireplace",
+   "m_flTransitionInDuration": 0.8,
+   "m_flTransitionOutDuration": 0.8
+  },
+  "m_nEnabledStateMask": "MODIFIER_STATE_HIDEOUT_VIEWING | MODIFIER_STATE_HIDEOUT_VIEWING_FIREPLACE"
+ },
  "modifier_nearby_ally_resist": {
   "_class": "modifier_nearby_ally_resist",
   "m_nAttributes": "MODIFIER_ATTRIBUTE_CANNOT_BE_PURGED",
@@ -861,6 +872,18 @@
   "_class": "modifier_corrupted_penalty",
   "m_bIsHidden": true,
   "m_bNetworkValuesForStatsPreview": true
+ },
+ "modifier_hideout_snow_run": {
+  "_class": "modifier_base",
+  "m_bIsHidden": true,
+  "m_eDebuffType": "MODIFIER_DEBUFF_NO",
+  "m_nAttributes": "MODIFIER_ATTRIBUTE_CANNOT_BE_PURGED",
+  "m_strParticleEffect": "particles/event/christmas/hideout_snow_run.vpcf",
+  "m_strParticleEffectConfig": "follow",
+  "m_FootstepOverride": {
+   "m_sFootstepSound": ""
+  },
+  "m_FootstepAdditional": "Footstep.HideoutSnow.Sweetener"
  },
  "citadel_neutral_burstfire_primary_weapon": {
   "_class": "citadel_neutral_burstfire_primary_weapon",

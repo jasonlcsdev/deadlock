@@ -3090,7 +3090,7 @@
    },
    "SpeedBuildDuration": {
     "postfix": " dtk.",
-    "postvalue": "Waktu untuk Bonus Maks."
+    "postvalue": "Waktu hingga Bonus Maks."
    },
    "MinBonusMoveSpeedPercent": {
     "postfix": "%",
@@ -5709,9 +5709,9 @@
     "postvalue": "Damage Minimum"
    },
    "MaxDamageTime": {
-    "label": "Durasi Damage Maks.",
+    "label": "Waktu hingga Damage Maks.",
     "postfix": " dtk.",
-    "postvalue": "Durasi Damage Maks."
+    "postvalue": "Waktu hingga Damage Maks."
    }
   },
   "upgrades": [
@@ -6151,7 +6151,7 @@
  },
  "drifter_shadow_mark": {
   "name": "Penanda Penguntit",
-  "desc": "Mengirimkan penanda yang menyebabkan pendarahan pada target pertama, memberikan {g:citadel_inline_attribute:'SpiritDPS'}.<br><br>Saat musuh mengalami pendarahan kamu dapat mengaktifkan Penanda Penguntit untuk <span class=\"highlight\">muncul di belakang mereka</span> dalam sekejap.",
+  "desc": "Mengirimkan penanda yang menyebabkan pendarahan pada target pertama, memberikan {g:citadel_inline_attribute:'SpiritDPS'} berdasarkan <span class=\"highlight\">health target saat ini</span>.<br><br>Saat musuh mengalami pendarahan, kamu dapat mengaktifkan Penanda Penguntit untuk <span class=\"highlight\">muncul di belakang mereka</span> dalam sekejap.",
   "headers": {
    "ability_drifter_stalkers_mark_after_blink_desc": "Setelah penyergapan:"
   },
@@ -6181,9 +6181,9 @@
     "postvalue": "Penundaan Pengisian Daya"
    },
    "DotHealthPercent": {
-    "label": "Damage Pendarahan",
-    "postfix": "% DPS",
-    "postvalue": "Damage Pendarahan"
+    "label": "Health Saat Ini per detik",
+    "postfix": "%",
+    "postvalue": "Health Saat Ini per detik"
    },
    "BonusFireRate": {
     "label": "Tingkat Tembakan",
@@ -6210,7 +6210,7 @@
   "upgrades": [
    "<span class=\"highlight\">{s:BulletResistReduction}%</span> Pertahanan Peluru",
    "<span class=\"highlight\">{s:AbilityCooldown} dtk. Cooldown dan +{s:AbilityDuration} dtk.</span> Durasi",
-   "<span class=\"highlight\">+{s:DotHealthPercent}% Pendarahan</span> dan <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% Penyembuhan Diterima</span>"
+   "<span class=\"highlight\">+{s:DrifterShadowMark_CurrentHealthBleed}% Pendarahan</span> dan <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% Penyembuhan Diterima</span>"
   ]
  },
  "ability_drifter_hunger": {
@@ -7833,9 +7833,9 @@
     "postvalue": "Damage Senjata Maks. yang Dicuri"
    },
    "ShootDurationForMax": {
-    "label": "Durasi Damage Maks.",
+    "label": "Waktu hingga Damage Maks.",
     "postfix": " dtk.",
-    "postvalue": "Durasi Damage Maks."
+    "postvalue": "Waktu hingga Damage Maks."
    },
    "TickInterval": {
     "label": "Durasi Antar Hit",
@@ -8073,7 +8073,7 @@
  },
  "ability_fencer_riposte": {
   "name": "Riposte",
-  "desc": "Bersiap untuk <span class=\"highlight\">menangkis</span> semua damage <span class=\"highlight\">skill</span> dan <span class=\"highlight\">serangan jarak dekat</span> yang diarahkan kepadamu. Tangkisan yang berhasil, membuatmu <span class=\"highlight\">kebal</span> untuk waktu singkat dan mendapatkan kemampuan dash ke hero musuh yang serangannya berhasil kamu tangkis. Mengenainya memberikan {g:citadel_inline_attribute:'SpiritDamage'}, mendorongnya mundur, menerapkan {g:citadel_inline_attribute:'Slow'} dan menghalangi<span class=\"highlight\">penggunaan stamina</span>.<br><br>Saat menangkis, <span class=\"highlight\">peluru</span> dipantulkan kembali ke penyerang.<br><br><span class=\"diminish\">Tekan {g:citadel_binding:'Ability2'} untuk membalas serangan.<br>Peluru yang ditangkis tidak memicu serangan balik.</span>",
+  "desc": "Bersiap untuk <span class=\"highlight\">menghindari</span> semua damage <span class=\"highlight\">skill</span> dan <span class=\"highlight\">serangan jarak dekat</span> yang diarahkan kepadamu. Penghindaran yang berhasil membuatmu <span class=\"highlight\">kebal</span> sesaat dan mendapatkan kemampuan untuk melakukan dash ke hero musuh yang serangannya berhasil dihindari. Mengenainya akan memberikan {g:citadel_inline_attribute:'SpiritDamage'}, mendorongnya mundur, menerapkan {g:citadel_inline_attribute:'Slow'}, dan mencegah <span class=\"highlight\">penggunaan stamina</span>.<br><br>Saat sedang menghindar, <span class=\"highlight\">peluru</span> akan dipantulkan kembali ke penyerang.<br><br><span class=\"diminish\">Tekan {g:citadel_binding:'Ability2'} untuk membalas serangan.<br>Peluru yang dipantulkan tidak memicu serangan balik.</span>",
   "headers": {
    "ability_fencer_riposte_on_parry": "Saat Terkena Kenop:"
   },
@@ -8090,7 +8090,7 @@
    },
    "AbilityChannelTime": {
     "postfix": " dtk.",
-    "postvalue": "Durasi Tangkisan"
+    "postvalue": "Durasi Penghindaran"
    },
    "DashSpeed": {
     "label": "Kecepatan Dash",
@@ -9557,7 +9557,7 @@
  },
  "ability_ratking_ratarmor": {
   "name": "Hama Kerajaan",
-  "desc": "Memakai armor usang, mendapatkan {g:citadel_inline_attribute:'CombatBarrier'} berdasarkan {g:citadel_inline_attribute:'MaxHealth'}-mu. Selama masih memakai armor, peluru memiliki kemungkinan untuk <span class=\"highlight\">dipantulkan</span> kembali ke penyerang.<br><br><span class=\"diminish\">Pengaman tidak mendapatkan keuntungan dari pertahanan.</span>",
+  "desc": "Memakai armor usang, yang memberikan {g:citadel_inline_attribute:'CombatBarrier'} berdasarkan {g:citadel_inline_attribute:'MaxHealth'}-mu. Selama masih memakai armor, peluru memiliki peluang untuk <span class=\"highlight\">dihindari</span> dan kembali ke arah penyerang.<br><br><span class=\"diminish\">Pengaman tidak mendapatkan manfaat dari pertahanan.</span>",
   "labels": {
    "AbilityCooldown": {
     "label": "Cooldown",
@@ -10207,9 +10207,9 @@
     "postvalue": "Damage Minimum"
    },
    "MaxDamageTime": {
-    "label": "Durasi Damage Maks.",
+    "label": "Waktu hingga Damage Maks.",
     "postfix": " dtk.",
-    "postvalue": "Durasi Damage Maks."
+    "postvalue": "Waktu hingga Damage Maks."
    },
    "BonusMoveSpeed": {
     "label": "Kecepatan Gerakan",

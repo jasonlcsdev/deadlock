@@ -209,7 +209,7 @@
  },
  "ability_fire_bomb": {
   "name": "スタンバースト",
-  "desc": "人間爆弾となって{g:citadel_inline_attribute:'SpiritDamage'}を与え、ディレイの後に付近の敵すべてを{g:citadel_inline_attribute:'Stun'}にする<br><br><span class=\"diminish\">スタンバーストは一度発動すると中断できない</span>",
+  "desc": "人間爆弾となって{g:citadel_inline_attribute:'SpiritDamage'}を与え、ディレイの後に付近の敵すべてを{g:citadel_inline_attribute:'Stun'}させる<br><br><span class=\"diminish\">スタンバーストは一度発動すると中断できない</span>",
   "headers": {
    "ability_header_on_hit": "ヒット時：",
    "ability_header_on_hero_hit": "ヒーローヒット時："
@@ -6151,7 +6151,6 @@
  },
  "drifter_shadow_mark": {
   "name": "追跡者の刻印",
-  "desc": "最初にヒットした対象を出血させ、{g:citadel_inline_attribute:'SpiritDPS'}を与えるマークを放つ<br><br>敵が出血している間に追跡者の刻印を再発動すると、<span class=\"highlight\">その敵の背後に瞬間移動できる</span>",
   "headers": {
    "ability_drifter_stalkers_mark_after_blink_desc": "奇襲後："
   },
@@ -6180,11 +6179,6 @@
     "postfix": "秒",
     "postvalue": "チャージディレイ"
    },
-   "DotHealthPercent": {
-    "label": "出血ダメージ",
-    "postfix": "% DPS",
-    "postvalue": "出血ダメージ"
-   },
    "BonusFireRate": {
     "label": "発射速度",
     "prefix": "{s:sign}",
@@ -6210,7 +6204,7 @@
   "upgrades": [
    "弾薬耐性 <span class=\"highlight\">{s:BulletResistReduction}%</span>",
    "クールダウン <span class=\"highlight\">{s:AbilityCooldown}秒</span>、継続時間 <span class=\"highlight\">+{s:AbilityDuration}秒</span>",
-   "<span class=\"highlight\">出血ダメージ +{s:DotHealthPercent}%</span>、<span class=\"highlight\">被回復量 {s:HealAmpReceivePenaltyPercent}%</span>"
+   null
   ]
  },
  "ability_drifter_hunger": {

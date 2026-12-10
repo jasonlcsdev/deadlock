@@ -6151,7 +6151,7 @@
  },
  "drifter_shadow_mark": {
   "name": "潜行印记",
-  "desc": "放出一个印记，会使第一个击中的目标流失生命，造成{g:citadel_inline_attribute:'SpiritDPS'}。<br><br>敌人在流失生命时可以重新激活潜行印记，使自己立刻<span class=\"highlight\">出现在他们身后</span>。",
+  "desc": "放出一个印记，会使第一个击中的目标流失生命，基于他们的<span class=\"highlight\">当前生命值</span>造成{g:citadel_inline_attribute:'SpiritDPS'}。<br><br>敌人在流失生命时可以重新激活潜行印记，使自己立刻<span class=\"highlight\">出现在他们身后</span>。",
   "headers": {
    "ability_drifter_stalkers_mark_after_blink_desc": "伏击后："
   },
@@ -6181,9 +6181,9 @@
     "postvalue": "充能冷却"
    },
    "DotHealthPercent": {
-    "label": "流失生命伤害",
-    "postfix": "%每秒伤害",
-    "postvalue": "流失生命伤害"
+    "label": "每秒当前生命值",
+    "postfix": "%",
+    "postvalue": "每秒当前生命值"
    },
    "BonusFireRate": {
     "label": "射速",
@@ -6210,7 +6210,7 @@
   "upgrades": [
    "<span class=\"highlight\">{s:BulletResistReduction}%</span>子弹抗性",
    "<span class=\"highlight\">{s:AbilityCooldown}秒</span>冷却时间<br><span class=\"highlight\">+{s:AbilityDuration}秒</span>持续时间",
-   "<span class=\"highlight\">+{s:DotHealthPercent}%生命流失</span><br><span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}%受疗量</span>"
+   "<span class=\"highlight\">{s:DrifterShadowMark_CurrentHealthBleed}%生命流失</span><br><span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}%受疗量</span>"
   ]
  },
  "ability_drifter_hunger": {

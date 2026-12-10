@@ -6151,7 +6151,7 @@
  },
  "drifter_shadow_mark": {
   "name": "Marca del acechador",
-  "desc": "Envía una marca que hace sangrar al primer objetivo al que alcanza, infligiéndole {g:citadel_inline_attribute:'SpiritDPS'}.<br><br>Mientras el enemigo sangre, puedes reactivar Marca del acechador para <span class=\"highlight\">aparecer detrás de él</span>.",
+  "desc": "Envía una marca que hace sangrar al primer objetivo al que alcanza, infligiéndole {g:citadel_inline_attribute:'SpiritDPS'} en base en su <span class=\"highlight\">vida actual</span>.<br><br>Mientras el enemigo sangre, puedes reactivar Marca del acechador para <span class=\"highlight\">aparecer detrás de él</span>.",
   "headers": {
    "ability_drifter_stalkers_mark_after_blink_desc": "Después de emboscar:"
   },
@@ -6181,9 +6181,9 @@
     "postvalue": "de retraso de la carga"
    },
    "DotHealthPercent": {
-    "label": "Daño por sangrado",
-    "postfix": "% de DPS",
-    "postvalue": "de daño por sangrado"
+    "label": "Vida actual por segundo",
+    "postfix": " %",
+    "postvalue": "de vida actual por segundo"
    },
    "BonusFireRate": {
     "label": "Cadencia de tiro",
@@ -6210,7 +6210,7 @@
   "upgrades": [
    "<span class=\"highlight\">{s:BulletResistReduction} %</span> de resistencia balística",
    "<span class=\"highlight\">{s:AbilityCooldown} s de tiempo de recarga y +{s:AbilityDuration} s</span> de duración",
-   "<span class=\"highlight\">+{s:DotHealthPercent} % de sangrado</span> y <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent} % de curación recibida</span>"
+   "<span class=\"highlight\">+{s:DrifterShadowMark_CurrentHealthBleed} % de sangrado</span> y <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent} % de curación recibida</span>"
   ]
  },
  "ability_drifter_hunger": {

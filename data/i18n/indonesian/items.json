@@ -4750,9 +4750,9 @@
     "postvalue": "Damage Senjata"
    },
    "ShootDurationForMax": {
-    "label": "Durasi Damage Maks.",
+    "label": "Waktu hingga Damage Maks.",
     "postfix": " dtk.",
-    "postvalue": "Durasi Damage Maks."
+    "postvalue": "Waktu hingga Damage Maks."
    },
    "BaseAttackDamagePercentAtMaxDuration": {
     "label": "Damage Senjata Maks.",

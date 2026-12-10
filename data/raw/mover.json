@@ -1,0 +1,74 @@
+{
+ "generic_data_type": "CFuncMoverVData",
+ "func_mover_linear": {
+  "_class": "func_mover",
+  "m_startCurve": {
+   "m_spline": [
+    {
+     "x": 0,
+     "y": 0,
+     "m_flSlopeIncoming": 0,
+     "m_flSlopeOutgoing": 1
+    },
+    {
+     "x": 1,
+     "y": 1,
+     "m_flSlopeIncoming": 1,
+     "m_flSlopeOutgoing": 0
+    }
+   ],
+   "m_tangents": [
+    {
+     "m_nIncomingTangent": "CURVE_TANGENT_LINEAR",
+     "m_nOutgoingTangent": "CURVE_TANGENT_LINEAR"
+    },
+    {
+     "m_nIncomingTangent": "CURVE_TANGENT_LINEAR",
+     "m_nOutgoingTangent": "CURVE_TANGENT_LINEAR"
+    }
+   ],
+   "m_vDomainMins": [
+    0,
+    0
+   ],
+   "m_vDomainMaxs": [
+    1,
+    1
+   ]
+  },
+  "m_stopCurve": {
+   "m_spline": [
+    {
+     "x": 0,
+     "y": 1,
+     "m_flSlopeIncoming": 0,
+     "m_flSlopeOutgoing": -1
+    },
+    {
+     "x": 1,
+     "y": 0,
+     "m_flSlopeIncoming": -1,
+     "m_flSlopeOutgoing": 0
+    }
+   ],
+   "m_tangents": [
+    {
+     "m_nIncomingTangent": "CURVE_TANGENT_LINEAR",
+     "m_nOutgoingTangent": "CURVE_TANGENT_LINEAR"
+    },
+    {
+     "m_nIncomingTangent": "CURVE_TANGENT_LINEAR",
+     "m_nOutgoingTangent": "CURVE_TANGENT_LINEAR"
+    }
+   ],
+   "m_vDomainMins": [
+    0,
+    0
+   ],
+   "m_vDomainMaxs": [
+    1,
+    1
+   ]
+  }
+ }
+}

@@ -83,7 +83,7 @@
     "m_MusicStateDefault": {
      "m_strSoundEvent": "Music.Hideout.Wait",
      "m_flBpm": -1,
-     "m_nSyncMode": "ESyncMode_Resume"
+     "m_bResume": true
     }
    },
    "EMusicState_HideoutBuild": {
@@ -147,6 +147,11 @@
      "m_strSoundEvent": "Stinger.Rejuvinator.Descent.6s"
     }
    },
+   "EStinger_RejuvinatorDescent5s": {
+    "m_MusicStateDefault": {
+     "m_strSoundEvent": "Stinger.Rejuvinator.Descent.5s"
+    }
+   },
    "EStinger_Idol_Returned_Team": {
     "m_MusicStateDefault": {
      "m_strSoundEvent": "Stinger.Idol.Returned.Team",
@@ -162,7 +167,7 @@
    "EMusicState_Idol_Carry": {
     "m_MusicStateDefault": {
      "m_strSoundEvent": "Music.Idol.Pickup.Lp",
-     "m_nSyncMode": "ESyncMode_Resume"
+     "m_bResume": true
     }
    },
    "EStinger_BossKilled_T1_Friendly": {
@@ -309,13 +314,13 @@
    "EMusicState_Zipline": {
     "m_MusicStateDefault": {
      "m_strSoundEvent": "Music.Zipline.Lp",
-     "m_nSyncMode": "ESyncMode_Resume"
+     "m_bResume": true
     }
    },
    "EMusicState_BaseUnderAttack": {
     "m_MusicStateDefault": {
      "m_strSoundEvent": "Music.Base.Attack",
-     "m_nSyncMode": "ESyncMode_Resume"
+     "m_bResume": true
     }
    },
    "EStinger_CheaterVote": {
@@ -389,7 +394,7 @@
    "EMusicState_TutorialCombat": {
     "m_MusicStateDefault": {
      "m_strSoundEvent": "Music.Base.Attack",
-     "m_nSyncMode": "ESyncMode_Resume"
+     "m_bResume": true
     }
    },
    "EStinger_RevealVote": {
@@ -400,7 +405,7 @@
    "EMusicState_MatchIntro_Connecting": {
     "m_MusicStateDefault": {
      "m_strSoundEvent": "Music.MatchIntro.Connecting",
-     "m_nSyncMode": "ESyncMode_RandomMarker",
+     "m_bSeekToRandomMarker": true,
      "m_flSyncOffset": -1,
      "m_SyncTimes": [
       1,
@@ -692,7 +697,7 @@
    "EMusicState_Koth_ReturnTimer": {
     "m_MusicStateDefault": {
      "m_strSoundEvent": "Music.Koth.Capture.Lp",
-     "m_nSyncMode": "ESyncMode_Resume"
+     "m_bResume": true
     }
    },
    "EStinger_Koth_DropAnnounce": {
@@ -723,6 +728,17 @@
     "m_MusicStateDefault": {
      "m_strSoundEvent": "Stinger.CorruptedShop.Announce",
      "m_flExitTimeSeconds": 6
+    }
+   },
+   "EStinger_NyeCelebration": {
+    "m_MusicStateDefault": {
+     "m_strSoundEvent": "Music.NyeCelebration"
+    }
+   },
+   "EMusicState_HideoutFireplace": {
+    "m_MusicStateDefault": {
+     "m_strSoundEvent": "Music.Hideout.Fireplace.Xmas",
+     "m_bResume": true
     }
    }
   }

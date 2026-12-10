@@ -6145,7 +6145,7 @@
  },
  "drifter_shadow_mark": {
   "name": "Marca do Perseguidor",
-  "desc": "Lança uma maldição que marca o primeiro alvo atingido e o faz sangrar, causando {g:citadel_inline_attribute:'SpiritDPS'}. <br><br>Enquanto o inimigo estiver sangrando, você pode reativar a Marca do Perseguidor para <span class=\"highlight\">se teletransportar para trás dele</span> instantaneamente.",
+  "desc": "Lança uma maldição que marca o primeiro alvo atingido e o faz sangrar, causando {g:citadel_inline_attribute:'SpiritDPS'} proporcional à <span class=\"highlight\">vida atual</span> dele. <br><br>Enquanto o inimigo estiver sangrando, você pode reativar a Marca do Perseguidor para <span class=\"highlight\">se teletransportar para trás dele</span> instantaneamente.",
   "headers": {
    "ability_drifter_stalkers_mark_after_blink_desc": "Após emboscar:"
   },
@@ -6175,9 +6175,9 @@
     "postvalue": "de tempo mínimo entre usos"
    },
    "DotHealthPercent": {
-    "label": "Dano do sangramento",
-    "postfix": "% de dano por segundo",
-    "postvalue": "de dano do sangramento"
+    "label": "Vida atual por segundo",
+    "postfix": "%",
+    "postvalue": "da vida atual por segundo"
    },
    "BonusFireRate": {
     "label": "Taxa de disparo",
@@ -6204,7 +6204,7 @@
   "upgrades": [
    "<span class=\"highlight\">{s:BulletResistReduction}%</span> de resistência balística",
    "<span class=\"highlight\">{s:AbilityCooldown}s de recarga e +{s:AbilityDuration}s</span> de duração",
-   "<span class=\"highlight\">+{s:DotHealthPercent}% de sangramento</span> e <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% para curas recebidas</span>"
+   "<span class=\"highlight\">+{s:DrifterShadowMark_CurrentHealthBleed}% de sangramento</span> e <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% para curas recebidas</span>"
   ]
  },
  "ability_drifter_hunger": {

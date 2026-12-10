@@ -6151,7 +6151,7 @@
  },
  "drifter_shadow_mark": {
   "name": "추격자의 표식",
-  "desc": "표식을 날려 첫 번째로 적중한 대상에게 출혈을 일으켜 {g:citadel_inline_attribute:'SpiritDPS'}를 입힙니다. <br><br>적군이 출혈 상태일 때 추격자의 표식을 다시 발동하면, 즉시 <span class=\"highlight\">대상의 뒤에서 습격</span>합니다.",
+  "desc": "표식을 날려 첫 번째로 적중한 대상에게 출혈을 일으키고 <span class=\"highlight\">현재 체력</span>에 비례한 {g:citadel_inline_attribute:'SpiritDPS'}를 입힙니다. <br><br>적군이 출혈 상태일 때 추격자의 표식을 다시 발동하면, 즉시 <span class=\"highlight\">대상의 뒤에서 습격</span>합니다.",
   "headers": {
    "ability_drifter_stalkers_mark_after_blink_desc": "습격 후:"
   },
@@ -6181,9 +6181,9 @@
     "postvalue": "충전 지연 시간"
    },
    "DotHealthPercent": {
-    "label": "출혈 피해",
-    "postfix": "% 초당 피해",
-    "postvalue": "출혈 피해"
+    "label": "초당 현재 체력",
+    "postfix": "%",
+    "postvalue": "초당 현재 체력"
    },
    "BonusFireRate": {
     "label": "연사 속도",
@@ -6210,7 +6210,7 @@
   "upgrades": [
    "총탄 저항 <span class=\"highlight\">{s:BulletResistReduction}%</span>",
    "<span class=\"highlight\">쿨다운 {s:AbilityCooldown}초 및 지속 시간 +{s:AbilityDuration}초</span> 증가",
-   "출혈 <span class=\"highlight\">+{s:DotHealthPercent}%</span> 증가 및 받는 치유량 <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}%</span>"
+   "<span class=\"highlight\">출혈 +{s:DrifterShadowMark_CurrentHealthBleed}%</span> 및 <span class=\"highlight\">받는 치유량 {s:HealAmpReceivePenaltyPercent}%</span>"
   ]
  },
  "ability_drifter_hunger": {
