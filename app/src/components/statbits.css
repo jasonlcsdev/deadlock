@@ -1,0 +1,13 @@
+/* Elements communs des statistiques de parties : note d'impact, barres, tables denses. */
+.grade { display: inline-flex; align-items: baseline; gap: 6px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.grade b { font-weight: 700; }
+.grade small { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; font-weight: 600; }
+.grade.g-clearly_better, .grade.g-better { color: var(--ve-up, #2f7d32); }
+.grade.g-clearly_worse, .grade.g-worse { color: var(--ve-down, #b3261e); }
+.grade.g-unclear, .grade.g-none { color: var(--mute); }
+:root[data-theme='dark'] .grade.g-clearly_better, :root[data-theme='dark'] .grade.g-better { color: #6fcf73; }
+:root[data-theme='dark'] .grade.g-clearly_worse, :root[data-theme='dark'] .grade.g-worse { color: #ff8a80; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .grade.g-clearly_better, :root:not([data-theme='light']) .grade.g-better { color: #6fcf73; }
+  :root:not([data-theme='light']) .grade.g-clearly_worse, :root:not([data-theme='light']) .grade.g-worse { color: #ff8a80; }
+}

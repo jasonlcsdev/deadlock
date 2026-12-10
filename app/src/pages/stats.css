@@ -1,0 +1,28 @@
+/* Page « Statistiques » : chiffres de la partie, rangs, origine des ames, objets et heros en tete. */
+.stats-page { max-width: 1520px; margin: 0 auto; padding: 28px 40px 64px; display: grid; gap: 20px; }
+.st-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 24px; }
+.st-head h1 { font-size: clamp(40px, 4.4vw, 64px); line-height: .85; }
+.st-head p { max-width: 62ch; color: var(--mute); }
+
+.st-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0; }
+.st-facts > div { padding: 12px 14px; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.st-facts dt { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--mute); }
+.st-facts dd { font: 700 28px/1.2 var(--f-ui); font-variant-numeric: tabular-nums; }
+.st-facts dd small { margin-left: 8px; font-size: 13px; font-weight: 500; color: var(--mute); }
+
+.st-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.st-bars { list-style: none; padding: 10px 14px 14px; display: grid; gap: 8px; }
+.st-bars li { display: grid; grid-template-columns: minmax(96px, 150px) 1fr 56px; gap: 10px; align-items: center; }
+.st-label { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.st-bar { display: block; height: 12px; background: var(--raise); }
+.st-bar i { display: block; height: 100%; background: var(--ve); }
+.st-bars b { text-align: right; font-variant-numeric: tabular-nums; }
+
+.st-pane.ms .ms-lists { border-top: 0; }
+.st-help { padding: 10px 14px; border-top: 1px solid var(--rule); font-size: 12px; color: var(--mute); }
+.st-help a { color: inherit; text-decoration: underline; }
+.stats-page > .ms-note { padding: 0; border: 0; }
+@media (max-width: 900px) {
+  .stats-page { padding: 18px 16px 48px; }
+  .st-two { grid-template-columns: 1fr; }
+}

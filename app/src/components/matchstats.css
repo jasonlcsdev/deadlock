@@ -30,3 +30,7 @@
   .ms-lists { grid-template-columns: 1fr; }
   .ms-list { border-right: 0; border-bottom: 1px solid var(--rule); }
 }
+.ms-avg th[colspan] { padding-top: 14px; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--mute); text-align: left; border-bottom: 2px solid var(--ink); }
+.ims .ms-table td { text-align: right; }
+.ims-help { padding: 8px 0 0; font-size: 12px; color: var(--mute); }
+.ims .ms-note { padding: 6px 0 0; border-top: 0; }

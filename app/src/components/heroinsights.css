@@ -1,0 +1,58 @@
+/* Fiche d'un heros : objets, ordre des capacites, victoires par rang, courbe de partie. */
+.hi-block { padding: 12px 12px 14px; border-top: 2px solid var(--ink); }
+.hi-block:first-of-type { border-top: 0; }
+.hi-block h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--mute); margin-bottom: 8px; }
+.hi-block h3.hi-sub { margin-top: 16px; }
+.hi-help { margin-top: 8px; font-size: 12px; color: var(--mute); }
+.hi-scroll { overflow-x: auto; }
+.hi .up { color: var(--ve-up, #2f7d32); }
+.hi .down { color: var(--ve-down, #b3261e); }
+:root[data-theme='dark'] .hi .up { color: #6fcf73; }
+:root[data-theme='dark'] .hi .down { color: #ff8a80; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .hi .up { color: #6fcf73; }
+  :root:not([data-theme='light']) .hi .down { color: #ff8a80; }
+}
+
+.hi-items { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.hi-items th, .hi-items td { padding: 5px 10px; border-bottom: 1px solid var(--rule); text-align: right; white-space: nowrap; }
+.hi-items thead th { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--mute); font-weight: 600; }
+.hi-items tbody th { text-align: left; font-weight: 600; }
+.hi-items tbody th a { display: flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; }
+.hi-items tbody th a:hover { color: var(--ve); }
+.hi-items img { width: 28px; height: 28px; object-fit: contain; flex: none; }
+
+.hi-order { border-collapse: separate; border-spacing: 2px; font-variant-numeric: tabular-nums; }
+.hi-order th { text-align: left; padding-right: 10px; white-space: nowrap; font-weight: 600; }
+.hi-order th span:last-child { margin-left: 8px; }
+.hi-order td { width: 24px; min-width: 24px; height: 24px; text-align: center; font-size: 11px; background: var(--raise); color: transparent; }
+.hi-order td.on { background: var(--ve); color: var(--on-oc, #fff); font-weight: 700; }
+
+.hi-first { list-style: none; display: grid; gap: 6px; }
+.hi-first li { display: grid; grid-template-columns: auto minmax(90px, 1fr) minmax(60px, 2fr) 52px 52px; gap: 8px; align-items: center; }
+.hi-first .hi-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+.hi-first b, .hi-first small { text-align: right; font-variant-numeric: tabular-nums; }
+.hi-bar { display: block; height: 8px; background: var(--raise); }
+.hi-bar i { display: block; height: 100%; background: var(--ve); }
+
+.hi-ranks { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(54px, 1fr)); gap: 4px; align-items: end; }
+.hi-ranks li { display: grid; justify-items: center; gap: 2px; font-variant-numeric: tabular-nums; }
+.hi-col { position: relative; display: block; width: 100%; height: 92px; }
+.hi-col::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px dashed var(--rule); }
+.hi-col i { position: absolute; left: 22%; right: 22%; background: currentColor; }
+.hi-col i.up { bottom: 50%; }
+.hi-col i.down { top: 50%; }
+.hi-ranks b { font-size: 13px; }
+.hi-ranks small { font-size: 10px; color: var(--mute); text-transform: uppercase; letter-spacing: .03em; text-align: center; }
+
+.hi-curve { display: block; width: 100%; height: 120px; color: var(--ve); background: var(--raise); }
+.hi-axis { display: flex; justify-content: space-between; font-size: 11px; color: var(--mute); margin: 4px 0 10px; }
+.hi-checks { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.hi-checks th, .hi-checks td { padding: 4px 10px; border-bottom: 1px solid var(--rule); text-align: right; }
+.hi-checks thead th { font-size: 11px; color: var(--mute); font-weight: 600; }
+.hi-checks tbody th { text-align: left; font-weight: 600; }
+@media (max-width: 600px) {
+  .hi-first li { grid-template-columns: auto 1fr 48px 48px; }
+  .hi-first .hi-bar { display: none; }
+}
+.hi-slot { display: inline-block; min-width: 24px; padding: 1px 4px; text-align: center; font: 700 11px/1.4 var(--f-ui); background: var(--oc); color: var(--on-oc, #141618); border: 1.5px solid var(--ink); }

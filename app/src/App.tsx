@@ -6,6 +6,7 @@ import { I18nContext, makeI18n } from './lib/i18n';
 import Shell from './components/Shell';
 import HeroesPage from './pages/HeroesPage';
 import HeroPage from './pages/HeroPage';
+import StatsPage from './pages/StatsPage';
 import ComparePage from './pages/ComparePage';
 import NewsPage from './pages/NewsPage';
 import HomePage from './pages/HomePage';
@@ -42,6 +43,7 @@ export default function App() {
         <Route path="heroes" element={<HeroesPage />} />
         <Route path="heroes/:slug" element={<HeroPage />} />
         <Route path="compare" element={<ComparePage />} />
+        <Route path="stats" element={<StatsPage />} />
         <Route path="news" element={<NewsPage />} />
         <Route path="news/:id" element={<NewsPage />} />
         <Route path="items" element={<ShopPage />} />

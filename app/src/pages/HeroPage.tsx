@@ -12,6 +12,7 @@ import { BASE, WEAPON, PER_BOON, PER_BOON_BASE, boonsToMax, type StatDef } from 
 import { MORE } from '../i18n/more';
 import ArcanumCard from '../components/ArcanumCard';
 import MatchStats from '../components/MatchStats';
+import HeroInsights from '../components/HeroInsights';
 
 type Manifest = Record<string, { file: string; idle?: string }>;
 type Data = [Hero[], { abilities: Record<string, Ability> }, Manifest, Record<string, HeroText>, Record<string, AbilityText>];
@@ -425,6 +426,7 @@ export default function HeroPage() {
               </div>
               <Progression hero={hero} pool={pool} />
               {stats && <MatchStats stats={stats} hero={hero} pool={pool} text={htext} />}
+              <HeroInsights heroId={hero.heroId} abilities={abilities} stats={stats} />
 
               <section className="abilities" aria-label={g('Citadel_BuildTagPicker_Abilities')}>
                 <div className="ab-row" role="tablist">

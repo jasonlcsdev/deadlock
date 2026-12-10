@@ -141,13 +141,22 @@ export const URLS = {
   meta: '/data/meta.json',
   news: '/data/news.json',
   stats: '/data/stats.json',
+  statsItems: '/data/stats-items.json',
+  statsHeroes: '/data/stats-heroes.json',
+  statsGame: '/data/stats-game.json',
 };
 
 export interface NewsItem { gid: string; date: string; title: string; body: string }
 export interface NewsFile { items: NewsItem[] }
 
 /** Statistiques de parties (deadlock-api.com), cles = identifiant numerique du heros. */
-export interface HeroMatchStats { matches: number; wins: number; bans?: number }
+export interface HeroMatchStats {
+  matches: number; wins: number; bans?: number;
+  /** Moyennes par partie */
+  kills?: number; deaths?: number; assists?: number; netWorth?: number; lastHits?: number; denies?: number;
+  damage?: number; damageTaken?: number; bossDamage?: number; creepDamage?: number; maxHealth?: number;
+  accuracy?: number | null; buffs?: number | null;
+}
 export interface StatsSet { total: number; banTotal: number; heroes: Record<string, HeroMatchStats> }
 /** [heros, taux de victoire (0-1), parties] */
 export type PairStat = [number, number, number];
@@ -159,6 +168,35 @@ export interface StatsFile {
   sets: { all: StatsSet; high: StatsSet };
   counters: Record<string, { strong: PairStat[]; weak: PairStat[] }>;
   synergies: Record<string, PairStat[]>;
+  /** Changements de heros, par heros */
+  swaps?: Record<string, { pregame: number; swappedIn: number; swappedInWins: number; swappedAway: number; matches: number }>;
+}
+
+export type Grade = 'clearly_better' | 'better' | 'unclear' | 'worse' | 'clearly_worse';
+interface Fetched { source: string; url: string; fetchedAt: string; windowDays: number }
+/** Objet : achats, victoires, joueurs, moment d'achat moyen (s), reventes, impact (points de victoire gagnes) et son intervalle. */
+export interface ItemStat { matches: number; wins: number; players: number; buy: number; sold: number; wpa?: number; lo?: number; hi?: number; grade?: Grade }
+export interface ItemsStatsFile extends Fetched {
+  /** Parties de joueur analysees (12 par partie) */
+  playerGames: { all: number; high: number };
+  sets: { all: Record<string, ItemStat>; high: Record<string, ItemStat> };
+}
+/** [objet, achats, victoires, moment d'achat moyen (s), impact, note] */
+export type HeroItemStat = [string, number, number, number, number | null, Grade | null];
+export interface HeroDetail {
+  items?: HeroItemStat[];
+  /** [rang 1-11, parties, victoires] */
+  ranks?: [number, number, number][];
+  order?: { abilities: string[]; times: number[]; matches: number; wins: number };
+  /** [capacite montee en premier (null : aucune), parties, victoires] */
+  first?: [string | null, number, number][];
+  /** [part de la partie en %, valeur nette, kills, morts, assistances, degats] */
+  curve?: number[][];
+}
+export interface HeroesStatsFile extends Fetched { heroes: Record<string, HeroDetail> }
+export interface GameStatsFile extends Fetched {
+  game: Record<string, number>;
+  ranks: { tier: number; name: string; players: number }[];
 }
 
 export const playableHeroes = (all: Hero[]) => all.filter((h) => h.playable);
@@ -170,16 +208,23 @@ export const heroSlug = (h: Hero) => h.id.replace(/^hero_/, '');
 export const itemSlug = (id: string) => id.replace(/^upgrade_/, '');
 export const itemIdFromSlug = (slug: string) => (slug.startsWith('upgrade_') ? slug : `upgrade_${slug}`);
 
-/** Statistiques de parties, facultatives : la page s'affiche sans elles si le fichier manque. */
-export function useStats(): StatsFile | null {
-  const [v, setV] = useState<StatsFile | null>(() => cachedJson<StatsFile>(URLS.stats) ?? null);
+/** Fichier de statistiques facultatif : la page s'affiche sans lui s'il manque ou si le chargement echoue. */
+export function useOptionalJson<T>(url: string): T | null {
+  const [v, setV] = useState<T | null>(() => cachedJson<T>(url) ?? null);
   useEffect(() => {
     if (v) return;
     let live = true;
-    loadJson<StatsFile>(URLS.stats).then((d) => live && setV(d)).catch(() => undefined);
+    loadJson<T>(url).then((d) => live && setV(d)).catch(() => undefined);
     return () => { live = false; };
-  }, [v]);
+  }, [v, url]);
   return v;
 }
+export const useStats = () => useOptionalJson<StatsFile>(URLS.stats);
+export const useItemsStats = () => useOptionalJson<ItemsStatsFile>(URLS.statsItems);
+export const useHeroesStats = () => useOptionalJson<HeroesStatsFile>(URLS.statsHeroes);
+export const useGameStats = () => useOptionalJson<GameStatsFile>(URLS.statsGame);
+
+/** 1234 s -> "20:34" */
+export const minSec = (s: number) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`.replace(/^(\d+):60$/, (_m, a) => `${+a + 1}:00`);
 
 export const pct = (x: number) => Math.round(x * 1000) / 10;

@@ -1,6 +1,8 @@
 // Libelles ecrits pour le site : progression par niveau et comparaison des heros. Le mot du jeu pour
 // « Boon » (Citadel_ShopStats_Boons) est repris tel quel dans chaque langue.
-export interface MoreStrings {
+import { STATS, type StatsStrings } from './stats';
+
+interface MoreBase {
   progression: string;
   progressionNote: string; // {n} : nombre de Boons jusqu'au niveau max
   perBoon: string;
@@ -30,7 +32,9 @@ export interface MoreStrings {
   matchTab: string;
 }
 
-export const MORE: Record<string, MoreStrings> = {
+export type MoreStrings = MoreBase & StatsStrings;
+
+const BASE: Record<string, MoreBase> = {
   english: {
     progression: 'Progression', progressionNote: '{n} Boons from level 1 to the maximum level', perBoon: 'Per Boon',
     atMax: 'Level {n}', level: 'Level', levels: 'Souls and unlocks by level', compare: 'Compare',
@@ -338,3 +342,7 @@ export const MORE: Record<string, MoreStrings> = {
     matchTab: 'การแข่งขัน',
   },
 };
+
+export const MORE: Record<string, MoreStrings> = Object.fromEntries(
+  Object.entries(BASE).map(([k, v]) => [k, { ...v, ...(STATS[k] ?? STATS.english) }]),
+);

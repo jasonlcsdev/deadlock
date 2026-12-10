@@ -1,3 +1,4 @@
+import ItemMatchStats from '../components/ItemMatchStats';
 import { useEffect, useMemo, useRef, type ReactNode } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { renderDescription } from '../../../scripts/render-desc.mjs';
@@ -232,6 +233,8 @@ function ItemPanel({ item, text, all, allText, linkTo, onClose }: {
 
       <Variant title={ui.Citadel_ItemDraft_Enhanced} kind="enh" tiers={(item.upgrades ?? []).filter((u) => u.changes.length)} text={text} />
       <Variant title={ui.Citadel_Item_Corrupted} kind="cor" tiers={item.corrupted?.changes.length ? [{ tier: 1, changes: item.corrupted.changes }] : []} text={text} />
+
+      <ItemMatchStats id={item.id} />
 
       {(comps.length > 0 || usedIn.length > 0) && (
         <div className="ip-tree">

@@ -3,21 +3,24 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { URLS, heroSlug, mediaUrl, pct, playableHeroes, useJsonAll, useStats, type Hero, type HeroText, type StatsFile } from '../lib/data';
 import { useI18n } from '../lib/i18n';
 import { BASE, WEAPON, PER_BOON, type StatDef } from '../lib/stats';
-import { MORE } from '../i18n/more';
+import { MORE, type MoreStrings } from '../i18n/more';
 import './compare.css';
 
 type Data = [Hero[], Record<string, HeroText>];
 
 // Colonnes : statistiques de depart, arme, puis gains par Boon (libelle du jeu suivi du mot « Boon » du jeu).
-type Col = StatDef & { group: 'base' | 'weapon' | 'boon' | 'match'; text?: string };
+type Col = StatDef & { group: 'base' | 'weapon' | 'boon' | 'match' | 'perf'; text?: string };
 const STATIC_COLS: Col[] = [
   ...BASE.map((d) => ({ ...d, group: 'base' as const })),
   ...WEAPON.map((d) => ({ ...d, group: 'weapon' as const })),
   ...PER_BOON.map((d) => ({ ...d, group: 'boon' as const })),
 ];
 
+const round = (x: number, d: number) => Math.round(x * 10 ** d) / 10 ** d;
+
 /** Colonnes de parties classees (tous rangs), si les statistiques sont disponibles. */
-function matchCols(st: StatsFile, m: { winRate: string; pickRate: string; banRate: string; games: string }): Col[] {
+type MatchLabels = { souls: string } & Pick<MoreStrings, 'winRate' | 'pickRate' | 'banRate' | 'games' | 'kills' | 'deaths' | 'assists' | 'kda' | 'damage' | 'damageTaken' | 'accuracy' | 'lastHits'>;
+function matchCols(st: StatsFile, m: MatchLabels): Col[] {
   const set = st.sets.all;
   const h = (x: Hero) => set.heroes[String(x.heroId)];
   return [
@@ -25,6 +28,16 @@ function matchCols(st: StatsFile, m: { winRate: string; pickRate: string; banRat
     { id: 'm-pick', label: '', text: m.pickRate, unit: '%', group: 'match', get: (x) => (h(x)?.matches ? pct(h(x).matches / set.total) : undefined) },
     { id: 'm-ban', label: '', text: m.banRate, unit: '%', group: 'match', get: (x) => (h(x)?.bans != null && set.banTotal ? pct((h(x).bans ?? 0) / set.banTotal) : undefined) },
     { id: 'm-n', label: '', text: m.games.replace('{n}', '').trim(), group: 'match', get: (x) => h(x)?.matches },
+    // moyennes par partie
+    { id: 'p-kda', label: '', text: m.kda, group: 'perf', get: (x) => (h(x)?.deaths ? round(((h(x).kills ?? 0) + (h(x).assists ?? 0)) / h(x).deaths!, 2) : undefined) },
+    { id: 'p-kills', label: '', text: m.kills, group: 'perf', get: (x) => h(x)?.kills },
+    { id: 'p-deaths', label: '', text: m.deaths, group: 'perf', lowerIsBetter: true, get: (x) => h(x)?.deaths },
+    { id: 'p-assists', label: '', text: m.assists, group: 'perf', get: (x) => h(x)?.assists },
+    { id: 'p-souls', label: '', text: m.souls, group: 'perf', get: (x) => h(x)?.netWorth },
+    { id: 'p-lh', label: '', text: m.lastHits, group: 'perf', get: (x) => h(x)?.lastHits },
+    { id: 'p-dmg', label: '', text: m.damage, group: 'perf', get: (x) => h(x)?.damage },
+    { id: 'p-taken', label: '', text: m.damageTaken, group: 'perf', lowerIsBetter: true, get: (x) => h(x)?.damageTaken },
+    { id: 'p-acc', label: '', text: m.accuracy, unit: '%', group: 'perf', get: (x) => (h(x)?.accuracy != null ? pct(h(x).accuracy!) : undefined) },
   ];
 }
 
@@ -36,8 +49,8 @@ export default function ComparePage() {
   const sortId = params.get('sort') ?? 'name';
   const asc = params.get('dir') === 'asc';
   const stats = useStats();
-  const COLS = useMemo<Col[]>(() => (stats ? [...STATIC_COLS, ...matchCols(stats, m)] : STATIC_COLS), [stats, m]);
-  const grpId = (['base', 'weapon', 'boon', 'match'] as const).find((x) => x === params.get('g') && (x !== 'match' || stats)) ?? 'base';
+  const COLS = useMemo<Col[]>(() => (stats ? [...STATIC_COLS, ...matchCols(stats, { ...m, souls: g('Citadel_Hero_Stats_Souls') })] : STATIC_COLS), [stats, m, g]);
+  const grpId = (['base', 'weapon', 'boon', 'match', 'perf'] as const).find((x) => x === params.get('g') && (!['match', 'perf'].includes(x) || stats)) ?? 'base';
   const res = useJsonAll<Data>([URLS.heroes, URLS.heroText(lang.game)]);
 
   const rows = useMemo(() => {
@@ -85,7 +98,7 @@ export default function ComparePage() {
     { id: 'base', label: g('Citadel_HeroPage_BaseStats'), span: BASE.length },
     { id: 'weapon', label: g('citadel_build_tag_weapon'), span: WEAPON.length },
     { id: 'boon', label: m.perBoon, span: PER_BOON.length },
-    ...(stats ? [{ id: 'match', label: m.matchTab, span: 4 }] : []),
+    ...(stats ? [{ id: 'match', label: m.matchTab, span: 4 }, { id: 'perf', label: m.perfTab, span: 9 }] : []),
   ];
 
   const setGroup = (id: string) => {
@@ -193,7 +206,7 @@ export default function ComparePage() {
           </tbody>
         </table>
       </div>
-      {grpId === 'match' && stats && (
+      {(grpId === 'match' || grpId === 'perf') && stats && (
         <p className="cmp-note">
           {m.statsNote.split(/(\{src\}|\{date\})/).map((part, k) =>
             part === '{src}' ? <a key={k} href={stats.url} rel="noopener">{stats.source}</a>

@@ -39,7 +39,7 @@ const lastmod = (meta.extracted ?? new Date().toISOString()).slice(0, 10);
 const paths = [];
 for (const l of LANGS) {
   const b = `/${l.url}`;
-  paths.push(b, `${b}/heroes`, `${b}/compare`, `${b}/items`);
+  paths.push(b, `${b}/heroes`, `${b}/compare`, `${b}/stats`, `${b}/items`);
   for (const h of heroes) paths.push(`${b}/heroes/${heroSlug(h)}`);
   for (const id of items) paths.push(`${b}/items/${itemSlug(id)}`);
   paths.push(`${b}/news`);
