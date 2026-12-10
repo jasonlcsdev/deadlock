@@ -63,8 +63,8 @@ export function routeData(r: Route): string[] {
   switch (r.kind) {
     case 'home': return [ui, URLS.heroes, URLS.heroText(g), URLS.meta];
     case 'heroes':
-    case 'compare': return [ui, URLS.heroes, URLS.heroText(g)];
-    case 'hero': return [ui, URLS.heroes, URLS.abilities, URLS.models, URLS.heroText(g), URLS.abilityText(g)];
+    case 'compare': return [ui, URLS.heroes, URLS.heroText(g), URLS.stats];
+    case 'hero': return [ui, URLS.heroes, URLS.abilities, URLS.models, URLS.heroText(g), URLS.abilityText(g), URLS.stats];
     case 'news':
     case 'newsItem': return [ui, URLS.news];
     case 'items':

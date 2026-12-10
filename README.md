@@ -67,7 +67,7 @@ tools/vrf/Source2Viewer-CLI.exe -i <jeu>/game/citadel/pak01_dir.vpk -f panorama/
 
 ## Site
 
-Application React + Vite dans `app/` : accueil, liste et fiche des héros (stats, progression par niveau, capacités), comparatif des héros, annonces officielles de Valve (`/news`, notes de patch tirées de Steam), boutique (une adresse par objet, variantes Améliorée et Corrompue). Les
+Application React + Vite dans `app/` : accueil, liste et fiche des héros (stats, progression par niveau, capacités), comparatif des héros, annonces officielles de Valve (`/news`, notes de patch tirées de Steam), statistiques de parties classées par héros (taux de victoire, de sélection, de bannissement, matchups, alliés ; `scripts/build-stats.mjs` → `data/stats.json`, source [deadlock-api.com](https://deadlock-api.com), échantillon des 30 derniers jours, rafraîchi chaque jour par la mise à jour automatique), boutique (une adresse par objet, variantes Améliorée et Corrompue). Les
 données (`data/`) et les médias (`media/`) ne sont pas copiés dans le site construit : le serveur de développement les
 sert depuis la racine du dépôt, et en production le serveur web doit servir `/data/` et `/media/` à côté de `dist/`.
 

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { renderDescription } from '../../../scripts/render-desc.mjs';
 import {
-  URLS, heroSlug, mediaUrl, playableHeroes, useJsonAll,
+  URLS, heroSlug, mediaUrl, playableHeroes, useJsonAll, useStats,
   type Ability, type AbilityProp, type AbilityText, type Hero, type HeroText, type PropLabel,
 } from '../lib/data';
 import { useI18n, type I18n } from '../lib/i18n';
@@ -11,6 +11,7 @@ import { gameHtml, plain, rankOf, type Rank } from '../lib/format';
 import { BASE, WEAPON, PER_BOON, PER_BOON_BASE, boonsToMax, type StatDef } from '../lib/stats';
 import { MORE } from '../i18n/more';
 import ArcanumCard from '../components/ArcanumCard';
+import MatchStats from '../components/MatchStats';
 
 type Manifest = Record<string, { file: string; idle?: string }>;
 type Data = [Hero[], { abilities: Record<string, Ability> }, Manifest, Record<string, HeroText>, Record<string, AbilityText>];
@@ -297,6 +298,7 @@ export default function HeroPage() {
   const [sel, setSel] = useState(0);
   const [copied, setCopied] = useState(false);
 
+  const stats = useStats();
   const res = useJsonAll<Data>([URLS.heroes, URLS.abilities, URLS.models, URLS.heroText(lang.game), URLS.abilityText(lang.game)]);
 
   const ctx = useMemo(() => {
@@ -422,6 +424,7 @@ export default function HeroPage() {
                 )}
               </div>
               <Progression hero={hero} pool={pool} />
+              {stats && <MatchStats stats={stats} hero={hero} pool={pool} text={htext} />}
 
               <section className="abilities" aria-label={g('Citadel_BuildTagPicker_Abilities')}>
                 <div className="ab-row" role="tablist">

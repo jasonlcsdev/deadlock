@@ -109,11 +109,14 @@ main() {
   fi
 
   # --- automatique : du nouveau code, ou une nouvelle annonce Steam ? -------------------------------------------------------
-  local HEAD NEWS reason=""
+  local HEAD NEWS TODAY reason=""
   HEAD="$(git ls-remote "$REPO" refs/heads/main 2> /dev/null | cut -c1-40)"
   NEWS="$(news_gid)"
+  TODAY="$(date +%F)"
   [ -n "$HEAD" ] && [ "$HEAD" != "$PUBLISHED_COMMIT" ] && reason="code ${HEAD:0:7}"
   [ -n "$NEWS" ] && [ "$NEWS" != "$(cat "$STATE_DIR/news-gid" 2> /dev/null)" ] && reason="${reason:+$reason + }annonce $NEWS"
+  # statistiques de parties (deadlock-api.com) : une fois par jour
+  [ "$TODAY" != "$(cat "$STATE_DIR/stats-day" 2> /dev/null)" ] && reason="${reason:+$reason + }statistiques du jour"
   if [ -n "$reason" ] && [ -n "$PUBLISHED_BUILD" ]; then
     log "reconstruction : $reason"
     prepare_work || exit 1
@@ -124,6 +127,10 @@ main() {
       echo "$NEWS" > "$STATE_DIR/news-gid"
       push_data "annonces Steam" data/news.json
       notify "Deadlock announcement live" "$(grep -m1 '"title"' "$WORK_DIR/data/news.json" | cut -d'"' -f4) : https://${SITE_HOST:-deadlock.jlcs.dev}/en/news/$NEWS"
+    fi
+    if [ "$TODAY" != "$(cat "$STATE_DIR/stats-day" 2> /dev/null)" ]; then
+      echo "$TODAY" > "$STATE_DIR/stats-day"
+      push_data "statistiques de parties" data/stats.json || true
     fi
   fi
 }
@@ -210,7 +217,7 @@ pipeline() { # extract | data
   [ -f "$GAME_DIR/game/citadel/pak01_dir.vpk" ] || { log "jeu absent de $GAME_DIR"; return 1; }
   [ "$1" = extract ] || [ -d "$WORK_DIR/extract/scripts" ] || { log "rien d'extrait encore : lancer --init"; return 1; }
   log "chaine ($1)"
-  in_updater "npm ci --no-audit --no-fund --loglevel=error && $chain && node scripts/build-news.mjs && node deploy/gate.mjs /live/data && npm run build" \
+  in_updater "npm ci --no-audit --no-fund --loglevel=error && $chain && node scripts/build-news.mjs && node scripts/build-stats.mjs --force && node deploy/gate.mjs /live/data && npm run build" \
     > "$STATE_DIR/pipeline.log" 2>&1 || { tail -20 "$STATE_DIR/pipeline.log"; return 1; }
 }
 

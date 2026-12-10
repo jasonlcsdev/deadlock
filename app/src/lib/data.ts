@@ -140,10 +140,26 @@ export const URLS = {
   itemText: (game: string) => `/data/i18n/${game}/items.json`,
   meta: '/data/meta.json',
   news: '/data/news.json',
+  stats: '/data/stats.json',
 };
 
 export interface NewsItem { gid: string; date: string; title: string; body: string }
 export interface NewsFile { items: NewsItem[] }
+
+/** Statistiques de parties (deadlock-api.com), cles = identifiant numerique du heros. */
+export interface HeroMatchStats { matches: number; wins: number; bans?: number }
+export interface StatsSet { total: number; banTotal: number; heroes: Record<string, HeroMatchStats> }
+/** [heros, taux de victoire (0-1), parties] */
+export type PairStat = [number, number, number];
+export interface StatsFile {
+  source: string;
+  url: string;
+  fetchedAt: string;
+  windowDays: number;
+  sets: { all: StatsSet; high: StatsSet };
+  counters: Record<string, { strong: PairStat[]; weak: PairStat[] }>;
+  synergies: Record<string, PairStat[]>;
+}
 
 export const playableHeroes = (all: Hero[]) => all.filter((h) => h.playable);
 
@@ -153,3 +169,17 @@ export const heroSlug = (h: Hero) => h.id.replace(/^hero_/, '');
 /** Identifiant d'URL d'un objet : upgrade_magic_burst -> magic_burst. */
 export const itemSlug = (id: string) => id.replace(/^upgrade_/, '');
 export const itemIdFromSlug = (slug: string) => (slug.startsWith('upgrade_') ? slug : `upgrade_${slug}`);
+
+/** Statistiques de parties, facultatives : la page s'affiche sans elles si le fichier manque. */
+export function useStats(): StatsFile | null {
+  const [v, setV] = useState<StatsFile | null>(() => cachedJson<StatsFile>(URLS.stats) ?? null);
+  useEffect(() => {
+    if (v) return;
+    let live = true;
+    loadJson<StatsFile>(URLS.stats).then((d) => live && setV(d)).catch(() => undefined);
+    return () => { live = false; };
+  }, [v]);
+  return v;
+}
+
+export const pct = (x: number) => Math.round(x * 1000) / 10;

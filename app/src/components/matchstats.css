@@ -1,0 +1,32 @@
+/* Statistiques de parties d'un heros : tableau et trois listes. */
+.ms-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.ms-table th, .ms-table td { padding: 7px 12px; border-bottom: 1px solid var(--rule); text-align: right; }
+.ms-table thead th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--mute); }
+.ms-table tbody th { text-align: left; font-weight: 600; }
+.ms-table td { font-weight: 700; }
+.ms-table .ms-n td { font-weight: 500; color: var(--mute); font-size: 12px; }
+.ms .up { color: var(--ve-up, #2f7d32); }
+.ms .down { color: var(--ve-down, #b3261e); }
+:root[data-theme='dark'] .ms .up { color: #6fcf73; }
+:root[data-theme='dark'] .ms .down { color: #ff8a80; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .ms .up { color: #6fcf73; }
+  :root:not([data-theme='light']) .ms .down { color: #ff8a80; }
+}
+.ms-lists { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 2px solid var(--ink); }
+.ms-list { padding: 10px 12px 12px; border-right: 1px solid var(--rule); min-width: 0; }
+.ms-list:last-child { border-right: 0; }
+.ms-list h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--mute); margin-bottom: 6px; }
+.ms-list ol { list-style: none; }
+.ms-list li { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 3px 0; }
+.ms-list a { display: flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; font-weight: 600; min-width: 0; }
+.ms-list a span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ms-list a:hover { color: var(--ve); }
+.ms-list img { width: 28px; height: 28px; object-fit: cover; border: 1.5px solid var(--ink); background: var(--ul); flex: none; }
+.ms-list b { font-variant-numeric: tabular-nums; }
+.ms-note { padding: 10px 12px; border-top: 1px solid var(--rule); font-size: 12px; color: var(--mute); }
+.ms-note a { color: inherit; text-decoration: underline; }
+@media (max-width: 900px) {
+  .ms-lists { grid-template-columns: 1fr; }
+  .ms-list { border-right: 0; border-bottom: 1px solid var(--rule); }
+}
