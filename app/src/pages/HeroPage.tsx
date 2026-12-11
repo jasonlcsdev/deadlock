@@ -13,6 +13,9 @@ import { MORE } from '../i18n/more';
 import ArcanumCard from '../components/ArcanumCard';
 import MatchStats from '../components/MatchStats';
 import HeroInsights from '../components/HeroInsights';
+import CounterItems from '../components/CounterItems';
+import Trend from '../components/Trend';
+import PatchHistory from '../components/PatchHistory';
 
 type Manifest = Record<string, { file: string; idle?: string }>;
 type Data = [Hero[], { abilities: Record<string, Ability> }, Manifest, Record<string, HeroText>, Record<string, AbilityText>];
@@ -311,7 +314,8 @@ export default function HeroPage() {
   }, [res, slug]);
 
   const name = ctx?.hero ? ctx.htext[ctx.hero.id]?.name ?? ctx.hero.id : '';
-  useEffect(() => setSel(0), [slug]);
+  const wanted = Number(params.get('a'));
+  useEffect(() => setSel(wanted >= 0 && wanted < 4 ? wanted : 0), [slug, wanted]);
 
   if (res.state === 'error') return <p className="fatal">{res.error}</p>;
   if (!ctx) return <div className="boot" aria-busy="true" />;
@@ -425,8 +429,6 @@ export default function HeroPage() {
                 )}
               </div>
               <Progression hero={hero} pool={pool} />
-              {stats && <MatchStats stats={stats} hero={hero} pool={pool} text={htext} />}
-              <HeroInsights heroId={hero.heroId} abilities={abilities} stats={stats} />
 
               <section className="abilities" aria-label={g('Citadel_BuildTagPicker_Abilities')}>
                 <div className="ab-row" role="tablist">
@@ -465,6 +467,11 @@ export default function HeroPage() {
                   </div>
                 )}
               </section>
+              {stats && <MatchStats stats={stats} hero={hero} pool={pool} text={htext} />}
+              <HeroInsights heroId={hero.heroId} abilities={abilities} stats={stats} />
+              <Trend heroId={hero.heroId} hero={hero.id} />
+              <CounterItems heroId={hero.heroId} />
+              <PatchHistory key={hero.id} kind="heroes" id={hero.id} />
             </div>
           ) : (
             <div role="tabpanel" className="lore">

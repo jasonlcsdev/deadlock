@@ -144,6 +144,12 @@ export const URLS = {
   statsItems: '/data/stats-items.json',
   statsHeroes: '/data/stats-heroes.json',
   statsGame: '/data/stats-game.json',
+  statsTrends: '/data/stats-trends.json',
+  statsCounters: '/data/stats-counters.json',
+  history: '/data/history.json',
+  home: '/data/home.json',
+  map: '/data/map.json',
+  search: (game: string) => `/data/i18n/${game}/search.json`,
 };
 
 export interface NewsItem { gid: string; date: string; title: string; body: string }
@@ -207,6 +213,24 @@ export const heroSlug = (h: Hero) => h.id.replace(/^hero_/, '');
 /** Identifiant d'URL d'un objet : upgrade_magic_burst -> magic_burst. */
 export const itemSlug = (id: string) => id.replace(/^upgrade_/, '');
 export const itemIdFromSlug = (slug: string) => (slug.startsWith('upgrade_') ? slug : `upgrade_${slug}`);
+
+export interface TrendsFile extends Fetched { weeks: number[]; games: number[]; heroes: Record<string, [number, number][]> }
+/** [objet, achats contre ce heros, taux de victoire, ecart par rapport a d'habitude] */
+export interface CountersFile extends Fetched { heroes: Record<string, [string, number, number, number][]> }
+export interface HistoryFile {
+  heroes: Record<string, [string, string[]][]>;
+  items: Record<string, [string, string[]][]>;
+  patches: { gid: string; date: string; title: string; heroes: string[]; items: string[] }[];
+}
+export interface HomeFile { patch: HistoryFile['patches'][number] | null; news: { gid: string; date: string; title: string }[] }
+export interface MapFile extends Fetched {
+  health: Record<'tier1' | 'tier2' | 'titan' | 'barracks' | 'midBoss' | 'midBossPerMinute', number | null>;
+  /** [genre, equipe, x, y] (x, y : part de la minimap) */
+  objectives: [string, number, number, number][];
+  camps: [string, number, number][];
+  points: Record<string, [number, number][]>;
+  zips: { color: string; points: [number, number][] }[];
+}
 
 /** Fichier de statistiques facultatif : la page s'affiche sans lui s'il manque ou si le chargement echoue. */
 export function useOptionalJson<T>(url: string): T | null {

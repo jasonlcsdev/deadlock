@@ -1,3 +1,4 @@
+import PatchHistory from '../components/PatchHistory';
 import ItemMatchStats from '../components/ItemMatchStats';
 import { useEffect, useMemo, useRef, type ReactNode } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
@@ -235,6 +236,7 @@ function ItemPanel({ item, text, all, allText, linkTo, onClose }: {
       <Variant title={ui.Citadel_Item_Corrupted} kind="cor" tiers={item.corrupted?.changes.length ? [{ tier: 1, changes: item.corrupted.changes }] : []} text={text} />
 
       <ItemMatchStats id={item.id} />
+      <PatchHistory key={item.id} kind="items" id={item.id} />
 
       {(comps.length > 0 || usedIn.length > 0) && (
         <div className="ip-tree">

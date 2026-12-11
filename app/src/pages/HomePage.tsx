@@ -4,7 +4,9 @@ import { URLS, playableHeroes, useJsonAll, type Hero, type HeroText } from '../l
 import { useI18n } from '../lib/i18n';
 import { fill } from '../i18n/site';
 import { HOME } from '../i18n/home';
+import { useMore } from '../components/StatBits';
 import MiniArcanum from '../components/MiniArcanum';
+import HomeNow from '../components/HomeNow';
 import './home.css';
 
 interface Meta {
@@ -18,6 +20,7 @@ type Data = [Hero[], Record<string, HeroText>, Meta];
 export default function HomePage() {
   const { lang, s, g, n } = useI18n();
   const h = HOME[lang.game] ?? HOME.english;
+  const more = useMore();
   const res = useJsonAll<Data>([URLS.heroes, URLS.heroText(lang.game), '/data/meta.json']);
 
 
@@ -48,6 +51,8 @@ export default function HomePage() {
           <nav className="home-links">
             <Link to={`${base}/heroes`}>{h.allHeroes}</Link>
             <Link to={`${base}/items`}>{h.shop}</Link>
+            <Link to={`${base}/tiers`}>{more.tiersTab}</Link>
+            <Link to={`${base}/map`}>{more.mapNav}</Link>
           </nav>
         </div>
         <div className="home-fan" aria-hidden="true" inert>
@@ -58,6 +63,8 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
+      <HomeNow pool={pool} name={name} />
 
       <section className="home-spread">
         <h2 className="disp">

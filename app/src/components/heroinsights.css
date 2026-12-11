@@ -56,3 +56,23 @@
   .hi-first .hi-bar { display: none; }
 }
 .hi-slot { display: inline-block; min-width: 24px; padding: 1px 4px; text-align: center; font: 700 11px/1.4 var(--f-ui); background: var(--oc); color: var(--on-oc, #141618); border: 1.5px solid var(--ink); }
+
+/* Tendances et contre-objets */
+.hi-trends { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.hi-trend figcaption { display: flex; align-items: baseline; gap: 8px; font-variant-numeric: tabular-nums; margin-bottom: 4px; }
+.hi-trend figcaption span { font-weight: 600; }
+.hi-trend figcaption b { font-size: 18px; }
+.hi-trend figcaption small { margin-left: auto; color: var(--mute); font-size: 11px; }
+.hi-trend .hi-curve { height: 90px; }
+.hi-base { stroke: var(--mute); stroke-width: 1; stroke-dasharray: 4 3; vector-effect: non-scaling-stroke; }
+.hi-mark { stroke: var(--ink); stroke-width: 1.5; opacity: .45; vector-effect: non-scaling-stroke; }
+@media (max-width: 600px) { .hi-trends { grid-template-columns: 1fr; } }
+.hi-counters { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+.hi-counters li { display: grid; grid-template-columns: 1fr auto 52px; gap: 10px; align-items: center; padding: 4px 0; border-bottom: 1px solid var(--rule); }
+.hi-counters a { display: flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; font-weight: 600; min-width: 0; }
+.hi-counters a span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hi-counters a:hover { color: var(--ve); }
+.hi-counters img { object-fit: contain; flex: none; }
+.hi-counters b, .hi-counters small { text-align: right; font-variant-numeric: tabular-nums; }
+.hi-counters small { color: var(--mute); }
+@media (max-width: 700px) { .hi-counters { grid-template-columns: 1fr; } }

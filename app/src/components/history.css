@@ -1,0 +1,18 @@
+/* Historique des patchs d'un heros ou d'un objet. */
+.ph details { border-bottom: 1px solid var(--rule); }
+.ph summary { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: baseline; padding: 8px 12px; cursor: pointer; }
+.ph summary:focus-visible { outline: 3px solid var(--ve); outline-offset: -3px; }
+.ph summary time { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ph summary span { color: var(--mute); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ph summary b { font-size: 12px; min-width: 24px; text-align: center; border: 1.5px solid var(--ink); }
+.ph ul { margin: 0; padding: 2px 12px 8px 30px; }
+.ph li { padding: 2px 0; }
+.ph details p { padding: 0 12px 10px 30px; font-size: 13px; }
+.ph details p a { color: inherit; text-decoration: underline; }
+.ph-more { margin: 10px 12px; }
+/* Onglets des statistiques */
+.st-tabs { display: flex; border: 2px solid var(--ink); width: max-content; max-width: 100%; }
+.st-tabs a { font: 700 13px/1 var(--f-ui); text-transform: uppercase; letter-spacing: .05em; padding: 10px 16px; background: var(--paper); color: var(--ink); text-decoration: none; }
+.st-tabs a + a { border-left: 2px solid var(--ink); }
+.st-tabs a.active { background: var(--ink); color: var(--gr); }
+.st-tabs a:focus-visible { outline: 3px solid var(--ve); outline-offset: 2px; }

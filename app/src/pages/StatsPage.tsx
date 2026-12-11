@@ -7,6 +7,7 @@ import { useI18n } from '../lib/i18n';
 import { Impact, SourceNote, useMore } from '../components/StatBits';
 import '../components/matchstats.css';
 import '../components/statbits.css';
+import StatsTabs from '../components/StatsTabs';
 import './stats.css';
 
 type ItemLite = { id: string; icon?: ImageRef };
@@ -34,7 +35,7 @@ export default function StatsPage() {
     [m.assists, one(G.avg_assists)],
     [g('Citadel_Hero_Stats_Souls'), new Intl.NumberFormat(lang.bcp47, { maximumFractionDigits: 0 }).format(G.avg_net_worth)],
     [m.accuracy, p1(G.avg_accuracy)],
-    [m.midBoss, p1(G.mid_boss_kill_rate), `≈ ${minSec(G.avg_first_mid_boss_time_s)}`],
+    [g('Objective_MidBoss') || m.midBoss, p1(G.mid_boss_kill_rate), `≈ ${minSec(G.avg_first_mid_boss_time_s)}`],
     [m.firstObjective, minSec(G.avg_first_objective_destroyed_time_s)],
     [m.leavers, p1(G.abandon_rate)],
   ];
@@ -96,6 +97,7 @@ export default function StatsPage() {
         <h1 className="disp">{m.statsTitle}</h1>
         <p>{m.statsLead}</p>
       </header>
+      <StatsTabs />
 
       <section className="pane st-pane" aria-labelledby="st-game">
         <h2 id="st-game"><span className="disp">{m.averageGame}</span></h2>

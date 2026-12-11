@@ -58,9 +58,10 @@ export async function loadClassNames() {
 }
 
 /** Ecrit un fichier de donnees seulement si `build` reussit ; sinon l'ancien reste (et la chaine continue). */
-export async function section(name, file, maxAgeH, build) {
+// `ignoreForce` : section couteuse qui garde son rythme meme quand la chaine passe --force.
+export async function section(name, file, maxAgeH, build, { ignoreForce = false } = {}) {
   const old = readJson(file);
-  if (old && !process.argv.includes('--force') && Date.now() - Date.parse(old.fetchedAt) < maxAgeH * 3600 * 1000) {
+  if (old && (ignoreForce || !process.argv.includes('--force')) && Date.now() - Date.parse(old.fetchedAt) < maxAgeH * 3600 * 1000) {
     console.log(`${name} : deja a jour`);
     return;
   }

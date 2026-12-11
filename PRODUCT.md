@@ -53,7 +53,7 @@ de parties) : la différence revendiquée est l'exactitude, la fraîcheur, le mu
 - Modèles 3D : environ 6 Mo par héros (`media/models/<héros>.glb`, géométrie quantifiée, textures WebP). Les
   matériaux `extras.blend = "additive"` doivent être rendus en mélange additif ; `media/models/manifest.json`
   donne la pose d'attente (`idle`) de chaque héros.
-- Pas de statistiques de parties (taux de victoire, builds populaires) : elles ne sont pas dans les fichiers du jeu.
+- Statistiques de parties (depuis le 2026-12-10) : elles ne sont pas dans les fichiers du jeu, elles viennent de deadlock-api.com (échantillon de parties classées) et sont toujours présentées avec leur source et leur date.
 - Nom du site : Deadlock Companion (décidé le 2026-12-08). Non décidé : domaine, présence d'une API serveur.
 
 ## Brand Commitments

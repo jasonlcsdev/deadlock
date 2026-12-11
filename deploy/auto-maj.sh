@@ -125,12 +125,12 @@ main() {
     log "$reason publie"
     if [ -n "$NEWS" ] && [ "$NEWS" != "$(cat "$STATE_DIR/news-gid" 2> /dev/null)" ]; then
       echo "$NEWS" > "$STATE_DIR/news-gid"
-      push_data "annonces Steam" data/news.json
+      push_data "annonces Steam" data/news.json data/history.json data/home.json
       notify "Deadlock announcement live" "$(grep -m1 '"title"' "$WORK_DIR/data/news.json" | cut -d'"' -f4) : https://${SITE_HOST:-deadlock.jlcs.dev}/en/news/$NEWS"
     fi
     if [ "$TODAY" != "$(cat "$STATE_DIR/stats-day" 2> /dev/null)" ]; then
       echo "$TODAY" > "$STATE_DIR/stats-day"
-      push_data "statistiques de parties" data/stats.json data/stats-items.json data/stats-heroes.json data/stats-game.json || true
+      push_data "statistiques de parties" data/stats.json data/stats-items.json data/stats-heroes.json data/stats-game.json data/stats-trends.json data/stats-counters.json data/map.json data/map || true
     fi
   fi
 }
@@ -217,7 +217,7 @@ pipeline() { # extract | data
   [ -f "$GAME_DIR/game/citadel/pak01_dir.vpk" ] || { log "jeu absent de $GAME_DIR"; return 1; }
   [ "$1" = extract ] || [ -d "$WORK_DIR/extract/scripts" ] || { log "rien d'extrait encore : lancer --init"; return 1; }
   log "chaine ($1)"
-  in_updater "npm ci --no-audit --no-fund --loglevel=error && $chain && node scripts/build-news.mjs && node scripts/build-stats.mjs --force && node scripts/build-stats-more.mjs --force && node deploy/gate.mjs /live/data && npm run build" \
+  in_updater "npm ci --no-audit --no-fund --loglevel=error && $chain && node scripts/build-news.mjs && node scripts/build-history.mjs && node scripts/build-search.mjs && node scripts/build-stats.mjs --force && node scripts/build-stats-more.mjs --force && node scripts/build-map.mjs && node deploy/gate.mjs /live/data && npm run build" \
     > "$STATE_DIR/pipeline.log" 2>&1 || { tail -20 "$STATE_DIR/pipeline.log"; return 1; }
 }
 

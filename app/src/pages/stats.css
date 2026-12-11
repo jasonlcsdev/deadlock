@@ -26,3 +26,38 @@
   .stats-page { padding: 18px 16px 48px; }
   .st-two { grid-template-columns: 1fr; }
 }
+
+/* Tier list */
+.tl-ranks { display: flex; flex-wrap: wrap; gap: 6px; }
+.tl-ranks button { font: 600 13px/1 var(--f-ui); padding: 8px 12px; background: var(--paper); color: var(--ink); border: 1.5px solid var(--ink); cursor: pointer; }
+.tl-ranks button[aria-pressed='true'] { background: var(--ink); color: var(--gr); }
+.tl-ranks button:focus-visible { outline: 3px solid var(--ve); outline-offset: 2px; }
+.tl-count { margin-top: -10px; font-size: 13px; color: var(--mute); }
+.tl-count b { margin-left: 10px; color: var(--ve); }
+.tl { border: 2px solid var(--ink); background: var(--paper); }
+.tl-row { display: grid; grid-template-columns: 76px 1fr; border-bottom: 2px solid var(--ink); }
+.tl-row:last-child { border-bottom: 0; }
+.tl-row h2 { display: grid; place-items: center; font-size: 48px; border-right: 2px solid var(--ink); background: var(--raise); }
+.tl-S h2 { background: var(--ve); color: var(--on-oc, #141618); }
+.tl-A h2 { background: var(--oc); color: var(--on-oc, #141618); }
+.tl-row ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 4px; padding: 8px; }
+.tl-row li a { display: grid; justify-items: center; gap: 2px; padding: 6px 4px; text-decoration: none; color: var(--ink); text-align: center; }
+.tl-row li a:hover span { color: var(--ve); }
+.tl-row img { width: 56px; height: 56px; object-fit: cover; border: 1.5px solid var(--ink); background: var(--ul); }
+.tl-row span { font-weight: 700; font-size: 13px; }
+.tl-row small { font-size: 11px; color: var(--mute); font-variant-numeric: tabular-nums; }
+.tl .up { color: var(--ve-up, #2f7d32); }
+.tl .down { color: var(--ve-down, #b3261e); }
+:root[data-theme='dark'] .tl .up { color: #6fcf73; }
+:root[data-theme='dark'] .tl .down { color: #ff8a80; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .tl .up { color: #6fcf73; }
+  :root:not([data-theme='light']) .tl .down { color: #ff8a80; }
+}
+.tl-note { font-size: 13px; color: var(--mute); max-width: 80ch; margin-top: -8px; }
+.tl-note a { color: inherit; text-decoration: underline; }
+@media (max-width: 600px) {
+  .tl-row { grid-template-columns: 44px 1fr; }
+  .tl-row h2 { font-size: 30px; }
+  .tl-row ul { grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); }
+}

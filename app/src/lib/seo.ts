@@ -21,6 +21,8 @@ export type Route =
   | { kind: 'heroes'; lang: Lang }
   | { kind: 'compare'; lang: Lang }
   | { kind: 'stats'; lang: Lang }
+  | { kind: 'tiers'; lang: Lang }
+  | { kind: 'map'; lang: Lang }
   | { kind: 'news'; lang: Lang }
   | { kind: 'newsItem'; lang: Lang; slug: string }
   | { kind: 'hero'; lang: Lang; slug: string }
@@ -37,6 +39,8 @@ export function parseRoute(pathname: string): Route | null {
   if (!section) return { kind: 'home', lang };
   if (section === 'compare') return slug ? null : { kind: 'compare', lang };
   if (section === 'stats') return slug ? null : { kind: 'stats', lang };
+  if (section === 'tiers') return slug ? null : { kind: 'tiers', lang };
+  if (section === 'map') return slug ? null : { kind: 'map', lang };
   if (section === 'news') return slug ? { kind: 'newsItem', lang, slug } : { kind: 'news', lang };
   if (section === 'heroes') return slug ? { kind: 'hero', lang, slug } : { kind: 'heroes', lang };
   if (section === 'items') return slug ? { kind: 'item', lang, slug } : { kind: 'items', lang };
@@ -51,6 +55,8 @@ export function routePath(r: Route, lang: Lang = r.lang): string {
     case 'heroes': return `${base}/heroes`;
     case 'compare': return `${base}/compare`;
     case 'stats': return `${base}/stats`;
+    case 'tiers': return `${base}/tiers`;
+    case 'map': return `${base}/map`;
     case 'news': return `${base}/news`;
     case 'newsItem': return `${base}/news/${r.slug}`;
     case 'hero': return `${base}/heroes/${r.slug}`;
@@ -64,15 +70,17 @@ export function routeData(r: Route): string[] {
   const g = r.lang.game;
   const ui = URLS.ui(g);
   switch (r.kind) {
-    case 'home': return [ui, URLS.heroes, URLS.heroText(g), URLS.meta];
+    case 'home': return [ui, URLS.heroes, URLS.heroText(g), URLS.meta, URLS.stats, URLS.statsHeroes, URLS.statsGame, URLS.home, URLS.search(g)];
+    case 'tiers': return [ui, URLS.heroes, URLS.heroText(g), URLS.statsHeroes, URLS.statsGame];
+    case 'map': return [ui, URLS.map];
     case 'heroes':
     case 'compare': return [ui, URLS.heroes, URLS.heroText(g), URLS.stats];
-    case 'hero': return [ui, URLS.heroes, URLS.abilities, URLS.models, URLS.heroText(g), URLS.abilityText(g), URLS.stats, URLS.statsHeroes, URLS.statsGame, URLS.items, URLS.itemText(g)];
+    case 'hero': return [ui, URLS.heroes, URLS.abilities, URLS.models, URLS.heroText(g), URLS.abilityText(g), URLS.stats, URLS.statsHeroes, URLS.statsGame, URLS.items, URLS.itemText(g), URLS.statsTrends, URLS.statsCounters, URLS.history];
     case 'stats': return [ui, URLS.heroes, URLS.heroText(g), URLS.items, URLS.itemText(g), URLS.stats, URLS.statsItems, URLS.statsGame];
     case 'news':
     case 'newsItem': return [ui, URLS.news];
     case 'items':
-    case 'item': return [ui, URLS.items, URLS.itemText(g), URLS.statsItems];
+    case 'item': return [ui, URLS.items, URLS.itemText(g), URLS.statsItems, URLS.history];
   }
 }
 
@@ -217,6 +225,17 @@ export function headFor(r: Route, get: Get, siteUrl: string): Head | null {
       description: clip(lead ? `${name(hero)}${cl}${lead}` : `${name(hero)}${cl}${stats}.`),
       image: mediaUrl(hero.images.card) ?? null,
       jsonLd: [crumbs([home, { name: heroesWord, path: listPath }, { name: name(hero), path: base.path }])],
+    };
+  }
+
+  if (r.kind === 'tiers' || r.kind === 'map') {
+    const m = MORE[lang.game] ?? MORE.english;
+    const [title, lead] = r.kind === 'tiers' ? [m.tiersTab, m.tierLead] : [m.mapNav, m.mapLead];
+    return {
+      ...base,
+      title: `${title} · ${SITE_NAME}`,
+      description: clip(lead),
+      jsonLd: [crumbs([home, { name: title, path: base.path }])],
     };
   }
 

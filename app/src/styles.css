@@ -450,3 +450,17 @@ table.stats { width: 100%; border-collapse: collapse; }
 
 /* aplats ocre : le texte reste sombre en mode sombre */
 .shop-tier, .ip-tier, .arcanum-banner, .ab-n, .mini-banner { color: var(--on-oc); }
+
+/* Six liens dans le menu : le champ de recherche garde une largeur utile ; la mention « non officiel » (reprise sur l'accueil)
+   et une partie des marges cedent la place sous 1600 px. */
+@media (min-width: 901px) {
+  .search { min-width: 200px; }
+}
+@media (min-width: 901px) and (max-width: 1599px) {
+  .logo small { display: none; }
+  .nav a { padding: 7px 9px; }
+}
+@media (min-width: 901px) and (max-width: 1199px) {
+  .logo-name { display: none; }
+  .nav a { padding: 7px 6px; font-size: 14px; }
+}

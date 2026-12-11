@@ -4,6 +4,7 @@ import { LANGS } from '../lib/lang';
 import { useI18n } from '../lib/i18n';
 import { MORE } from '../i18n/more';
 import HeadSync from './HeadSync';
+import Search from './Search';
 
 const isDark = () => document.documentElement.dataset.theme === 'dark'
   || (document.documentElement.dataset.theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
@@ -29,12 +30,6 @@ export default function Shell({ children }: { children: ReactNode }) {
     nav(`/${url}${rest}${loc.search}`);
   };
 
-  const onSearch = (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    const q = new FormData(e.currentTarget).get('q')?.toString().trim() ?? '';
-    nav(`${base}/heroes${q ? `?q=${encodeURIComponent(q)}` : ''}`);
-  };
-
   return (
     <>
       <HeadSync />
@@ -49,19 +44,11 @@ export default function Shell({ children }: { children: ReactNode }) {
             <NavLink to={`${base}/heroes`}>{g('citadel_voicelines_heroes')}</NavLink>
             <NavLink to={`${base}/compare`}>{m.compare}</NavLink>
             <NavLink to={`${base}/items`}>{g('Citadel_Scoreboard_Items')}</NavLink>
-            <NavLink to={`${base}/stats`}>{m.statsNav}</NavLink>
+            <NavLink to={`${base}/stats`} className={({ isActive }) => (isActive || loc.pathname.endsWith('/tiers') ? 'active' : '')}>{m.statsNav}</NavLink>
+            <NavLink to={`${base}/map`}>{m.mapNav}</NavLink>
             <NavLink to={`${base}/news`}>{g('menu_announcements')}</NavLink>
           </nav>
-          <form className="search" role="search" onSubmit={onSearch}>
-            <input
-              name="q"
-              type="search"
-              placeholder={g('citadel_settings_search').trim()}
-              aria-label={g('citadel_settings_search').replace(/…$/, '').trim()}
-              defaultValue={new URLSearchParams(loc.search).get('q') ?? ''}
-              key={loc.pathname}
-            />
-          </form>
+          <Search />
           <label className="lang">
             <span className="sr">{g('citadel_settings_language').trim()}</span>
             <select value={lang.url} onChange={(e) => switchLang(e.target.value)}>

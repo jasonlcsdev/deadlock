@@ -30,6 +30,11 @@ const KEYS = [
   'Citadel_ShopStats_Boons', 'Citadel_HUD_LevelUpAbilityPointAnnouncement', 'Citadel_HUD_LevelUpAbilityUnlocksAnnouncement',
   'Citadel_ItemDraft_Enhanced', 'Citadel_Item_Corrupted',
   'CitadelHeroDetails_Stats', 'menu_announcements',
+  // carte
+  'guardian_unit', 'walker_unit', 'titan_unit', 'shrine_unit', 'Citadel_Hud_KillFeedBarracksBoss', 'Objective_MidBoss',
+  'ability_golden_idol', 'guide_movement_zipline_header', 'neutral_sinners', 'Citadel_ShopStats_GoldenStatues',
+  'citadel_settings_shop', 'ability_bounce_pad', 'HeroTesting_HealingSnacks', 'citadel_chatwheel_label_bridge_buff_here',
+  'HeroTesting_Rift',
 ];
 
 const SUFFIXES = ['', '_postfix', '_prefix'];

@@ -6,7 +6,7 @@
 // Chaque fichier est une section independante : si un appel echoue, l'ancien fichier reste (code de sortie 0).
 // Les routes d'analyse partagent un budget cote API : le script l'etale (dl-api.mjs) et journalise le cout.
 //   node scripts/build-stats-more.mjs [--force]
-import { get, costSummary, loadHeroes, loadClassNames, section, dataFile, HIGH, MODE, round } from './dl-api.mjs';
+import { get, costSummary, loadHeroes, loadClassNames, section, dataFile, HIGH, MODE, rate, round } from './dl-api.mjs';
 
 const { list: heroList, known } = loadHeroes();
 const must = (cond, what) => { if (!cond) throw new Error(`reponse anormale : ${what}`); };
@@ -134,5 +134,51 @@ await section('partie', dataFile('stats-game.json'), 20, async () => {
   const names = Object.fromEntries((Array.isArray(ranks) ? ranks : []).map((r) => [r.tier, r.name]));
   return { game, ranks: Object.entries(byTier).map(([tier, players]) => ({ tier: +tier, name: names[tier] ?? `Rank ${tier}`, players })).sort((a, b) => a.tier - b.tier) };
 });
+
+// ---- tendances ----------------------------------------------------------------------------------------------------
+// Parties et victoires de chaque heros, semaine par semaine, sur 4 mois (semaines completes seulement).
+await section('tendances', dataFile('stats-trends.json'), 20, async () => {
+  const WEEK = 7 * 86400, now = Math.floor(Date.now() / 1000);
+  const from = now - 120 * 86400;
+  const rows = await get(`/v1/analytics/hero-stats?${MODE}&bucket=start_time_week&min_unix_timestamp=${from}`);
+  must(Array.isArray(rows) && rows.length > 200, 'hero-stats par semaine');
+  const weeks = [...new Set(rows.map((r) => r.bucket))].filter((w) => w >= from && w + WEEK <= now).sort((a, b) => a - b);
+  must(weeks.length > 4, 'semaines completes');
+  const at = new Map(weeks.map((w, i) => [w, i]));
+  const heroes = {}, picks = weeks.map(() => 0);
+  for (const r of rows) {
+    const i = at.get(r.bucket);
+    if (i == null || !known.has(r.hero_id)) continue;
+    (heroes[r.hero_id] ??= weeks.map(() => [0, 0]))[i] = [r.matches, r.wins];
+    picks[i] += r.matches;
+  }
+  return { windowDays: 120, weeks, games: picks.map((p) => Math.round(p / 12)), heroes };
+});
+
+// ---- contre-objets ------------------------------------------------------------------------------------------------
+// Objets qui marchent mieux que d'habitude contre un heros. Taux de victoire brut corrige deux fois : de la valeur propre
+// de l'objet, et de la force du heros adverse (sinon les objets achetes tard et les heros faibles fausseraient tout).
+// Appel couteux (plusieurs Go lus) : une fois par semaine.
+const MIN_VERSUS = 2000, TOP_COUNTERS = 10;
+await section('contre-objets', dataFile('stats-counters.json'), 160, async () => {
+  const { item } = await classNames();
+  const base = await get(`/v1/analytics/item-stats?${MODE}&min_matches=${MIN_ITEM}`);
+  const rows = await get(`/v1/analytics/item-stats?${MODE}&bucket=enemy_hero&min_matches=${MIN_VERSUS}`);
+  must(Array.isArray(base) && base.length > 50, 'item-stats');
+  must(Array.isArray(rows) && rows.length > 1000, 'item-stats par heros adverse');
+  const own = new Map(base.map((r) => [r.item_id, r.wins / r.matches]));
+  const mean = (l) => l.reduce((a, r) => a + r.wins, 0) / l.reduce((a, r) => a + r.matches, 0);
+  const overall = mean(base);
+  const by = {};
+  for (const r of rows) if (known.has(r.bucket) && item.has(r.item_id) && own.has(r.item_id)) (by[r.bucket] ??= []).push(r);
+  const heroes = {};
+  for (const [id, l] of Object.entries(by)) {
+    const vs = mean(l);
+    heroes[id] = l.map((r) => [item.get(r.item_id), r.matches, rate(r.wins, r.matches), round((r.wins / r.matches - vs) - (own.get(r.item_id) - overall), 4)])
+      .filter((r) => r[3] > 0).sort((a, b) => b[3] - a[3]).slice(0, TOP_COUNTERS);
+  }
+  must(Object.keys(heroes).length >= known.size * 0.9, 'heros couverts');
+  return { heroes };
+}, { ignoreForce: true });
 
 console.log(`statistiques supplementaires : ${costSummary()}`);
