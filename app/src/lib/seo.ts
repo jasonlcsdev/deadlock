@@ -8,10 +8,11 @@ import {
   type Hero, type HeroText, type ImageRef, type NewsFile, type PropLabel, type Ui,
 } from './data';
 import { num, plain } from './format';
-import { SITE, fill } from '../i18n/site';
+import { fill } from '../i18n/site';
 import { HOME } from '../i18n/home';
 import { SHOP } from '../i18n/shop';
 import { MORE } from '../i18n/more';
+import { TITLES } from '../i18n/titles';
 import { bbcodeExcerpt } from './bbcode';
 
 export const SITE_NAME = 'Deadlock Companion';
@@ -135,10 +136,12 @@ export function headFor(r: Route, get: Get, siteUrl: string): Head | null {
   const { lang } = r;
   const cl = colon(lang);
   const sentence = sentenceIn(lang);
+  const t$ = TITLES[lang.game] ?? TITLES.english;
+  // apercus de partage au format large (app/public/og/)
+  const SITE_IMAGE = '/og/site.jpg';
   const ui = get<Ui>(URLS.ui(lang.game));
   if (!ui) return null;
   const g = (k: string) => (ui[k] ?? '').trim();
-  const s = SITE[lang.game] ?? SITE.english;
   const n = (v: number) => num(v, lang.bcp47);
   const heroesWord = g('citadel_voicelines_heroes');
   const itemsWord = g('Citadel_Scoreboard_Items');
@@ -148,7 +151,7 @@ export function headFor(r: Route, get: Get, siteUrl: string): Head | null {
     '@type': 'BreadcrumbList',
     itemListElement: list.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: siteUrl + c.path })),
   });
-  const base = { lang, path: routePath(r), alternates: alternates(r), image: null as string | null, jsonLd: [] as unknown[] };
+  const base = { lang, path: routePath(r), alternates: alternates(r), image: SITE_IMAGE as string | null, jsonLd: [] as unknown[] };
 
   if (r.kind === 'home') {
     const heroes = get<Hero[]>(URLS.heroes);
@@ -156,12 +159,10 @@ export function headFor(r: Route, get: Get, siteUrl: string): Head | null {
     if (!heroes || !meta) return null;
     const h = HOME[lang.game] ?? HOME.english;
     const c = meta.counts;
-    const first = playableHeroes(heroes).sort((a, b) => a.heroId - b.heroId)[0];
     return {
       ...base,
-      title: `${SITE_NAME} · ${s.unofficial}`,
+      title: t$.home,
       description: clip(`${h.lead} ${fill(h.facts, { h: n(c.heroes), i: n(c.items), a: n(c.abilities), l: n(c.languages) })}`),
-      image: first ? mediaUrl(first.images.card) ?? null : null,
       jsonLd: [{
         '@context': 'https://schema.org',
         '@type': 'WebSite',
@@ -191,18 +192,16 @@ export function headFor(r: Route, get: Get, siteUrl: string): Head | null {
         .map(g).filter(Boolean).join(', ');
       return {
         ...base,
-        title: `${m.compareTitle} · ${SITE_NAME}`,
+        title: t$.compare,
         description: clip(`${m.compareLead} ${sentence(cols)}`),
-        image: pool[0] ? mediaUrl(pool[0].images.card) ?? null : null,
         jsonLd: [crumbs([home, { name: heroesWord, path: listPath }, { name: m.compareTitle, path: base.path }])],
       };
     }
     if (r.kind === 'heroes') {
       return {
         ...base,
-        title: `${heroesWord} · ${SITE_NAME}`,
+        title: t$.heroes,
         description: clip(`${heroesWord} (${n(pool.length)})${cl}${pool.map(name).join(', ')}`),
-        image: pool[0] ? mediaUrl(pool[0].images.card) ?? null : null,
         jsonLd: [crumbs([home, { name: heroesWord, path: listPath }])],
       };
     }
@@ -221,7 +220,7 @@ export function headFor(r: Route, get: Get, siteUrl: string): Head | null {
     const lead = [t.role, t.playstyle].filter(Boolean).map((x) => sentence(plain(x!))).join(' ');
     return {
       ...base,
-      title: `${name(hero)} · ${heroesWord} · ${SITE_NAME}`,
+      title: t$.hero.replace('{n}', () => name(hero)),
       description: clip(lead ? `${name(hero)}${cl}${lead}` : `${name(hero)}${cl}${stats}.`),
       image: mediaUrl(hero.images.card) ?? null,
       jsonLd: [crumbs([home, { name: heroesWord, path: listPath }, { name: name(hero), path: base.path }])],
@@ -233,8 +232,9 @@ export function headFor(r: Route, get: Get, siteUrl: string): Head | null {
     const [title, lead] = r.kind === 'tiers' ? [m.tiersTab, m.tierLead] : [m.mapNav, m.mapLead];
     return {
       ...base,
-      title: `${title} · ${SITE_NAME}`,
+      title: r.kind === 'tiers' ? t$.tiers : t$.map,
       description: clip(lead),
+      image: r.kind === 'map' ? '/og/map.jpg' : SITE_IMAGE,
       jsonLd: [crumbs([home, { name: title, path: base.path }])],
     };
   }
@@ -243,7 +243,7 @@ export function headFor(r: Route, get: Get, siteUrl: string): Head | null {
     const m = MORE[lang.game] ?? MORE.english;
     return {
       ...base,
-      title: `${m.statsTitle} · ${SITE_NAME}`,
+      title: t$.stats,
       description: clip(m.statsLead),
       jsonLd: [crumbs([home, { name: m.statsTitle, path: base.path }])],
     };
@@ -258,7 +258,7 @@ export function headFor(r: Route, get: Get, siteUrl: string): Head | null {
     if (r.kind === 'news') {
       return {
         ...base,
-        title: `${label} · ${SITE_NAME}`,
+        title: t$.news,
         description: clip(`${m.newsLead} ${news.items.slice(0, 3).map((x) => x.title).join(' · ')}`),
         jsonLd: [crumbs([home, { name: label, path: listPath }])],
       };
@@ -295,7 +295,7 @@ export function headFor(r: Route, get: Get, siteUrl: string): Head | null {
     const names = items.slice().sort((a, b) => a.tier - b.tier || a.cost - b.cost).map((it) => text[it.id]?.name).filter(Boolean);
     return {
       ...base,
-      title: `${itemsWord} · ${SITE_NAME}`,
+      title: t$.items,
       description: clip(`${itemsWord} (${n(items.length)})${cl}${tabs.join(', ')}. ${names.join(', ')}`),
       jsonLd: [crumbs([home, { name: itemsWord, path: listPath }])],
     };
@@ -323,9 +323,9 @@ export function headFor(r: Route, get: Get, siteUrl: string): Head | null {
     .join(', ');
   return {
     ...base,
-    title: `${nm} · ${itemsWord} · ${SITE_NAME}`,
+    title: t$.item.replace('{n}', () => nm),
     description: clip(`${nm} (${tier}, ${n(item.cost)} ${souls})${cl}${desc ? sentence(desc) : ''} ${stats}`.trim()),
-    image: mediaUrl(item.icon) ?? null,
+    image: mediaUrl(item.icon) ?? SITE_IMAGE,
     jsonLd: [crumbs([home, { name: itemsWord, path: listPath }, { name: nm, path: base.path }])],
   };
 }
@@ -361,7 +361,8 @@ export function headHtml(h: Head, siteUrl: string): string {
     `<meta property="og:description" content="${esc(h.description)}">`,
     `<meta property="og:url" content="${esc(abs(h.path))}">`,
     `<meta property="og:locale" content="${og}">`,
-    `<meta name="twitter:card" content="${h.image ? 'summary_large_image' : 'summary'}">`,
+    `<meta name="twitter:card" content="${h.image?.startsWith('/og/') ? 'summary_large_image' : 'summary'}">`,
+    ...(h.image?.startsWith('/og/') ? ['<meta property="og:image:width" content="1200">', '<meta property="og:image:height" content="630">'] : []),
     ...(h.image ? [`<meta property="og:image" content="${esc(abs(h.image))}">`] : []),
     ...h.jsonLd.map((d) => `<script type="application/ld+json">${jsonLdText(d)}</script>`),
   ];
