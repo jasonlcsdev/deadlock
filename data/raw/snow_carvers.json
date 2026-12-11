@@ -310,9 +310,9 @@
   "m_vecParticles": [
    "particles/abilities/chessmaster/chessmaster_knight_projectile.vpcf"
   ],
-  "m_nPositionControlPoint": 1,
-  "m_nRadiusControlPoint": 2,
-  "m_flRadius": 1,
+  "m_nPositionControlPoint": 0,
+  "m_nRadiusControlPoint": -1,
+  "m_flRadius": 128,
   "m_Stencil": "materials/dev/snow/snow_round.vtex",
   "m_flDepth": 1,
   "m_bFollow": true
@@ -364,9 +364,12 @@
   "m_vecParticles": [
    "particles/weapon_fx/airheart/airheart_flamethrower.vpcf"
   ],
-  "m_Stencil": "materials/dev/snow/snow_impact.vtex",
-  "m_flRadius": 1,
-  "m_bFollow": true
+  "m_nPositionControlPoint": 1,
+  "m_nRadiusControlPoint": -1,
+  "m_flRadius": 128,
+  "m_flDepth": 0.75,
+  "m_bFollow": true,
+  "m_Stencil": "materials/dev/snow/snow_impact_soft.vtex"
  },
  "grave_goulexplode": {
   "m_vecParticles": [
