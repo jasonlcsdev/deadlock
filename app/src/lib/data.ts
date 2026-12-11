@@ -92,7 +92,8 @@ export function cachedJson<T>(url: string): T | undefined {
 export function loadJson<T>(url: string): Promise<T> {
   let p = cache.get(url);
   if (!p) {
-    p = fetch(url).then((r) => {
+    // apres une mise en ligne, un ancien ui.json encore en cache afficherait les cles brutes du jeu
+    p = fetch(url.startsWith('/data/') ? `${url}?v=${import.meta.env.VITE_BUILD}` : url).then((r) => {
       if (!r.ok) throw new Error(`${url} : ${r.status}`);
       return r.json();
     }).then((data) => {
@@ -223,13 +224,15 @@ export interface HistoryFile {
   patches: { gid: string; date: string; title: string; heroes: string[]; items: string[] }[];
 }
 export interface HomeFile { patch: HistoryFile['patches'][number] | null; news: { gid: string; date: string; title: string }[] }
+/** [x, y, z] */
+export type MapPoint = [number, number, number?];
 export interface MapFile extends Fetched {
   health: Record<'tier1' | 'tier2' | 'titan' | 'barracks' | 'midBoss' | 'midBossPerMinute', number | null>;
-  /** [genre, equipe, x, y] (x, y : part de la minimap) */
-  objectives: [string, number, number, number][];
-  camps: [string, number, number][];
-  points: Record<string, [number, number][]>;
-  zips: { color: string; points: [number, number][] }[];
+  /** [genre, equipe, x, y, z] (x, y : part de la minimap ; z : hauteur en unites du jeu) */
+  objectives: [string, number, number, number, number?][];
+  camps: [string, number, number, number?][];
+  points: Record<string, MapPoint[]>;
+  zips: { color: string; points: MapPoint[] }[];
 }
 
 /** Fichier de statistiques facultatif : la page s'affiche sans lui s'il manque ou si le chargement echoue. */

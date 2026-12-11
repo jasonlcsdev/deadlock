@@ -12,6 +12,7 @@
 .hn-tier:last-child { border-bottom: 0; }
 .hn-tier > b { display: grid; place-items: center; font-size: 30px; border-right: 2px solid var(--ink); background: var(--oc); color: var(--on-oc, #141618); }
 .hn-S > b { background: var(--ve); }
+.hn-B > b, .hn-C > b, .hn-D > b { background: var(--raise); color: var(--ink); }
 .hn-tier ul, .hn-patch ul { list-style: none; display: flex; flex-wrap: wrap; gap: 4px; }
 .hn-tier ul { padding: 8px; }
 .hn-tier img, .hn-patch img { display: block; border: 1.5px solid var(--ink); background: var(--ul); object-fit: cover; }

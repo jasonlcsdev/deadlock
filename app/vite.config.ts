@@ -39,7 +39,11 @@ export default defineConfig({
   root: __dirname,
   plugins: [react(), gameFiles()],
   // Adresse publique du site (canonical, hreflang) ; la meme valeur sert au pre-rendu (scripts/prerender.mjs).
-  define: { 'import.meta.env.VITE_SITE_URL': JSON.stringify(process.env.SITE_URL || 'https://deadlock.jlcs.dev') },
+  define: {
+    'import.meta.env.VITE_SITE_URL': JSON.stringify(process.env.SITE_URL || 'https://deadlock.jlcs.dev'),
+    // Numero de construction, ajoute aux adresses de /data : le navigateur garde ces fichiers une heure
+    'import.meta.env.VITE_BUILD': JSON.stringify(Date.now().toString(36)),
+  },
   server: { port: 5188, fs: { allow: [ROOT] } },
   build: { outDir: path.join(ROOT, 'dist'), emptyOutDir: true },
 });

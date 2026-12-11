@@ -4,7 +4,7 @@ import {
   type Hero, type HomeFile,
 } from '../lib/data';
 import { useI18n } from '../lib/i18n';
-import { BANDS, tierList } from '../lib/tiers';
+import { BANDS, GRADES, tierList } from '../lib/tiers';
 import { useMore } from './StatBits';
 import './matchstats.css';
 import './homenow.css';
@@ -39,7 +39,7 @@ export default function HomeNow({ pool, name }: { pool: Hero[]; name: (h: Hero) 
     { title: m.topBan, list: [...rows].sort((a, b) => (b.r.bans ?? 0) - (a.r.bans ?? 0)), value: (x: (typeof rows)[number]) => (x.r.bans ?? 0) / (all.banTotal || 1) },
   ] : [];
 
-  const best = hstats ? tierList(hstats, BANDS[0].tiers, pool.map((h) => h.heroId)).rows.filter((r) => r.grade === 'S' || r.grade === 'A') : [];
+  const best = hstats ? tierList(hstats, BANDS[0].tiers, pool.map((h) => h.heroId)).rows : [];
   const byId = new Map(pool.map((h) => [h.heroId, h]));
   const byName = new Map(pool.map((h) => [h.id, h]));
   const patch = home?.patch;
@@ -83,7 +83,7 @@ export default function HomeNow({ pool, name }: { pool: Hero[]; name: (h: Hero) 
         {best.length > 0 && (
           <section className="pane" aria-labelledby="hn-tiers">
             <h2 id="hn-tiers"><span className="disp">{m.tiersTab}</span><small><Link to={`${base}/tiers`}>{m.seeAll} →</Link></small></h2>
-            {(['S', 'A'] as const).map((grade) => (
+            {GRADES.map((grade) => (
               <div className={`hn-tier hn-${grade}`} key={grade}>
                 <b className="disp">{grade}</b>
                 <ul>
