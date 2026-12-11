@@ -6151,6 +6151,7 @@
  },
  "drifter_shadow_mark": {
   "name": "追跡者の刻印",
+  "desc": "最初に命中した対象を出血させ、対象の<span class=\"highlight\">現在HP</span>に応じた{g:citadel_inline_attribute:'SpiritDPS'}を与えるマークを放つ<br><br>敵が出血している間に追跡者の刻印を再発動すると、<span class=\"highlight\">その敵の背後に瞬間移動できる</span>",
   "headers": {
    "ability_drifter_stalkers_mark_after_blink_desc": "奇襲後："
   },
@@ -6179,6 +6180,11 @@
     "postfix": "秒",
     "postvalue": "チャージディレイ"
    },
+   "DotHealthPercent": {
+    "label": "現在HP／秒",
+    "postfix": "%",
+    "postvalue": "現在HP／秒"
+   },
    "BonusFireRate": {
     "label": "発射速度",
     "prefix": "{s:sign}",
@@ -6204,7 +6210,7 @@
   "upgrades": [
    "弾薬耐性 <span class=\"highlight\">{s:BulletResistReduction}%</span>",
    "クールダウン <span class=\"highlight\">{s:AbilityCooldown}秒</span>、継続時間 <span class=\"highlight\">+{s:AbilityDuration}秒</span>",
-   null
+   "<span class=\"highlight\">出血ダメージ +{s:DrifterShadowMark_CurrentHealthBleed}%</span>、<span class=\"highlight\">被回復量 {s:HealAmpReceivePenaltyPercent}%</span>"
   ]
  },
  "ability_drifter_hunger": {
