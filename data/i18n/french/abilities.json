@@ -6151,6 +6151,7 @@
  },
  "drifter_shadow_mark": {
   "name": "Marque du rôdeur",
+  "desc": "{s:hero_name} envoie une marque qui fait saigner la première cible touchée et lui inflige des {g:citadel_inline_attribute:'SpiritDPS'} en fonction de ses <span class=\"highlight\">PV actuels</span>.<br><br>Tant que l'unité adverse saigne, vous pouvez réactiver la Marque du rôdeur pour <span class=\"highlight\">apparaitre instantanément derrière elle.</span>",
   "headers": {
    "ability_drifter_stalkers_mark_after_blink_desc": "Après l'embuscade :"
   },
@@ -6180,7 +6181,9 @@
     "postvalue": "Délai entre les charges"
    },
    "DotHealthPercent": {
-    "postfix": " %"
+    "label": "PV actuels par seconde",
+    "postfix": " %",
+    "postvalue": "PV actuels par seconde"
    },
    "BonusFireRate": {
     "label": "Cadence de tir",
@@ -6207,7 +6210,7 @@
   "upgrades": [
    "<span class=\"highlight\">{s:BulletResistReduction} %</span> de résistance aux balles",
    "<span class=\"highlight\">{s:AbilityCooldown} s de temps de récupération et +{s:AbilityDuration} s de durée",
-   null
+   "<span class=\"highlight\">+{s:DrifterShadowMark_CurrentHealthBleed} % de saignement</span> et <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent} % de soins reçus</span>"
   ]
  },
  "ability_drifter_hunger": {
