@@ -85,6 +85,11 @@ fs.writeFileSync(path.join(DIST, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...byLang.keys()].map((u) => `<sitemap><loc>${SITE_URL}/sitemaps/${u}.xml</loc><lastmod>${lastmod}</lastmod></sitemap>`).join('\n')}\n</sitemapindex>\n`);
 fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
 
+// « / » : le meme contenu que l'accueil anglais, canonical vers /en. Sans lui, un robot n'y trouve ni texte ni lien.
+// Le visiteur part vers sa langue (App.tsx) ; s'il n'est pas anglophone, on retire l'anglais pour qu'il ne clignote pas.
+fs.writeFileSync(path.join(DIST, 'index.html'), fs.readFileSync(path.join(DIST, 'en', 'index.html'), 'utf8')
+  .replace('</body>', () => "<script>if(!/^en/i.test(navigator.language))document.getElementById('root').textContent=''</script>\n</body>"));
+
 // 404 : l'application seule (elle renvoie vers l'accueil), jamais indexee
 fs.writeFileSync(path.join(DIST, '404.html'),
   template.replace(/<title>.*<\/title>/, '<title>404 · Deadlock Companion</title>\n<meta name="robots" content="noindex">'));
